@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_citations_openrouter_dev349",
+    "condition": "J6_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02013"
+  },
+  "cache_key_hash": "be4215e3ca5c41e6805690d462d47301e86eb61dfb940f46b6039c4b1098791c",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        19,
+        43
+      ],
+      "rationale": "Evidence 19 and 43 establish that Wolf is known for a tiny or small waist. Neither evidence mentions big outer quad sweep; evidence 19 mentions massive detailed legs, but that does not establish outer quad sweep. Therefore only some factual content in the parent claim is supported by the shown evidence."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[19,43],\"rationale\":\"Evidence 19 and 43 establish that Wolf is known for a tiny or small waist. Neither evidence mentions big outer quad sweep; evidence 19 mentions massive detailed legs, but that does not establish outer quad sweep. Therefore only some factual content in the parent claim is supported by the shown evidence.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 706,
+      "completion_tokens": 886,
+      "total_tokens": 1592,
+      "cost": 0.000202755384,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000202755384,
+        "upstream_inference_prompt_cost": 2.3074584e-05,
+        "upstream_inference_completions_cost": 0.0001796808
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 807,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Baidu",
+    "endpoint_id": "gen-1795733641-3mTzrib8u4s9fDtujJjM",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.831,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            19,
+            43
+          ],
+          "rationale": "Evidence 19 and 43 establish that Wolf is known for a tiny or small waist. Neither evidence mentions big outer quad sweep; evidence 19 mentions massive detailed legs, but that does not establish outer quad sweep. Therefore only some factual content in the parent claim is supported by the shown evidence."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[19,43],\"rationale\":\"Evidence 19 and 43 establish that Wolf is known for a tiny or small waist. Neither evidence mentions big outer quad sweep; evidence 19 mentions massive detailed legs, but that does not establish outer quad sweep. Therefore only some factual content in the parent claim is supported by the shown evidence.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 706,
+          "completion_tokens": 886,
+          "total_tokens": 1592,
+          "cost": 0.000202755384,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000202755384,
+            "upstream_inference_prompt_cost": 2.3074584e-05,
+            "upstream_inference_completions_cost": 0.0001796808
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 807,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Baidu",
+        "endpoint_id": "gen-1795733641-3mTzrib8u4s9fDtujJjM",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.831,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    19,
+    43
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev00164"
+  },
+  "cache_key_hash": "3a45d7bbbcf42727bacd21fc3ed0b7e021869edee494fa90b62e7510820b0eb6",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        10,
+        5
+      ],
+      "rationale": "The parent claim asserts that the company is home to historic imprints including Verve Forecast Records, Impulse! Records, and Decca Records. All three subclaims are directly supported by the evidence: Evidence 10 confirms the inclusion of Verve Forecast Records and Impulse! Records, while Evidence 5 corroborates the inclusion of Impulse! Records under the Verve Label Group. The third subclaim regarding Decca Records is also supported by Evidence 10, which explicitly lists Decca Records as one of the historic imprints. Thus, the parent claim is fully supported by the cited evidence.",
+      "audit": [
+        {
+          "component": "Verve Forecast Records inclusion",
+          "status": "supported",
+          "evidence_ids": [
+            10
+          ]
+        },
+        {
+          "component": "Impulse! Records inclusion",
+          "status": "supported",
+          "evidence_ids": [
+            10,
+            5
+          ]
+        },
+        {
+          "component": "Decca Records inclusion",
+          "status": "supported",
+          "evidence_ids": [
+            10
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [10, 5], \"rationale\": \"The parent claim asserts that the company is home to historic imprints including Verve Forecast Records, Impulse! Records, and Decca Records. All three subclaims are directly supported by the evidence: Evidence 10 confirms the inclusion of Verve Forecast Records and Impulse! Records, while Evidence 5 corroborates the inclusion of Impulse! Records under the Verve Label Group. The third subclaim regarding Decca Records is also supported by Evidence 10, which explicitly lists Decca Records as one of the historic imprints. Thus, the parent claim is fully supported by the cited evidence.\", \"audit\": [{\"component\": \"Verve Forecast Records inclusion\", \"status\": \"supported\", \"evidence_ids\": [10]}, {\"component\": \"Impulse! Records inclusion\", \"status\": \"supported\", \"evidence_ids\": [10, 5]}, {\"component\": \"Decca Records inclusion\", \"status\": \"supported\", \"evidence_ids\": [10]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 451,
+      "completion_tokens": 233,
+      "total_tokens": 684,
+      "cost": 0.000201465,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 180,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000201465,
+        "upstream_inference_prompt_cost": 4.7685e-05,
+        "upstream_inference_completions_cost": 0.00015378
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738084-c734gwvi9i5O4kWNBlIF",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.362,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            10,
+            5
+          ],
+          "rationale": "The parent claim asserts that the company is home to historic imprints including Verve Forecast Records, Impulse! Records, and Decca Records. All three subclaims are directly supported by the evidence: Evidence 10 confirms the inclusion of Verve Forecast Records and Impulse! Records, while Evidence 5 corroborates the inclusion of Impulse! Records under the Verve Label Group. The third subclaim regarding Decca Records is also supported by Evidence 10, which explicitly lists Decca Records as one of the historic imprints. Thus, the parent claim is fully supported by the cited evidence.",
+          "audit": [
+            {
+              "component": "Verve Forecast Records inclusion",
+              "status": "supported",
+              "evidence_ids": [
+                10
+              ]
+            },
+            {
+              "component": "Impulse! Records inclusion",
+              "status": "supported",
+              "evidence_ids": [
+                10,
+                5
+              ]
+            },
+            {
+              "component": "Decca Records inclusion",
+              "status": "supported",
+              "evidence_ids": [
+                10
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"supported\", \"evidence_ids\": [10, 5], \"rationale\": \"The parent claim asserts that the company is home to historic imprints including Verve Forecast Records, Impulse! Records, and Decca Records. All three subclaims are directly supported by the evidence: Evidence 10 confirms the inclusion of Verve Forecast Records and Impulse! Records, while Evidence 5 corroborates the inclusion of Impulse! Records under the Verve Label Group. The third subclaim regarding Decca Records is also supported by Evidence 10, which explicitly lists Decca Records as one of the historic imprints. Thus, the parent claim is fully supported by the cited evidence.\", \"audit\": [{\"component\": \"Verve Forecast Records inclusion\", \"status\": \"supported\", \"evidence_ids\": [10]}, {\"component\": \"Impulse! Records inclusion\", \"status\": \"supported\", \"evidence_ids\": [10, 5]}, {\"component\": \"Decca Records inclusion\", \"status\": \"supported\", \"evidence_ids\": [10]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 451,
+          "completion_tokens": 233,
+          "total_tokens": 684,
+          "cost": 0.000201465,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 180,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000201465,
+            "upstream_inference_prompt_cost": 4.7685e-05,
+            "upstream_inference_completions_cost": 0.00015378
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738084-c734gwvi9i5O4kWNBlIF",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.362,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    5,
+    10
+  ]
+}

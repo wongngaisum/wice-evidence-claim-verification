@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J2_openrouter_dev349",
+    "condition": "J2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03134"
+  },
+  "cache_key_hash": "0102e1419de642df3fe54a2f3ef5a556a3aa107cbb0c757547bc6313541fcec3",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        10,
+        37
+      ],
+      "rationale": "The parent claim requires both that Dignity Health acquired the firm and that, since that acquisition, the firm acquired dozens of occupational health and urgent care centers across the U.S. The child assessments show the acquisition-by-Dignity-Health component is not supported: [10] only indicates Dignity Health seeks a partnership, and [37] merely lists M&A tags. The centers-acquisition component is at best partially supported for a related fact about Dignity Health operating such centers, but the evidence does not establish that the firm itself acquired dozens, nor does it support the temporal 'since its acquisition' relation. Overall, the shown evidence fails to establish the parent claim."
+    },
+    "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [10, 37], \"rationale\": \"The parent claim requires both that Dignity Health acquired the firm and that, since that acquisition, the firm acquired dozens of occupational health and urgent care centers across the U.S. The child assessments show the acquisition-by-Dignity-Health component is not supported: [10] only indicates Dignity Health seeks a partnership, and [37] merely lists M&A tags. The centers-acquisition component is at best partially supported for a related fact about Dignity Health operating such centers, but the evidence does not establish that the firm itself acquired dozens, nor does it support the temporal 'since its acquisition' relation. Overall, the shown evidence fails to establish the parent claim.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 396,
+      "completion_tokens": 6901,
+      "total_tokens": 7297,
+      "cost": 0.004181388,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004181388,
+        "upstream_inference_prompt_cost": 4.0788e-05,
+        "upstream_inference_completions_cost": 0.0041406
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6738,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795707355-Vhj7BCYd2M07ixz6QwAh",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 39.478,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            10,
+            37
+          ],
+          "rationale": "The parent claim requires both that Dignity Health acquired the firm and that, since that acquisition, the firm acquired dozens of occupational health and urgent care centers across the U.S. The child assessments show the acquisition-by-Dignity-Health component is not supported: [10] only indicates Dignity Health seeks a partnership, and [37] merely lists M&A tags. The centers-acquisition component is at best partially supported for a related fact about Dignity Health operating such centers, but the evidence does not establish that the firm itself acquired dozens, nor does it support the temporal 'since its acquisition' relation. Overall, the shown evidence fails to establish the parent claim."
+        },
+        "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [10, 37], \"rationale\": \"The parent claim requires both that Dignity Health acquired the firm and that, since that acquisition, the firm acquired dozens of occupational health and urgent care centers across the U.S. The child assessments show the acquisition-by-Dignity-Health component is not supported: [10] only indicates Dignity Health seeks a partnership, and [37] merely lists M&A tags. The centers-acquisition component is at best partially supported for a related fact about Dignity Health operating such centers, but the evidence does not establish that the firm itself acquired dozens, nor does it support the temporal 'since its acquisition' relation. Overall, the shown evidence fails to establish the parent claim.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 396,
+          "completion_tokens": 6901,
+          "total_tokens": 7297,
+          "cost": 0.004181388,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.004181388,
+            "upstream_inference_prompt_cost": 4.0788e-05,
+            "upstream_inference_completions_cost": 0.0041406
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 6738,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795707355-Vhj7BCYd2M07ixz6QwAh",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 39.478,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    10,
+    37
+  ]
+}

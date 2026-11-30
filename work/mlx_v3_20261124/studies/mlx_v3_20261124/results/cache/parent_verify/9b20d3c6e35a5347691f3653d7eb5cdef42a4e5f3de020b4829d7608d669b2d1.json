@@ -1,0 +1,134 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_mistral_openrouter_dev349",
+    "condition": "J5_child_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02254"
+  },
+  "cache_key_hash": "9b20d3c6e35a5347691f3653d7eb5cdef42a4e5f3de020b4829d7608d669b2d1",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        8,
+        9,
+        12,
+        15
+      ],
+      "label": "supported",
+      "rationale": "The child subclaims decompose the parent claim without omitting any factual component: the 2011 Michaels contribution and 24-hour performance ([12]), the 400th anniversary of the King James Bible ([9], [15]), the 66 writers responding to old stories ([8], [12]), and the qualifiers of all faiths and none, over a dozen countries, and five continents ([9], [8]). The cited evidence supports each component, so the parent claim is supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [8, 9, 12, 15],\n  \"label\": \"supported\",\n  \"rationale\": \"The child subclaims decompose the parent claim without omitting any factual component: the 2011 Michaels contribution and 24-hour performance ([12]), the 400th anniversary of the King James Bible ([9], [15]), the 66 writers responding to old stories ([8], [12]), and the qualifiers of all faiths and none, over a dozen countries, and five continents ([9], [8]). The cited evidence supports each component, so the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 786,
+      "completion_tokens": 5909,
+      "total_tokens": 6695,
+      "cost": 0.00549495,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00549495,
+        "upstream_inference_prompt_cost": 0.00017685,
+        "upstream_inference_completions_cost": 0.0053181
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5776,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "DigitalOcean",
+    "endpoint_id": "gen-1795740027-njvtLiGoaR7gWuBFetNw",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 20.633,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            8,
+            9,
+            12,
+            15
+          ],
+          "label": "supported",
+          "rationale": "The child subclaims decompose the parent claim without omitting any factual component: the 2011 Michaels contribution and 24-hour performance ([12]), the 400th anniversary of the King James Bible ([9], [15]), the 66 writers responding to old stories ([8], [12]), and the qualifiers of all faiths and none, over a dozen countries, and five continents ([9], [8]). The cited evidence supports each component, so the parent claim is supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [8, 9, 12, 15],\n  \"label\": \"supported\",\n  \"rationale\": \"The child subclaims decompose the parent claim without omitting any factual component: the 2011 Michaels contribution and 24-hour performance ([12]), the 400th anniversary of the King James Bible ([9], [15]), the 66 writers responding to old stories ([8], [12]), and the qualifiers of all faiths and none, over a dozen countries, and five continents ([9], [8]). The cited evidence supports each component, so the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 786,
+          "completion_tokens": 5909,
+          "total_tokens": 6695,
+          "cost": 0.00549495,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00549495,
+            "upstream_inference_prompt_cost": 0.00017685,
+            "upstream_inference_completions_cost": 0.0053181
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 5776,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "DigitalOcean",
+        "endpoint_id": "gen-1795740027-njvtLiGoaR7gWuBFetNw",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 20.633,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    8,
+    9,
+    12,
+    15
+  ]
+}

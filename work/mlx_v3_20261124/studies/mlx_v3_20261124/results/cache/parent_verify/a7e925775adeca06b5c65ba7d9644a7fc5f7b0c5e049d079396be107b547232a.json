@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_qwen_openrouter_dev349",
+    "condition": "J5_child_qwen",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03296"
+  },
+  "cache_key_hash": "a7e925775adeca06b5c65ba7d9644a7fc5f7b0c5e049d079396be107b547232a",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The parent claim combines two factual components. The first component (previous United States Army Marksmanship Unit member) is not established by the shown evidence. The second component is only partially supported: the evidence identifies him as Remington Arms Team Captain, but does not confirm current status or the exact 'Team Remington' phrasing. Therefore, some but not all factual content in the parent claim is supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The parent claim combines two factual components. The first component (previous United States Army Marksmanship Unit member) is not established by the shown evidence. The second component is only partially supported: the evidence identifies him as Remington Arms Team Captain, but does not confirm current status or the exact 'Team Remington' phrasing. Therefore, some but not all factual content in the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 375,
+      "completion_tokens": 1401,
+      "total_tokens": 1776,
+      "cost": 0.000854905,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000854905,
+        "upstream_inference_prompt_cost": 1.4305e-05,
+        "upstream_inference_completions_cost": 0.0008406
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1296,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795739801-zXOEoV7iW1KbdGke3Cif",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.361,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The parent claim combines two factual components. The first component (previous United States Army Marksmanship Unit member) is not established by the shown evidence. The second component is only partially supported: the evidence identifies him as Remington Arms Team Captain, but does not confirm current status or the exact 'Team Remington' phrasing. Therefore, some but not all factual content in the parent claim is supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The parent claim combines two factual components. The first component (previous United States Army Marksmanship Unit member) is not established by the shown evidence. The second component is only partially supported: the evidence identifies him as Remington Arms Team Captain, but does not confirm current status or the exact 'Team Remington' phrasing. Therefore, some but not all factual content in the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 375,
+          "completion_tokens": 1401,
+          "total_tokens": 1776,
+          "cost": 0.000854905,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000854905,
+            "upstream_inference_prompt_cost": 1.4305e-05,
+            "upstream_inference_completions_cost": 0.0008406
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1296,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795739801-zXOEoV7iW1KbdGke3Cif",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 8.361,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

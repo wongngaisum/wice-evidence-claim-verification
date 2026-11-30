@@ -1,0 +1,203 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_qwen_openrouter_dev349",
+    "condition": "J5_child_qwen",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03568"
+  },
+  "cache_key_hash": "aef380ee3c1b04dd5909770fc90c91fc0ae0232f64b4f346fa645fdba616e9a2",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        0,
+        34,
+        36
+      ],
+      "rationale": "The evidence supports that Jasmine Waltz is American and a model, and it at least partially links her to actress/reality-television contexts. However, the shown evidence does not establish that she is from Las Vegas, Nevada, and the actress/reality-television components are not fully explicit. Therefore some but not all factual components of the parent claim are supported.",
+      "audit": [
+        {
+          "component": "American",
+          "status": "supported",
+          "evidence_ids": [
+            0,
+            36
+          ]
+        },
+        {
+          "component": "model",
+          "status": "supported",
+          "evidence_ids": [
+            0,
+            36
+          ]
+        },
+        {
+          "component": "actress",
+          "status": "partially_supported",
+          "evidence_ids": [
+            34,
+            36
+          ]
+        },
+        {
+          "component": "reality television personality",
+          "status": "partially_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "from Las Vegas, Nevada",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[0,34,36],\"rationale\":\"The evidence supports that Jasmine Waltz is American and a model, and it at least partially links her to actress/reality-television contexts. However, the shown evidence does not establish that she is from Las Vegas, Nevada, and the actress/reality-television components are not fully explicit. Therefore some but not all factual components of the parent claim are supported.\",\"audit\":[{\"component\":\"American\",\"status\":\"supported\",\"evidence_ids\":[0,36]},{\"component\":\"model\",\"status\":\"supported\",\"evidence_ids\":[0,36]},{\"component\":\"actress\",\"status\":\"partially_supported\",\"evidence_ids\":[34,36]},{\"component\":\"reality television personality\",\"status\":\"partially_supported\",\"evidence_ids\":[]},{\"component\":\"from Las Vegas, Nevada\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 739,
+      "completion_tokens": 3421,
+      "total_tokens": 4160,
+      "cost": 0.002124348,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002124348,
+        "upstream_inference_prompt_cost": 7.1748e-05,
+        "upstream_inference_completions_cost": 0.0020526
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3231,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795739816-WJjDr3Ymw50fnWnMdD3x",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 21.657,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            0,
+            34,
+            36
+          ],
+          "rationale": "The evidence supports that Jasmine Waltz is American and a model, and it at least partially links her to actress/reality-television contexts. However, the shown evidence does not establish that she is from Las Vegas, Nevada, and the actress/reality-television components are not fully explicit. Therefore some but not all factual components of the parent claim are supported.",
+          "audit": [
+            {
+              "component": "American",
+              "status": "supported",
+              "evidence_ids": [
+                0,
+                36
+              ]
+            },
+            {
+              "component": "model",
+              "status": "supported",
+              "evidence_ids": [
+                0,
+                36
+              ]
+            },
+            {
+              "component": "actress",
+              "status": "partially_supported",
+              "evidence_ids": [
+                34,
+                36
+              ]
+            },
+            {
+              "component": "reality television personality",
+              "status": "partially_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "from Las Vegas, Nevada",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[0,34,36],\"rationale\":\"The evidence supports that Jasmine Waltz is American and a model, and it at least partially links her to actress/reality-television contexts. However, the shown evidence does not establish that she is from Las Vegas, Nevada, and the actress/reality-television components are not fully explicit. Therefore some but not all factual components of the parent claim are supported.\",\"audit\":[{\"component\":\"American\",\"status\":\"supported\",\"evidence_ids\":[0,36]},{\"component\":\"model\",\"status\":\"supported\",\"evidence_ids\":[0,36]},{\"component\":\"actress\",\"status\":\"partially_supported\",\"evidence_ids\":[34,36]},{\"component\":\"reality television personality\",\"status\":\"partially_supported\",\"evidence_ids\":[]},{\"component\":\"from Las Vegas, Nevada\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 739,
+          "completion_tokens": 3421,
+          "total_tokens": 4160,
+          "cost": 0.002124348,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 266,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002124348,
+            "upstream_inference_prompt_cost": 7.1748e-05,
+            "upstream_inference_completions_cost": 0.0020526
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3231,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795739816-WJjDr3Ymw50fnWnMdD3x",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 21.657,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    0,
+    34,
+    36
+  ]
+}

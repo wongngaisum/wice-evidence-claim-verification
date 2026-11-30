@@ -1,0 +1,92 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00287"
+  },
+  "cache_key_hash": "9f1b8fb1e1acb2d9ef01e9a051491acd8443cd859d0142853481c6aa9c9b71a3",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "New Order Amish prohibition of tobacco and alcohol",
+          "evidence_ids": [
+            12,
+            13
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "Claim's unqualified scope beyond New Order Amish",
+          "evidence_ids": [
+            51
+          ],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        12,
+        13,
+        51
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence establishes a New Order Amish prohibition/opposition to tobacco and alcohol, but [51] notes some Old Order Amish use tobacco, so the unqualified claim is only partly supported."
+    },
+    "raw": "{\"audit\":[{\"component\":\"New Order Amish prohibition of tobacco and alcohol\",\"evidence_ids\":[12,13],\"status\":\"supported\"},{\"component\":\"Claim's unqualified scope beyond New Order Amish\",\"evidence_ids\":[51],\"status\":\"not_supported\"}],\"evidence_ids\":[12,13,51],\"label\":\"partially_supported\",\"rationale\":\"Evidence establishes a New Order Amish prohibition/opposition to tobacco and alcohol, but [51] notes some Old Order Amish use tobacco, so the unqualified claim is only partly supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 953,
+      "completion_tokens": 1528,
+      "total_tokens": 2481,
+      "cost": 0.0003581955,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003581955,
+        "upstream_inference_prompt_cost": 4.83171e-05,
+        "upstream_inference_completions_cost": 0.0003098784
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1414,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Baidu",
+    "endpoint_id": "gen-1795536204-ce8aXZYBBzi8Lnt64gCK",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.528,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    49,
+    12,
+    13,
+    51,
+    50
+  ]
+}

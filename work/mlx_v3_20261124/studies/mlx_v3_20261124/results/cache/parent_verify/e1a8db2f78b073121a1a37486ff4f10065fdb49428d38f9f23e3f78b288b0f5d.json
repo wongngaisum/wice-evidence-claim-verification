@@ -1,0 +1,183 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03784"
+  },
+  "cache_key_hash": "e1a8db2f78b073121a1a37486ff4f10065fdb49428d38f9f23e3f78b288b0f5d",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        7,
+        14,
+        19,
+        56
+      ],
+      "rationale": "Evidence 7 establishes the 1954 Supreme Court ruling that racial segregation in public schools was unconstitutional, which supports the claim that public schools must desegregate. Evidence 14, 19, and 56 corroborate the case name, location, and date."
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [7, 14, 19, 56] \t, \"rationale\": \"Evidence 7 establishes the 1954 Supreme Court ruling that racial segregation in public schools was unconstitutional, which supports the claim that public schools must desegregate. Evidence 14, 19, and 56 corroborate the case name, location, and date.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 755,
+      "completion_tokens": 3245,
+      "total_tokens": 4000,
+      "cost": 0.0015879888,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0015879888,
+        "upstream_inference_prompt_cost": 3.03888e-05,
+        "upstream_inference_completions_cost": 0.0015576
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3159,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795575839-NexwjR0BfGLSQwtM1dFj",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 21.405,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 3
+  },
+  "evidence_ids_presented": [
+    7,
+    19,
+    14,
+    45,
+    56
+  ],
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 105.011,
+        "validation_error": "Expecting ',' delimiter: line 1 column 55 (char 54)",
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "parse_retry_1",
+      "response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 130.69,
+        "validation_error": "Expecting ',' delimiter: line 1 column 51 (char 50)",
+        "request_max_tokens": 32768,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "parse_retry_2",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            7,
+            14,
+            19,
+            56
+          ],
+          "rationale": "Evidence 7 establishes the 1954 Supreme Court ruling that racial segregation in public schools was unconstitutional, which supports the claim that public schools must desegregate. Evidence 14, 19, and 56 corroborate the case name, location, and date."
+        },
+        "raw": "{\"label\": \"supported\", \"evidence_ids\": [7, 14, 19, 56] \t, \"rationale\": \"Evidence 7 establishes the 1954 Supreme Court ruling that racial segregation in public schools was unconstitutional, which supports the claim that public schools must desegregate. Evidence 14, 19, and 56 corroborate the case name, location, and date.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 755,
+          "completion_tokens": 3245,
+          "total_tokens": 4000,
+          "cost": 0.0015879888,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 512,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0015879888,
+            "upstream_inference_prompt_cost": 3.03888e-05,
+            "upstream_inference_completions_cost": 0.0015576
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3159,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "River",
+        "endpoint_id": "gen-1795575839-NexwjR0BfGLSQwtM1dFj",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 21.405,
+        "validation_error": null,
+        "request_max_tokens": 32768,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 3
+}

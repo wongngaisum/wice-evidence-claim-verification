@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_mistral_openrouter_dev349",
+    "condition": "J5_child_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01673"
+  },
+  "cache_key_hash": "6d39a4282a440d77fb5badcaac025d5e71fd01e4deb964c7752f38fe754b8cfb",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        33
+      ],
+      "label": "partially_supported",
+      "rationale": "The decomposition preserves both original components. Evidence 33 supports that she inspired specific singers and had influence in R&B/contemporary music, but it does not establish the full scope of inspiring 'a generation' or being explicitly hailed as a 'pioneer' of contemporary R&B. Thus the parent claim is only partially supported."
+    },
+    "raw": "{\"evidence_ids\": [33], \"label\": \"partially_supported\", \"rationale\": \"The decomposition preserves both original components. Evidence 33 supports that she inspired specific singers and had influence in R&B/contemporary music, but it does not establish the full scope of inspiring 'a generation' or being explicitly hailed as a 'pioneer' of contemporary R&B. Thus the parent claim is only partially supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 391,
+      "completion_tokens": 983,
+      "total_tokens": 1374,
+      "cost": 0.000667672,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000667672,
+        "upstream_inference_prompt_cost": 2.8722e-05,
+        "upstream_inference_completions_cost": 0.00063895
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 894,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795739981-m8QzJ3QSrhz3ocUJWj0z",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.294,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            33
+          ],
+          "label": "partially_supported",
+          "rationale": "The decomposition preserves both original components. Evidence 33 supports that she inspired specific singers and had influence in R&B/contemporary music, but it does not establish the full scope of inspiring 'a generation' or being explicitly hailed as a 'pioneer' of contemporary R&B. Thus the parent claim is only partially supported."
+        },
+        "raw": "{\"evidence_ids\": [33], \"label\": \"partially_supported\", \"rationale\": \"The decomposition preserves both original components. Evidence 33 supports that she inspired specific singers and had influence in R&B/contemporary music, but it does not establish the full scope of inspiring 'a generation' or being explicitly hailed as a 'pioneer' of contemporary R&B. Thus the parent claim is only partially supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 391,
+          "completion_tokens": 983,
+          "total_tokens": 1374,
+          "cost": 0.000667672,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000667672,
+            "upstream_inference_prompt_cost": 2.8722e-05,
+            "upstream_inference_completions_cost": 0.00063895
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 894,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795739981-m8QzJ3QSrhz3ocUJWj0z",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.294,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    33
+  ]
+}

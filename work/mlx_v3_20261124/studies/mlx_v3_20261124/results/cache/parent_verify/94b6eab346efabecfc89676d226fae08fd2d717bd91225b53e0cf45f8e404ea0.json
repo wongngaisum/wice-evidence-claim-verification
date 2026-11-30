@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J4_openrouter_dev349",
+    "condition": "J4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02198"
+  },
+  "cache_key_hash": "94b6eab346efabecfc89676d226fae08fd2d717bd91225b53e0cf45f8e404ea0",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The decomposition preserves the parent's conjunctive components. The first two subclaims are only partially supported, and the suggestion subclaim is not supported. Therefore some, but not all, factual content of the parent claim is established. No integer evidence IDs were supplied in the input to cite."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The decomposition preserves the parent's conjunctive components. The first two subclaims are only partially supported, and the suggestion subclaim is not supported. Therefore some, but not all, factual content of the parent claim is established. No integer evidence IDs were supplied in the input to cite.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 351,
+      "completion_tokens": 2916,
+      "total_tokens": 3267,
+      "cost": 0.001785753,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001785753,
+        "upstream_inference_prompt_cost": 3.6153e-05,
+        "upstream_inference_completions_cost": 0.0017496
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2833,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795706354-S9xhSJmxlFM2oYNECSsX",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.661,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The decomposition preserves the parent's conjunctive components. The first two subclaims are only partially supported, and the suggestion subclaim is not supported. Therefore some, but not all, factual content of the parent claim is established. No integer evidence IDs were supplied in the input to cite."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The decomposition preserves the parent's conjunctive components. The first two subclaims are only partially supported, and the suggestion subclaim is not supported. Therefore some, but not all, factual content of the parent claim is established. No integer evidence IDs were supplied in the input to cite.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 351,
+          "completion_tokens": 2916,
+          "total_tokens": 3267,
+          "cost": 0.001785753,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001785753,
+            "upstream_inference_prompt_cost": 3.6153e-05,
+            "upstream_inference_completions_cost": 0.0017496
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2833,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795706354-S9xhSJmxlFM2oYNECSsX",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 14.661,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

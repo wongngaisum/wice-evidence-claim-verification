@@ -1,0 +1,77 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03598"
+  },
+  "cache_key_hash": "491cf392693bebe898ef60d56a3fde619eb2cd7a5e9084583f3af214496afe98",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "In 2018, the film was selected",
+        "text": "The film was selected in 2018.",
+        "source_span": "In 2018, the film was selected",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "In 2018, the film was selected",
+          "text": "The film was selected in 2018.",
+          "source_span": "In 2018, the film was selected",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"In 2018, the film was selected\"\n    ,\n      \"text\": \"The film was selected in 2018.\"\n    ,\n      \"source_span\": \"In 2018, the film was selected\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"TEMPORAL\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 123,
+      "completion_tokens": 14835,
+      "total_tokens": 14958,
+      "cost": 0.008913669,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.008913669,
+        "upstream_inference_prompt_cost": 1.2669e-05,
+        "upstream_inference_completions_cost": 0.008901
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 14742,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795585688-T7vBFVCfRuxY30N6DtiQ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 117.203,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

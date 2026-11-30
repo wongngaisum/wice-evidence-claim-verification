@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_citations_openrouter_dev349",
+    "condition": "J6_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03568"
+  },
+  "cache_key_hash": "38706d893f5baa8604bd363d49a2b6a370f41288b4f4488efdbda6f10d947057",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        36,
+        0,
+        34
+      ],
+      "rationale": "Evidence [36] establishes that Jasmine Waltz is an American model and actress, and that she appeared on Big Brother, supporting the reality television component along with [0] and [34]. However, none of the supplied evidence establishes that she is from Las Vegas, Nevada, so the full parent claim is only partially supported."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [36, 0, 34], \"rationale\": \"Evidence [36] establishes that Jasmine Waltz is an American model and actress, and that she appeared on Big Brother, supporting the reality television component along with [0] and [34]. However, none of the supplied evidence establishes that she is from Las Vegas, Nevada, so the full parent claim is only partially supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 817,
+      "completion_tokens": 1131,
+      "total_tokens": 1948,
+      "cost": 0.0016023,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0016023,
+        "upstream_inference_prompt_cost": 0.0002451,
+        "upstream_inference_completions_cost": 0.0013572
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1036,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795733711-2t8OseM9mbEihzeYMxMF",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.162,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            36,
+            0,
+            34
+          ],
+          "rationale": "Evidence [36] establishes that Jasmine Waltz is an American model and actress, and that she appeared on Big Brother, supporting the reality television component along with [0] and [34]. However, none of the supplied evidence establishes that she is from Las Vegas, Nevada, so the full parent claim is only partially supported."
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [36, 0, 34], \"rationale\": \"Evidence [36] establishes that Jasmine Waltz is an American model and actress, and that she appeared on Big Brother, supporting the reality television component along with [0] and [34]. However, none of the supplied evidence establishes that she is from Las Vegas, Nevada, so the full parent claim is only partially supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 817,
+          "completion_tokens": 1131,
+          "total_tokens": 1948,
+          "cost": 0.0016023,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0016023,
+            "upstream_inference_prompt_cost": 0.0002451,
+            "upstream_inference_completions_cost": 0.0013572
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1036,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795733711-2t8OseM9mbEihzeYMxMF",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.162,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    0,
+    34,
+    36
+  ]
+}

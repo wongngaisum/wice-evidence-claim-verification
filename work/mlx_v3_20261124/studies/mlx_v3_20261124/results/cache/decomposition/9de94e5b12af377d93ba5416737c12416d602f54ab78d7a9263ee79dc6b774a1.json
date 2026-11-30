@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02638"
+  },
+  "cache_key_hash": "9de94e5b12af377d93ba5416737c12416d602f54ab78d7a9263ee79dc6b774a1",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Teresa Mosqueda was a member of the Washington Health Benefit Exchange in November 2013.",
+        "source_span": "In November 2013, she was the only member of the Washington Health Benefit Exchange",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL"
+      },
+      {
+        "id": "2",
+        "text": "In November 2013, there was a vote on increasing the salary of the CEO of the Washington Health Benefit Exchange by 13%.",
+        "source_span": "voted against increasing the salary of the health exchange's CEO by 13%",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL"
+      },
+      {
+        "id": "3",
+        "text": "In the November 2013 vote on increasing the salary of the CEO of the Washington Health Benefit Exchange by 13%, Teresa Mosqueda voted against the increase.",
+        "source_span": "she ... voted against increasing the salary of the health exchange's CEO by 13%",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL"
+      },
+      {
+        "id": "4",
+        "text": "In the November 2013 vote on increasing the salary of the CEO of the Washington Health Benefit Exchange by 13%, no member of the Washington Health Benefit Exchange other than Teresa Mosqueda voted against the increase.",
+        "source_span": "she was the only member of the Washington Health Benefit Exchange who voted against increasing the salary of the health exchange's CEO by 13%",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Teresa Mosqueda was a member of the Washington Health Benefit Exchange in November 2013.",
+          "source_span": "In November 2013, she was the only member of the Washington Health Benefit Exchange",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL"
+        },
+        {
+          "id": "2",
+          "text": "In November 2013, there was a vote on increasing the salary of the CEO of the Washington Health Benefit Exchange by 13%.",
+          "source_span": "voted against increasing the salary of the health exchange's CEO by 13%",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL"
+        },
+        {
+          "id": "3",
+          "text": "In the November 2013 vote on increasing the salary of the CEO of the Washington Health Benefit Exchange by 13%, Teresa Mosqueda voted against the increase.",
+          "source_span": "she ... voted against increasing the salary of the health exchange's CEO by 13%",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL"
+        },
+        {
+          "id": "4",
+          "text": "In the November 2013 vote on increasing the salary of the CEO of the Washington Health Benefit Exchange by 13%, no member of the Washington Health Benefit Exchange other than Teresa Mosqueda voted against the increase.",
+          "source_span": "she was the only member of the Washington Health Benefit Exchange who voted against increasing the salary of the health exchange's CEO by 13%",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"Teresa Mosqueda was a member of the Washington Health Benefit Exchange in November 2013.\"\n    ,\n    \"source_span\": \"In November 2013, she was the only member of the Washington Health Benefit Exchange\"\n    ,\n    \"entities_resolved\": true\n    ,\n    \"logical_relation\": \"TEMPORAL\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"In November 2013, there was a vote on increasing the salary of the CEO of the Washington Health Benefit Exchange by 13%.\"\n    ,\n    \"source_span\": \"voted against increasing the salary of the health exchange's CEO by 13%\"\n    ,\n    \"entities_resolved\": true\n    ,\n    \"logical_relation\": \"TEMPORAL\"\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"In the November 2013 vote on increasing the salary of the CEO of the Washington Health Benefit Exchange by 13%, Teresa Mosqueda voted against the increase.\"\n    ,\n    \"source_span\": \"she ... voted against increasing the salary of the health exchange's CEO by 13%\"\n    ,\n    \"entities_resolved\": true\n    ,\n    \"logical_relation\": \"TEMPORAL\"\n    },\n    {\n      \"id\": \"4\",\n      \"text\": \"In the November 2013 vote on increasing the salary of the CEO of the Washington Health Benefit Exchange by 13%, no member of the Washington Health Benefit Exchange other than Teresa Mosqueda voted against the increase.\"\n    ,\n    \"source_span\": \"she was the only member of the Washington Health Benefit Exchange who voted against increasing the salary of the health exchange's CEO by 13%\"\n    ,\n    \"entities_resolved\": true\n    ,\n    \"logical_relation\": \"TEMPORAL\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 189,
+      "completion_tokens": 3695,
+      "total_tokens": 3884,
+      "cost": 0.002475555,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002475555,
+        "upstream_inference_prompt_cost": 3.6855e-05,
+        "upstream_inference_completions_cost": 0.0024387
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3280,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795622030-NtzzdNV3g26WpVLfM49X",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 17.962,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

@@ -1,0 +1,134 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_citations_openrouter_dev349",
+    "condition": "J6_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02191"
+  },
+  "cache_key_hash": "842ab775213d7b101288747700fdfaf7299baca2a9d676c1d51bdf1a85a05309",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        0,
+        17,
+        29,
+        32
+      ],
+      "rationale": "The evidence supports only fragments of the parent claim: [0] and [17] indicate a BlackDiamondSkye tour connected to Alice in Chains, [32] mentions Alice in Chains, Deftones, and Mastodon together, and [29] mentions Mastodon touring 'Crack the Skye'. However, the evidence does not establish that Alice in Chains toured the United States and Canada in late 2010 with Mastodon and Deftones, nor that the tour name was an amalgam of the three bands' latest album titles, nor the other two album titles. Thus some but not all factual content is supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [0, 17, 29, 32],\n  \"rationale\": \"The evidence supports only fragments of the parent claim: [0] and [17] indicate a BlackDiamondSkye tour connected to Alice in Chains, [32] mentions Alice in Chains, Deftones, and Mastodon together, and [29] mentions Mastodon touring 'Crack the Skye'. However, the evidence does not establish that Alice in Chains toured the United States and Canada in late 2010 with Mastodon and Deftones, nor that the tour name was an amalgam of the three bands' latest album titles, nor the other two album titles. Thus some but not all factual content is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 711,
+      "completion_tokens": 4401,
+      "total_tokens": 5112,
+      "cost": 0.00319986,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00319986,
+        "upstream_inference_prompt_cost": 0.00011916,
+        "upstream_inference_completions_cost": 0.0030807
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4236,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795733648-QXZSluLZK1Phqu4Q1jak",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 24.305,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            0,
+            17,
+            29,
+            32
+          ],
+          "rationale": "The evidence supports only fragments of the parent claim: [0] and [17] indicate a BlackDiamondSkye tour connected to Alice in Chains, [32] mentions Alice in Chains, Deftones, and Mastodon together, and [29] mentions Mastodon touring 'Crack the Skye'. However, the evidence does not establish that Alice in Chains toured the United States and Canada in late 2010 with Mastodon and Deftones, nor that the tour name was an amalgam of the three bands' latest album titles, nor the other two album titles. Thus some but not all factual content is supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [0, 17, 29, 32],\n  \"rationale\": \"The evidence supports only fragments of the parent claim: [0] and [17] indicate a BlackDiamondSkye tour connected to Alice in Chains, [32] mentions Alice in Chains, Deftones, and Mastodon together, and [29] mentions Mastodon touring 'Crack the Skye'. However, the evidence does not establish that Alice in Chains toured the United States and Canada in late 2010 with Mastodon and Deftones, nor that the tour name was an amalgam of the three bands' latest album titles, nor the other two album titles. Thus some but not all factual content is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 711,
+          "completion_tokens": 4401,
+          "total_tokens": 5112,
+          "cost": 0.00319986,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00319986,
+            "upstream_inference_prompt_cost": 0.00011916,
+            "upstream_inference_completions_cost": 0.0030807
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 4236,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Ionstream",
+        "endpoint_id": "gen-1795733648-QXZSluLZK1Phqu4Q1jak",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 24.305,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    0,
+    17,
+    29,
+    32
+  ]
+}

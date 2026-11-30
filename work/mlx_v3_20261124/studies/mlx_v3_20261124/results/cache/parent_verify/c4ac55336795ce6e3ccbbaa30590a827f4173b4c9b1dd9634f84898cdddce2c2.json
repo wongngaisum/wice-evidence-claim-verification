@@ -1,0 +1,105 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03329"
+  },
+  "cache_key_hash": "c4ac55336795ce6e3ccbbaa30590a827f4173b4c9b1dd9634f84898cdddce2c2",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        37,
+        82,
+        85
+      ],
+      "rationale": "The evidence establishes that Tim Hetherington was in Misrata, Libya in 2011 during a war and that he was killed while on assignment in Libya in 2011. However, it does not explicitly establish that he was covering the front lines, that Misrata was besieged, or that the conflict is specifically named the 2011 Libyan civil war.",
+      "audit": [
+        {
+          "component": "Hetherington was killed",
+          "status": "supported",
+          "evidence_ids": [
+            37,
+            85
+          ]
+        },
+        {
+          "component": "while covering the front lines",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "in the besieged city of Misrata, Libya",
+          "status": "partially_supported",
+          "evidence_ids": [
+            82
+          ]
+        },
+        {
+          "component": "during the 2011 Libyan civil war",
+          "status": "partially_supported",
+          "evidence_ids": [
+            37,
+            82
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[37,82,85],\"rationale\":\"The evidence establishes that Tim Hetherington was in Misrata, Libya in 2011 during a war and that he was killed while on assignment in Libya in 2011. However, it does not explicitly establish that he was covering the front lines, that Misrata was besieged, or that the conflict is specifically named the 2011 Libyan civil war.\",\"audit\":[{\"component\":\"Hetherington was killed\",\"status\":\"supported\",\"evidence_ids\":[37,85]},{\"component\":\"while covering the front lines\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"in the besieged city of Misrata, Libya\",\"status\":\"partially_supported\",\"evidence_ids\":[82]},{\"component\":\"during the 2011 Libyan civil war\",\"status\":\"partially_supported\",\"evidence_ids\":[37,82]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 633,
+      "completion_tokens": 1252,
+      "total_tokens": 1885,
+      "cost": 0.001617036,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001617036,
+        "upstream_inference_prompt_cost": 0.000114636,
+        "upstream_inference_completions_cost": 0.0015024
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1060,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795539068-J88phdZRKl8y36hWDxcb",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.333,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    82,
+    85,
+    37,
+    69,
+    125
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02905"
+  },
+  "cache_key_hash": "80f93c6b18d12ff36c41100c3aea20dc83d355a0b61d31fad29413d9310bbb04",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        131,
+        132,
+        133
+      ],
+      "rationale": "Evidence [131] supports replacement of exterior panels on the Hatch Memorial Shell, and [132] supports laser scans of the dome. Evidence [133] supports fabrication of 673 panels, but it states 91 different shapes, not 93. Thus some but not all factual content in the claim is established."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [131, 132, 133], \"rationale\": \"Evidence [131] supports replacement of exterior panels on the Hatch Memorial Shell, and [132] supports laser scans of the dome. Evidence [133] supports fabrication of 673 panels, but it states 91 different shapes, not 93. Thus some but not all factual content in the claim is established.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 435,
+      "completion_tokens": 681,
+      "total_tokens": 1116,
+      "cost": 0.000534285,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000534285,
+        "upstream_inference_prompt_cost": 8.4825e-05,
+        "upstream_inference_completions_cost": 0.00044946
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 587,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795525781-j0c2pYpgaMDWmI0CfXl5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.795,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    133,
+    131,
+    132,
+    139,
+    137
+  ]
+}

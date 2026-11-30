@@ -1,0 +1,97 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04076"
+  },
+  "cache_key_hash": "9e0bab6be155415744d6ec1eb27ba822050a8b55d252a0d1955571370fcdd92b",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "2015",
+          "evidence_ids": [],
+          "status": "not_supported"
+        },
+        {
+          "component": "came in 2nd place",
+          "evidence_ids": [
+            120,
+            135
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "earnings of $9 million",
+          "evidence_ids": [
+            120,
+            135
+          ],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        120,
+        135
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [120] supports second place but gives $9.2 million, not $9 million; no cited evidence establishes 2015. Thus only part of the claim is supported."
+    },
+    "raw": "{\n  \"audit\": [\n    {\n      \"component\": \"2015\",\n      \"evidence_ids\": [],\n      \"status\": \"not_supported\"\n    },\n    {\n      \"component\": \"came in 2nd place\",\n      \"evidence_ids\": [120, 135],\n      \"status\": \"supported\"\n    },\n    {\n      \"component\": \"earnings of $9 million\",\n      \"evidence_ids\": [120, 135],\n      \"status\": \"not_supported\"\n    }\n  ],\n  \"evidence_ids\": [120, 135],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [120] supports second place but gives $9.2 million, not $9 million; no cited evidence establishes 2015. Thus only part of the claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 714,
+      "completion_tokens": 3446,
+      "total_tokens": 4160,
+      "cost": 0.002284424,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002284424,
+        "upstream_inference_prompt_cost": 4.4524e-05,
+        "upstream_inference_completions_cost": 0.0022399
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3272,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795539160-8OLCmySxY7Mu3BJRQi0x",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 22.511,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    120,
+    135,
+    128,
+    122,
+    110
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03965"
+  },
+  "cache_key_hash": "f5664b804b060e2baeeff43677c02665294495120511d0c5ca3b7ce921be2d0f",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        58,
+        59,
+        18,
+        3
+      ],
+      "rationale": "Evidence [58] confirms BFI London Film Festival on 18 October; [59] confirms cinema release on 9 November and DVD/digital on 12 November. The \"limited\" release qualifier is not established.",
+      "audit": [
+        {
+          "component": "Shown on 18 October 2018 as part of the 2018 BFI London Film Festival",
+          "status": "supported",
+          "evidence_ids": [
+            58,
+            18,
+            3
+          ]
+        },
+        {
+          "component": "Limited cinema release on 9 November 2018",
+          "status": "partially_supported",
+          "evidence_ids": [
+            59
+          ]
+        },
+        {
+          "component": "DVD and digital release on 12 November",
+          "status": "supported",
+          "evidence_ids": [
+            59
+          ]
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [58, 59, 18, 3],\n  \"rationale\": \"Evidence [58] confirms BFI London Film Festival on 18 October; [59] confirms cinema release on 9 November and DVD/digital on 12 November. The \\\"limited\\\" release qualifier is not established.\",\n  \"audit\": [\n    {\n      \"component\": \"Shown on 18 October 2018 as part of the 2018 BFI London Film Festival\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [58, 18, 3]\n    },\n    {\n      \"component\": \"Limited cinema release on 9 November 2018\",\n      \"status\": \"partially_supported\",\n      \"evidence_ids\": [59]\n    },\n    {\n      \"component\": \"DVD and digital release on 12 November\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [59]\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 345,
+      "completion_tokens": 7196,
+      "total_tokens": 7541,
+      "cost": 0.0036394,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0036394,
+        "upstream_inference_prompt_cost": 4.14e-05,
+        "upstream_inference_completions_cost": 0.003598
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6702,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795535228-uCgASAQwil3CiVb7QphW",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 45.087,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    58,
+    59,
+    18,
+    35,
+    3
+  ]
+}

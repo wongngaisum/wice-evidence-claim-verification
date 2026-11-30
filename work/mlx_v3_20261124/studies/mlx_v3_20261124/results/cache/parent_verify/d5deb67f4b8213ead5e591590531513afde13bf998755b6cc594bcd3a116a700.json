@@ -1,0 +1,118 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00851"
+  },
+  "cache_key_hash": "d5deb67f4b8213ead5e591590531513afde13bf998755b6cc594bcd3a116a700",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        14,
+        15,
+        36,
+        13
+      ],
+      "rationale": "The evidence supports that this was in October 2018, that solidarity and bonus fees were increased, and that group-stage winners received a 50% increase in bonus payments. However, it does not establish that solidarity fees for group winners were increased by 50%, that bonuses for teams appearing in the Nations League Finals also increased, or that the total prize money was €112.875 million.",
+      "audit": [
+        {
+          "component": "October 2018 timing",
+          "status": "supported",
+          "evidence_ids": [
+            14
+          ]
+        },
+        {
+          "component": "Increased solidarity and bonus fees",
+          "status": "supported",
+          "evidence_ids": [
+            13,
+            15
+          ]
+        },
+        {
+          "component": "Group winners received a 50% increase in bonus payments",
+          "status": "supported",
+          "evidence_ids": [
+            36
+          ]
+        },
+        {
+          "component": "Solidarity fees for group winners were increased by 50%",
+          "status": "partially_supported",
+          "evidence_ids": [
+            15,
+            36
+          ]
+        },
+        {
+          "component": "Bonuses for teams appearing in the Nations League Finals also increased",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Total prize money of €112.875 million",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[14,15,36,13],\"rationale\":\"The evidence supports that this was in October 2018, that solidarity and bonus fees were increased, and that group-stage winners received a 50% increase in bonus payments. However, it does not establish that solidarity fees for group winners were increased by 50%, that bonuses for teams appearing in the Nations League Finals also increased, or that the total prize money was €112.875 million.\",\"audit\":[{\"component\":\"October 2018 timing\",\"status\":\"supported\",\"evidence_ids\":[14]},{\"component\":\"Increased solidarity and bonus fees\",\"status\":\"supported\",\"evidence_ids\":[13,15]},{\"component\":\"Group winners received a 50% increase in bonus payments\",\"status\":\"supported\",\"evidence_ids\":[36]},{\"component\":\"Solidarity fees for group winners were increased by 50%\",\"status\":\"partially_supported\",\"evidence_ids\":[15,36]},{\"component\":\"Bonuses for teams appearing in the Nations League Finals also increased\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"Total prize money of €112.875 million\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 564,
+      "completion_tokens": 1490,
+      "total_tokens": 2054,
+      "cost": 0.000944496,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 232,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000944496,
+        "upstream_inference_prompt_cost": 5.0496e-05,
+        "upstream_inference_completions_cost": 0.000894
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1240,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795536924-iBQqvwW07Q8AnMY0k1SY",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.92,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    14,
+    15,
+    36,
+    13,
+    54
+  ]
+}

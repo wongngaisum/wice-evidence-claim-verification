@@ -1,0 +1,129 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_qwen_openrouter_dev349",
+    "condition": "J5_judge_qwen",
+    "model": "qwen/qwen3.8-flash",
+    "parent_id": "dev02178"
+  },
+  "cache_key_hash": "ea131b59276fb5a3680185565fc0e3b781ae17e4aab39ce2d08c9e6f05229459",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        145,
+        146
+      ],
+      "rationale": "The evidence establishes that they were towed back to England, but it does not establish that the AA performed the towing or that this was by their own account. Thus only part of the parent claim is supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [145, 146],\n  \"rationale\": \"The evidence establishes that they were towed back to England, but it does not establish that the AA performed the towing or that this was by their own account. Thus only part of the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 417,
+      "completion_tokens": 866,
+      "total_tokens": 1283,
+      "cost": 0.00046957,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00046957,
+        "upstream_inference_prompt_cost": 6.255e-05,
+        "upstream_inference_completions_cost": 0.00040702
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 784,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Alibaba",
+    "endpoint_id": "gen-1795737639-Hoa22I7nuSgi2scWxddC",
+    "model": "qwen/qwen3.8-flash",
+    "latency_s": 14.082,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            145,
+            146
+          ],
+          "rationale": "The evidence establishes that they were towed back to England, but it does not establish that the AA performed the towing or that this was by their own account. Thus only part of the parent claim is supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [145, 146],\n  \"rationale\": \"The evidence establishes that they were towed back to England, but it does not establish that the AA performed the towing or that this was by their own account. Thus only part of the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 417,
+          "completion_tokens": 866,
+          "total_tokens": 1283,
+          "cost": 0.00046957,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00046957,
+            "upstream_inference_prompt_cost": 6.255e-05,
+            "upstream_inference_completions_cost": 0.00040702
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 784,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Alibaba",
+        "endpoint_id": "gen-1795737639-Hoa22I7nuSgi2scWxddC",
+        "model": "qwen/qwen3.8-flash",
+        "latency_s": 14.082,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    145,
+    146,
+    147
+  ]
+}

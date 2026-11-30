@@ -1,0 +1,141 @@
+{
+  "cache_key": {
+    "experiment_id": "L3_openrouter_dev349",
+    "condition": "L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03706"
+  },
+  "cache_key_hash": "3d9f18a89f0b6a22122c91fc1d46b7309aaab974534593760accf71ea1c7b044",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        9,
+        33,
+        6
+      ],
+      "rationale": "[9] establishes that Rare Beasts is set to premiere at the Venice Film Festival’s Critics’ Week, and [33] gives the festival dates as Aug. 28–Sept. 7, with [6] indicating 2019. However, the evidence does not explicitly establish that this is a “world premiere” or that the premiere specifically occurs in August 2019."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [9, 33, 6], \"rationale\": \"[9] establishes that Rare Beasts is set to premiere at the Venice Film Festival’s Critics’ Week, and [33] gives the festival dates as Aug. 28–Sept. 7, with [6] indicating 2019. However, the evidence does not explicitly establish that this is a “world premiere” or that the premiere specifically occurs in August 2019.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 659,
+      "completion_tokens": 2386,
+      "total_tokens": 3045,
+      "cost": 0.001703265,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001703265,
+        "upstream_inference_prompt_cost": 0.000128505,
+        "upstream_inference_completions_cost": 0.00157476
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2277,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795578358-DQCnFgiH9SOIQUbRbJ5i",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.682,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "evidence_ids_presented": [
+    31,
+    32,
+    33,
+    8,
+    9,
+    10,
+    29,
+    30,
+    6,
+    7,
+    22,
+    23,
+    24
+  ],
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            9,
+            33,
+            6
+          ],
+          "rationale": "[9] establishes that Rare Beasts is set to premiere at the Venice Film Festival’s Critics’ Week, and [33] gives the festival dates as Aug. 28–Sept. 7, with [6] indicating 2019. However, the evidence does not explicitly establish that this is a “world premiere” or that the premiere specifically occurs in August 2019."
+        },
+        "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [9, 33, 6], \"rationale\": \"[9] establishes that Rare Beasts is set to premiere at the Venice Film Festival’s Critics’ Week, and [33] gives the festival dates as Aug. 28–Sept. 7, with [6] indicating 2019. However, the evidence does not explicitly establish that this is a “world premiere” or that the premiere specifically occurs in August 2019.\" }",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 659,
+          "completion_tokens": 2386,
+          "total_tokens": 3045,
+          "cost": 0.001703265,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001703265,
+            "upstream_inference_prompt_cost": 0.000128505,
+            "upstream_inference_completions_cost": 0.00157476
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2277,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795578358-DQCnFgiH9SOIQUbRbJ5i",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 9.682,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1
+}

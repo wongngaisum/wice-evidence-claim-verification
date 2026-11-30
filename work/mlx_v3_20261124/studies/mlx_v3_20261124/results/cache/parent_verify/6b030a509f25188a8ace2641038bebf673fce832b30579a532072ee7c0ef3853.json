@@ -1,0 +1,96 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02178"
+  },
+  "cache_key_hash": "6b030a509f25188a8ace2641038bebf673fce832b30579a532072ee7c0ef3853",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        145,
+        146
+      ],
+      "rationale": "Evidence [145] and [146] support that they were towed all the way back to England, and the first-person wording in [145] supports the 'by their own account' aspect. However, no supplied evidence identifies the AA as the organization that towed them, so the 'by the AA' part is not established.",
+      "audit": [
+        {
+          "component": "towed back to England",
+          "status": "supported",
+          "evidence_ids": [
+            145,
+            146
+          ]
+        },
+        {
+          "component": "by their own account",
+          "status": "supported",
+          "evidence_ids": [
+            145
+          ]
+        },
+        {
+          "component": "by the AA",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [145, 146],\n  \"rationale\": \"Evidence [145] and [146] support that they were towed all the way back to England, and the first-person wording in [145] supports the 'by their own account' aspect. However, no supplied evidence identifies the AA as the organization that towed them, so the 'by the AA' part is not established.\",\n  \"audit\": [\n    {\n      \"component\": \"towed back to England\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [145, 146]\n    },\n    {\n      \"component\": \"by their own account\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [145]\n    },\n    {\n      \"component\": \"by the AA\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 431,
+      "completion_tokens": 988,
+      "total_tokens": 1419,
+      "cost": 0.001239892,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001239892,
+        "upstream_inference_prompt_cost": 5.4292e-05,
+        "upstream_inference_completions_cost": 0.0011856
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 791,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795525207-Fv1t10KZ6w7x5x8leTSs",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.831,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    146,
+    145,
+    81,
+    77,
+    55
+  ]
+}

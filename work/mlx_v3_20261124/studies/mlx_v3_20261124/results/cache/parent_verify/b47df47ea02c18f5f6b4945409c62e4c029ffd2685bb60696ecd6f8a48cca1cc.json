@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_citations_openrouter_dev349",
+    "condition": "J6_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04100"
+  },
+  "cache_key_hash": "b47df47ea02c18f5f6b4945409c62e4c029ffd2685bb60696ecd6f8a48cca1cc",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        32,
+        131
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence supports that O'Sullivan withdrew from the Haikou World Open and decided to take time off from competitive snooker, which partially supports the 'decided not to compete' component. However, no evidence establishes that he was the defending champion, and the evidence does not show a decision to skip all competition for the year. Thus some but not all factual content of the parent claim is supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [32, 131],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The evidence supports that O'Sullivan withdrew from the Haikou World Open and decided to take time off from competitive snooker, which partially supports the 'decided not to compete' component. However, no evidence establishes that he was the defending champion, and the evidence does not show a decision to skip all competition for the year. Thus some but not all factual content of the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 442,
+      "completion_tokens": 1992,
+      "total_tokens": 2434,
+      "cost": 0.001355996,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001355996,
+        "upstream_inference_prompt_cost": 6.1196e-05,
+        "upstream_inference_completions_cost": 0.0012948
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1880,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733742-RFIQFGE98y3MJPQhd4m8",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.014,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            32,
+            131
+          ],
+          "label": "partially_supported",
+          "rationale": "The evidence supports that O'Sullivan withdrew from the Haikou World Open and decided to take time off from competitive snooker, which partially supports the 'decided not to compete' component. However, no evidence establishes that he was the defending champion, and the evidence does not show a decision to skip all competition for the year. Thus some but not all factual content of the parent claim is supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [32, 131],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The evidence supports that O'Sullivan withdrew from the Haikou World Open and decided to take time off from competitive snooker, which partially supports the 'decided not to compete' component. However, no evidence establishes that he was the defending champion, and the evidence does not show a decision to skip all competition for the year. Thus some but not all factual content of the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 442,
+          "completion_tokens": 1992,
+          "total_tokens": 2434,
+          "cost": 0.001355996,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001355996,
+            "upstream_inference_prompt_cost": 6.1196e-05,
+            "upstream_inference_completions_cost": 0.0012948
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1880,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795733742-RFIQFGE98y3MJPQhd4m8",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 7.014,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    32,
+    131
+  ]
+}

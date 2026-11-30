@@ -1,0 +1,181 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev02057"
+  },
+  "cache_key_hash": "96888e91c0f44cbab7951d8c54026e4a40cdffe9c87d167322b7e10db1b7ccaa",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        9
+      ],
+      "rationale": "The child assessments confirm that the business case was prepared by the New Zealand Ministry of Transport (supported by evidence [9]) and that it covered both the upgrade of the North Auckland Line and the construction of the Marsden Point Branch (also supported by evidence [9]). However, the publication date of May 2019 is not supported by any evidence, as noted in the child assessment for dev02057-gen-3. Since the claim includes multiple factual components and only one (the date) lacks support, the parent claim is partially supported.",
+      "audit": [
+        {
+          "component": "A business case was prepared by New Zealand Ministry of Transport.",
+          "status": "supported",
+          "evidence_ids": [
+            9
+          ]
+        },
+        {
+          "component": "The business case was for the upgrade of the North Auckland Line.",
+          "status": "supported",
+          "evidence_ids": [
+            9
+          ]
+        },
+        {
+          "component": "The business case was for the Marsden Point Branch's construction.",
+          "status": "supported",
+          "evidence_ids": [
+            9
+          ]
+        },
+        {
+          "component": "The business case was published May 2019.",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [9], \"rationale\": \"The child assessments confirm that the business case was prepared by the New Zealand Ministry of Transport (supported by evidence [9]) and that it covered both the upgrade of the North Auckland Line and the construction of the Marsden Point Branch (also supported by evidence [9]). However, the publication date of May 2019 is not supported by any evidence, as noted in the child assessment for dev02057-gen-3. Since the claim includes multiple factual components and only one (the date) lacks support, the parent claim is partially supported.\", \"audit\": [{\"component\": \"A business case was prepared by New Zealand Ministry of Transport.\", \"status\": \"supported\", \"evidence_ids\": [9]}, {\"component\": \"The business case was for the upgrade of the North Auckland Line.\", \"status\": \"supported\", \"evidence_ids\": [9]}, {\"component\": \"The business case was for the Marsden Point Branch's construction.\", \"status\": \"supported\", \"evidence_ids\": [9]}, {\"component\": \"The business case was published May 2019.\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 531,
+      "completion_tokens": 265,
+      "total_tokens": 796,
+      "cost": 0.000262515,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000262515,
+        "upstream_inference_prompt_cost": 8.7615e-05,
+        "upstream_inference_completions_cost": 0.0001749
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738104-FqZvI2AHyEDFF7R5KpiX",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 1.985,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            9
+          ],
+          "rationale": "The child assessments confirm that the business case was prepared by the New Zealand Ministry of Transport (supported by evidence [9]) and that it covered both the upgrade of the North Auckland Line and the construction of the Marsden Point Branch (also supported by evidence [9]). However, the publication date of May 2019 is not supported by any evidence, as noted in the child assessment for dev02057-gen-3. Since the claim includes multiple factual components and only one (the date) lacks support, the parent claim is partially supported.",
+          "audit": [
+            {
+              "component": "A business case was prepared by New Zealand Ministry of Transport.",
+              "status": "supported",
+              "evidence_ids": [
+                9
+              ]
+            },
+            {
+              "component": "The business case was for the upgrade of the North Auckland Line.",
+              "status": "supported",
+              "evidence_ids": [
+                9
+              ]
+            },
+            {
+              "component": "The business case was for the Marsden Point Branch's construction.",
+              "status": "supported",
+              "evidence_ids": [
+                9
+              ]
+            },
+            {
+              "component": "The business case was published May 2019.",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [9], \"rationale\": \"The child assessments confirm that the business case was prepared by the New Zealand Ministry of Transport (supported by evidence [9]) and that it covered both the upgrade of the North Auckland Line and the construction of the Marsden Point Branch (also supported by evidence [9]). However, the publication date of May 2019 is not supported by any evidence, as noted in the child assessment for dev02057-gen-3. Since the claim includes multiple factual components and only one (the date) lacks support, the parent claim is partially supported.\", \"audit\": [{\"component\": \"A business case was prepared by New Zealand Ministry of Transport.\", \"status\": \"supported\", \"evidence_ids\": [9]}, {\"component\": \"The business case was for the upgrade of the North Auckland Line.\", \"status\": \"supported\", \"evidence_ids\": [9]}, {\"component\": \"The business case was for the Marsden Point Branch's construction.\", \"status\": \"supported\", \"evidence_ids\": [9]}, {\"component\": \"The business case was published May 2019.\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 531,
+          "completion_tokens": 265,
+          "total_tokens": 796,
+          "cost": 0.000262515,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000262515,
+            "upstream_inference_prompt_cost": 8.7615e-05,
+            "upstream_inference_completions_cost": 0.0001749
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738104-FqZvI2AHyEDFF7R5KpiX",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 1.985,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    9
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J6_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02851"
+  },
+  "cache_key_hash": "b36aafa215d5d9b7d7c29f25b5746703ea461c594f497a8ac7ebbaa5efcac769",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        169,
+        0,
+        4,
+        123,
+        283,
+        7,
+        125,
+        151,
+        155,
+        13
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence supports some components: [169] links the Shuttleworth Collection to acquisition/ownership of an aircraft together with its Sea Hurricane; [0]/[4]/[123]/[283] identify a Hawker Sea Hurricane 1B and [7] mentions conversion to Sea Hurricane IB standard; [125]/[151]/[155] identify a Supermarine Spitfire Vc and [13] links Shuttleworth to Spitfire VC AR501 in a joint operation. However, the evidence does not establish that the Collection is in England, that it operates these aircraft, that the Sea Hurricane is Merlin-powered, or that both can be seen flying at home displays throughout the summer months. Therefore only part of the parent claim is supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [169, 0, 4, 123, 283, 7, 125, 151, 155, 13],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The evidence supports some components: [169] links the Shuttleworth Collection to acquisition/ownership of an aircraft together with its Sea Hurricane; [0]/[4]/[123]/[283] identify a Hawker Sea Hurricane 1B and [7] mentions conversion to Sea Hurricane IB standard; [125]/[151]/[155] identify a Supermarine Spitfire Vc and [13] links Shuttleworth to Spitfire VC AR501 in a joint operation. However, the evidence does not establish that the Collection is in England, that it operates these aircraft, that the Sea Hurricane is Merlin-powered, or that both can be seen flying at home displays throughout the summer months. Therefore only part of the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 941,
+      "completion_tokens": 5225,
+      "total_tokens": 6166,
+      "cost": 0.004914225,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004914225,
+        "upstream_inference_prompt_cost": 0.000211725,
+        "upstream_inference_completions_cost": 0.0047025
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5018,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "DigitalOcean",
+    "endpoint_id": "gen-1795741046-hJyW2UMxxZmgglXWg1mp",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 17.921,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            169,
+            0,
+            4,
+            123,
+            283,
+            7,
+            125,
+            151,
+            155,
+            13
+          ],
+          "label": "partially_supported",
+          "rationale": "The evidence supports some components: [169] links the Shuttleworth Collection to acquisition/ownership of an aircraft together with its Sea Hurricane; [0]/[4]/[123]/[283] identify a Hawker Sea Hurricane 1B and [7] mentions conversion to Sea Hurricane IB standard; [125]/[151]/[155] identify a Supermarine Spitfire Vc and [13] links Shuttleworth to Spitfire VC AR501 in a joint operation. However, the evidence does not establish that the Collection is in England, that it operates these aircraft, that the Sea Hurricane is Merlin-powered, or that both can be seen flying at home displays throughout the summer months. Therefore only part of the parent claim is supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [169, 0, 4, 123, 283, 7, 125, 151, 155, 13],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The evidence supports some components: [169] links the Shuttleworth Collection to acquisition/ownership of an aircraft together with its Sea Hurricane; [0]/[4]/[123]/[283] identify a Hawker Sea Hurricane 1B and [7] mentions conversion to Sea Hurricane IB standard; [125]/[151]/[155] identify a Supermarine Spitfire Vc and [13] links Shuttleworth to Spitfire VC AR501 in a joint operation. However, the evidence does not establish that the Collection is in England, that it operates these aircraft, that the Sea Hurricane is Merlin-powered, or that both can be seen flying at home displays throughout the summer months. Therefore only part of the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 941,
+          "completion_tokens": 5225,
+          "total_tokens": 6166,
+          "cost": 0.004914225,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.004914225,
+            "upstream_inference_prompt_cost": 0.000211725,
+            "upstream_inference_completions_cost": 0.0047025
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 5018,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "DigitalOcean",
+        "endpoint_id": "gen-1795741046-hJyW2UMxxZmgglXWg1mp",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 17.921,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    147,
+    16,
+    307,
+    149,
+    309,
+    169,
+    0,
+    4,
+    125,
+    285,
+    154,
+    151,
+    13,
+    7,
+    123,
+    283,
+    155
+  ]
+}

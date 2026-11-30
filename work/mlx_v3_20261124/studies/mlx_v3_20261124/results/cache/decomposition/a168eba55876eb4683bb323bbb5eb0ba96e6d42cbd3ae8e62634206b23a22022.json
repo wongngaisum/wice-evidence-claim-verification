@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00316"
+  },
+  "cache_key_hash": "a168eba55876eb4683bb323bbb5eb0ba96e6d42cbd3ae8e62634206b23a22022",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "His wife was the former Mildred Schmidt.",
+        "source_span": "his wife, the former Mildred Schmidt",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "His wife was of Grants Pass, Oregon.",
+        "source_span": "his wife, the former Mildred Schmidt, of Grants Pass, Oregon",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "He was married to his wife for 69 years until her death.",
+        "source_span": "He was married to his wife, the former Mildred Schmidt, of Grants Pass, Oregon, for 69 years until her death",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "4",
+        "text": "Her death was 16 November 2012.",
+        "source_span": "her death 16 November 2012",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "His wife was the former Mildred Schmidt.",
+          "source_span": "his wife, the former Mildred Schmidt",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "His wife was of Grants Pass, Oregon.",
+          "source_span": "his wife, the former Mildred Schmidt, of Grants Pass, Oregon",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "He was married to his wife for 69 years until her death.",
+          "source_span": "He was married to his wife, the former Mildred Schmidt, of Grants Pass, Oregon, for 69 years until her death",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "4",
+          "text": "Her death was 16 November 2012.",
+          "source_span": "her death 16 November 2012",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\"subclaims\":[{\"id\": \"1\", \"text\": \"His wife was the former Mildred Schmidt.\", \"source_span\": \"his wife, the former Mildred Schmidt\" , \"entities_resolved\": false, \"logical_relation\": \"CONJUNCTION\"}, {\"id\": \"2\", \"text\": \"His wife was of Grants Pass, Oregon.\", \"source_span\": \"his wife, the former Mildred Schmidt, of Grants Pass, Oregon\" , \"entities_resolved\": false, \"logical_relation\": \"CONJUNCTION\"}, {\"id\": \"3\", \"text\": \"He was married to his wife for 69 years until her death.\", \"source_span\": \"He was married to his wife, the former Mildred Schmidt, of Grants Pass, Oregon, for 69 years until her death\" , \"entities_resolved\": false, \"logical_relation\": \"CONJUNCTION\"}, {\"id\": \"4\", \"text\": \"Her death was 16 November 2012.\", \"source_span\": \"her death 16 November 2012\" , \"entities_resolved\": false, \"logical_relation\": \"CONJUNCTION\"}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 352,
+      "completion_tokens": 15845,
+      "total_tokens": 16197,
+      "cost": 0.012684371,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 231,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.012684371,
+        "upstream_inference_prompt_cost": 8.371e-06,
+        "upstream_inference_completions_cost": 0.012676
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 15592,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "OpenInference",
+    "endpoint_id": "gen-1795525774-sMVYAqGC3Q47ByEQqllV",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 71.525,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

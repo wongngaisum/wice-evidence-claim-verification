@@ -1,0 +1,73 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03525"
+  },
+  "cache_key_hash": "63f94d2bda85a809280487a117ae850e365681e628963a131a7a830411d838f7",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        9
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [9] supports the 180,000 square feet total and a lease on the 28th floor, but it does not establish May 2019 or that the entire 28th floor was leased."
+    },
+    "raw": "{ \"evidence_ids\": [9], \"label\": \"partially_supported\" , \"rationale\": \"Evidence [9] supports the 180,000 square feet total and a lease on the 28th floor, but it does not establish May 2019 or that the entire 28th floor was leased.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 480,
+      "completion_tokens": 1095,
+      "total_tokens": 1575,
+      "cost": 0.0010935,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0010935,
+        "upstream_inference_prompt_cost": 0.000108,
+        "upstream_inference_completions_cost": 0.0009855
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1026,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "DigitalOcean",
+    "endpoint_id": "gen-1795526226-CE2SPDLtaSkyqwywkqOO",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.773,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    9,
+    13,
+    11,
+    12,
+    10
+  ]
+}

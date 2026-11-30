@@ -1,0 +1,79 @@
+{
+  "cache_key": {
+    "experiment_id": "L3_openrouter_dev349",
+    "condition": "L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02968"
+  },
+  "cache_key_hash": "b01f626680667d35898ebfb81d00e1f2e4992357b543656366ceb2b50896a196",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        10,
+        11
+      ],
+      "rationale": "Evidence 10 and 11 establish that Powell was among three applicants/nominees for the vacant Missouri Supreme Court seat, along with Lisa White Hardwick and Benjamin A. Lipman, but they do not establish the claim's date of March 1, 2017 or that Benjamin A. Lipman is an attorney."
+    },
+    "raw": "{ \"label\": \"partially_supported\" \n, \"evidence_ids\": [10, 11] \n, \"rationale\": \"Evidence 10 and 11 establish that Powell was among three applicants/nominees for the vacant Missouri Supreme Court seat, along with Lisa White Hardwick and Benjamin A. Lipman, but they do not establish the claim's date of March 1, 2017 or that Benjamin A. Lipman is an attorney.\" \n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 460,
+      "completion_tokens": 1937,
+      "total_tokens": 2397,
+      "cost": 0.00120958,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00120958,
+        "upstream_inference_prompt_cost": 4.738e-05,
+        "upstream_inference_completions_cost": 0.0011622
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1839,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795534389-Lj9cYFFCmls45wF5bGjY",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 18.531,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    10,
+    11,
+    12,
+    5,
+    6,
+    7,
+    8,
+    9,
+    0,
+    1
+  ]
+}

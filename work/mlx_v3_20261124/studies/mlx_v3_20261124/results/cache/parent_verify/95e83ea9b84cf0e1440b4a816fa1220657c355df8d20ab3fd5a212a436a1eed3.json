@@ -1,0 +1,107 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02061"
+  },
+  "cache_key_hash": "95e83ea9b84cf0e1440b4a816fa1220657c355df8d20ab3fd5a212a436a1eed3",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        278,
+        151,
+        149,
+        148,
+        175
+      ],
+      "rationale": "Evidence [278][151] confirms India announced a squad for the 2018 ICC Women's World T20 in the Caribbean, but it does not mention her or an October 2018 naming date.",
+      "audit": [
+        {
+          "component": "In October 2018",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "she was named in India's squad",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "for the 2018 ICC Women's World Twenty20 tournament",
+          "status": "supported",
+          "evidence_ids": [
+            278,
+            151,
+            149,
+            148,
+            175
+          ]
+        },
+        {
+          "component": "in the West Indies/Caribbean",
+          "status": "supported",
+          "evidence_ids": [
+            278
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[278,151,149,148,175],\"rationale\":\"Evidence [278][151] confirms India announced a squad for the 2018 ICC Women's World T20 in the Caribbean, but it does not mention her or an October 2018 naming date.\",\"audit\":[{\"component\":\"In October 2018\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"she was named in India's squad\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"for the 2018 ICC Women's World Twenty20 tournament\",\"status\":\"supported\",\"evidence_ids\":[278,151,149,148,175]},{\"component\":\"in the West Indies/Caribbean\",\"status\":\"supported\",\"evidence_ids\":[278]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 324,
+      "completion_tokens": 3847,
+      "total_tokens": 4171,
+      "cost": 0.00250096,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00250096,
+        "upstream_inference_prompt_cost": 3.888e-05,
+        "upstream_inference_completions_cost": 0.00246208
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3680,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795533118-m4pUVmntvq3zntnE1ljk",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 34.322,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    278,
+    151,
+    149,
+    148,
+    175
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J1_openrouter_dev349",
+    "condition": "J1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00989"
+  },
+  "cache_key_hash": "155458e04bca8af9b075cae6eaeb4c23851eac77ad383ba333b4a1614a82d39b",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The decomposition splits the relative clause from the main clause, losing the scope of 'she said she aimed' over the claim that the stores would sell coffee and chocolate-based cosmetics. While both subclaims are supported, they do not together establish that she said she aimed to open stores that would sell those products; the second subclaim could be true independently of her statement/aim. Therefore, the parent claim is only partially supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The decomposition splits the relative clause from the main clause, losing the scope of 'she said she aimed' over the claim that the stores would sell coffee and chocolate-based cosmetics. While both subclaims are supported, they do not together establish that she said she aimed to open stores that would sell those products; the second subclaim could be true independently of her statement/aim. Therefore, the parent claim is only partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 311,
+      "completion_tokens": 5878,
+      "total_tokens": 6189,
+      "cost": 0.00285876,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00285876,
+        "upstream_inference_prompt_cost": 3.732e-05,
+        "upstream_inference_completions_cost": 0.00282144
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5767,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795706822-jzZWEX4QLkbQVzObzxex",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 35.125,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The decomposition splits the relative clause from the main clause, losing the scope of 'she said she aimed' over the claim that the stores would sell coffee and chocolate-based cosmetics. While both subclaims are supported, they do not together establish that she said she aimed to open stores that would sell those products; the second subclaim could be true independently of her statement/aim. Therefore, the parent claim is only partially supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The decomposition splits the relative clause from the main clause, losing the scope of 'she said she aimed' over the claim that the stores would sell coffee and chocolate-based cosmetics. While both subclaims are supported, they do not together establish that she said she aimed to open stores that would sell those products; the second subclaim could be true independently of her statement/aim. Therefore, the parent claim is only partially supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 311,
+          "completion_tokens": 5878,
+          "total_tokens": 6189,
+          "cost": 0.00285876,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00285876,
+            "upstream_inference_prompt_cost": 3.732e-05,
+            "upstream_inference_completions_cost": 0.00282144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 5767,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "River",
+        "endpoint_id": "gen-1795706822-jzZWEX4QLkbQVzObzxex",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 35.125,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

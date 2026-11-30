@@ -1,0 +1,105 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train29314"
+  },
+  "cache_key_hash": "c0a7d192a8e8d883d9da9f3c020995fdfaa777175c8b529d34c331cfdfee1f3f",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "He reasoned that it was because he had been neglecting other important things in his life.",
+        "source_span": "He reasoned that it was because he had been neglecting other important things in his life",
+        "entities_resolved": false,
+        "logical_relation": "CONDITIONAL"
+      },
+      {
+        "id": "2",
+        "text": "He said that he was not planning to abandon the series.",
+        "source_span": "but said that he was not planning to abandon the series",
+        "entities_resolved": false,
+        "logical_relation": "CONDITIONAL"
+      },
+      {
+        "id": "3",
+        "text": "He said that he may release a \"FNaF World\"-styled spin-off game in the future.",
+        "source_span": "said that he was not planning to abandon the series and may release a \"FNaF World\"-styled spin-off game in the future",
+        "entities_resolved": false,
+        "logical_relation": "CONDITIONAL"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "He reasoned that it was because he had been neglecting other important things in his life.",
+          "source_span": "He reasoned that it was because he had been neglecting other important things in his life",
+          "entities_resolved": false,
+          "logical_relation": "CONDITIONAL"
+        },
+        {
+          "id": "2",
+          "text": "He said that he was not planning to abandon the series.",
+          "source_span": "but said that he was not planning to abandon the series",
+          "entities_resolved": false,
+          "logical_relation": "CONDITIONAL"
+        },
+        {
+          "id": "3",
+          "text": "He said that he may release a \"FNaF World\"-styled spin-off game in the future.",
+          "source_span": "said that he was not planning to abandon the series and may release a \"FNaF World\"-styled spin-off game in the future",
+          "entities_resolved": false,
+          "logical_relation": "CONDITIONAL"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\":  \"He reasoned that it was because he had been neglecting other important things in his life.\",\n      \"source_span\":  \"He reasoned that it was because he had been neglecting other important things in his life\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\":  \"CONDITIONAL\" \n    },\n    {\n      \"id\":  \"2\",\n      \"text\":  \"He said that he was not planning to abandon the series.\",\n      \"source_span\":  \"but said that he was not planning to abandon the series\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\":  \"CONDITIONAL\" \n    },\n    {\n      \"id\":  \"3\",\n      \"text\":  \"He said that he may release a \\\"FNaF World\\\"-styled spin-off game in the future.\",\n      \"source_span\":  \"said that he was not planning to abandon the series and may release a \\\"FNaF World\\\"-styled spin-off game in the future\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\":  \"CONDITIONAL\" \n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 134,
+      "completion_tokens": 13517,
+      "total_tokens": 13651,
+      "cost": 0.008124002,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.008124002,
+        "upstream_inference_prompt_cost": 1.3802e-05,
+        "upstream_inference_completions_cost": 0.0081102
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 13234,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795859218-lwSBCBhA6BLxE8EFfFdz",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 66.109,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

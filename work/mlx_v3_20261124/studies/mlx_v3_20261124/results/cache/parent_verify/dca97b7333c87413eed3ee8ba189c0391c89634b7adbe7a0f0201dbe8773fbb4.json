@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03640"
+  },
+  "cache_key_hash": "dca97b7333c87413eed3ee8ba189c0391c89634b7adbe7a0f0201dbe8773fbb4",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        9,
+        12
+      ],
+      "rationale": "Evidence 9 supports that PKK-affiliated media posted a video purporting to show a helicopter being downed with a MANPADS, and evidence 12 describes a fighter preparing to fire. However, the evidence does not fully establish that the PKK itself released the footage or that the footage definitively shows the rocket firing and striking the helicopter as stated."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [9, 12] \t, \"rationale\": \"Evidence 9 supports that PKK-affiliated media posted a video purporting to show a helicopter being downed with a MANPADS, and evidence 12 describes a fighter preparing to fire. However, the evidence does not fully establish that the PKK itself released the footage or that the footage definitively shows the rocket firing and striking the helicopter as stated.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 355,
+      "completion_tokens": 2350,
+      "total_tokens": 2705,
+      "cost": 0.001446565,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001446565,
+        "upstream_inference_prompt_cost": 3.6565e-05,
+        "upstream_inference_completions_cost": 0.00141
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2247,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795526456-NGDEXm6DmuQmj71K6WMh",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 16.074,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    9,
+    24,
+    12,
+    0,
+    18
+  ]
+}

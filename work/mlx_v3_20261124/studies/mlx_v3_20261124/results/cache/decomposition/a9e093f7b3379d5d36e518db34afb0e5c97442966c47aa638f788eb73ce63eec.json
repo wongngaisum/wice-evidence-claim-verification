@@ -1,0 +1,76 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00116"
+  },
+  "cache_key_hash": "a9e093f7b3379d5d36e518db34afb0e5c97442966c47aa638f788eb73ce63eec",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Kate Winslet received a nomination for the Primetime Emmy Award for Outstanding Guest Actress in a Comedy Series.",
+        "source_span": "She received a Primetime Emmy Award for Outstanding Guest Actress in a Comedy Series nomination.",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Kate Winslet received a nomination for the Primetime Emmy Award for Outstanding Guest Actress in a Comedy Series.",
+          "source_span": "She received a Primetime Emmy Award for Outstanding Guest Actress in a Comedy Series nomination.",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        }
+      ]
+    },
+    "raw": "{\"subclaims\": [ { \"id\": \"1\", \"text\": \"Kate Winslet received a nomination for the Primetime Emmy Award for Outstanding Guest Actress in a Comedy Series.\" , \"source_span\": \"She received a Primetime Emmy Award for Outstanding Guest Actress in a Comedy Series nomination.\" , \"entities_resolved\": true , \"logical_relation\": \"SINGLE\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 404,
+      "completion_tokens": 3487,
+      "total_tokens": 3891,
+      "cost": 0.00228016,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00228016,
+        "upstream_inference_prompt_cost": 4.848e-05,
+        "upstream_inference_completions_cost": 0.00223168
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3401,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795531022-HYcjwLZOk5zsFCLFQVip",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 29.154,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

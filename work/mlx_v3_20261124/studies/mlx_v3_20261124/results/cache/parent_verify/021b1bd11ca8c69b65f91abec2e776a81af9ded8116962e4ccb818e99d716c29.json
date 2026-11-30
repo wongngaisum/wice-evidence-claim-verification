@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_coverage_openrouter_dev349",
+    "condition": "J5_prompt_coverage",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02628"
+  },
+  "cache_key_hash": "021b1bd11ca8c69b65f91abec2e776a81af9ded8116962e4ccb818e99d716c29",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        68,
+        328
+      ],
+      "rationale": "The decomposition covers Camden/London, living with Cerys, Cerys being a doctor, and the dog's breed/name. Evidence 68 supports the Camden/London component. Evidence 328 supports living with Cerys, Cerys as a doctor, and the Jack Russell named Archie, and it also indicates Howard lives with Cerys and their dog. However, evidence 328 describes Cerys as Howard's girlfriend, not his wife, so the 'wife' component is not established. Thus some but not all factual content in the parent claim is supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[68,328],\"rationale\":\"The decomposition covers Camden/London, living with Cerys, Cerys being a doctor, and the dog's breed/name. Evidence 68 supports the Camden/London component. Evidence 328 supports living with Cerys, Cerys as a doctor, and the Jack Russell named Archie, and it also indicates Howard lives with Cerys and their dog. However, evidence 328 describes Cerys as Howard's girlfriend, not his wife, so the 'wife' component is not established. Thus some but not all factual content in the parent claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 620,
+      "completion_tokens": 2489,
+      "total_tokens": 3109,
+      "cost": 0.00176364,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00176364,
+        "upstream_inference_prompt_cost": 0.0001209,
+        "upstream_inference_completions_cost": 0.00164274
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2356,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795738275-G9sSSMXPgQDAgflIttjO",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.755,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            68,
+            328
+          ],
+          "rationale": "The decomposition covers Camden/London, living with Cerys, Cerys being a doctor, and the dog's breed/name. Evidence 68 supports the Camden/London component. Evidence 328 supports living with Cerys, Cerys as a doctor, and the Jack Russell named Archie, and it also indicates Howard lives with Cerys and their dog. However, evidence 328 describes Cerys as Howard's girlfriend, not his wife, so the 'wife' component is not established. Thus some but not all factual content in the parent claim is supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[68,328],\"rationale\":\"The decomposition covers Camden/London, living with Cerys, Cerys being a doctor, and the dog's breed/name. Evidence 68 supports the Camden/London component. Evidence 328 supports living with Cerys, Cerys as a doctor, and the Jack Russell named Archie, and it also indicates Howard lives with Cerys and their dog. However, evidence 328 describes Cerys as Howard's girlfriend, not his wife, so the 'wife' component is not established. Thus some but not all factual content in the parent claim is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 620,
+          "completion_tokens": 2489,
+          "total_tokens": 3109,
+          "cost": 0.00176364,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00176364,
+            "upstream_inference_prompt_cost": 0.0001209,
+            "upstream_inference_completions_cost": 0.00164274
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2356,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795738275-G9sSSMXPgQDAgflIttjO",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 11.755,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    68,
+    328
+  ]
+}

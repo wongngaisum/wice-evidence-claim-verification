@@ -1,0 +1,109 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04389"
+  },
+  "cache_key_hash": "4775fc64f1d46ad3358e8b14db69c670adfb6dafff24482408f208664cbd465a",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "s1",
+        "text": "Asia Booth Clarke's work titled \"Booth memorials: Passages, incidents, and anecdotes in the life of Junius Brutus Booth (the Elder) by His Daughter\" was the first [unresolved: first of what? likely first of her other family memoirs published during her lifetime].",
+        "source_span": "The first, titled \"Booth memorials: Passages, incidents, and anecdotes in the life of Junius Brutus Booth (the Elder) by His Daughter,\"",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": true,
+        "context_anchor": "Her other family memoirs, which she was able to publish during her lifetime, focused on the acting careers of her father and her brother Edwin Booth."
+      },
+      {
+        "id": "s2",
+        "text": "Asia Booth Clarke's work titled \"Booth memorials: Passages, incidents, and anecdotes in the life of Junius Brutus Booth (the Elder) by His Daughter\" was published in December 1865.",
+        "source_span": "was published in December of 1865",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "s3",
+        "text": "Asia Booth Clarke's work titled \"Booth memorials: Passages, incidents, and anecdotes in the life of Junius Brutus Booth (the Elder) by His Daughter\" was published within one year of the assassination of Abraham Lincoln.",
+        "source_span": "within a year of Lincoln's assassination",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "s1",
+          "text": "Asia Booth Clarke's work titled \"Booth memorials: Passages, incidents, and anecdotes in the life of Junius Brutus Booth (the Elder) by His Daughter\" was the first [unresolved: first of what? likely first of her other family memoirs published during her lifetime].",
+          "source_span": "The first, titled \"Booth memorials: Passages, incidents, and anecdotes in the life of Junius Brutus Booth (the Elder) by His Daughter,\"",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": true,
+          "context_anchor": "Her other family memoirs, which she was able to publish during her lifetime, focused on the acting careers of her father and her brother Edwin Booth."
+        },
+        {
+          "id": "s2",
+          "text": "Asia Booth Clarke's work titled \"Booth memorials: Passages, incidents, and anecdotes in the life of Junius Brutus Booth (the Elder) by His Daughter\" was published in December 1865.",
+          "source_span": "was published in December of 1865",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "s3",
+          "text": "Asia Booth Clarke's work titled \"Booth memorials: Passages, incidents, and anecdotes in the life of Junius Brutus Booth (the Elder) by His Daughter\" was published within one year of the assassination of Abraham Lincoln.",
+          "source_span": "within a year of Lincoln's assassination",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"s1\",\n      \"text\": \"Asia Booth Clarke's work titled \\\"Booth memorials: Passages, incidents, and anecdotes in the life of Junius Brutus Booth (the Elder) by His Daughter\\\" was the first [unresolved: first of what? likely first of her other family memoirs published during her lifetime].\",\n      \"source_span\": \"The first, titled \\\"Booth memorials: Passages, incidents, and anecdotes in the life of Junius Brutus Booth (the Elder) by His Daughter,\\\"\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"Her other family memoirs, which she was able to publish during her lifetime, focused on the acting careers of her father and her brother Edwin Booth.\"\n    },\n    {\n      \"id\": \"s2\",\n      \"text\": \"Asia Booth Clarke's work titled \\\"Booth memorials: Passages, incidents, and anecdotes in the life of Junius Brutus Booth (the Elder) by His Daughter\\\" was published in December 1865.\",\n      \"source_span\": \"was published in December of 1865\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"s3\",\n      \"text\": \"Asia Booth Clarke's work titled \\\"Booth memorials: Passages, incidents, and anecdotes in the life of Junius Brutus Booth (the Elder) by His Daughter\\\" was published within one year of the assassination of Abraham Lincoln.\",\n      \"source_span\": \"within a year of Lincoln's assassination\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"TEMPORAL\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 513,
+      "completion_tokens": 7219,
+      "total_tokens": 7732,
+      "cost": 0.008741692,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.008741692,
+        "upstream_inference_prompt_cost": 7.8892e-05,
+        "upstream_inference_completions_cost": 0.0086628
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6823,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795663484-y3rlhPDBxKv04F1kyCxm",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 27.972,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

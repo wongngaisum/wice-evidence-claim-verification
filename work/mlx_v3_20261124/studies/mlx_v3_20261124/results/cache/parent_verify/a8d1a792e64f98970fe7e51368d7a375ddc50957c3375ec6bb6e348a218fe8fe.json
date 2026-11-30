@@ -1,0 +1,100 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02256"
+  },
+  "cache_key_hash": "a8d1a792e64f98970fe7e51368d7a375ddc50957c3375ec6bb6e348a218fe8fe",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "Rachel Chavkin linked to The TEAM and Mission Drift",
+          "evidence_ids": [
+            206,
+            190,
+            275,
+            274
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "Mission Drift won an award",
+          "evidence_ids": [
+            206
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "She directed/created many TEAM works; Roosevelvis; Architecting; international touring",
+          "evidence_ids": [],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        206,
+        190,
+        275,
+        274
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence links Rachel Chavkin to The TEAM and award-winning Mission Drift [206][190][275], but not her directing/creating many works or Roosevelvis/Architecting/international touring."
+    },
+    "raw": "{\"audit\": [{\"component\": \"Rachel Chavkin linked to The TEAM and Mission Drift\", \"evidence_ids\": [206, 190, 275, 274], \"status\": \"supported\"}, {\"component\": \"Mission Drift won an award\", \"evidence_ids\": [206], \"status\": \"supported\"}, {\"component\": \"She directed/created many TEAM works; Roosevelvis; Architecting; international touring\", \"evidence_ids\": [], \"status\": \"not_supported\"}], \"evidence_ids\": [206, 190, 275, 274], \"label\": \"partially_supported\", \"rationale\": \"Evidence links Rachel Chavkin to The TEAM and award-winning Mission Drift [206][190][275], but not her directing/creating many works or Roosevelvis/Architecting/international touring.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 715,
+      "completion_tokens": 3808,
+      "total_tokens": 4523,
+      "cost": 0.002519914,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002519914,
+        "upstream_inference_prompt_cost": 4.4714e-05,
+        "upstream_inference_completions_cost": 0.0024752
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3619,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795537707-hvY2Mxan2lDA8GhvB66j",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.277,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    206,
+    221,
+    275,
+    190,
+    274
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_openrouter_dev349",
+    "condition": "J3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04047"
+  },
+  "cache_key_hash": "a238a8d0e359235cecb894bac232a3b60a8d1eada2651d24ce97d8efd7096bf4",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        40,
+        33,
+        39
+      ],
+      "rationale": "Evidence [40] establishes that French's brother Zack was interviewed by Revolt and revealed the Coke Zoo project would drop soon, and [33]/[39] support the Fetty Wap and French Montana mixtape context. However, the supplied evidence does not establish the specific date October 9 or the name 'Cokeboy Zack,' so the parent claim is only partially supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [40, 33, 39],\n  \"rationale\": \"Evidence [40] establishes that French's brother Zack was interviewed by Revolt and revealed the Coke Zoo project would drop soon, and [33]/[39] support the Fetty Wap and French Montana mixtape context. However, the supplied evidence does not establish the specific date October 9 or the name 'Cokeboy Zack,' so the parent claim is only partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 970,
+      "completion_tokens": 1344,
+      "total_tokens": 2314,
+      "cost": 0.0007884,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0007884,
+        "upstream_inference_prompt_cost": 0.0001164,
+        "upstream_inference_completions_cost": 0.000672
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1285,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795707920-nQxOaMpzVleqdjZEKcNE",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.279,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            40,
+            33,
+            39
+          ],
+          "rationale": "Evidence [40] establishes that French's brother Zack was interviewed by Revolt and revealed the Coke Zoo project would drop soon, and [33]/[39] support the Fetty Wap and French Montana mixtape context. However, the supplied evidence does not establish the specific date October 9 or the name 'Cokeboy Zack,' so the parent claim is only partially supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [40, 33, 39],\n  \"rationale\": \"Evidence [40] establishes that French's brother Zack was interviewed by Revolt and revealed the Coke Zoo project would drop soon, and [33]/[39] support the Fetty Wap and French Montana mixtape context. However, the supplied evidence does not establish the specific date October 9 or the name 'Cokeboy Zack,' so the parent claim is only partially supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 970,
+          "completion_tokens": 1344,
+          "total_tokens": 2314,
+          "cost": 0.0007884,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0007884,
+            "upstream_inference_prompt_cost": 0.0001164,
+            "upstream_inference_completions_cost": 0.000672
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1285,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Relace",
+        "endpoint_id": "gen-1795707920-nQxOaMpzVleqdjZEKcNE",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 15.279,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    1,
+    16,
+    33,
+    39,
+    40
+  ]
+}

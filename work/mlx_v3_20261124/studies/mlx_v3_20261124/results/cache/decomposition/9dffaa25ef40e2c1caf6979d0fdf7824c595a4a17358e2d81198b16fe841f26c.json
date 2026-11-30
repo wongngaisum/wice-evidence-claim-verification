@@ -1,0 +1,116 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00704"
+  },
+  "cache_key_hash": "9dffaa25ef40e2c1caf6979d0fdf7824c595a4a17358e2d81198b16fe841f26c",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "Bruno Mars performed a shortened version of \"Runaway Baby\" as part of his Super Bowl XLVIII halftime show.",
+        "source_span": "Mars also performed a shortened version of the song as part of his Super Bowl XLVIII halftime show",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "Runaway Baby"
+      },
+      {
+        "id": "c2",
+        "text": "The performance of the shortened version of \"Runaway Baby\" in Bruno Mars's Super Bowl XLVIII halftime show included a reference to The Isley Brothers' \"Shout\".",
+        "source_span": "with a reference to The Isley Brothers' \"Shout\"",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false,
+        "context_anchor": "Super Bowl XLVIII halftime show"
+      },
+      {
+        "id": "c3",
+        "text": "The performance of the shortened version of \"Runaway Baby\" in Bruno Mars's Super Bowl XLVIII halftime show included James Brown-inspired choreography.",
+        "source_span": "and the James Brown-inspired choreography",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false,
+        "context_anchor": "James Brown-inspired choreography"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "Bruno Mars performed a shortened version of \"Runaway Baby\" as part of his Super Bowl XLVIII halftime show.",
+          "source_span": "Mars also performed a shortened version of the song as part of his Super Bowl XLVIII halftime show",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "Runaway Baby"
+        },
+        {
+          "id": "c2",
+          "text": "The performance of the shortened version of \"Runaway Baby\" in Bruno Mars's Super Bowl XLVIII halftime show included a reference to The Isley Brothers' \"Shout\".",
+          "source_span": "with a reference to The Isley Brothers' \"Shout\"",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false,
+          "context_anchor": "Super Bowl XLVIII halftime show"
+        },
+        {
+          "id": "c3",
+          "text": "The performance of the shortened version of \"Runaway Baby\" in Bruno Mars's Super Bowl XLVIII halftime show included James Brown-inspired choreography.",
+          "source_span": "and the James Brown-inspired choreography",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false,
+          "context_anchor": "James Brown-inspired choreography"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"c1\",\n      \"text\": \"Bruno Mars performed a shortened version of \\\"Runaway Baby\\\" as part of his Super Bowl XLVIII halftime show.\",\n      \"source_span\": \"Mars also performed a shortened version of the song as part of his Super Bowl XLVIII halftime show\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": false,\n      \"context_anchor\": \"Runaway Baby\"\n    },\n    {\n      \"id\": \"c2\",\n      \"text\": \"The performance of the shortened version of \\\"Runaway Baby\\\" in Bruno Mars's Super Bowl XLVIII halftime show included a reference to The Isley Brothers' \\\"Shout\\\".\",\n      \"source_span\": \"with a reference to The Isley Brothers' \\\"Shout\\\"\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"unresolved_reference\": false,\n      \"context_anchor\": \"Super Bowl XLVIII halftime show\"\n    },\n    {\n      \"id\": \"c3\",\n      \"text\": \"The performance of the shortened version of \\\"Runaway Baby\\\" in Bruno Mars's Super Bowl XLVIII halftime show included James Brown-inspired choreography.\",\n      \"source_span\": \"and the James Brown-inspired choreography\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"unresolved_reference\": false,\n      \"context_anchor\": \"James Brown-inspired choreography\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 584,
+      "completion_tokens": 7759,
+      "total_tokens": 8343,
+      "cost": 0.009486,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.009486,
+        "upstream_inference_prompt_cost": 0.0001752,
+        "upstream_inference_completions_cost": 0.0093108
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7411,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Venice",
+    "endpoint_id": "gen-1795532538-FmRBm4DZFChueOMIKN15",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 28.408,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

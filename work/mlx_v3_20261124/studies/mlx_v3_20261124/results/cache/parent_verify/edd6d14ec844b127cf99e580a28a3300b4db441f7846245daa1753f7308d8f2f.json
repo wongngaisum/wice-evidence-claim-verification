@@ -1,0 +1,101 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01451"
+  },
+  "cache_key_hash": "edd6d14ec844b127cf99e580a28a3300b4db441f7846245daa1753f7308d8f2f",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        41
+      ],
+      "rationale": "Evidence [41] confirms an Aug 22, 2017 roster announcement for Canada's Senior Men's National Team at FIBA AmeriCup 2017 in Argentina, but the retrieved subset never names Richard Amardi.",
+      "audit": [
+        {
+          "component": "August 22, 2017 announcement/selection date",
+          "status": "supported",
+          "evidence_ids": [
+            41
+          ]
+        },
+        {
+          "component": "Canadian Senior Men's National Team",
+          "status": "supported",
+          "evidence_ids": [
+            41
+          ]
+        },
+        {
+          "component": "FIBA AmeriCup 2017 in Argentina",
+          "status": "supported",
+          "evidence_ids": [
+            41
+          ]
+        },
+        {
+          "component": "Richard Amardi was selected",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [41], \"rationale\": \"Evidence [41] confirms an Aug 22, 2017 roster announcement for Canada's Senior Men's National Team at FIBA AmeriCup 2017 in Argentina, but the retrieved subset never names Richard Amardi.\", \"audit\": [ { \"component\": \"August 22, 2017 announcement/selection date\", \"status\": \"supported\", \"evidence_ids\": [41] }, { \"component\": \"Canadian Senior Men's National Team\", \"status\": \"supported\", \"evidence_ids\": [41] }, { \"component\": \"FIBA AmeriCup 2017 in Argentina\", \"status\": \"supported\", \"evidence_ids\": [41] }, { \"component\": \"Richard Amardi was selected\", \"status\": \"not_supported\", \"evidence_ids\": [] } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 424,
+      "completion_tokens": 1246,
+      "total_tokens": 1670,
+      "cost": 0.00067388,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00067388,
+        "upstream_inference_prompt_cost": 5.088e-05,
+        "upstream_inference_completions_cost": 0.000623
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1099,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795532554-rjwq21JIKCEAoc3YaLcG",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.46,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    41,
+    1,
+    40,
+    49,
+    47
+  ]
+}

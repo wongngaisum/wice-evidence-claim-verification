@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J4_openrouter_dev349",
+    "condition": "J4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04425"
+  },
+  "cache_key_hash": "abff1b24e7b4b1d73d79b08e46fc3a562fd4f30df252b8f300d24736be867518",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The decomposition covers the main factual components of the parent claim. Child 0 is not_supported, so the claim that 'Never Be like You' was the first single is not established. Child 1 and Child 2 are only partially_supported, so the vocalist/feature detail and the chart/temporal/first-chart-topping components are not fully established. Therefore, some but not all factual content of the parent claim is supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The decomposition covers the main factual components of the parent claim. Child 0 is not_supported, so the claim that 'Never Be like You' was the first single is not established. Child 1 and Child 2 are only partially_supported, so the vocalist/feature detail and the chart/temporal/first-chart-topping components are not fully established. Therefore, some but not all factual content of the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 388,
+      "completion_tokens": 2305,
+      "total_tokens": 2693,
+      "cost": 0.00166806,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00166806,
+        "upstream_inference_prompt_cost": 5.456e-05,
+        "upstream_inference_completions_cost": 0.0016135
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2189,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795706485-Aal0KG7O4lfnWjIFDrm5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 18.492,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The decomposition covers the main factual components of the parent claim. Child 0 is not_supported, so the claim that 'Never Be like You' was the first single is not established. Child 1 and Child 2 are only partially_supported, so the vocalist/feature detail and the chart/temporal/first-chart-topping components are not fully established. Therefore, some but not all factual content of the parent claim is supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The decomposition covers the main factual components of the parent claim. Child 0 is not_supported, so the claim that 'Never Be like You' was the first single is not established. Child 1 and Child 2 are only partially_supported, so the vocalist/feature detail and the chart/temporal/first-chart-topping components are not fully established. Therefore, some but not all factual content of the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 388,
+          "completion_tokens": 2305,
+          "total_tokens": 2693,
+          "cost": 0.00166806,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00166806,
+            "upstream_inference_prompt_cost": 5.456e-05,
+            "upstream_inference_completions_cost": 0.0016135
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2189,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Ionstream",
+        "endpoint_id": "gen-1795706485-Aal0KG7O4lfnWjIFDrm5",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 18.492,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

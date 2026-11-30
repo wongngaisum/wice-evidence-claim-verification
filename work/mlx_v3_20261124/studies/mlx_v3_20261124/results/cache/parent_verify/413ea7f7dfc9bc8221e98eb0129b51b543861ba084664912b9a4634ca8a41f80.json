@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02638"
+  },
+  "cache_key_hash": "413ea7f7dfc9bc8221e98eb0129b51b543861ba084664912b9a4634ca8a41f80",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        210,
+        207,
+        212
+      ],
+      "rationale": "Evidence establishes the board raised the CEO's salary by 13% and that one board member in attendance voted against it, but it does not establish the November 2013 date or that 'she' was that member."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [210, 207, 212]  \n  , \"rationale\": \"Evidence establishes the board raised the CEO's salary by 13% and that one board member in attendance voted against it, but it does not establish the November 2013 date or that 'she' was that member.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 686,
+      "completion_tokens": 846,
+      "total_tokens": 1532,
+      "cost": 0.000566416,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000566416,
+        "upstream_inference_prompt_cost": 2.4976e-05,
+        "upstream_inference_completions_cost": 0.00054144
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 769,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795575378-JGLcEdSMl33ZDgO8NeZk",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.119,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "evidence_ids_presented": [
+    210,
+    207,
+    212,
+    205,
+    229
+  ],
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            210,
+            207,
+            212
+          ],
+          "rationale": "Evidence establishes the board raised the CEO's salary by 13% and that one board member in attendance voted against it, but it does not establish the November 2013 date or that 'she' was that member."
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [210, 207, 212]  \n  , \"rationale\": \"Evidence establishes the board raised the CEO's salary by 13% and that one board member in attendance voted against it, but it does not establish the November 2013 date or that 'she' was that member.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 686,
+          "completion_tokens": 846,
+          "total_tokens": 1532,
+          "cost": 0.000566416,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 512,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000566416,
+            "upstream_inference_prompt_cost": 2.4976e-05,
+            "upstream_inference_completions_cost": 0.00054144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 769,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Reka",
+        "endpoint_id": "gen-1795575378-JGLcEdSMl33ZDgO8NeZk",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.119,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1
+}

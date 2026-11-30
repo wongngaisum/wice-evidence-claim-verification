@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_openrouter_dev349",
+    "condition": "J6",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03027"
+  },
+  "cache_key_hash": "0fc38aa78add5ea0bce104ffd87639c1fbe7dae62f59113246418037f80e362d",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        48,
+        56
+      ],
+      "rationale": "Evidence 48 and 56 directly state that the executions have been scheduled for December 2019 and January 2020, which fully establishes both factual components of the parent claim."
+    },
+    "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [48, 56],\n  \"rationale\": \"Evidence 48 and 56 directly state that the executions have been scheduled for December 2019 and January 2020, which fully establishes both factual components of the parent claim.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 625,
+      "completion_tokens": 261,
+      "total_tokens": 886,
+      "cost": 0.000220975,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000220975,
+        "upstream_inference_prompt_cost": 6.4375e-05,
+        "upstream_inference_completions_cost": 0.0001566
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 197,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795732354-8EqEPT3Y31ekW9gfljqR",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.012,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            48,
+            56
+          ],
+          "rationale": "Evidence 48 and 56 directly state that the executions have been scheduled for December 2019 and January 2020, which fully establishes both factual components of the parent claim."
+        },
+        "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [48, 56],\n  \"rationale\": \"Evidence 48 and 56 directly state that the executions have been scheduled for December 2019 and January 2020, which fully establishes both factual components of the parent claim.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 625,
+          "completion_tokens": 261,
+          "total_tokens": 886,
+          "cost": 0.000220975,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000220975,
+            "upstream_inference_prompt_cost": 6.4375e-05,
+            "upstream_inference_completions_cost": 0.0001566
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 197,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795732354-8EqEPT3Y31ekW9gfljqR",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.012,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    48,
+    56,
+    68,
+    75,
+    76
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_qwen_openrouter_dev349",
+    "condition": "J5_child_qwen",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04220"
+  },
+  "cache_key_hash": "dd551c41f947b755b90cf81293d2c60b6c729c12f3e2a4e7c7f5bf024b138d06",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [],
+      "rationale": "The parent claim decomposes into two factual components: the launch date of Soyuz MS-06 and the three crew members transported. Child 0 covers the launch date and is supported by evidence indicating a Sept. 13 launch with the year 2017. Child 1 covers the crew and is supported by evidence linking Soyuz MS-06 to Misurkin, Vande Hei, and Acaba. Together the subclaims preserve the full parent claim without adding, dropping, or contradicting any factual component. No integer evidence IDs were provided in the input to cite."
+    },
+    "raw": "{\"label\":\"supported\",\"evidence_ids\":[],\"rationale\":\"The parent claim decomposes into two factual components: the launch date of Soyuz MS-06 and the three crew members transported. Child 0 covers the launch date and is supported by evidence indicating a Sept. 13 launch with the year 2017. Child 1 covers the crew and is supported by evidence linking Soyuz MS-06 to Misurkin, Vande Hei, and Acaba. Together the subclaims preserve the full parent claim without adding, dropping, or contradicting any factual component. No integer evidence IDs were provided in the input to cite.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 612,
+      "completion_tokens": 1089,
+      "total_tokens": 1701,
+      "cost": 0.000706098,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000706098,
+        "upstream_inference_prompt_cost": 5.2698e-05,
+        "upstream_inference_completions_cost": 0.0006534
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 957,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795739867-XWh4bVs96hIyv97MU7qC",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.349,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [],
+          "rationale": "The parent claim decomposes into two factual components: the launch date of Soyuz MS-06 and the three crew members transported. Child 0 covers the launch date and is supported by evidence indicating a Sept. 13 launch with the year 2017. Child 1 covers the crew and is supported by evidence linking Soyuz MS-06 to Misurkin, Vande Hei, and Acaba. Together the subclaims preserve the full parent claim without adding, dropping, or contradicting any factual component. No integer evidence IDs were provided in the input to cite."
+        },
+        "raw": "{\"label\":\"supported\",\"evidence_ids\":[],\"rationale\":\"The parent claim decomposes into two factual components: the launch date of Soyuz MS-06 and the three crew members transported. Child 0 covers the launch date and is supported by evidence indicating a Sept. 13 launch with the year 2017. Child 1 covers the crew and is supported by evidence linking Soyuz MS-06 to Misurkin, Vande Hei, and Acaba. Together the subclaims preserve the full parent claim without adding, dropping, or contradicting any factual component. No integer evidence IDs were provided in the input to cite.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 612,
+          "completion_tokens": 1089,
+          "total_tokens": 1701,
+          "cost": 0.000706098,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 266,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000706098,
+            "upstream_inference_prompt_cost": 5.2698e-05,
+            "upstream_inference_completions_cost": 0.0006534
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 957,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795739867-XWh4bVs96hIyv97MU7qC",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 7.349,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

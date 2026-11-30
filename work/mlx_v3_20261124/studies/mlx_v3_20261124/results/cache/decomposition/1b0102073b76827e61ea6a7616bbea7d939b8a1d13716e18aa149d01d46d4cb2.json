@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train14015"
+  },
+  "cache_key_hash": "1b0102073b76827e61ea6a7616bbea7d939b8a1d13716e18aa149d01d46d4cb2",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "\"De:vadasy\" has been released in the United States.",
+        "source_span": "\"De:vadasy\" has been released in the United States",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "\"De:vadasy\" has been released by Media Blasters.",
+        "source_span": "by Media Blasters",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "\"De:vadasy\" has been released under Media Blasters's non-adult Anime Works label.",
+        "source_span": "under their non-adult Anime Works label",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "\"De:vadasy\" has been released in the United States.",
+          "source_span": "\"De:vadasy\" has been released in the United States",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "\"De:vadasy\" has been released by Media Blasters.",
+          "source_span": "by Media Blasters",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "\"De:vadasy\" has been released under Media Blasters's non-adult Anime Works label.",
+          "source_span": "under their non-adult Anime Works label",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"\\\"De:vadasy\\\" has been released in the United States.\",\n      \"source_span\": \"\\\"De:vadasy\\\" has been released in the United States\"\n    ,\n    \"entities_resolved\": false\n    ,\"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"\\\"De:vadasy\\\" has been released by Media Blasters.\",\n      \"source_span\": \"by Media Blasters\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"\\\"De:vadasy\\\" has been released under Media Blasters's non-adult Anime Works label.\",\n      \"source_span\": \"under their non-adult Anime Works label\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 114,
+      "completion_tokens": 13084,
+      "total_tokens": 13198,
+      "cost": 0.007862142,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.007862142,
+        "upstream_inference_prompt_cost": 1.1742e-05,
+        "upstream_inference_completions_cost": 0.0078504
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 12856,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795858674-pfORM9Bhl3wpuYeH2g1y",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 63.429,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

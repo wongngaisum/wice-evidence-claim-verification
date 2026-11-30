@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train30625"
+  },
+  "cache_key_hash": "943b0f4fbad73ff87a60ea54b04f771a568d09a0b6c7504126dc6519194fd5f9",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "subclaim_1",
+        "text": "Chris represented the Major League All Stars Versus the Japanese All Stars in several exhibition games in Japan in November 2006.",
+        "source_span": "Chris also represented the Major League All Stars Versus the Japanese All Stars in several exhibition games in Japan in November of both 2006 and 2014.",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "subclaim_2",
+        "text": "Chris represented the Major League All Stars Versus the Japanese All Stars in several exhibition games in Japan in November 2014.",
+        "source_span": "Chris also represented the Major League All Stars Versus the Japanese All Stars in several exhibition games in Japan in November of both 2006 and 2014.",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "subclaim_1",
+          "text": "Chris represented the Major League All Stars Versus the Japanese All Stars in several exhibition games in Japan in November 2006.",
+          "source_span": "Chris also represented the Major League All Stars Versus the Japanese All Stars in several exhibition games in Japan in November of both 2006 and 2014.",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "subclaim_2",
+          "text": "Chris represented the Major League All Stars Versus the Japanese All Stars in several exhibition games in Japan in November 2014.",
+          "source_span": "Chris also represented the Major League All Stars Versus the Japanese All Stars in several exhibition games in Japan in November of both 2006 and 2014.",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"subclaim_1\",\n      \"text\": \"Chris represented the Major League All Stars Versus the Japanese All Stars in several exhibition games in Japan in November 2006.\",\n      \"source_span\": \"Chris also represented the Major League All Stars Versus the Japanese All Stars in several exhibition games in Japan in November of both 2006 and 2014.\"\n    ,\n      \"entities_resolved\":  true\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"subclaim_2\",\n      \"text\": \"Chris represented the Major League All Stars Versus the Japanese All Stars in several exhibition games in Japan in November 2014.\",\n      \"source_span\": \"Chris also represented the Major League All Stars Versus the Japanese All Stars in several exhibition games in Japan in November of both 2006 and 2014.\"\n    ,\n      \"entities_resolved\":  true\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 119,
+      "completion_tokens": 13089,
+      "total_tokens": 13208,
+      "cost": 0.007865657,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.007865657,
+        "upstream_inference_prompt_cost": 1.2257e-05,
+        "upstream_inference_completions_cost": 0.0078534
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 12861,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795859309-Xy4aOVfEZfZqopyXAb8l",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 62.831,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

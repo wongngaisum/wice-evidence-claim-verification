@@ -1,0 +1,151 @@
+{
+  "cache_key": {
+    "experiment_id": "H2_openrouter_dev349",
+    "condition": "H2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01583",
+    "child_id": "dev01583-1"
+  },
+  "cache_key_hash": "b6ef63e95a69b18611136440760ebf41a2770b7ae57fd687b1dff0a9d301bec8",
+  "prediction": "supported",
+  "success": true,
+  "attempts": [
+    {
+      "phase": "initial",
+      "request_max_tokens": 4096,
+      "reasoning_effort": null,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 267,
+        "completion_tokens": 131,
+        "total_tokens": 398,
+        "cost": 8.367e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 128,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 8.367e-05,
+          "upstream_inference_prompt_cost": 9.393e-06,
+          "upstream_inference_completions_cost": 7.4277e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 98,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Wafer",
+      "validation_error": null,
+      "raw_response": {
+        "parsed": {
+          "evidence_ids": [
+            156
+          ],
+          "label": "supported",
+          "rationale": "Evidence 156 states an entire recording session was scrapped, directly establishing the subclaim."
+        },
+        "raw": "{\"evidence_ids\":[156],\"label\":\"supported\",\"rationale\":\"Evidence 156 states an entire recording session was scrapped, directly establishing the subclaim.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 267,
+          "completion_tokens": 131,
+          "total_tokens": 398,
+          "cost": 8.367e-05,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 8.367e-05,
+            "upstream_inference_prompt_cost": 9.393e-06,
+            "upstream_inference_completions_cost": 7.4277e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 98,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795523952-wIeS9PfhwBv4gD72Eb4i",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 1.202,
+        "validation_error": null,
+        "request_max_tokens": 4096,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "failure_reasons": [],
+  "attempt_count": 1,
+  "final_response": {
+    "parsed": {
+      "evidence_ids": [
+        156
+      ],
+      "label": "supported",
+      "rationale": "Evidence 156 states an entire recording session was scrapped, directly establishing the subclaim."
+    },
+    "raw": "{\"evidence_ids\":[156],\"label\":\"supported\",\"rationale\":\"Evidence 156 states an entire recording session was scrapped, directly establishing the subclaim.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 267,
+      "completion_tokens": 131,
+      "total_tokens": 398,
+      "cost": 8.367e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.367e-05,
+        "upstream_inference_prompt_cost": 9.393e-06,
+        "upstream_inference_completions_cost": 7.4277e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 98,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795523952-wIeS9PfhwBv4gD72Eb4i",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 1.202,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "validation_status": {
+      "json_ok": true,
+      "schema_ok": true,
+      "semantic_ok": true,
+      "errors": []
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00131"
+  },
+  "cache_key_hash": "4f302e2dd2a881b8439627c16fb5f01f15cae0558b6ab16e6360b16a96b03d9b",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        116
+      ],
+      "rationale": "Evidence [116] shows the debate ended with Pyrrhus's temporary conversion to Dyotheletism, implying rejection of Monothelitism. No evidence shows Maximus accompanied him to Rome in 645; [191] instead mentions Constantinople.",
+      "audit": [
+        {
+          "component": "Pyrrhus admitted the error of the Monothelite position as the debate's result",
+          "status": "supported",
+          "evidence_ids": [
+            116
+          ]
+        },
+        {
+          "component": "Maximus accompanied Pyrrhus to Rome in 645",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[116],\"rationale\":\"Evidence [116] shows the debate ended with Pyrrhus's temporary conversion to Dyotheletism, implying rejection of Monothelitism. No evidence shows Maximus accompanied him to Rome in 645; [191] instead mentions Constantinople.\",\"audit\":[{\"component\":\"Pyrrhus admitted the error of the Monothelite position as the debate's result\",\"status\":\"supported\",\"evidence_ids\":[116]},{\"component\":\"Maximus accompanied Pyrrhus to Rome in 645\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 483,
+      "completion_tokens": 997,
+      "total_tokens": 1480,
+      "cost": 0.000641544,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 198,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000641544,
+        "upstream_inference_prompt_cost": 4.3344e-05,
+        "upstream_inference_completions_cost": 0.0005982
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 866,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795531343-cwyk8s2bcuLKqsEmO2gW",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.463,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    191,
+    126,
+    116,
+    101,
+    176
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev03281"
+  },
+  "cache_key_hash": "ac35d2fc9aa99c6ddc068494fab1e25160ddee56e25231f249c5d255f36eca58",
+  "prediction": null,
+  "success": false,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": false,
+    "errors": [
+      "cited evidence {1, 2, 3} not in presented set set()"
+    ]
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "rationale": "The parent claim asserts three factual components: (1) a release date of June 16, 2017, (2) release by Atlantic Records, and (3) status as the lead single from the album 'Invasion of Privacy' (2018). None of these components are supported by the cited evidence: evidence ID 1 explicitly contradicts the June 16, 2017 date by stating June 22, 2017; evidence ID 2 only mentions Cardi B signing with Atlantic Records without any release information; evidence ID 3 discusses mixtapes and signing but does not mention the lead single or the album 'Invasion of Privacy'. Thus, the parent claim is not supported by the provided evidence subset.",
+      "audit": [
+        {
+          "component": "Release date: June 16, 2017",
+          "status": "not_supported",
+          "evidence_ids": [
+            1
+          ]
+        },
+        {
+          "component": "Released by Atlantic Records",
+          "status": "not_supported",
+          "evidence_ids": [
+            2
+          ]
+        },
+        {
+          "component": "Lead single from 'Invasion of Privacy' (2018)",
+          "status": "not_supported",
+          "evidence_ids": [
+            3
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [1, 2, 3], \"rationale\": \"The parent claim asserts three factual components: (1) a release date of June 16, 2017, (2) release by Atlantic Records, and (3) status as the lead single from the album 'Invasion of Privacy' (2018). None of these components are supported by the cited evidence: evidence ID 1 explicitly contradicts the June 16, 2017 date by stating June 22, 2017; evidence ID 2 only mentions Cardi B signing with Atlantic Records without any release information; evidence ID 3 discusses mixtapes and signing but does not mention the lead single or the album 'Invasion of Privacy'. Thus, the parent claim is not supported by the provided evidence subset.\", \"audit\": [{\"component\": \"Release date: June 16, 2017\", \"status\": \"not_supported\", \"evidence_ids\": [1]}, {\"component\": \"Released by Atlantic Records\", \"status\": \"not_supported\", \"evidence_ids\": [2]}, {\"component\": \"Lead single from 'Invasion of Privacy' (2018)\", \"status\": \"not_supported\", \"evidence_ids\": [3]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 473,
+      "completion_tokens": 285,
+      "total_tokens": 758,
+      "cost": 0.00021981,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00021981,
+        "upstream_inference_prompt_cost": 4.881e-05,
+        "upstream_inference_completions_cost": 0.000171
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795741324-viNaOQf9OfpIoIUAmdfP",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.748,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            1,
+            2,
+            3
+          ],
+          "rationale": "The parent claim asserts three factual components: (1) a release date of June 16, 2017, (2) release by Atlantic Records, and (3) status as the lead single from the album 'Invasion of Privacy' (2018). None of these components are supported by the cited evidence: evidence ID 1 explicitly contradicts the June 16, 2017 date by stating June 22, 2017; evidence ID 2 only mentions Cardi B signing with Atlantic Records without any release information; evidence ID 3 discusses mixtapes and signing but does not mention the lead single or the album 'Invasion of Privacy'. Thus, the parent claim is not supported by the provided evidence subset.",
+          "audit": [
+            {
+              "component": "Release date: June 16, 2017",
+              "status": "not_supported",
+              "evidence_ids": [
+                1
+              ]
+            },
+            {
+              "component": "Released by Atlantic Records",
+              "status": "not_supported",
+              "evidence_ids": [
+                2
+              ]
+            },
+            {
+              "component": "Lead single from 'Invasion of Privacy' (2018)",
+              "status": "not_supported",
+              "evidence_ids": [
+                3
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [1, 2, 3], \"rationale\": \"The parent claim asserts three factual components: (1) a release date of June 16, 2017, (2) release by Atlantic Records, and (3) status as the lead single from the album 'Invasion of Privacy' (2018). None of these components are supported by the cited evidence: evidence ID 1 explicitly contradicts the June 16, 2017 date by stating June 22, 2017; evidence ID 2 only mentions Cardi B signing with Atlantic Records without any release information; evidence ID 3 discusses mixtapes and signing but does not mention the lead single or the album 'Invasion of Privacy'. Thus, the parent claim is not supported by the provided evidence subset.\", \"audit\": [{\"component\": \"Release date: June 16, 2017\", \"status\": \"not_supported\", \"evidence_ids\": [1]}, {\"component\": \"Released by Atlantic Records\", \"status\": \"not_supported\", \"evidence_ids\": [2]}, {\"component\": \"Lead single from 'Invasion of Privacy' (2018)\", \"status\": \"not_supported\", \"evidence_ids\": [3]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 473,
+          "completion_tokens": 285,
+          "total_tokens": 758,
+          "cost": 0.00021981,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00021981,
+            "upstream_inference_prompt_cost": 4.881e-05,
+            "upstream_inference_completions_cost": 0.000171
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795741324-viNaOQf9OfpIoIUAmdfP",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.748,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

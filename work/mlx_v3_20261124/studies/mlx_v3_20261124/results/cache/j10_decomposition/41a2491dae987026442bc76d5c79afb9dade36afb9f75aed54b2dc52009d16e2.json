@@ -1,0 +1,153 @@
+{
+  "parent_id": "dev03312",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "prompt": "Decompose the original claim into a minimal set of independently verifiable statements that together preserve its entire meaning. Work from the claim alone. Never add facts. In each subclaim's text, keep the original relation explicit, including its arguments, direction, polarity, modality, attribution and scope. A relation tag alone is insufficient.\nFor a causal statement, retain the asserted link from cause to effect in one statement. Separate statements that its endpoints occurred do not cover the causal assertion. For temporal statements, keep the events and their ordering, duration, or date anchor together. Do not infer a date that the claim leaves unspecified. For conditionals, retain the antecedent and consequent together and preserve distinctions such as \"if\", \"only if\", and \"unless\". Do not assert either side as an unconditional fact. Preserve disjunctions and negation as written. Do not invent any causal, temporal or conditional link in a claim that lacks it.\nSplit independent facts where useful. If splitting would weaken or change a relation, keep the linked clause intact, even if the result is one unit. Give each unit a logical_relation tag and a verbatim, contiguous source_span from the parent. Recheck that the units jointly cover the original claim before returning JSON.\n\nCLAIM: Also in 1999, he was appointed conductor of the Royal Welsh College of Music & Drama chorus and he has been conductor of Bristol Choral Society since September 2000, whose principal concerts are with the Bournemouth Symphony Orchestra.",
+  "response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Also in 1999, he was appointed conductor of the Royal Welsh College of Music & Drama chorus.",
+          "source_span": "Also in 1999, he was appointed conductor of the Royal Welsh College of Music & Drama chorus",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "context_anchor": "1999"
+        },
+        {
+          "id": "2",
+          "text": "He has been conductor of Bristol Choral Society since September 2000.",
+          "source_span": "and he has been conductor of Bristol Choral Society since September 2000",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "context_anchor": "September 2000"
+        },
+        {
+          "id": "3",
+          "text": "Bristol Choral Society's principal concerts are with the Bournemouth Symphony Orchestra.",
+          "source_span": ", whose principal concerts are with the Bournemouth Symphony Orchestra",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "context_anchor": "Bristol Choral Society"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"Also in 1999, he was appointed conductor of the Royal Welsh College of Music & Drama chorus.\",\n      \"source_span\": \"Also in 1999, he was appointed conductor of the Royal Welsh College of Music & Drama chorus\",\n      \"entities_resolved\":  true,\n      \"logical_relation\": \"TEMPORAL\",\n      \"context_anchor\": \"1999\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"He has been conductor of Bristol Choral Society since September 2000.\",\n      \"source_span\": \"and he has been conductor of Bristol Choral Society since September 2000\",\n      \"entities_resolved\":  true,\n      \"logical_relation\": \"TEMPORAL\",\n      \"context_anchor\": \"September 2000\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"Bristol Choral Society's principal concerts are with the Bournemouth Symphony Orchestra.\",\n      \"source_span\": \", whose principal concerts are with the Bournemouth Symphony Orchestra\",\n      \"entities_resolved\":  true,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"context_anchor\": \"Bristol Choral Society\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 333,
+      "completion_tokens": 8090,
+      "total_tokens": 8423,
+      "cost": 0.00568352,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00568352,
+        "upstream_inference_prompt_cost": 2.052e-05,
+        "upstream_inference_completions_cost": 0.005663
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7801,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795763474-wuURgzIBIoasu7MQrqm7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 42.455,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "hierarchical_call_log": [
+      {
+        "phase": "initial",
+        "response": {
+          "parsed": {
+            "subclaims": [
+              {
+                "id": "1",
+                "text": "Also in 1999, he was appointed conductor of the Royal Welsh College of Music & Drama chorus.",
+                "source_span": "Also in 1999, he was appointed conductor of the Royal Welsh College of Music & Drama chorus",
+                "entities_resolved": true,
+                "logical_relation": "TEMPORAL",
+                "context_anchor": "1999"
+              },
+              {
+                "id": "2",
+                "text": "He has been conductor of Bristol Choral Society since September 2000.",
+                "source_span": "and he has been conductor of Bristol Choral Society since September 2000",
+                "entities_resolved": true,
+                "logical_relation": "TEMPORAL",
+                "context_anchor": "September 2000"
+              },
+              {
+                "id": "3",
+                "text": "Bristol Choral Society's principal concerts are with the Bournemouth Symphony Orchestra.",
+                "source_span": ", whose principal concerts are with the Bournemouth Symphony Orchestra",
+                "entities_resolved": true,
+                "logical_relation": "CONJUNCTION",
+                "context_anchor": "Bristol Choral Society"
+              }
+            ]
+          },
+          "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"Also in 1999, he was appointed conductor of the Royal Welsh College of Music & Drama chorus.\",\n      \"source_span\": \"Also in 1999, he was appointed conductor of the Royal Welsh College of Music & Drama chorus\",\n      \"entities_resolved\":  true,\n      \"logical_relation\": \"TEMPORAL\",\n      \"context_anchor\": \"1999\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"He has been conductor of Bristol Choral Society since September 2000.\",\n      \"source_span\": \"and he has been conductor of Bristol Choral Society since September 2000\",\n      \"entities_resolved\":  true,\n      \"logical_relation\": \"TEMPORAL\",\n      \"context_anchor\": \"September 2000\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"Bristol Choral Society's principal concerts are with the Bournemouth Symphony Orchestra.\",\n      \"source_span\": \", whose principal concerts are with the Bournemouth Symphony Orchestra\",\n      \"entities_resolved\":  true,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"context_anchor\": \"Bristol Choral Society\"\n    }\n  ]\n}",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 333,
+            "completion_tokens": 8090,
+            "total_tokens": 8423,
+            "cost": 0.00568352,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 256,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": 0.00568352,
+              "upstream_inference_prompt_cost": 2.052e-05,
+              "upstream_inference_completions_cost": 0.005663
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 7801,
+              "image_tokens": 0,
+              "audio_tokens": 0
+            }
+          },
+          "provider": "Ionstream",
+          "endpoint_id": "gen-1795763474-wuURgzIBIoasu7MQrqm7",
+          "model": "deepseek/deepseek-v4.1-flash",
+          "latency_s": 42.455,
+          "validation_error": null,
+          "request_max_tokens": 16384,
+          "reasoning_effort": null,
+          "request_body_keys": [
+            "max_tokens",
+            "messages",
+            "model",
+            "provider",
+            "response_format",
+            "temperature"
+          ]
+        }
+      }
+    ],
+    "attempt_count": 1
+  },
+  "errors": [],
+  "success": true
+}

@@ -1,0 +1,143 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04133"
+  },
+  "cache_key_hash": "2a888a820b491b8a1c7b3a26f72f8aedf419caf2ec189f0cf2eb98533a21fa6b",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "In 2013, Matt Gaetz announced that in 2016 he would run for the 1st District seat in the Florida Senate.",
+        "entities_resolved": true,
+        "id": "sc1",
+        "logical_relation": "TEMPORAL",
+        "source_span": "In 2013, Gaetz announced that in 2016 he would run for the 1st District state senate seat",
+        "text": "In 2013, Matt Gaetz announced that in 2016 he would run for the 1st District seat in the Florida Senate."
+      },
+      {
+        "context_anchor": "The 1st District seat in the Florida Senate was held by Don Gaetz at the time referred to by 'then' in the original claim (unresolved: 2013 or 2016).",
+        "entities_resolved": true,
+        "id": "sc2",
+        "logical_relation": "TEMPORAL",
+        "source_span": "the 1st District state senate seat then held by his father",
+        "text": "The 1st District seat in the Florida Senate was held by Don Gaetz at the time referred to by 'then' in the original claim (unresolved: 2013 or 2016)."
+      },
+      {
+        "context_anchor": "Don Gaetz was Matt Gaetz's father.",
+        "entities_resolved": true,
+        "id": "sc3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "his father",
+        "text": "Don Gaetz was Matt Gaetz's father."
+      },
+      {
+        "context_anchor": "Don Gaetz was a Florida state senator.",
+        "entities_resolved": true,
+        "id": "sc4",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "state senator Don Gaetz",
+        "text": "Don Gaetz was a Florida state senator."
+      },
+      {
+        "context_anchor": "Don Gaetz was due to be term-limited out of the Florida Senate in 2016.",
+        "entities_resolved": true,
+        "id": "sc5",
+        "logical_relation": "TEMPORAL",
+        "source_span": "who was due to be term-limited out of the Senate in 2016",
+        "text": "Don Gaetz was due to be term-limited out of the Florida Senate in 2016."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "In 2013, Matt Gaetz announced that in 2016 he would run for the 1st District seat in the Florida Senate.",
+          "entities_resolved": true,
+          "id": "sc1",
+          "logical_relation": "TEMPORAL",
+          "source_span": "In 2013, Gaetz announced that in 2016 he would run for the 1st District state senate seat",
+          "text": "In 2013, Matt Gaetz announced that in 2016 he would run for the 1st District seat in the Florida Senate."
+        },
+        {
+          "context_anchor": "The 1st District seat in the Florida Senate was held by Don Gaetz at the time referred to by 'then' in the original claim (unresolved: 2013 or 2016).",
+          "entities_resolved": true,
+          "id": "sc2",
+          "logical_relation": "TEMPORAL",
+          "source_span": "the 1st District state senate seat then held by his father",
+          "text": "The 1st District seat in the Florida Senate was held by Don Gaetz at the time referred to by 'then' in the original claim (unresolved: 2013 or 2016)."
+        },
+        {
+          "context_anchor": "Don Gaetz was Matt Gaetz's father.",
+          "entities_resolved": true,
+          "id": "sc3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "his father",
+          "text": "Don Gaetz was Matt Gaetz's father."
+        },
+        {
+          "context_anchor": "Don Gaetz was a Florida state senator.",
+          "entities_resolved": true,
+          "id": "sc4",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "state senator Don Gaetz",
+          "text": "Don Gaetz was a Florida state senator."
+        },
+        {
+          "context_anchor": "Don Gaetz was due to be term-limited out of the Florida Senate in 2016.",
+          "entities_resolved": true,
+          "id": "sc5",
+          "logical_relation": "TEMPORAL",
+          "source_span": "who was due to be term-limited out of the Senate in 2016",
+          "text": "Don Gaetz was due to be term-limited out of the Florida Senate in 2016."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"In 2013, Matt Gaetz announced that in 2016 he would run for the 1st District seat in the Florida Senate.\",\n      \"entities_resolved\": true,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"In 2013, Gaetz announced that in 2016 he would run for the 1st District state senate seat\",\n      \"text\": \"In 2013, Matt Gaetz announced that in 2016 he would run for the 1st District seat in the Florida Senate.\"\n    },\n    {\n      \"context_anchor\": \"The 1st District seat in the Florida Senate was held by Don Gaetz at the time referred to by 'then' in the original claim (unresolved: 2013 or 2016).\",\n      \"entities_resolved\": true,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"the 1st District state senate seat then held by his father\",\n      \"text\": \"The 1st District seat in the Florida Senate was held by Don Gaetz at the time referred to by 'then' in the original claim (unresolved: 2013 or 2016).\"\n    },\n    {\n      \"context_anchor\": \"Don Gaetz was Matt Gaetz's father.\",\n      \"entities_resolved\": true,\n      \"id\": \"sc3\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"his father\",\n      \"text\": \"Don Gaetz was Matt Gaetz's father.\"\n    },\n    {\n      \"context_anchor\": \"Don Gaetz was a Florida state senator.\",\n      \"entities_resolved\": true,\n      \"id\": \"sc4\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"state senator Don Gaetz\",\n      \"text\": \"Don Gaetz was a Florida state senator.\"\n    },\n    {\n      \"context_anchor\": \"Don Gaetz was due to be term-limited out of the Florida Senate in 2016.\",\n      \"entities_resolved\": true,\n      \"id\": \"sc5\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"who was due to be term-limited out of the Senate in 2016\",\n      \"text\": \"Don Gaetz was due to be term-limited out of the Florida Senate in 2016.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 178,
+      "completion_tokens": 5599,
+      "total_tokens": 5777,
+      "cost": 0.00367317,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00367317,
+        "upstream_inference_prompt_cost": 3.382e-05,
+        "upstream_inference_completions_cost": 0.00363935
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5043,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795662811-5KPLboty30pRHQVZQTMi",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 22.881,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

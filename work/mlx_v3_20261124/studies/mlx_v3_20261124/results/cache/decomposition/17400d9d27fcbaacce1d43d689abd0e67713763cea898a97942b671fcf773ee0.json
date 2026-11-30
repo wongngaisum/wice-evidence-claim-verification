@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00782"
+  },
+  "cache_key_hash": "17400d9d27fcbaacce1d43d689abd0e67713763cea898a97942b671fcf773ee0",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "subclaim_1",
+        "text": "Gauthe was later jailed for violating the Texas sex offender registration law.",
+        "source_span": "Gauthe was later jailed for violating the Texas sex offender registration law",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION",
+        "context_anchor": "Gauthe"
+      },
+      {
+        "id": "subclaim_2",
+        "text": "Gauthe was released in April 2010.",
+        "source_span": "released in April 2010",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "context_anchor": "Gauthe"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "subclaim_1",
+          "text": "Gauthe was later jailed for violating the Texas sex offender registration law.",
+          "source_span": "Gauthe was later jailed for violating the Texas sex offender registration law",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "context_anchor": "Gauthe"
+        },
+        {
+          "id": "subclaim_2",
+          "text": "Gauthe was released in April 2010.",
+          "source_span": "released in April 2010",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "context_anchor": "Gauthe"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"subclaim_1\",\n      \"text\": \"Gauthe was later jailed for violating the Texas sex offender registration law.\",\n      \"source_span\": \"Gauthe was later jailed for violating the Texas sex offender registration law\"\n    , \"entities_resolved\":  false\n    , \"logical_relation\":  \"CONJUNCTION\"\n    , \"context_anchor\":  \"Gauthe\"\n    },\n    {\n      \"id\":  \"subclaim_2\",\n      \"text\": \"Gauthe was released in April 2010.\",\n      \"source_span\": \"released in April 2010\"\n    , \"entities_resolved\":  true\n    , \"logical_relation\":  \"CONJUNCTION\"\n    , \"context_anchor\":  \"Gauthe\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 109,
+      "completion_tokens": 4893,
+      "total_tokens": 5002,
+      "cost": 0.002947027,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002947027,
+        "upstream_inference_prompt_cost": 1.1227e-05,
+        "upstream_inference_completions_cost": 0.0029358
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4700,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795581929-JRIQmwd2DvqRVOtoIM0F",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 38.856,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

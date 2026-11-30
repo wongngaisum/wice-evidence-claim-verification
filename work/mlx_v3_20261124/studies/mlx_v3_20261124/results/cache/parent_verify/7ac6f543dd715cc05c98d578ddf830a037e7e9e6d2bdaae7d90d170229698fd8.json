@@ -1,0 +1,203 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_qwen_openrouter_dev349",
+    "condition": "J5_child_qwen",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01152"
+  },
+  "cache_key_hash": "7ac6f543dd715cc05c98d578ddf830a037e7e9e6d2bdaae7d90d170229698fd8",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The child decomposition preserves the parent claim's main factual components: the 1940s/50s timeframe, Québec government responsibility, a significant number of healthy children, diagnosis as mentally incompetent, psychiatric hospitalization, superficial diagnoses, and fiscal motives. The child assessments indicate that fiscal motives and the general pattern of healthy children being diagnosed and hospitalized are supported, but the 'older children' qualifier and the explicit 'superficial' characterization are not fully established by the shown evidence. Therefore, some but not all factual content of the parent claim is supported.",
+      "audit": [
+        {
+          "component": "1940s and 50s",
+          "status": "supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Québec government responsible",
+          "status": "supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "significant number",
+          "status": "supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "healthy older children",
+          "status": "partially_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "diagnosed as mentally incompetent",
+          "status": "supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "sent to psychiatric hospitals",
+          "status": "supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "superficial diagnoses",
+          "status": "partially_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "fiscal reasons",
+          "status": "supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[],\"rationale\":\"The child decomposition preserves the parent claim's main factual components: the 1940s/50s timeframe, Québec government responsibility, a significant number of healthy children, diagnosis as mentally incompetent, psychiatric hospitalization, superficial diagnoses, and fiscal motives. The child assessments indicate that fiscal motives and the general pattern of healthy children being diagnosed and hospitalized are supported, but the 'older children' qualifier and the explicit 'superficial' characterization are not fully established by the shown evidence. Therefore, some but not all factual content of the parent claim is supported.\",\"audit\":[{\"component\":\"1940s and 50s\",\"status\":\"supported\",\"evidence_ids\":[]},{\"component\":\"Québec government responsible\",\"status\":\"supported\",\"evidence_ids\":[]},{\"component\":\"significant number\",\"status\":\"supported\",\"evidence_ids\":[]},{\"component\":\"healthy older children\",\"status\":\"partially_supported\",\"evidence_ids\":[]},{\"component\":\"diagnosed as mentally incompetent\",\"status\":\"supported\",\"evidence_ids\":[]},{\"component\":\"sent to psychiatric hospitals\",\"status\":\"supported\",\"evidence_ids\":[]},{\"component\":\"superficial diagnoses\",\"status\":\"partially_supported\",\"evidence_ids\":[]},{\"component\":\"fiscal reasons\",\"status\":\"supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 819,
+      "completion_tokens": 1864,
+      "total_tokens": 2683,
+      "cost": 0.0024825,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0024825,
+        "upstream_inference_prompt_cost": 0.0002457,
+        "upstream_inference_completions_cost": 0.0022368
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1596,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795739689-qsF7fIg2XBbRsYktGYjx",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.618,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The child decomposition preserves the parent claim's main factual components: the 1940s/50s timeframe, Québec government responsibility, a significant number of healthy children, diagnosis as mentally incompetent, psychiatric hospitalization, superficial diagnoses, and fiscal motives. The child assessments indicate that fiscal motives and the general pattern of healthy children being diagnosed and hospitalized are supported, but the 'older children' qualifier and the explicit 'superficial' characterization are not fully established by the shown evidence. Therefore, some but not all factual content of the parent claim is supported.",
+          "audit": [
+            {
+              "component": "1940s and 50s",
+              "status": "supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "Québec government responsible",
+              "status": "supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "significant number",
+              "status": "supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "healthy older children",
+              "status": "partially_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "diagnosed as mentally incompetent",
+              "status": "supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "sent to psychiatric hospitals",
+              "status": "supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "superficial diagnoses",
+              "status": "partially_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "fiscal reasons",
+              "status": "supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[],\"rationale\":\"The child decomposition preserves the parent claim's main factual components: the 1940s/50s timeframe, Québec government responsibility, a significant number of healthy children, diagnosis as mentally incompetent, psychiatric hospitalization, superficial diagnoses, and fiscal motives. The child assessments indicate that fiscal motives and the general pattern of healthy children being diagnosed and hospitalized are supported, but the 'older children' qualifier and the explicit 'superficial' characterization are not fully established by the shown evidence. Therefore, some but not all factual content of the parent claim is supported.\",\"audit\":[{\"component\":\"1940s and 50s\",\"status\":\"supported\",\"evidence_ids\":[]},{\"component\":\"Québec government responsible\",\"status\":\"supported\",\"evidence_ids\":[]},{\"component\":\"significant number\",\"status\":\"supported\",\"evidence_ids\":[]},{\"component\":\"healthy older children\",\"status\":\"partially_supported\",\"evidence_ids\":[]},{\"component\":\"diagnosed as mentally incompetent\",\"status\":\"supported\",\"evidence_ids\":[]},{\"component\":\"sent to psychiatric hospitals\",\"status\":\"supported\",\"evidence_ids\":[]},{\"component\":\"superficial diagnoses\",\"status\":\"partially_supported\",\"evidence_ids\":[]},{\"component\":\"fiscal reasons\",\"status\":\"supported\",\"evidence_ids\":[]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 819,
+          "completion_tokens": 1864,
+          "total_tokens": 2683,
+          "cost": 0.0024825,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0024825,
+            "upstream_inference_prompt_cost": 0.0002457,
+            "upstream_inference_completions_cost": 0.0022368
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1596,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795739689-qsF7fIg2XBbRsYktGYjx",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 8.618,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

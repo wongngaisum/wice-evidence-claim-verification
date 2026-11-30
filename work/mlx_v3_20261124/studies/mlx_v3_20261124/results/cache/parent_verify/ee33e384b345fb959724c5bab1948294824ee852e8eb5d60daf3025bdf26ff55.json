@@ -1,0 +1,143 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_L3_openrouter_dev349",
+    "condition": "J3_L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01180"
+  },
+  "cache_key_hash": "ee33e384b345fb959724c5bab1948294824ee852e8eb5d60daf3025bdf26ff55",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        6,
+        7,
+        9,
+        11
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [6] and [7] identify STM's 747 Express bus, and [11] states that it replaces La Québécoise's Aérobus shuttle service between the bus station and the airport. This supports the replacement and part of the operator/route description. However, [11] does not establish 'Groupe' or that the Aérobus was privately operated, nor does it specify the 'former Montreal central bus station' or that the Aérobus itself was 'direct.' [9] supports a direct non-stop link for the 747, not for the Aérobus. Thus only part of the parent claim is established by the supplied evidence."
+    },
+    "raw": "{\n  \"evidence_ids\": [6, 7, 9, 11],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [6] and [7] identify STM's 747 Express bus, and [11] states that it replaces La Québécoise's Aérobus shuttle service between the bus station and the airport. This supports the replacement and part of the operator/route description. However, [11] does not establish 'Groupe' or that the Aérobus was privately operated, nor does it specify the 'former Montreal central bus station' or that the Aérobus itself was 'direct.' [9] supports a direct non-stop link for the 747, not for the Aérobus. Thus only part of the parent claim is established by the supplied evidence.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 974,
+      "completion_tokens": 2408,
+      "total_tokens": 3382,
+      "cost": 0.001398114,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001398114,
+        "upstream_inference_prompt_cost": 3.2778e-05,
+        "upstream_inference_completions_cost": 0.001365336
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2230,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795734937-6uTnwYbWvv9DlRnb9FvO",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.812,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            6,
+            7,
+            9,
+            11
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [6] and [7] identify STM's 747 Express bus, and [11] states that it replaces La Québécoise's Aérobus shuttle service between the bus station and the airport. This supports the replacement and part of the operator/route description. However, [11] does not establish 'Groupe' or that the Aérobus was privately operated, nor does it specify the 'former Montreal central bus station' or that the Aérobus itself was 'direct.' [9] supports a direct non-stop link for the 747, not for the Aérobus. Thus only part of the parent claim is established by the supplied evidence."
+        },
+        "raw": "{\n  \"evidence_ids\": [6, 7, 9, 11],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [6] and [7] identify STM's 747 Express bus, and [11] states that it replaces La Québécoise's Aérobus shuttle service between the bus station and the airport. This supports the replacement and part of the operator/route description. However, [11] does not establish 'Groupe' or that the Aérobus was privately operated, nor does it specify the 'former Montreal central bus station' or that the Aérobus itself was 'direct.' [9] supports a direct non-stop link for the 747, not for the Aérobus. Thus only part of the parent claim is established by the supplied evidence.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 974,
+          "completion_tokens": 2408,
+          "total_tokens": 3382,
+          "cost": 0.001398114,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 512,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001398114,
+            "upstream_inference_prompt_cost": 3.2778e-05,
+            "upstream_inference_completions_cost": 0.001365336
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2230,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795734937-6uTnwYbWvv9DlRnb9FvO",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.812,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    6,
+    7,
+    8,
+    10,
+    11,
+    12,
+    199,
+    200,
+    201,
+    9,
+    55,
+    56,
+    57
+  ]
+}

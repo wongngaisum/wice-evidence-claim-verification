@@ -1,0 +1,75 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02879"
+  },
+  "cache_key_hash": "9547b835baed8fd8d451dd513f7b1b8935b4418411ac77ce2ee5bc85bc1330aa",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        26,
+        27,
+        29
+      ],
+      "rationale": "The evidence supports that the temperature was associated with the nuclear spin system (e.g., [26] refers to the 'lowest achieved temperature of the nuclear spin system'; [27] and [29] also discuss the nuclear spin system and spin temperatures). However, the evidence does not explicitly establish the contrast that this was not the overall average thermodynamic temperature for all possible degrees of freedom. Thus, only part of the claim is supported by the shown evidence."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [26, 27, 29], \"rationale\": \"The evidence supports that the temperature was associated with the nuclear spin system (e.g., [26] refers to the 'lowest achieved temperature of the nuclear spin system'; [27] and [29] also discuss the nuclear spin system and spin temperatures). However, the evidence does not explicitly establish the contrast that this was not the overall average thermodynamic temperature for all possible degrees of freedom. Thus, only part of the claim is supported by the shown evidence.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 597,
+      "completion_tokens": 1525,
+      "total_tokens": 2122,
+      "cost": 0.000970152,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 234,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000970152,
+        "upstream_inference_prompt_cost": 5.5152e-05,
+        "upstream_inference_completions_cost": 0.000915
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1404,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795538589-rwT4ZjPOJA9AHN0zpAC1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.602,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    26,
+    39,
+    27,
+    29,
+    31
+  ]
+}

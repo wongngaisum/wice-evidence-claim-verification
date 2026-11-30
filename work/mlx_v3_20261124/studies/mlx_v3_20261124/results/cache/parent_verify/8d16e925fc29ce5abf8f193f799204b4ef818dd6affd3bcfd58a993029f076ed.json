@@ -1,0 +1,134 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_vote_qwen_mistral_openrouter_dev349",
+    "condition": "J5_child_vote_qwen_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03646"
+  },
+  "cache_key_hash": "8d16e925fc29ce5abf8f193f799204b4ef818dd6affd3bcfd58a993029f076ed",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        7,
+        11,
+        30,
+        46
+      ],
+      "label": "not_supported",
+      "rationale": "The parent claim has two factual components. For the five-year making claim, evidence [7][11][30] only indicates a five-year gap between releases, not that production took five years. For the three-year writing claim, evidence [46] states writing took one year, not three. Thus the supplied evidence does not establish the parent claim."
+    },
+    "raw": "{\n  \"evidence_ids\": [7, 11, 30, 46],\n  \"label\": \"not_supported\",\n  \"rationale\": \"The parent claim has two factual components. For the five-year making claim, evidence [7][11][30] only indicates a five-year gap between releases, not that production took five years. For the three-year writing claim, evidence [46] states writing took one year, not three. Thus the supplied evidence does not establish the parent claim.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 483,
+      "completion_tokens": 698,
+      "total_tokens": 1181,
+      "cost": 0.000411951,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000411951,
+        "upstream_inference_prompt_cost": 1.6185e-05,
+        "upstream_inference_completions_cost": 0.000395766
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 593,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795740435-LsPbhLiryTrrevwUgFo6",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.624,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            7,
+            11,
+            30,
+            46
+          ],
+          "label": "not_supported",
+          "rationale": "The parent claim has two factual components. For the five-year making claim, evidence [7][11][30] only indicates a five-year gap between releases, not that production took five years. For the three-year writing claim, evidence [46] states writing took one year, not three. Thus the supplied evidence does not establish the parent claim."
+        },
+        "raw": "{\n  \"evidence_ids\": [7, 11, 30, 46],\n  \"label\": \"not_supported\",\n  \"rationale\": \"The parent claim has two factual components. For the five-year making claim, evidence [7][11][30] only indicates a five-year gap between releases, not that production took five years. For the three-year writing claim, evidence [46] states writing took one year, not three. Thus the supplied evidence does not establish the parent claim.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 483,
+          "completion_tokens": 698,
+          "total_tokens": 1181,
+          "cost": 0.000411951,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000411951,
+            "upstream_inference_prompt_cost": 1.6185e-05,
+            "upstream_inference_completions_cost": 0.000395766
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 593,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795740435-LsPbhLiryTrrevwUgFo6",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 4.624,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    7,
+    11,
+    30,
+    46
+  ]
+}

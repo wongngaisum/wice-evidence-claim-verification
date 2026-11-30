@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_vote_qwen_mistral_openrouter_dev349",
+    "condition": "J5_child_vote_qwen_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03536"
+  },
+  "cache_key_hash": "fdc8d2de317610c6f8af602232087b243b7087507c4a2c8f2f12da8b2a0b94d4",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        13,
+        16,
+        23
+      ],
+      "label": "supported",
+      "rationale": "The decomposition preserves all factual components of the parent claim. Evidence [16] supports that Hoffman was still filming Mockingjay – Part 2 at the time of his death and that the majority of his scenes had already been completed. Evidence [13] and [23] support that Mockingjay – Part 2 was the final film in the series. The child labels are consistent with these evidence-grounded findings."
+    },
+    "raw": "{\n  \"evidence_ids\": [13, 16, 23],\n  \"label\": \"supported\",\n  \"rationale\": \"The decomposition preserves all factual components of the parent claim. Evidence [16] supports that Hoffman was still filming Mockingjay – Part 2 at the time of his death and that the majority of his scenes had already been completed. Evidence [13] and [23] support that Mockingjay – Part 2 was the final film in the series. The child labels are consistent with these evidence-grounded findings.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 690,
+      "completion_tokens": 1337,
+      "total_tokens": 2027,
+      "cost": 0.000784821,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000784821,
+        "upstream_inference_prompt_cost": 2.6742e-05,
+        "upstream_inference_completions_cost": 0.000758079
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1224,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795740425-S7gQ8D2H8yyC1TiblstK",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.746,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            13,
+            16,
+            23
+          ],
+          "label": "supported",
+          "rationale": "The decomposition preserves all factual components of the parent claim. Evidence [16] supports that Hoffman was still filming Mockingjay – Part 2 at the time of his death and that the majority of his scenes had already been completed. Evidence [13] and [23] support that Mockingjay – Part 2 was the final film in the series. The child labels are consistent with these evidence-grounded findings."
+        },
+        "raw": "{\n  \"evidence_ids\": [13, 16, 23],\n  \"label\": \"supported\",\n  \"rationale\": \"The decomposition preserves all factual components of the parent claim. Evidence [16] supports that Hoffman was still filming Mockingjay – Part 2 at the time of his death and that the majority of his scenes had already been completed. Evidence [13] and [23] support that Mockingjay – Part 2 was the final film in the series. The child labels are consistent with these evidence-grounded findings.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 690,
+          "completion_tokens": 1337,
+          "total_tokens": 2027,
+          "cost": 0.000784821,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000784821,
+            "upstream_inference_prompt_cost": 2.6742e-05,
+            "upstream_inference_completions_cost": 0.000758079
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1224,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795740425-S7gQ8D2H8yyC1TiblstK",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 7.746,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    13,
+    16,
+    23
+  ]
+}

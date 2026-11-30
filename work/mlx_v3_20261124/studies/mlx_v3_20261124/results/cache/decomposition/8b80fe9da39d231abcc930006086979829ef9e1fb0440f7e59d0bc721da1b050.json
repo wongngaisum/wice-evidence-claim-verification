@@ -1,0 +1,132 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00504"
+  },
+  "cache_key_hash": "8b80fe9da39d231abcc930006086979829ef9e1fb0440f7e59d0bc721da1b050",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "All but two of the Dark Blue crew were British.",
+        "source_span": "All but two (Dutchman Olivier Siegelaar and American Matthew O'Leary) of the Dark Blue crew were British",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "The two exceptions were Olivier Siegelaar and Matthew O'Leary.",
+        "source_span": "All but two (Dutchman Olivier Siegelaar and American Matthew O'Leary) of the Dark Blue crew were British",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "Olivier Siegelaar was Dutch.",
+        "source_span": "Dutchman Olivier Siegelaar",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "4",
+        "text": "Matthew O'Leary was American.",
+        "source_span": "American Matthew O'Leary",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "5",
+        "text": "Siegelaar won a bronze medal at the 2016 Summer Olympics as part of the men's eight.",
+        "source_span": "Siegelaar won a bronze medal at the 2016 Summer Olympics as part of the men's eight",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "All but two of the Dark Blue crew were British.",
+          "source_span": "All but two (Dutchman Olivier Siegelaar and American Matthew O'Leary) of the Dark Blue crew were British",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "The two exceptions were Olivier Siegelaar and Matthew O'Leary.",
+          "source_span": "All but two (Dutchman Olivier Siegelaar and American Matthew O'Leary) of the Dark Blue crew were British",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "Olivier Siegelaar was Dutch.",
+          "source_span": "Dutchman Olivier Siegelaar",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "4",
+          "text": "Matthew O'Leary was American.",
+          "source_span": "American Matthew O'Leary",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "5",
+          "text": "Siegelaar won a bronze medal at the 2016 Summer Olympics as part of the men's eight.",
+          "source_span": "Siegelaar won a bronze medal at the 2016 Summer Olympics as part of the men's eight",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"All but two of the Dark Blue crew were British.\",\n      \"source_span\": \"All but two (Dutchman Olivier Siegelaar and American Matthew O'Leary) of the Dark Blue crew were British\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"The two exceptions were Olivier Siegelaar and Matthew O'Leary.\",\n      \"source_span\": \"All but two (Dutchman Olivier Siegelaar and American Matthew O'Leary) of the Dark Blue crew were British\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"Olivier Siegelaar was Dutch.\",\n      \"source_span\": \"Dutchman Olivier Siegelaar\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"4\",\n      \"text\": \"Matthew O'Leary was American.\",\n      \"source_span\": \"American Matthew O'Leary\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"5\",\n      \"text\": \"Siegelaar won a bronze medal at the 2016 Summer Olympics as part of the men's eight.\",\n      \"source_span\": \"Siegelaar won a bronze medal at the 2016 Summer Olympics as part of the men's eight\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 341,
+      "completion_tokens": 8141,
+      "total_tokens": 8482,
+      "cost": 0.0098715,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0098715,
+        "upstream_inference_prompt_cost": 0.0001023,
+        "upstream_inference_completions_cost": 0.0097692
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7755,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795667329-nRyaiYpCfd7to86quzxE",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 26.082,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev03957"
+  },
+  "cache_key_hash": "bfd0e5de53071eb35dd77c829d70010dfbea844ec0615a91bc1c3aeb7e598375",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        5,
+        10
+      ],
+      "rationale": "The child assessments indicate that only the release date (February 25, 2015) is supported by the evidence ([5] and [10]), while the claims about limited release, video on demand, and Sundance Selects are not supported by any provided evidence. Thus, the parent claim is partially supported because only one of its four factual components is established by the cited evidence.",
+      "audit": [
+        {
+          "component": "The film was released in a limited release.",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The film was released through video on demand.",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The film was released on February 25, 2015.",
+          "status": "supported",
+          "evidence_ids": [
+            5,
+            10
+          ]
+        },
+        {
+          "component": "The film was released courtesy of Sundance Selects.",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [5, 10], \"rationale\": \"The child assessments indicate that only the release date (February 25, 2015) is supported by the evidence ([5] and [10]), while the claims about limited release, video on demand, and Sundance Selects are not supported by any provided evidence. Thus, the parent claim is partially supported because only one of its four factual components is established by the cited evidence.\", \"audit\": [{\"component\": \"The film was released in a limited release.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The film was released through video on demand.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The film was released on February 25, 2015.\", \"status\": \"supported\", \"evidence_ids\": [5, 10]}, {\"component\": \"The film was released courtesy of Sundance Selects.\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 503,
+      "completion_tokens": 238,
+      "total_tokens": 741,
+      "cost": 0.000213345,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 180,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000213345,
+        "upstream_inference_prompt_cost": 5.6265e-05,
+        "upstream_inference_completions_cost": 0.00015708
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738131-y7o2R0QLeQTAJfGCW03l",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 1.81,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            5,
+            10
+          ],
+          "rationale": "The child assessments indicate that only the release date (February 25, 2015) is supported by the evidence ([5] and [10]), while the claims about limited release, video on demand, and Sundance Selects are not supported by any provided evidence. Thus, the parent claim is partially supported because only one of its four factual components is established by the cited evidence.",
+          "audit": [
+            {
+              "component": "The film was released in a limited release.",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "The film was released through video on demand.",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "The film was released on February 25, 2015.",
+              "status": "supported",
+              "evidence_ids": [
+                5,
+                10
+              ]
+            },
+            {
+              "component": "The film was released courtesy of Sundance Selects.",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [5, 10], \"rationale\": \"The child assessments indicate that only the release date (February 25, 2015) is supported by the evidence ([5] and [10]), while the claims about limited release, video on demand, and Sundance Selects are not supported by any provided evidence. Thus, the parent claim is partially supported because only one of its four factual components is established by the cited evidence.\", \"audit\": [{\"component\": \"The film was released in a limited release.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The film was released through video on demand.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The film was released on February 25, 2015.\", \"status\": \"supported\", \"evidence_ids\": [5, 10]}, {\"component\": \"The film was released courtesy of Sundance Selects.\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 503,
+          "completion_tokens": 238,
+          "total_tokens": 741,
+          "cost": 0.000213345,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 180,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000213345,
+            "upstream_inference_prompt_cost": 5.6265e-05,
+            "upstream_inference_completions_cost": 0.00015708
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738131-y7o2R0QLeQTAJfGCW03l",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 1.81,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    5,
+    10
+  ]
+}

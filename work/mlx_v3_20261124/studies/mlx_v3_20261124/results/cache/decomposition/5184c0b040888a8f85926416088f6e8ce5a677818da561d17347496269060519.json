@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00280"
+  },
+  "cache_key_hash": "5184c0b040888a8f85926416088f6e8ce5a677818da561d17347496269060519",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Bungo Stray Dogs: Dead Apple",
+        "entities_resolved": true,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "The film was also streamed in the United States and Canada during May 2018",
+        "text": "Bungo Stray Dogs: Dead Apple was streamed in the United States during May 2018."
+      },
+      {
+        "context_anchor": "Bungo Stray Dogs: Dead Apple",
+        "entities_resolved": true,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "The film was also streamed in the United States and Canada during May 2018",
+        "text": "Bungo Stray Dogs: Dead Apple was streamed in Canada during May 2018."
+      },
+      {
+        "context_anchor": "Bungo Stray Dogs: Dead Apple",
+        "entities_resolved": true,
+        "id": "sc3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Crunchyroll later streamed it starting in November from the same year",
+        "text": "Crunchyroll streamed Bungo Stray Dogs: Dead Apple starting in November 2018."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Bungo Stray Dogs: Dead Apple",
+          "entities_resolved": true,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "The film was also streamed in the United States and Canada during May 2018",
+          "text": "Bungo Stray Dogs: Dead Apple was streamed in the United States during May 2018."
+        },
+        {
+          "context_anchor": "Bungo Stray Dogs: Dead Apple",
+          "entities_resolved": true,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "The film was also streamed in the United States and Canada during May 2018",
+          "text": "Bungo Stray Dogs: Dead Apple was streamed in Canada during May 2018."
+        },
+        {
+          "context_anchor": "Bungo Stray Dogs: Dead Apple",
+          "entities_resolved": true,
+          "id": "sc3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Crunchyroll later streamed it starting in November from the same year",
+          "text": "Crunchyroll streamed Bungo Stray Dogs: Dead Apple starting in November 2018."
+        }
+      ]
+    },
+    "raw": "{\t\"subclaims\": [\t{\t\"context_anchor\": \"Bungo Stray Dogs: Dead Apple\",\t\"entities_resolved\": true,\t\"id\": \"sc1\",\t\"logical_relation\": \"CONJUNCTION\",\t\"source_span\": \"The film was also streamed in the United States and Canada during May 2018\",\t\"text\": \"Bungo Stray Dogs: Dead Apple was streamed in the United States during May 2018.\"\t},\t{\t\"context_anchor\": \"Bungo Stray Dogs: Dead Apple\",\t\"entities_resolved\": true,\t\"id\": \"sc2\",\t\"logical_relation\": \"CONJUNCTION\",\t\"source_span\": \"The film was also streamed in the United States and Canada during May 2018\",\t\"text\": \"Bungo Stray Dogs: Dead Apple was streamed in Canada during May 2018.\"\t},\t{\t\"context_anchor\": \"Bungo Stray Dogs: Dead Apple\",\t\"entities_resolved\": true,\t\"id\": \"sc3\",\t\"logical_relation\": \"CONJUNCTION\",\t\"source_span\": \"Crunchyroll later streamed it starting in November from the same year\",\t\"text\": \"Crunchyroll streamed Bungo Stray Dogs: Dead Apple starting in November 2018.\"\t}\t]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 238,
+      "completion_tokens": 8791,
+      "total_tokens": 9029,
+      "cost": 0.00575937,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00575937,
+        "upstream_inference_prompt_cost": 4.522e-05,
+        "upstream_inference_completions_cost": 0.00571415
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8478,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795614171-ULgZ2VckCYOyaMXCs9rG",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 48.177,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

@@ -1,0 +1,117 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01523"
+  },
+  "cache_key_hash": "c9dd24d35c5e52b48a18707cd915951b71ccb9e1888363371b8f4405221909ad",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "On August 10, 2014, Regan Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen.",
+        "source_span": "On August 10, Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": false,
+        "context_anchor": "CLAIM_TITLE: Regan Smith; CLAIM_SECTION: NASCAR.:2014."
+      },
+      {
+        "id": "c2",
+        "text": "On August 9, 2014, Tony Stewart hit and killed a driver during a sprint car race.",
+        "source_span": "after Stewart hit and killed a driver during a sprint car race the previous day",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": true,
+        "context_anchor": "CLAIM_SECTION: NASCAR.:2014.; previous day relative to August 10, 2014"
+      },
+      {
+        "id": "c3",
+        "text": "The hiring of Regan Smith to replace Tony Stewart in the Cheez-It 355 at The Glen on August 10, 2014 occurred after Tony Stewart hit and killed a driver during a sprint car race on August 9, 2014.",
+        "source_span": "On August 10, Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen after Stewart hit and killed a driver during a sprint car race the previous day.",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": true,
+        "context_anchor": "CLAIM_TITLE: Regan Smith; CLAIM_SECTION: NASCAR.:2014."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "On August 10, 2014, Regan Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen.",
+          "source_span": "On August 10, Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": false,
+          "context_anchor": "CLAIM_TITLE: Regan Smith; CLAIM_SECTION: NASCAR.:2014."
+        },
+        {
+          "id": "c2",
+          "text": "On August 9, 2014, Tony Stewart hit and killed a driver during a sprint car race.",
+          "source_span": "after Stewart hit and killed a driver during a sprint car race the previous day",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": true,
+          "context_anchor": "CLAIM_SECTION: NASCAR.:2014.; previous day relative to August 10, 2014"
+        },
+        {
+          "id": "c3",
+          "text": "The hiring of Regan Smith to replace Tony Stewart in the Cheez-It 355 at The Glen on August 10, 2014 occurred after Tony Stewart hit and killed a driver during a sprint car race on August 9, 2014.",
+          "source_span": "On August 10, Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen after Stewart hit and killed a driver during a sprint car race the previous day.",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": true,
+          "context_anchor": "CLAIM_TITLE: Regan Smith; CLAIM_SECTION: NASCAR.:2014."
+        }
+      ]
+    },
+    "raw": "{\"subclaims\": [ { \"id\": \"c1\", \"text\": \"On August 10, 2014, Regan Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen.\", \"source_span\": \"On August 10, Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen\", \"entities_resolved\": true, \"logical_relation\": \"TEMPORAL\", \"unresolved_reference\": false, \"context_anchor\": \"CLAIM_TITLE: Regan Smith; CLAIM_SECTION: NASCAR.:2014.\" }, { \"id\": \"c2\", \"text\": \"On August 9, 2014, Tony Stewart hit and killed a driver during a sprint car race.\", \"source_span\": \"after Stewart hit and killed a driver during a sprint car race the previous day\", \"entities_resolved\": true, \"logical_relation\": \"TEMPORAL\", \"unresolved_reference\": true, \"context_anchor\": \"CLAIM_SECTION: NASCAR.:2014.; previous day relative to August 10, 2014\" }, { \"id\": \"c3\", \"text\": \"The hiring of Regan Smith to replace Tony Stewart in the Cheez-It 355 at The Glen on August 10, 2014 occurred after Tony Stewart hit and killed a driver during a sprint car race on August 9, 2014.\", \"source_span\": \"On August 10, Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen after Stewart hit and killed a driver during a sprint car race the previous day.\", \"entities_resolved\": true, \"logical_relation\": \"TEMPORAL\", \"unresolved_reference\": true, \"context_anchor\": \"CLAIM_TITLE: Regan Smith; CLAIM_SECTION: NASCAR.:2014.\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 232,
+      "completion_tokens": 5753,
+      "total_tokens": 5985,
+      "cost": 0.00370976,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00370976,
+        "upstream_inference_prompt_cost": 2.784e-05,
+        "upstream_inference_completions_cost": 0.00368192
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5341,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795618078-EcYrznNxX8PHQ2RYSonF",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 43.552,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

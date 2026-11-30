@@ -1,0 +1,76 @@
+{
+  "cache_key_hash": "1e63c20f7724d2c4ce49d90b57df662d99504284de0ea61027e67c378adca4b1",
+  "cache_key": {
+    "experiment_id": "J3_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J3_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01861"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        4,
+        9,
+        10
+      ],
+      "rationale": "Evidence [4] gives the date range August 25 - April 1, 2018, which supports an August 2017 opening. Evidence [9] and [10] provide exhibition/acquisition context involving Hopper works, but no supplied evidence establishes the exhibition title \"The Hoppers.\" Thus some but not all factual components of the parent claim are supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[4,9,10],\"rationale\":\"Evidence [4] gives the date range August 25 - April 1, 2018, which supports an August 2017 opening. Evidence [9] and [10] provide exhibition/acquisition context involving Hopper works, but no supplied evidence establishes the exhibition title \\\"The Hoppers.\\\" Thus some but not all factual components of the parent claim are supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 558,
+      "completion_tokens": 2051,
+      "total_tokens": 2609,
+      "cost": 0.00152426,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00152426,
+        "upstream_inference_prompt_cost": 8.856e-05,
+        "upstream_inference_completions_cost": 0.0014357
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1952,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795734047-LIPbNhaXChwxjohsHlLM",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.441,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    9,
+    10,
+    4,
+    13,
+    22
+  ]
+}

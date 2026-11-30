@@ -1,0 +1,135 @@
+{
+  "cache_key": {
+    "experiment_id": "J8_parent_top5_openrouter_dev349",
+    "condition": "J8_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01669"
+  },
+  "cache_key_hash": "d463cd6492219c918fce5aa95d0d14a01de7d0ab6b0571a2762333153c91bdbc",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        93,
+        98,
+        100,
+        103
+      ],
+      "rationale": "Evidence 93, 98, and 100 support that the redback spider has a widespread distribution in Australia. Evidence 103 supports inadvertent introduction and established colonies in New Zealand, the United Arab Emirates, the United Kingdom, and Japan. However, the parent claim also asserts established colonies in greenhouses in Belgium, which is not established by the supplied evidence. Thus the claim is only partially supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[93,98,100,103],\"rationale\":\"Evidence 93, 98, and 100 support that the redback spider has a widespread distribution in Australia. Evidence 103 supports inadvertent introduction and established colonies in New Zealand, the United Arab Emirates, the United Kingdom, and Japan. However, the parent claim also asserts established colonies in greenhouses in Belgium, which is not established by the supplied evidence. Thus the claim is only partially supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 528,
+      "completion_tokens": 744,
+      "total_tokens": 1272,
+      "cost": 0.000594,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000594,
+        "upstream_inference_prompt_cost": 0.00010296,
+        "upstream_inference_completions_cost": 0.00049104
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 638,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795734758-GXinY06hLOhZdpkoBtiZ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.294,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            93,
+            98,
+            100,
+            103
+          ],
+          "rationale": "Evidence 93, 98, and 100 support that the redback spider has a widespread distribution in Australia. Evidence 103 supports inadvertent introduction and established colonies in New Zealand, the United Arab Emirates, the United Kingdom, and Japan. However, the parent claim also asserts established colonies in greenhouses in Belgium, which is not established by the supplied evidence. Thus the claim is only partially supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[93,98,100,103],\"rationale\":\"Evidence 93, 98, and 100 support that the redback spider has a widespread distribution in Australia. Evidence 103 supports inadvertent introduction and established colonies in New Zealand, the United Arab Emirates, the United Kingdom, and Japan. However, the parent claim also asserts established colonies in greenhouses in Belgium, which is not established by the supplied evidence. Thus the claim is only partially supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 528,
+          "completion_tokens": 744,
+          "total_tokens": 1272,
+          "cost": 0.000594,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000594,
+            "upstream_inference_prompt_cost": 0.00010296,
+            "upstream_inference_completions_cost": 0.00049104
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 638,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795734758-GXinY06hLOhZdpkoBtiZ",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.294,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    103,
+    93,
+    66,
+    98,
+    100
+  ]
+}

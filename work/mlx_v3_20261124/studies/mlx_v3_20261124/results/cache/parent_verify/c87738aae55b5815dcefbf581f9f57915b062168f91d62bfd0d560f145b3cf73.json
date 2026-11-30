@@ -1,0 +1,77 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03598"
+  },
+  "cache_key_hash": "c87738aae55b5815dcefbf581f9f57915b062168f91d62bfd0d560f145b3cf73",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        5,
+        8,
+        12,
+        16,
+        18
+      ],
+      "rationale": "The evidence shows the Library of Congress announced in 2018 that Brokeback Mountain was among the films selected for preservation, that it is on the registry, and that selections are made for cultural, historic, and artistic importance."
+    },
+    "raw": "{ \"label\": \"supported\", \"evidence_ids\": [5, 8, 12, 16, 18] \t, \"rationale\": \"The evidence shows the Library of Congress announced in 2018 that Brokeback Mountain was among the films selected for preservation, that it is on the registry, and that selections are made for cultural, historic, and artistic importance.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 396,
+      "completion_tokens": 2362,
+      "total_tokens": 2758,
+      "cost": 0.00170956,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00170956,
+        "upstream_inference_prompt_cost": 5.616e-05,
+        "upstream_inference_completions_cost": 0.0016534
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2279,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795526365-TNfGygkbWYAK8hWAGmhk",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 16.607,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    16,
+    5,
+    8,
+    12,
+    18
+  ]
+}

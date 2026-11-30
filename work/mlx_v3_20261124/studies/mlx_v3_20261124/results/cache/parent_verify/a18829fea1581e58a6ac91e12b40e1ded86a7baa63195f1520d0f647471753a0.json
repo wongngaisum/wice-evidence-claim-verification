@@ -1,0 +1,189 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev00292"
+  },
+  "cache_key_hash": "a18829fea1581e58a6ac91e12b40e1ded86a7baa63195f1520d0f647471753a0",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        28,
+        30,
+        52
+      ],
+      "rationale": "The parent claim states that on 6 June 2017, Bolton Wanderers confirmed that le Fondre had joined them on a two-year contract with the option of an extension. The child assessments indicate: (1) Bolton Wanderers confirmed le Fondre's joining, but this was subject to a medical, so the full joining is not definitively established (partially_supported, evidence [28]); (2) the confirmation date of 6 June 2017 is supported by evidence [28] and [52]; (3) the two-year contract is supported by evidence [30]; and (4) the option of an extension is not mentioned in the evidence, so it is partially_supported. Since the parent claim includes the extension option, which lacks evidence, the overall claim is only partially supported by the cited evidence.",
+      "audit": [
+        {
+          "component": "Bolton Wanderers confirmed that le Fondre had joined them",
+          "status": "partially_supported",
+          "evidence_ids": [
+            28
+          ]
+        },
+        {
+          "component": "The confirmation occurred on 6 June 2017",
+          "status": "supported",
+          "evidence_ids": [
+            28,
+            52
+          ]
+        },
+        {
+          "component": "le Fondre had joined them on a two-year contract",
+          "status": "supported",
+          "evidence_ids": [
+            30
+          ]
+        },
+        {
+          "component": "The two-year contract had the option of an extension",
+          "status": "partially_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [28, 30, 52], \"rationale\": \"The parent claim states that on 6 June 2017, Bolton Wanderers confirmed that le Fondre had joined them on a two-year contract with the option of an extension. The child assessments indicate: (1) Bolton Wanderers confirmed le Fondre's joining, but this was subject to a medical, so the full joining is not definitively established (partially_supported, evidence [28]); (2) the confirmation date of 6 June 2017 is supported by evidence [28] and [52]; (3) the two-year contract is supported by evidence [30]; and (4) the option of an extension is not mentioned in the evidence, so it is partially_supported. Since the parent claim includes the extension option, which lacks evidence, the overall claim is only partially supported by the cited evidence.\", \"audit\": [{\"component\": \"Bolton Wanderers confirmed that le Fondre had joined them\", \"status\": \"partially_supported\", \"evidence_ids\": [28]}, {\"component\": \"The confirmation occurred on 6 June 2017\", \"status\": \"supported\", \"evidence_ids\": [28, 52]}, {\"component\": \"le Fondre had joined them on a two-year contract\", \"status\": \"supported\", \"evidence_ids\": [30]}, {\"component\": \"The two-year contract had the option of an extension\", \"status\": \"partially_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 532,
+      "completion_tokens": 343,
+      "total_tokens": 875,
+      "cost": 0.00026346,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00026346,
+        "upstream_inference_prompt_cost": 5.766e-05,
+        "upstream_inference_completions_cost": 0.0002058
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738085-U05Gy3CdJPsBZ4O5PPwj",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.644,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            28,
+            30,
+            52
+          ],
+          "rationale": "The parent claim states that on 6 June 2017, Bolton Wanderers confirmed that le Fondre had joined them on a two-year contract with the option of an extension. The child assessments indicate: (1) Bolton Wanderers confirmed le Fondre's joining, but this was subject to a medical, so the full joining is not definitively established (partially_supported, evidence [28]); (2) the confirmation date of 6 June 2017 is supported by evidence [28] and [52]; (3) the two-year contract is supported by evidence [30]; and (4) the option of an extension is not mentioned in the evidence, so it is partially_supported. Since the parent claim includes the extension option, which lacks evidence, the overall claim is only partially supported by the cited evidence.",
+          "audit": [
+            {
+              "component": "Bolton Wanderers confirmed that le Fondre had joined them",
+              "status": "partially_supported",
+              "evidence_ids": [
+                28
+              ]
+            },
+            {
+              "component": "The confirmation occurred on 6 June 2017",
+              "status": "supported",
+              "evidence_ids": [
+                28,
+                52
+              ]
+            },
+            {
+              "component": "le Fondre had joined them on a two-year contract",
+              "status": "supported",
+              "evidence_ids": [
+                30
+              ]
+            },
+            {
+              "component": "The two-year contract had the option of an extension",
+              "status": "partially_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [28, 30, 52], \"rationale\": \"The parent claim states that on 6 June 2017, Bolton Wanderers confirmed that le Fondre had joined them on a two-year contract with the option of an extension. The child assessments indicate: (1) Bolton Wanderers confirmed le Fondre's joining, but this was subject to a medical, so the full joining is not definitively established (partially_supported, evidence [28]); (2) the confirmation date of 6 June 2017 is supported by evidence [28] and [52]; (3) the two-year contract is supported by evidence [30]; and (4) the option of an extension is not mentioned in the evidence, so it is partially_supported. Since the parent claim includes the extension option, which lacks evidence, the overall claim is only partially supported by the cited evidence.\", \"audit\": [{\"component\": \"Bolton Wanderers confirmed that le Fondre had joined them\", \"status\": \"partially_supported\", \"evidence_ids\": [28]}, {\"component\": \"The confirmation occurred on 6 June 2017\", \"status\": \"supported\", \"evidence_ids\": [28, 52]}, {\"component\": \"le Fondre had joined them on a two-year contract\", \"status\": \"supported\", \"evidence_ids\": [30]}, {\"component\": \"The two-year contract had the option of an extension\", \"status\": \"partially_supported\", \"evidence_ids\": []}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 532,
+          "completion_tokens": 343,
+          "total_tokens": 875,
+          "cost": 0.00026346,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00026346,
+            "upstream_inference_prompt_cost": 5.766e-05,
+            "upstream_inference_completions_cost": 0.0002058
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738085-U05Gy3CdJPsBZ4O5PPwj",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.644,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    28,
+    30,
+    52
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01997"
+  },
+  "cache_key_hash": "297832e248a46aab96d56f096bd5aa515b8f993b85e26cf11c0d8b04422c561e",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "Hernandez's father died in January 2006.",
+        "text": "Hernandez's father died in January 2006.",
+        "source_span": "Hernandez's father died in January 2006",
+        "entities_resolved": false,
+        "logical_relation": "CONDITIONAL",
+        "context_anchor": "NONE"
+      },
+      {
+        "id": "Hernandez's father died from complications from hernia surgery.",
+        "text": "Hernandez's father died from complications from hernia surgery.",
+        "source_span": "died in January 2006 from complications from hernia surgery",
+        "entities_resolved": false,
+        "logical_relation": "CONDITIONAL",
+        "context_anchor": "NONE"
+      },
+      {
+        "id": "Hernandez was 16 when Hernandez's father died.",
+        "text": "Hernandez was 16 when Hernandez's father died.",
+        "source_span": "Hernandez's father died in January 2006 from complications from hernia surgery when Hernandez was 16",
+        "entities_resolved": false,
+        "logical_relation": "CONDITIONAL",
+        "context_anchor": "NONE"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "Hernandez's father died in January 2006.",
+          "text": "Hernandez's father died in January 2006.",
+          "source_span": "Hernandez's father died in January 2006",
+          "entities_resolved": false,
+          "logical_relation": "CONDITIONAL",
+          "context_anchor": "NONE"
+        },
+        {
+          "id": "Hernandez's father died from complications from hernia surgery.",
+          "text": "Hernandez's father died from complications from hernia surgery.",
+          "source_span": "died in January 2006 from complications from hernia surgery",
+          "entities_resolved": false,
+          "logical_relation": "CONDITIONAL",
+          "context_anchor": "NONE"
+        },
+        {
+          "id": "Hernandez was 16 when Hernandez's father died.",
+          "text": "Hernandez was 16 when Hernandez's father died.",
+          "source_span": "Hernandez's father died in January 2006 from complications from hernia surgery when Hernandez was 16",
+          "entities_resolved": false,
+          "logical_relation": "CONDITIONAL",
+          "context_anchor": "NONE"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"Hernandez's father died in January 2006.\",\n      \"text\": \"Hernandez's father died in January 2006.\",\n      \"source_span\": \"Hernandez's father died in January 2006\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONDITIONAL\"\n    ,\n      \"context_anchor\": \"NONE\"\n    },\n    {\n      \"id\": \"Hernandez's father died from complications from hernia surgery.\",\n      \"text\": \"Hernandez's father died from complications from hernia surgery.\",\n      \"source_span\": \"died in January 2006 from complications from hernia surgery\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONDITIONAL\"\n    ,\n      \"context_anchor\": \"NONE\"\n    },\n    {\n      \"id\": \"Hernandez was 16 when Hernandez's father died.\",\n      \"text\": \"Hernandez was 16 when Hernandez's father died.\",\n      \"source_span\": \"Hernandez's father died in January 2006 from complications from hernia surgery when Hernandez was 16\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONDITIONAL\"\n    ,\n      \"context_anchor\": \"NONE\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 108,
+      "completion_tokens": 8198,
+      "total_tokens": 8306,
+      "cost": 0.004929924,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004929924,
+        "upstream_inference_prompt_cost": 1.1124e-05,
+        "upstream_inference_completions_cost": 0.0049188
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7892,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795674294-yZMjtyZYOzaBIDVHS4Aq",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 32.468,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

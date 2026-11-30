@@ -1,0 +1,103 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01967"
+  },
+  "cache_key_hash": "c585d19bddb14a7b0a3769789c34b40cfbb9bcda2864fde807efa8d1a14cff5d",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        15,
+        21
+      ],
+      "rationale": "Evidence [15] establishes that the physician and his wife, a dentist, signed a document titled 'Manifiesto 2001' calling for recognition of fundamental freedoms in Cuba. Evidence [21] identifies his wife as Lisandra Lafitta. However, the evidence does not explicitly state that the signing occurred in 2001, and it does not provide the surname 'Hernández' for Lisandra Lafitta. Therefore, the claim is only partially supported.",
+      "audit": [
+        {
+          "component": "he and his wife signed 'Manifiesto 2001'",
+          "status": "supported",
+          "evidence_ids": [
+            15
+          ]
+        },
+        {
+          "component": "the signing occurred in 2001",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "his wife is a dentist named Lisandra Lafitta Hernández",
+          "status": "partially_supported",
+          "evidence_ids": [
+            15,
+            21
+          ]
+        },
+        {
+          "component": "the document called for basic freedoms to be respected in Cuba",
+          "status": "supported",
+          "evidence_ids": [
+            15
+          ]
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [15, 21],\n  \"rationale\": \"Evidence [15] establishes that the physician and his wife, a dentist, signed a document titled 'Manifiesto 2001' calling for recognition of fundamental freedoms in Cuba. Evidence [21] identifies his wife as Lisandra Lafitta. However, the evidence does not explicitly state that the signing occurred in 2001, and it does not provide the surname 'Hernández' for Lisandra Lafitta. Therefore, the claim is only partially supported.\",\n  \"audit\": [\n    {\n      \"component\": \"he and his wife signed 'Manifiesto 2001'\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [15]\n    },\n    {\n      \"component\": \"the signing occurred in 2001\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"his wife is a dentist named Lisandra Lafitta Hernández\",\n      \"status\": \"partially_supported\",\n      \"evidence_ids\": [15, 21]\n    },\n    {\n      \"component\": \"the document called for basic freedoms to be respected in Cuba\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [15]\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1035,
+      "completion_tokens": 2818,
+      "total_tokens": 3853,
+      "cost": 0.003542084,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003542084,
+        "upstream_inference_prompt_cost": 0.000160484,
+        "upstream_inference_completions_cost": 0.0033816
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2536,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795528815-TFEJczXDr2VQMTGVa6b8",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 12.016,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    15,
+    21,
+    18,
+    34,
+    27
+  ]
+}

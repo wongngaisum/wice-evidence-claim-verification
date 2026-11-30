@@ -1,0 +1,143 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_L3_openrouter_dev349",
+    "condition": "J6_L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01180"
+  },
+  "cache_key_hash": "0ea4a5696454627c0bc93fe27aa2e26a83160f04abd35dfc604bf63cce33dd7e",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        6,
+        7,
+        10,
+        11
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [6][7][10][11] establishes that the STM 747 launched and that it replaced La Québécoise's Aérobus shuttle service between the bus station and the airport. However, the supplied evidence does not establish that the Aérobus was privately operated by 'Groupe La Québécoise,' that the bus station was the 'former Montreal central bus station,' or that the Aérobus was a 'direct' connection. Therefore the parent claim is only partially supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [6, 7, 10, 11],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [6][7][10][11] establishes that the STM 747 launched and that it replaced La Québécoise's Aérobus shuttle service between the bus station and the airport. However, the supplied evidence does not establish that the Aérobus was privately operated by 'Groupe La Québécoise,' that the bus station was the 'former Montreal central bus station,' or that the Aérobus was a 'direct' connection. Therefore the parent claim is only partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 915,
+      "completion_tokens": 2984,
+      "total_tokens": 3899,
+      "cost": 0.002045098,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 384,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002045098,
+        "upstream_inference_prompt_cost": 0.000105498,
+        "upstream_inference_completions_cost": 0.0019396
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2841,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795735376-sBxzYPiMdUfSwGqYfl91",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.002,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            6,
+            7,
+            10,
+            11
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [6][7][10][11] establishes that the STM 747 launched and that it replaced La Québécoise's Aérobus shuttle service between the bus station and the airport. However, the supplied evidence does not establish that the Aérobus was privately operated by 'Groupe La Québécoise,' that the bus station was the 'former Montreal central bus station,' or that the Aérobus was a 'direct' connection. Therefore the parent claim is only partially supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [6, 7, 10, 11],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [6][7][10][11] establishes that the STM 747 launched and that it replaced La Québécoise's Aérobus shuttle service between the bus station and the airport. However, the supplied evidence does not establish that the Aérobus was privately operated by 'Groupe La Québécoise,' that the bus station was the 'former Montreal central bus station,' or that the Aérobus was a 'direct' connection. Therefore the parent claim is only partially supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 915,
+          "completion_tokens": 2984,
+          "total_tokens": 3899,
+          "cost": 0.002045098,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 384,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002045098,
+            "upstream_inference_prompt_cost": 0.000105498,
+            "upstream_inference_completions_cost": 0.0019396
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2841,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795735376-sBxzYPiMdUfSwGqYfl91",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 10.002,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    6,
+    7,
+    8,
+    10,
+    11,
+    12,
+    199,
+    200,
+    201,
+    9,
+    55,
+    56,
+    57
+  ]
+}

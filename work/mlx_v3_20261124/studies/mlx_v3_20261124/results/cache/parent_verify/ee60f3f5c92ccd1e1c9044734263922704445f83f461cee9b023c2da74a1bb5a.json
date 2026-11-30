@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00219"
+  },
+  "cache_key_hash": "ee60f3f5c92ccd1e1c9044734263922704445f83f461cee9b023c2da74a1bb5a",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        126,
+        120
+      ],
+      "rationale": "Evidence [126] only identifies Denby as a New Yorker critic; [120] praises a film generally. Neither establishes Contagion's commercial success nor Denby praising Winslet for an exasperated-woman portrayal."
+    },
+    "raw": "{ \"label\": \"not_supported\", \"evidence_ids\": [126, 120], \"rationale\": \"Evidence [126] only identifies Denby as a New Yorker critic; [120] praises a film generally. Neither establishes Contagion's commercial success nor Denby praising Winslet for an exasperated-woman portrayal.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 685,
+      "completion_tokens": 3572,
+      "total_tokens": 4257,
+      "cost": 0.002392791,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002392791,
+        "upstream_inference_prompt_cost": 3.5271e-05,
+        "upstream_inference_completions_cost": 0.00235752
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3501,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795536118-yuMCzBuprzMaJZhmCulN",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 20.579,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    126,
+    113,
+    109,
+    128,
+    120
+  ]
+}

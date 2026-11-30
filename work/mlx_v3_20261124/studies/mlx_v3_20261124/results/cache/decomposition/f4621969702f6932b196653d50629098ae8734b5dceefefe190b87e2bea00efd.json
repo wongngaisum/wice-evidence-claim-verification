@@ -1,0 +1,79 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train46483"
+  },
+  "cache_key_hash": "f4621969702f6932b196653d50629098ae8734b5dceefefe190b87e2bea00efd",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "An expansion to \"Saints Row IV\" is titled \"Saints Row: Gat out of Hell\".",
+        "entities_resolved": false,
+        "id": "subclaim_1",
+        "logical_relation": "TEMPORAL",
+        "source_span": "An expansion to \"Saints Row IV\", titled \"Saints Row: Gat out of Hell\"",
+        "text": "An expansion to \"Saints Row IV\" is titled \"Saints Row: Gat out of Hell\"."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "An expansion to \"Saints Row IV\" is titled \"Saints Row: Gat out of Hell\".",
+          "entities_resolved": false,
+          "id": "subclaim_1",
+          "logical_relation": "TEMPORAL",
+          "source_span": "An expansion to \"Saints Row IV\", titled \"Saints Row: Gat out of Hell\"",
+          "text": "An expansion to \"Saints Row IV\" is titled \"Saints Row: Gat out of Hell\"."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"An expansion to \\\"Saints Row IV\\\" is titled \\\"Saints Row: Gat out of Hell\\\".\",\n      \"entities_resolved\": false,\n      \"id\":  \"subclaim_1\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"An expansion to \\\"Saints Row IV\\\", titled \\\"Saints Row: Gat out of Hell\\\"\"\n    , \"text\": \"An expansion to \\\"Saints Row IV\\\" is titled \\\"Saints Row: Gat out of Hell\\\".\"}\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 125,
+      "completion_tokens": 7641,
+      "total_tokens": 7766,
+      "cost": 0.0049904,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0049904,
+        "upstream_inference_prompt_cost": 2.375e-05,
+        "upstream_inference_completions_cost": 0.00496665
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7504,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795859700-Ouow52U5myRBclhZk67q",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 24.154,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

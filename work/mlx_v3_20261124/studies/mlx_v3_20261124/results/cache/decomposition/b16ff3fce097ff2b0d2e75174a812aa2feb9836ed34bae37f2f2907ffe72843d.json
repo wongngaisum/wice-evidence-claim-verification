@@ -1,0 +1,145 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02262"
+  },
+  "cache_key_hash": "b16ff3fce097ff2b0d2e75174a812aa2feb9836ed34bae37f2f2907ffe72843d",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "s1",
+        "text": "Live Facelift is a home video by Alice in Chains.",
+        "source_span": "The home video \"Live Facelift\"",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "CLAIM_TITLE: Alice in Chains"
+      },
+      {
+        "id": "s2",
+        "text": "Live Facelift was released on vinyl for the first time.",
+        "source_span": "was released on vinyl for the first time",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false
+      },
+      {
+        "id": "s3",
+        "text": "The first vinyl release of Live Facelift occurred on November 25, 2016.",
+        "source_span": "on November 25, 2016",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": false
+      },
+      {
+        "id": "s4",
+        "text": "The November 25, 2016 vinyl release of Live Facelift was part of Record Store Day's Black Friday event.",
+        "source_span": "as part of Record Store Day's Black Friday event",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false
+      },
+      {
+        "id": "s5",
+        "text": "Record Store Day's Black Friday event in 2016 took place on November 25, 2016.",
+        "source_span": "November 25, 2016, as part of Record Store Day's Black Friday event",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": false
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "s1",
+          "text": "Live Facelift is a home video by Alice in Chains.",
+          "source_span": "The home video \"Live Facelift\"",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "CLAIM_TITLE: Alice in Chains"
+        },
+        {
+          "id": "s2",
+          "text": "Live Facelift was released on vinyl for the first time.",
+          "source_span": "was released on vinyl for the first time",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false
+        },
+        {
+          "id": "s3",
+          "text": "The first vinyl release of Live Facelift occurred on November 25, 2016.",
+          "source_span": "on November 25, 2016",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": false
+        },
+        {
+          "id": "s4",
+          "text": "The November 25, 2016 vinyl release of Live Facelift was part of Record Store Day's Black Friday event.",
+          "source_span": "as part of Record Store Day's Black Friday event",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false
+        },
+        {
+          "id": "s5",
+          "text": "Record Store Day's Black Friday event in 2016 took place on November 25, 2016.",
+          "source_span": "November 25, 2016, as part of Record Store Day's Black Friday event",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": false
+        }
+      ]
+    },
+    "raw": "{\"subclaims\":[{\"id\":\"s1\",\"text\":\"Live Facelift is a home video by Alice in Chains.\",\"source_span\":\"The home video \\\"Live Facelift\\\"\",\"entities_resolved\":true,\"logical_relation\":\"SINGLE\",\"unresolved_reference\":false,\"context_anchor\":\"CLAIM_TITLE: Alice in Chains\"},{\"id\":\"s2\",\"text\":\"Live Facelift was released on vinyl for the first time.\",\"source_span\":\"was released on vinyl for the first time\",\"entities_resolved\":true,\"logical_relation\":\"SINGLE\",\"unresolved_reference\":false},{\"id\":\"s3\",\"text\":\"The first vinyl release of Live Facelift occurred on November 25, 2016.\",\"source_span\":\"on November 25, 2016\",\"entities_resolved\":true,\"logical_relation\":\"TEMPORAL\",\"unresolved_reference\":false},{\"id\":\"s4\",\"text\":\"The November 25, 2016 vinyl release of Live Facelift was part of Record Store Day's Black Friday event.\",\"source_span\":\"as part of Record Store Day's Black Friday event\",\"entities_resolved\":true,\"logical_relation\":\"SINGLE\",\"unresolved_reference\":false},{\"id\":\"s5\",\"text\":\"Record Store Day's Black Friday event in 2016 took place on November 25, 2016.\",\"source_span\":\"November 25, 2016, as part of Record Store Day's Black Friday event\",\"entities_resolved\":true,\"logical_relation\":\"TEMPORAL\",\"unresolved_reference\":false}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 640,
+      "completion_tokens": 4847,
+      "total_tokens": 5487,
+      "cost": 0.002982738,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 146,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002982738,
+        "upstream_inference_prompt_cost": 7.4538e-05,
+        "upstream_inference_completions_cost": 0.0029082
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4499,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795536422-lZfuwstYe2OWpVBLd7PH",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 32.012,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

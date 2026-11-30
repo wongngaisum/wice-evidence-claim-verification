@@ -1,0 +1,92 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04331"
+  },
+  "cache_key_hash": "64c8096596996474bbe4dd083b244d5c6006faa03642edefb2b2dd763c802373",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        36
+      ],
+      "rationale": "Evidence [36] supports that a Commodore product line (PET computers) was cut, which partially matches the claim's 'cut unprofitable product lines' component. However, the evidence does not establish that 'he' continued a predecessor's downsizing, that the cut lines were unprofitable, or that he initiated development of two more Amiga 1000 models.",
+      "audit": [
+        {
+          "component": "continued the downsizing his predecessor had initiated",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "cut unprofitable product lines",
+          "status": "partially_supported",
+          "evidence_ids": [
+            36
+          ]
+        },
+        {
+          "component": "initiated the development of two more models of Commodore's flagship Amiga 1000 computer",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[36],\"rationale\":\"Evidence [36] supports that a Commodore product line (PET computers) was cut, which partially matches the claim's 'cut unprofitable product lines' component. However, the evidence does not establish that 'he' continued a predecessor's downsizing, that the cut lines were unprofitable, or that he initiated development of two more Amiga 1000 models.\",\"audit\":[{\"component\":\"continued the downsizing his predecessor had initiated\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"cut unprofitable product lines\",\"status\":\"partially_supported\",\"evidence_ids\":[36]},{\"component\":\"initiated the development of two more models of Commodore's flagship Amiga 1000 computer\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 524,
+      "completion_tokens": 927,
+      "total_tokens": 1451,
+      "cost": 0.000600696,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 232,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000600696,
+        "upstream_inference_prompt_cost": 4.4496e-05,
+        "upstream_inference_completions_cost": 0.0005562
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 750,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795527165-0DJkGFcr2rPPskROA44c",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.462,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    62,
+    21,
+    36,
+    13,
+    17
+  ]
+}

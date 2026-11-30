@@ -1,0 +1,105 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01583"
+  },
+  "cache_key_hash": "9ab9e6a7e1a01adfe1394233d574959640a2e3a9dd535c97d268043da8bdf7b0",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "In 2013, Chet \"JR\" White did recording work for an album by DIIV.",
+        "source_span": "In 2013, White recorded ... for an album by DIIV",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "In 2013, Chet \"JR\" White did production work for an album by DIIV.",
+        "source_span": "In 2013, White ... produced for an album by DIIV",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "The 2013 session for the DIIV album involving Chet \"JR\" White's recording and production work was ultimately scrapped.",
+        "source_span": "but the session was ultimately scrapped",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "In 2013, Chet \"JR\" White did recording work for an album by DIIV.",
+          "source_span": "In 2013, White recorded ... for an album by DIIV",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "In 2013, Chet \"JR\" White did production work for an album by DIIV.",
+          "source_span": "In 2013, White ... produced for an album by DIIV",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "The 2013 session for the DIIV album involving Chet \"JR\" White's recording and production work was ultimately scrapped.",
+          "source_span": "but the session was ultimately scrapped",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"In 2013, Chet \\\"JR\\\" White did recording work for an album by DIIV.\"\n    ,\n      \"source_span\": \"In 2013, White recorded ... for an album by DIIV\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"In 2013, Chet \\\"JR\\\" White did production work for an album by DIIV.\"\n    ,\n      \"source_span\": \"In 2013, White ... produced for an album by DIIV\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"The 2013 session for the DIIV album involving Chet \\\"JR\\\" White's recording and production work was ultimately scrapped.\"\n    ,\n      \"source_span\": \"but the session was ultimately scrapped\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 300,
+      "completion_tokens": 4762,
+      "total_tokens": 5062,
+      "cost": 0.002417,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002417,
+        "upstream_inference_prompt_cost": 3.6e-05,
+        "upstream_inference_completions_cost": 0.002381
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4451,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795534344-rWbpb2q3uWyoZWL4NVUG",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 27.966,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

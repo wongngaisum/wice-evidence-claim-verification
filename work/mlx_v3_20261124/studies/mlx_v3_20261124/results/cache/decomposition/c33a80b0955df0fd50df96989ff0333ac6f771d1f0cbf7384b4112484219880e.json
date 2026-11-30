@@ -1,0 +1,91 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02891"
+  },
+  "cache_key_hash": "c33a80b0955df0fd50df96989ff0333ac6f771d1f0cbf7384b4112484219880e",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "After the Memphis incident in which Sid Vicious wandered off looking for drugs and was found and beaten by Warner Bros. security, Sid Vicious appeared with the words \"Gimme a fix\" on his chest.",
+        "source_span": "He subsequently appeared with the words \"Gimme a fix\" on his chest",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL"
+      },
+      {
+        "id": "2",
+        "text": "Accounts vary as to whether the words \"Gimme a fix\" were written on Sid Vicious's chest or carved into Sid Vicious's chest.",
+        "source_span": "accounts vary as to whether the words were written or carved there",
+        "entities_resolved": true,
+        "logical_relation": "DISJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "After the Memphis incident in which Sid Vicious wandered off looking for drugs and was found and beaten by Warner Bros. security, Sid Vicious appeared with the words \"Gimme a fix\" on his chest.",
+          "source_span": "He subsequently appeared with the words \"Gimme a fix\" on his chest",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL"
+        },
+        {
+          "id": "2",
+          "text": "Accounts vary as to whether the words \"Gimme a fix\" were written on Sid Vicious's chest or carved into Sid Vicious's chest.",
+          "source_span": "accounts vary as to whether the words were written or carved there",
+          "entities_resolved": true,
+          "logical_relation": "DISJUNCTION"
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"1\", \"text\": \"After the Memphis incident in which Sid Vicious wandered off looking for drugs and was found and beaten by Warner Bros. security, Sid Vicious appeared with the words \\\"Gimme a fix\\\" on his chest.\" , \"source_span\": \"He subsequently appeared with the words \\\"Gimme a fix\\\" on his chest\" , \"entities_resolved\": true, \"logical_relation\": \"TEMPORAL\" }, { \"id\": \"2\", \"text\": \"Accounts vary as to whether the words \\\"Gimme a fix\\\" were written on Sid Vicious's chest or carved into Sid Vicious's chest.\" , \"source_span\": \"accounts vary as to whether the words were written or carved there\" , \"entities_resolved\": true, \"logical_relation\": \"DISJUNCTION\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 349,
+      "completion_tokens": 7842,
+      "total_tokens": 8191,
+      "cost": 0.00380604,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00380604,
+        "upstream_inference_prompt_cost": 4.188e-05,
+        "upstream_inference_completions_cost": 0.00376416
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7650,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795622917-0ANqfLsDbQmqOB92bw2X",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 42.357,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

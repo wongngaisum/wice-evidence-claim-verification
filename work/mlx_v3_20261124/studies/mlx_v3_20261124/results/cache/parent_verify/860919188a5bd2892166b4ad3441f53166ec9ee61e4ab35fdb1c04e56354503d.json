@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_scope_openrouter_dev349",
+    "condition": "J5_prompt_scope",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00932"
+  },
+  "cache_key_hash": "860919188a5bd2892166b4ad3441f53166ec9ee61e4ab35fdb1c04e56354503d",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        0,
+        12,
+        10
+      ],
+      "rationale": "The concept-album component is only partially supported: evidence [0][12][10] shows Variety reported Rihanna would create/produce a concept album for Home, but not that it was in 2014 or already created. The voice-role component (gen-0) is not supported, and the March 23, 2015 release report is not established. Since some but not all factual content is supported, the parent is partially_supported; gen-0's unsupported voice-role component most affects the verdict."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[0,12,10],\"rationale\":\"The concept-album component is only partially supported: evidence [0][12][10] shows Variety reported Rihanna would create/produce a concept album for Home, but not that it was in 2014 or already created. The voice-role component (gen-0) is not supported, and the March 23, 2015 release report is not established. Since some but not all factual content is supported, the parent is partially_supported; gen-0's unsupported voice-role component most affects the verdict.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 771,
+      "completion_tokens": 3509,
+      "total_tokens": 4280,
+      "cost": 0.002662081,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 227,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002662081,
+        "upstream_inference_prompt_cost": 3.0331e-05,
+        "upstream_inference_completions_cost": 0.00263175
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3378,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "OpenInference",
+    "endpoint_id": "gen-1795738485-blEDQ0HtGd5AplEnvdPD",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 26.409,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            0,
+            12,
+            10
+          ],
+          "rationale": "The concept-album component is only partially supported: evidence [0][12][10] shows Variety reported Rihanna would create/produce a concept album for Home, but not that it was in 2014 or already created. The voice-role component (gen-0) is not supported, and the March 23, 2015 release report is not established. Since some but not all factual content is supported, the parent is partially_supported; gen-0's unsupported voice-role component most affects the verdict."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[0,12,10],\"rationale\":\"The concept-album component is only partially supported: evidence [0][12][10] shows Variety reported Rihanna would create/produce a concept album for Home, but not that it was in 2014 or already created. The voice-role component (gen-0) is not supported, and the March 23, 2015 release report is not established. Since some but not all factual content is supported, the parent is partially_supported; gen-0's unsupported voice-role component most affects the verdict.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 771,
+          "completion_tokens": 3509,
+          "total_tokens": 4280,
+          "cost": 0.002662081,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 227,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002662081,
+            "upstream_inference_prompt_cost": 3.0331e-05,
+            "upstream_inference_completions_cost": 0.00263175
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3378,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "OpenInference",
+        "endpoint_id": "gen-1795738485-blEDQ0HtGd5AplEnvdPD",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 26.409,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    0,
+    10,
+    12
+  ]
+}

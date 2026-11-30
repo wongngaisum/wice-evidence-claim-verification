@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "B0_openrouter_confirmation200",
+    "condition": "B0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train13145"
+  },
+  "cache_key_hash": "548e819cb7bdd61d67d7f1477e33d29ec656f6254424cee19eefc17e88f42eea",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [],
+      "rationale": "No source was supplied for inspection, so this prediction is based only on the claim text and prior knowledge. The claim is a straightforward factual statement about a family's residence, and a cited source for such a claim would likely establish the stated location."
+    },
+    "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"No source was supplied for inspection, so this prediction is based only on the claim text and prior knowledge. The claim is a straightforward factual statement about a family's residence, and a cited source for such a claim would likely establish the stated location.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 200,
+      "completion_tokens": 5687,
+      "total_tokens": 5887,
+      "cost": 0.00379242,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00379242,
+        "upstream_inference_prompt_cost": 3.9e-05,
+        "upstream_inference_completions_cost": 0.00375342
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5615,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795885143-Iu4fXOlpHLigq2Tw6Vq9",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 26.072,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [],
+          "rationale": "No source was supplied for inspection, so this prediction is based only on the claim text and prior knowledge. The claim is a straightforward factual statement about a family's residence, and a cited source for such a claim would likely establish the stated location."
+        },
+        "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"No source was supplied for inspection, so this prediction is based only on the claim text and prior knowledge. The claim is a straightforward factual statement about a family's residence, and a cited source for such a claim would likely establish the stated location.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 200,
+          "completion_tokens": 5687,
+          "total_tokens": 5887,
+          "cost": 0.00379242,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00379242,
+            "upstream_inference_prompt_cost": 3.9e-05,
+            "upstream_inference_completions_cost": 0.00375342
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 5615,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795885143-Iu4fXOlpHLigq2Tw6Vq9",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 26.072,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

@@ -1,0 +1,187 @@
+{
+  "cache_key": {
+    "experiment_id": "H2_openrouter_dev349",
+    "condition": "H2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03583",
+    "child_id": "dev03583-1"
+  },
+  "cache_key_hash": "7d626127953b50ddc119ea6be9bac2cedf9ccd3c482fcb087536669af6e97ae8",
+  "prediction": "partially_supported",
+  "success": true,
+  "attempts": [
+    {
+      "phase": "initial",
+      "request_max_tokens": 4096,
+      "reasoning_effort": null,
+      "finish_reason": "error",
+      "usage": {},
+      "provider": null,
+      "validation_error": "empty message content (finish_reason=length, reasoning_tokens=4096)",
+      "raw_response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 36.066,
+        "validation_error": "empty message content (finish_reason=length, reasoning_tokens=4096)",
+        "request_max_tokens": 4096,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "truncation_retry",
+      "request_max_tokens": 8192,
+      "reasoning_effort": null,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 345,
+        "completion_tokens": 2928,
+        "total_tokens": 3273,
+        "cost": 0.001789146,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 132,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.001789146,
+          "upstream_inference_prompt_cost": 3.2346e-05,
+          "upstream_inference_completions_cost": 0.0017568
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2866,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Fireworks",
+      "validation_error": null,
+      "raw_response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            128,
+            129,
+            158,
+            131
+          ],
+          "rationale": "Evidence identifies Peter Kay and shows he introduced The Who, but the Spice Girls mention is immediately negated ('No'), so not fully established."
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [128, 129, 158, 131], \"rationale\": \"Evidence identifies Peter Kay and shows he introduced The Who, but the Spice Girls mention is immediately negated ('No'), so not fully established.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 345,
+          "completion_tokens": 2928,
+          "total_tokens": 3273,
+          "cost": 0.001789146,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 132,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001789146,
+            "upstream_inference_prompt_cost": 3.2346e-05,
+            "upstream_inference_completions_cost": 0.0017568
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2866,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795527752-U4HQLMRER6eF1NWUNbLu",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 37.369,
+        "validation_error": null,
+        "request_max_tokens": 8192,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "failure_reasons": [],
+  "attempt_count": 2,
+  "final_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        128,
+        129,
+        158,
+        131
+      ],
+      "rationale": "Evidence identifies Peter Kay and shows he introduced The Who, but the Spice Girls mention is immediately negated ('No'), so not fully established."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [128, 129, 158, 131], \"rationale\": \"Evidence identifies Peter Kay and shows he introduced The Who, but the Spice Girls mention is immediately negated ('No'), so not fully established.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 345,
+      "completion_tokens": 2928,
+      "total_tokens": 3273,
+      "cost": 0.001789146,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 132,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001789146,
+        "upstream_inference_prompt_cost": 3.2346e-05,
+        "upstream_inference_completions_cost": 0.0017568
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2866,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795527752-U4HQLMRER6eF1NWUNbLu",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 37.369,
+    "validation_error": null,
+    "request_max_tokens": 8192,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "validation_status": {
+      "json_ok": true,
+      "schema_ok": true,
+      "semantic_ok": true,
+      "errors": []
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04159"
+  },
+  "cache_key_hash": "c4f2a3c6205c89af34b2bdae61c5ea11bc76765c6c76dd9172d6590d8635574f",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        14,
+        17,
+        18,
+        28,
+        38
+      ],
+      "rationale": "Evidence [18] supports the grandson relation, and [17][28][38] support that Clive Uhr was a radiologist. [14][17] indicate he was titled 'Sir,' but the shown evidence does not explicitly establish that he was 'noted' or specifically a Knight Commander of the Order of the British Empire. Thus some but not all factual components of the parent claim are supported."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [14, 17, 18, 28, 38], \"rationale\": \"Evidence [18] supports the grandson relation, and [17][28][38] support that Clive Uhr was a radiologist. [14][17] indicate he was titled 'Sir,' but the shown evidence does not explicitly establish that he was 'noted' or specifically a Knight Commander of the Order of the British Empire. Thus some but not all factual components of the parent claim are supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 571,
+      "completion_tokens": 1297,
+      "total_tokens": 1868,
+      "cost": 0.000837013,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000837013,
+        "upstream_inference_prompt_cost": 5.8813e-05,
+        "upstream_inference_completions_cost": 0.0007782
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1181,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795733514-TlqE9e5YLj2YhEn6teL0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.151,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            14,
+            17,
+            18,
+            28,
+            38
+          ],
+          "rationale": "Evidence [18] supports the grandson relation, and [17][28][38] support that Clive Uhr was a radiologist. [14][17] indicate he was titled 'Sir,' but the shown evidence does not explicitly establish that he was 'noted' or specifically a Knight Commander of the Order of the British Empire. Thus some but not all factual components of the parent claim are supported."
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [14, 17, 18, 28, 38], \"rationale\": \"Evidence [18] supports the grandson relation, and [17][28][38] support that Clive Uhr was a radiologist. [14][17] indicate he was titled 'Sir,' but the shown evidence does not explicitly establish that he was 'noted' or specifically a Knight Commander of the Order of the British Empire. Thus some but not all factual components of the parent claim are supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 571,
+          "completion_tokens": 1297,
+          "total_tokens": 1868,
+          "cost": 0.000837013,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000837013,
+            "upstream_inference_prompt_cost": 5.8813e-05,
+            "upstream_inference_completions_cost": 0.0007782
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1181,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795733514-TlqE9e5YLj2YhEn6teL0",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 8.151,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    14,
+    17,
+    18,
+    28,
+    38
+  ]
+}

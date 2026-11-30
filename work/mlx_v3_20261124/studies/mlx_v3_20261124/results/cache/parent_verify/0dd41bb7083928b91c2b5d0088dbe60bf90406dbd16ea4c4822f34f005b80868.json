@@ -1,0 +1,93 @@
+{
+  "cache_key": {
+    "experiment_id": "B0_openrouter_confirmation200",
+    "condition": "B0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train10277"
+  },
+  "cache_key_hash": "0dd41bb7083928b91c2b5d0088dbe60bf90406dbd16ea4c4822f34f005b80868",
+  "prediction": null,
+  "success": false,
+  "validation": {
+    "json_ok": false,
+    "schema_ok": false,
+    "semantic_ok": false,
+    "errors": [
+      "missing parsed object"
+    ]
+  },
+  "raw_response": {
+    "parsed": null,
+    "raw": null,
+    "finish_reason": "error",
+    "usage": {},
+    "provider": null,
+    "endpoint_id": null,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 265.21,
+    "validation_error": "empty message content (finish_reason=length, reasoning_tokens=32768)",
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 2
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 77.128,
+        "validation_error": "empty message content (finish_reason=length, reasoning_tokens=16384)",
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "truncation_retry",
+      "response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 265.21,
+        "validation_error": "empty message content (finish_reason=length, reasoning_tokens=32768)",
+        "request_max_tokens": 32768,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 2,
+  "evidence_ids_presented": []
+}

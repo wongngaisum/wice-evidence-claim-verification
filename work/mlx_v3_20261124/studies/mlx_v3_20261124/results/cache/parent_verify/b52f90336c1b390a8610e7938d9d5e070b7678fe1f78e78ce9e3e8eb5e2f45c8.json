@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_parent_top5_openrouter_dev349",
+    "condition": "J3_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01774"
+  },
+  "cache_key_hash": "b52f90336c1b390a8610e7938d9d5e070b7678fe1f78e78ce9e3e8eb5e2f45c8",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        108,
+        109,
+        125
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [108] establishes the Lead Like a Woman initiative and the short film Leading with Intensity with an all-female cast and crew, and [109] indicates Chastain features in the flick; [125] confirms the all-female cast and crew. However, the supplied evidence does not establish that Chastain led the initiative or that the film was from 2019. Thus some but not all factual components of the parent claim are supported."
+    },
+    "raw": "{\"evidence_ids\":[108,109,125],\"label\":\"partially_supported\",\"rationale\":\"Evidence [108] establishes the Lead Like a Woman initiative and the short film Leading with Intensity with an all-female cast and crew, and [109] indicates Chastain features in the flick; [125] confirms the all-female cast and crew. However, the supplied evidence does not establish that Chastain led the initiative or that the film was from 2019. Thus some but not all factual components of the parent claim are supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 676,
+      "completion_tokens": 1822,
+      "total_tokens": 2498,
+      "cost": 0.001289956,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001289956,
+        "upstream_inference_prompt_cost": 0.000105656,
+        "upstream_inference_completions_cost": 0.0011843
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1709,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795734041-prSuhRQNMFbFJAO66PXC",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.929,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            108,
+            109,
+            125
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [108] establishes the Lead Like a Woman initiative and the short film Leading with Intensity with an all-female cast and crew, and [109] indicates Chastain features in the flick; [125] confirms the all-female cast and crew. However, the supplied evidence does not establish that Chastain led the initiative or that the film was from 2019. Thus some but not all factual components of the parent claim are supported."
+        },
+        "raw": "{\"evidence_ids\":[108,109,125],\"label\":\"partially_supported\",\"rationale\":\"Evidence [108] establishes the Lead Like a Woman initiative and the short film Leading with Intensity with an all-female cast and crew, and [109] indicates Chastain features in the flick; [125] confirms the all-female cast and crew. However, the supplied evidence does not establish that Chastain led the initiative or that the film was from 2019. Thus some but not all factual components of the parent claim are supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 676,
+          "completion_tokens": 1822,
+          "total_tokens": 2498,
+          "cost": 0.001289956,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001289956,
+            "upstream_inference_prompt_cost": 0.000105656,
+            "upstream_inference_completions_cost": 0.0011843
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1709,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795734041-prSuhRQNMFbFJAO66PXC",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.929,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    108,
+    125,
+    131,
+    109,
+    130
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_vote_qwen_mistral_openrouter_dev349",
+    "condition": "J5_child_vote_qwen_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03310"
+  },
+  "cache_key_hash": "e53e7353e50f68e448939ba9eaba78945646dea257ae4e03e7f85f94c5f79ddc",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        130
+      ],
+      "label": "supported",
+      "rationale": "The parent claim combines two components. Child 0 establishes the marriage in New York in December 2012, as supported by its evidence-grounded rationale. Child 1's evidence [130] establishes that Bear was born in December 2013. Since December 2013 is the next year after December 2012, the temporal relation 'born the next year' is satisfied. The child 1 'partially_supported' label reflects only that the subclaim in isolation lacks the reference date, but the parent claim supplies it. Thus all factual content in the parent claim is established."
+    },
+    "raw": "{\n  \"evidence_ids\": [130],\n  \"label\": \"supported\",\n  \"rationale\": \"The parent claim combines two components. Child 0 establishes the marriage in New York in December 2012, as supported by its evidence-grounded rationale. Child 1's evidence [130] establishes that Bear was born in December 2013. Since December 2013 is the next year after December 2012, the temporal relation 'born the next year' is satisfied. The child 1 'partially_supported' label reflects only that the subclaim in isolation lacks the reference date, but the parent claim supplies it. Thus all factual content in the parent claim is established.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 519,
+      "completion_tokens": 2562,
+      "total_tokens": 3081,
+      "cost": 0.001470675,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001470675,
+        "upstream_inference_prompt_cost": 1.8021e-05,
+        "upstream_inference_completions_cost": 0.001452654
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2419,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795740409-kzvX5tbzwC0V3a3cP0wT",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.321,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            130
+          ],
+          "label": "supported",
+          "rationale": "The parent claim combines two components. Child 0 establishes the marriage in New York in December 2012, as supported by its evidence-grounded rationale. Child 1's evidence [130] establishes that Bear was born in December 2013. Since December 2013 is the next year after December 2012, the temporal relation 'born the next year' is satisfied. The child 1 'partially_supported' label reflects only that the subclaim in isolation lacks the reference date, but the parent claim supplies it. Thus all factual content in the parent claim is established."
+        },
+        "raw": "{\n  \"evidence_ids\": [130],\n  \"label\": \"supported\",\n  \"rationale\": \"The parent claim combines two components. Child 0 establishes the marriage in New York in December 2012, as supported by its evidence-grounded rationale. Child 1's evidence [130] establishes that Bear was born in December 2013. Since December 2013 is the next year after December 2012, the temporal relation 'born the next year' is satisfied. The child 1 'partially_supported' label reflects only that the subclaim in isolation lacks the reference date, but the parent claim supplies it. Thus all factual content in the parent claim is established.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 519,
+          "completion_tokens": 2562,
+          "total_tokens": 3081,
+          "cost": 0.001470675,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001470675,
+            "upstream_inference_prompt_cost": 1.8021e-05,
+            "upstream_inference_completions_cost": 0.001452654
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2419,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795740409-kzvX5tbzwC0V3a3cP0wT",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 14.321,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    130
+  ]
+}

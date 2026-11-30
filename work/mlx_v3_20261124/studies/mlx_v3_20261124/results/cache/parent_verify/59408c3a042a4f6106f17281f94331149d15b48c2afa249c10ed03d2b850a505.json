@@ -1,0 +1,101 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01340"
+  },
+  "cache_key_hash": "59408c3a042a4f6106f17281f94331149d15b48c2afa249c10ed03d2b850a505",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        0,
+        1,
+        30,
+        60
+      ],
+      "rationale": "Evidence [1] identifies Annie Zaleski as the author, [30] places the article at The A.V. Club, and [0] establishes the subject as Ryan Adams's transformation of Taylor Swift's 1989. Evidence [60] directly calls “Style” “another highlight” and describes it as “a yearning, '80s college rock fever dream with snarling punk stabs,” matching the claim’s standout/praise wording.",
+      "audit": [
+        {
+          "component": "Annie Zaleski of The A.V. Club",
+          "status": "supported",
+          "evidence_ids": [
+            1,
+            30
+          ]
+        },
+        {
+          "component": "deemed it a standout on Adams's 1989",
+          "status": "supported",
+          "evidence_ids": [
+            0,
+            60
+          ]
+        },
+        {
+          "component": "praising the cover as a \"yearning, '80s college rock fever dream with snarling punk stabs\"",
+          "status": "supported",
+          "evidence_ids": [
+            60
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"supported\",\"evidence_ids\":[0,1,30,60],\"rationale\":\"Evidence [1] identifies Annie Zaleski as the author, [30] places the article at The A.V. Club, and [0] establishes the subject as Ryan Adams's transformation of Taylor Swift's 1989. Evidence [60] directly calls “Style” “another highlight” and describes it as “a yearning, '80s college rock fever dream with snarling punk stabs,” matching the claim’s standout/praise wording.\",\"audit\":[{\"component\":\"Annie Zaleski of The A.V. Club\",\"status\":\"supported\",\"evidence_ids\":[1,30]},{\"component\":\"deemed it a standout on Adams's 1989\",\"status\":\"supported\",\"evidence_ids\":[0,60]},{\"component\":\"praising the cover as a \\\"yearning, '80s college rock fever dream with snarling punk stabs\\\"\",\"status\":\"supported\",\"evidence_ids\":[60]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 559,
+      "completion_tokens": 831,
+      "total_tokens": 1390,
+      "cost": 0.000548346,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 232,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000548346,
+        "upstream_inference_prompt_cost": 4.9746e-05,
+        "upstream_inference_completions_cost": 0.0004986
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 624,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795537193-W7NGV95VjkIXnpgwZNL1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.066,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    0,
+    1,
+    30,
+    60,
+    61
+  ]
+}

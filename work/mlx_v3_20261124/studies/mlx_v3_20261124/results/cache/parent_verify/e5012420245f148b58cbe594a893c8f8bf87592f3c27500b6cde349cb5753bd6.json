@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02276"
+  },
+  "cache_key_hash": "e5012420245f148b58cbe594a893c8f8bf87592f3c27500b6cde349cb5753bd6",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        11,
+        12
+      ],
+      "rationale": "Evidence identifies a Steve Aoki documentary titled \"I'll Sleep When I'm Dead\" and describes Steve Aoki as Grammy-nominated, but it does not establish that \"he\" appeared in the film, that the film is from 2016, or that the documentary itself was Grammy-nominated. Thus only part of the parent claim is supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [11, 12],\n  \"rationale\": \"Evidence identifies a Steve Aoki documentary titled \\\"I'll Sleep When I'm Dead\\\" and describes Steve Aoki as Grammy-nominated, but it does not establish that \\\"he\\\" appeared in the film, that the film is from 2016, or that the documentary itself was Grammy-nominated. Thus only part of the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 567,
+      "completion_tokens": 1684,
+      "total_tokens": 2251,
+      "cost": 0.00126916,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00126916,
+        "upstream_inference_prompt_cost": 9.036e-05,
+        "upstream_inference_completions_cost": 0.0011788
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1583,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795733363-Gg66eryfZJi7r7yaTmD7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.437,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            11,
+            12
+          ],
+          "rationale": "Evidence identifies a Steve Aoki documentary titled \"I'll Sleep When I'm Dead\" and describes Steve Aoki as Grammy-nominated, but it does not establish that \"he\" appeared in the film, that the film is from 2016, or that the documentary itself was Grammy-nominated. Thus only part of the parent claim is supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [11, 12],\n  \"rationale\": \"Evidence identifies a Steve Aoki documentary titled \\\"I'll Sleep When I'm Dead\\\" and describes Steve Aoki as Grammy-nominated, but it does not establish that \\\"he\\\" appeared in the film, that the film is from 2016, or that the documentary itself was Grammy-nominated. Thus only part of the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 567,
+          "completion_tokens": 1684,
+          "total_tokens": 2251,
+          "cost": 0.00126916,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00126916,
+            "upstream_inference_prompt_cost": 9.036e-05,
+            "upstream_inference_completions_cost": 0.0011788
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1583,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Ionstream",
+        "endpoint_id": "gen-1795733363-Gg66eryfZJi7r7yaTmD7",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 9.437,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    0,
+    5,
+    7,
+    11,
+    12
+  ]
+}

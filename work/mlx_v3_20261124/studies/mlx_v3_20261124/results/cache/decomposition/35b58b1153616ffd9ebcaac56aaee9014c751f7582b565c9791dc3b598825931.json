@@ -1,0 +1,113 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03925"
+  },
+  "cache_key_hash": "35b58b1153616ffd9ebcaac56aaee9014c751f7582b565c9791dc3b598825931",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "SC1",
+        "text": "Riverside Military Academy won the Atlanta Veterans day, Presidents' Trophy in 2016.",
+        "source_span": "Riverside Military Academy won ... Atlanta Veterans day, Presidents' Trophy in 2016",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false
+      },
+      {
+        "id": "SC2",
+        "text": "The 2016 win by Riverside Military Academy of the Atlanta Veterans day, Presidents' Trophy was the seventh consecutive win of that trophy by Riverside Military Academy.",
+        "source_span": "its seventh consecutive ... in 2016",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false
+      },
+      {
+        "id": "SC3",
+        "text": "Riverside Military Academy won the Atlanta Veterans day, Presidents' Trophy in the six consecutive award cycles immediately preceding the 2016 award.",
+        "source_span": "seventh consecutive ... in 2016",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": true,
+        "context_anchor": "Exact years/cycles of the six preceding wins are not stated; if the award is annual, they would be 2010–2015, but that is an inference, not explicit."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "SC1",
+          "text": "Riverside Military Academy won the Atlanta Veterans day, Presidents' Trophy in 2016.",
+          "source_span": "Riverside Military Academy won ... Atlanta Veterans day, Presidents' Trophy in 2016",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false
+        },
+        {
+          "id": "SC2",
+          "text": "The 2016 win by Riverside Military Academy of the Atlanta Veterans day, Presidents' Trophy was the seventh consecutive win of that trophy by Riverside Military Academy.",
+          "source_span": "its seventh consecutive ... in 2016",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false
+        },
+        {
+          "id": "SC3",
+          "text": "Riverside Military Academy won the Atlanta Veterans day, Presidents' Trophy in the six consecutive award cycles immediately preceding the 2016 award.",
+          "source_span": "seventh consecutive ... in 2016",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": true,
+          "context_anchor": "Exact years/cycles of the six preceding wins are not stated; if the award is annual, they would be 2010–2015, but that is an inference, not explicit."
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"SC1\", \"text\": \"Riverside Military Academy won the Atlanta Veterans day, Presidents' Trophy in 2016.\", \"source_span\": \"Riverside Military Academy won ... Atlanta Veterans day, Presidents' Trophy in 2016\", \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\", \"unresolved_reference\": false }, { \"id\": \"SC2\", \"text\": \"The 2016 win by Riverside Military Academy of the Atlanta Veterans day, Presidents' Trophy was the seventh consecutive win of that trophy by Riverside Military Academy.\", \"source_span\": \"its seventh consecutive ... in 2016\", \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\", \"unresolved_reference\": false }, { \"id\": \"SC3\", \"text\": \"Riverside Military Academy won the Atlanta Veterans day, Presidents' Trophy in the six consecutive award cycles immediately preceding the 2016 award.\", \"source_span\": \"seventh consecutive ... in 2016\", \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\", \"unresolved_reference\": true, \"context_anchor\": \"Exact years/cycles of the six preceding wins are not stated; if the award is annual, they would be 2010–2015, but that is an inference, not explicit.\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 134,
+      "completion_tokens": 5397,
+      "total_tokens": 5531,
+      "cost": 0.0038047,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0038047,
+        "upstream_inference_prompt_cost": 2.68e-05,
+        "upstream_inference_completions_cost": 0.0037779
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5090,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795661605-EKD8kcjHRtQZ6w6jOL5Q",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 23.732,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04478"
+  },
+  "cache_key_hash": "d6aa630eea2c4807e171a673805be770601bbe568e09d77d503a5676acac1ac9",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        32,
+        35
+      ],
+      "label": "not_supported",
+      "rationale": "Evidence identifies Francis Church as a music critic and musician-critic, but says nothing about BAPC choir membership, cello playing, or an organ-purchase drive at Huguenot Road. Quality issues: one or more propositions lack direct support in the supplied evidence. This is a retrieval/support judgment, not a claim of real-world falsity. Use the audited components and cited evidence IDs to guide any revision. No further inference should be drawn beyond the shown evidence. The claim remains unsupported as a whole. Cite only the listed integer evidence IDs. Keep the rationale concise and evidence-grounded as required. Ensure the component audit remains non-empty and the parent label remains not_supported. The final answer must satisfy the provided JSON schema exactly. The evidence subset does not establish the claim's factual content. The status for each unsupported component should be not_supported. The parent evidence_ids should include only integer IDs from the input evidence. Do not include Markdown or LaTeX. Output a standard JSON object. The rationale should not exceed 35 words. Check the word count and schema compliance. The component audit should cover the claim's main factual components. The evidence IDs for unsupported components can include the closest evidence or an empty array when no relevant evidence exists. The parent label should reflect the overall support status. The rationale should explain the absence of support without asserting real-world falsity. End of output requirements. The JSON object must include audit, evidence_ids, label, and rationale. The audit array must contain objects with component, status, and evidence_ids. All statuses must use the allowed enum values. The label must use the allowed enum values. The evidence_ids arrays must contain integers only. The output must be valid JSON and nothing else. The component audit should not be empty. The rationale should be concise. The evidence should be cited by integer ID only. The label should be one of supported, partially_supported, or not_supported. The claim is not supported by the shown evidence. Return only the JSON object. The schema has additionalProperties false at object levels. Ensure no extra keys. The component audit entries must not have extra keys. The parent object must not have extra keys. The evidence_ids at parent and audit levels must be arrays of integers. The label and status fields must be strings from the enum. The rationale must be a string. The audit must be an array. This is the final{"
+    },
+    "raw": "{\"evidence_ids\":[32,35],\"label\":\"not_supported\",\"rationale\":\"Evidence identifies Francis Church as a music critic and musician-critic, but says nothing about BAPC choir membership, cello playing, or an organ-purchase drive at Huguenot Road. Quality issues: one or more propositions lack direct support in the supplied evidence. This is a retrieval/support judgment, not a claim of real-world falsity. Use the audited components and cited evidence IDs to guide any revision. No further inference should be drawn beyond the shown evidence. The claim remains unsupported as a whole. Cite only the listed integer evidence IDs. Keep the rationale concise and evidence-grounded as required. Ensure the component audit remains non-empty and the parent label remains not_supported. The final answer must satisfy the provided JSON schema exactly. The evidence subset does not establish the claim's factual content. The status for each unsupported component should be not_supported. The parent evidence_ids should include only integer IDs from the input evidence. Do not include Markdown or LaTeX. Output a standard JSON object. The rationale should not exceed 35 words. Check the word count and schema compliance. The component audit should cover the claim's main factual components. The evidence IDs for unsupported components can include the closest evidence or an empty array when no relevant evidence exists. The parent label should reflect the overall support status. The rationale should explain the absence of support without asserting real-world falsity. End of output requirements. The JSON object must include audit, evidence_ids, label, and rationale. The audit array must contain objects with component, status, and evidence_ids. All statuses must use the allowed enum values. The label must use the allowed enum values. The evidence_ids arrays must contain integers only. The output must be valid JSON and nothing else. The component audit should not be empty. The rationale should be concise. The evidence should be cited by integer ID only. The label should be one of supported, partially_supported, or not_supported. The claim is not supported by the shown evidence. Return only the JSON object. The schema has additionalProperties false at object levels. Ensure no extra keys. The component audit entries must not have extra keys. The parent object must not have extra keys. The evidence_ids at parent and audit levels must be arrays of integers. The label and status fields must be strings from the enum. The rationale must be a string. The audit must be an array. This is the final{\"         \n\n  }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1009,
+      "completion_tokens": 1203,
+      "total_tokens": 2212,
+      "cost": 0.000256965852,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000256965852,
+        "upstream_inference_prompt_cost": 1.2997452e-05,
+        "upstream_inference_completions_cost": 0.0002439684
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 688,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Baidu",
+    "endpoint_id": "gen-1795539555-ld8ch7li94a2QhUnh2Rl",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.538,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    32,
+    30,
+    31,
+    42,
+    35
+  ]
+}

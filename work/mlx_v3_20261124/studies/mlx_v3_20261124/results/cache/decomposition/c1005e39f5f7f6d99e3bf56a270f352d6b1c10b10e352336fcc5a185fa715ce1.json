@@ -1,0 +1,145 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01153"
+  },
+  "cache_key_hash": "c1005e39f5f7f6d99e3bf56a270f352d6b1c10b10e352336fcc5a185fa715ce1",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Her debut feature film is \"The Whistleblower\".",
+        "source_span": "Her debut feature film, \"The Whistleblower\"",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": true,
+        "context_anchor": "Her"
+      },
+      {
+        "id": "2",
+        "text": "\"The Whistleblower\" was released in 2011.",
+        "source_span": "\"The Whistleblower\", was released in 2011",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false
+      },
+      {
+        "id": "3",
+        "text": "\"The Whistleblower\" received nominations for six Genies at the 32nd Genie Awards.",
+        "source_span": "received nominations for six Genies at the 32nd Genie Awards",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false
+      },
+      {
+        "id": "4",
+        "text": "The nominations included Best Picture.",
+        "source_span": "including Best Picture",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false
+      },
+      {
+        "id": "5",
+        "text": "The nominations included Best Director.",
+        "source_span": "including Best Director",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Her debut feature film is \"The Whistleblower\".",
+          "source_span": "Her debut feature film, \"The Whistleblower\"",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": true,
+          "context_anchor": "Her"
+        },
+        {
+          "id": "2",
+          "text": "\"The Whistleblower\" was released in 2011.",
+          "source_span": "\"The Whistleblower\", was released in 2011",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false
+        },
+        {
+          "id": "3",
+          "text": "\"The Whistleblower\" received nominations for six Genies at the 32nd Genie Awards.",
+          "source_span": "received nominations for six Genies at the 32nd Genie Awards",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false
+        },
+        {
+          "id": "4",
+          "text": "The nominations included Best Picture.",
+          "source_span": "including Best Picture",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false
+        },
+        {
+          "id": "5",
+          "text": "The nominations included Best Director.",
+          "source_span": "including Best Director",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"Her debut feature film is \\\"The Whistleblower\\\".\",\n      \"source_span\": \"Her debut feature film, \\\"The Whistleblower\\\"\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"Her\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"\\\"The Whistleblower\\\" was released in 2011.\",\n      \"source_span\": \"\\\"The Whistleblower\\\", was released in 2011\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"\\\"The Whistleblower\\\" received nominations for six Genies at the 32nd Genie Awards.\",\n      \"source_span\": \"received nominations for six Genies at the 32nd Genie Awards\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"id\": \"4\",\n      \"text\": \"The nominations included Best Picture.\",\n      \"source_span\": \"including Best Picture\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"id\": \"5\",\n      \"text\": \"The nominations included Best Director.\",\n      \"source_span\": \"including Best Director\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"unresolved_reference\": false\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 331,
+      "completion_tokens": 8711,
+      "total_tokens": 9042,
+      "cost": 0.0105525,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0105525,
+        "upstream_inference_prompt_cost": 9.93e-05,
+        "upstream_inference_completions_cost": 0.0104532
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8319,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795583245-olrANAz4tbcqjiR8Z85l",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 33.199,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

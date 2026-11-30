@@ -1,0 +1,151 @@
+{
+  "cache_key": {
+    "experiment_id": "H3_openrouter_dev349",
+    "condition": "H3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03525",
+    "child_id": "dev03525-2"
+  },
+  "cache_key_hash": "76f4a775ff766a207c87d1fbb62348a95b4c1e06679031bd84ef8b66723ab60f",
+  "prediction": "partially_supported",
+  "success": true,
+  "attempts": [
+    {
+      "phase": "initial",
+      "request_max_tokens": 16384,
+      "reasoning_effort": null,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 456,
+        "completion_tokens": 557,
+        "total_tokens": 1013,
+        "cost": 0.00033322,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00033322,
+          "upstream_inference_prompt_cost": 5.472e-05,
+          "upstream_inference_completions_cost": 0.0002785
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 497,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Relace",
+      "validation_error": null,
+      "raw_response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            9
+          ],
+          "rationale": "Evidence [9] shows a lease for 35,512 square feet on the 28th floor, but does not establish that this was the entire floor."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[9],\"rationale\":\"Evidence [9] shows a lease for 35,512 square feet on the 28th floor, but does not establish that this was the entire floor.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 456,
+          "completion_tokens": 557,
+          "total_tokens": 1013,
+          "cost": 0.00033322,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00033322,
+            "upstream_inference_prompt_cost": 5.472e-05,
+            "upstream_inference_completions_cost": 0.0002785
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 497,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Relace",
+        "endpoint_id": "gen-1795583176-85QFuIpTtjr5HIvQ8SK4",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.627,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "failure_reasons": [],
+  "attempt_count": 1,
+  "final_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        9
+      ],
+      "rationale": "Evidence [9] shows a lease for 35,512 square feet on the 28th floor, but does not establish that this was the entire floor."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[9],\"rationale\":\"Evidence [9] shows a lease for 35,512 square feet on the 28th floor, but does not establish that this was the entire floor.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 456,
+      "completion_tokens": 557,
+      "total_tokens": 1013,
+      "cost": 0.00033322,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00033322,
+        "upstream_inference_prompt_cost": 5.472e-05,
+        "upstream_inference_completions_cost": 0.0002785
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 497,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795583176-85QFuIpTtjr5HIvQ8SK4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.627,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "validation_status": {
+      "json_ok": true,
+      "schema_ok": true,
+      "semantic_ok": true,
+      "errors": []
+    }
+  }
+}

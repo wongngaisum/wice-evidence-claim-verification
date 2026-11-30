@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J2_openrouter_dev349",
+    "condition": "J2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04214"
+  },
+  "cache_key_hash": "4e339a270b9beb6b1df58f7b28d3fd20dcc1d0e5bd4519a5793bd24305fe74bb",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        31
+      ],
+      "rationale": "The decomposition covers both factual components: TagMaster being a public company and its shares trading on First North in Stockholm. The child assessments correctly find neither component established. The only referenced evidence, [31], merely confirms a Stockholm head office and does not establish public-company status or share trading on First North. Therefore the parent claim is not_supported."
+    },
+    "raw": "{\n  \"label\": \"not_supported\",\n  \"evidence_ids\": [31],\n  \"rationale\": \"The decomposition covers both factual components: TagMaster being a public company and its shares trading on First North in Stockholm. The child assessments correctly find neither component established. The only referenced evidence, [31], merely confirms a Stockholm head office and does not establish public-company status or share trading on First North. Therefore the parent claim is not_supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 368,
+      "completion_tokens": 1255,
+      "total_tokens": 1623,
+      "cost": 0.000790904,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000790904,
+        "upstream_inference_prompt_cost": 3.7904e-05,
+        "upstream_inference_completions_cost": 0.000753
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1158,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795707466-t6hHJO109CkFQLJZU9Cg",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.956,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            31
+          ],
+          "rationale": "The decomposition covers both factual components: TagMaster being a public company and its shares trading on First North in Stockholm. The child assessments correctly find neither component established. The only referenced evidence, [31], merely confirms a Stockholm head office and does not establish public-company status or share trading on First North. Therefore the parent claim is not_supported."
+        },
+        "raw": "{\n  \"label\": \"not_supported\",\n  \"evidence_ids\": [31],\n  \"rationale\": \"The decomposition covers both factual components: TagMaster being a public company and its shares trading on First North in Stockholm. The child assessments correctly find neither component established. The only referenced evidence, [31], merely confirms a Stockholm head office and does not establish public-company status or share trading on First North. Therefore the parent claim is not_supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 368,
+          "completion_tokens": 1255,
+          "total_tokens": 1623,
+          "cost": 0.000790904,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000790904,
+            "upstream_inference_prompt_cost": 3.7904e-05,
+            "upstream_inference_completions_cost": 0.000753
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1158,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795707466-t6hHJO109CkFQLJZU9Cg",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 7.956,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    31
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02311"
+  },
+  "cache_key_hash": "f358be6b49b8e5627b1dd1b4952499c263e07ccd9418fbc63158dc1474049ebe",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "SC1",
+        "text": "The University of Essex men's volleyball team won the national student cup in 2019.",
+        "source_span": "Both the men's ... volleyball team also won the national student cup in 2019.",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": true,
+        "context_anchor": "University of Essex; Student life.:Sport.; Essex Blades; volleyball focus sport"
+      },
+      {
+        "id": "SC2",
+        "text": "The University of Essex women's volleyball team won the national student cup in 2019.",
+        "source_span": "Both the ... women's volleyball team also won the national student cup in 2019.",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": true,
+        "context_anchor": "University of Essex; Student life.:Sport.; Essex Blades; volleyball focus sport"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "SC1",
+          "text": "The University of Essex men's volleyball team won the national student cup in 2019.",
+          "source_span": "Both the men's ... volleyball team also won the national student cup in 2019.",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": true,
+          "context_anchor": "University of Essex; Student life.:Sport.; Essex Blades; volleyball focus sport"
+        },
+        {
+          "id": "SC2",
+          "text": "The University of Essex women's volleyball team won the national student cup in 2019.",
+          "source_span": "Both the ... women's volleyball team also won the national student cup in 2019.",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": true,
+          "context_anchor": "University of Essex; Student life.:Sport.; Essex Blades; volleyball focus sport"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"SC1\",\n      \"text\": \"The University of Essex men's volleyball team won the national student cup in 2019.\",\n      \"source_span\": \"Both the men's ... volleyball team also won the national student cup in 2019.\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"University of Essex; Student life.:Sport.; Essex Blades; volleyball focus sport\"\n    },\n    {\n      \"id\": \"SC2\",\n      \"text\": \"The University of Essex women's volleyball team won the national student cup in 2019.\",\n      \"source_span\": \"Both the ... women's volleyball team also won the national student cup in 2019.\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"University of Essex; Student life.:Sport.; Essex Blades; volleyball focus sport\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 320,
+      "completion_tokens": 3027,
+      "total_tokens": 3347,
+      "cost": 0.00206022,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00206022,
+        "upstream_inference_prompt_cost": 6.24e-05,
+        "upstream_inference_completions_cost": 0.00199782
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2781,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795536607-iJG6mFVQyzMVwxVG0Htp",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 13.827,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

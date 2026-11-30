@@ -1,0 +1,70 @@
+{
+  "cache_key_hash": "b9458c5049c73f087cd2d8f97de4898ca2028ac53acc74b95c7bfea704a5b596",
+  "cache_key": {
+    "experiment_id": "J5_openrouter_dev349",
+    "condition": "J5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04471"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        17
+      ],
+      "rationale": "The decomposition preserves both factual components. Evidence [17] supports that Parliament moved to and first sat in Wellington, but it does not establish that Wellington was chosen for its central location or that the first official sitting was in 1865. Therefore only part of the parent claim is supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[17],\"rationale\":\"The decomposition preserves both factual components. Evidence [17] supports that Parliament moved to and first sat in Wellington, but it does not establish that Wellington was chosen for its central location or that the first official sitting was in 1865. Therefore only part of the parent claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 375,
+      "completion_tokens": 1343,
+      "total_tokens": 1718,
+      "cost": 0.000844425,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000844425,
+        "upstream_inference_prompt_cost": 3.8625e-05,
+        "upstream_inference_completions_cost": 0.0008058
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1267,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795706807-dx3u60x6eO5JXIrQUrkr",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.867,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    17
+  ]
+}

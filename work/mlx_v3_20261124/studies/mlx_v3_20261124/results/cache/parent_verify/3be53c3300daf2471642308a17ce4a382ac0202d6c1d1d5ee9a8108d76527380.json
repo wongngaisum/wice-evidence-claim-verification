@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J1_openrouter_dev349",
+    "condition": "J1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04217"
+  },
+  "cache_key_hash": "3be53c3300daf2471642308a17ce4a382ac0202d6c1d1d5ee9a8108d76527380",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [],
+      "label": "partially_supported",
+      "rationale": "The parent claim contains two factual components: (1) the state agreed to fund a renovation of the Devils' arena, and (2) this was motivated by the prospect of losing the team. Child 0 addresses component (1) and is not_supported, so the specific Devils' arena funding is not established. Child 1 addresses a broader version of the agreement plus the causal motive and is partially_supported, indicating that some but not all of that content is established. Because the parent includes both the unsupported specific arena-funding component and the partially supported broader/causal content, the overall claim is only partially supported. No integer evidence IDs were provided in the input to cite."
+    },
+    "raw": "{\n  \"evidence_ids\": [],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The parent claim contains two factual components: (1) the state agreed to fund a renovation of the Devils' arena, and (2) this was motivated by the prospect of losing the team. Child 0 addresses component (1) and is not_supported, so the specific Devils' arena funding is not established. Child 1 addresses a broader version of the agreement plus the causal motive and is partially_supported, indicating that some but not all of that content is established. Because the parent includes both the unsupported specific arena-funding component and the partially supported broader/causal content, the overall claim is only partially supported. No integer evidence IDs were provided in the input to cite.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 330,
+      "completion_tokens": 7479,
+      "total_tokens": 7809,
+      "cost": 0.004248975,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004248975,
+        "upstream_inference_prompt_cost": 8.382e-06,
+        "upstream_inference_completions_cost": 0.004240593
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7316,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795707075-joirYXzoBp2fYnGif5Cd",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 28.597,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [],
+          "label": "partially_supported",
+          "rationale": "The parent claim contains two factual components: (1) the state agreed to fund a renovation of the Devils' arena, and (2) this was motivated by the prospect of losing the team. Child 0 addresses component (1) and is not_supported, so the specific Devils' arena funding is not established. Child 1 addresses a broader version of the agreement plus the causal motive and is partially_supported, indicating that some but not all of that content is established. Because the parent includes both the unsupported specific arena-funding component and the partially supported broader/causal content, the overall claim is only partially supported. No integer evidence IDs were provided in the input to cite."
+        },
+        "raw": "{\n  \"evidence_ids\": [],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The parent claim contains two factual components: (1) the state agreed to fund a renovation of the Devils' arena, and (2) this was motivated by the prospect of losing the team. Child 0 addresses component (1) and is not_supported, so the specific Devils' arena funding is not established. Child 1 addresses a broader version of the agreement plus the causal motive and is partially_supported, indicating that some but not all of that content is established. Because the parent includes both the unsupported specific arena-funding component and the partially supported broader/causal content, the overall claim is only partially supported. No integer evidence IDs were provided in the input to cite.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 330,
+          "completion_tokens": 7479,
+          "total_tokens": 7809,
+          "cost": 0.004248975,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.004248975,
+            "upstream_inference_prompt_cost": 8.382e-06,
+            "upstream_inference_completions_cost": 0.004240593
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 7316,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795707075-joirYXzoBp2fYnGif5Cd",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 28.597,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

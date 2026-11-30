@@ -1,0 +1,127 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train35779"
+  },
+  "cache_key_hash": "b4bbcd134723828fc447b658fdde12c5a9c4d4e2aa9c905840436c4f9a3a16ee",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "They also came to the defense of pianist Valentina Lisista",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "They also came to the defense of pianist Valentina Lisista",
+        "text": "They also came to the defense of Valentina Lisista."
+      },
+      {
+        "context_anchor": "pianist Valentina Lisista",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "pianist Valentina Lisista",
+        "text": "Valentina Lisista is a pianist."
+      },
+      {
+        "context_anchor": "whose online remarks disparaging the Ukrainian government",
+        "entities_resolved": true,
+        "id": "sc3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "whose online remarks disparaging the Ukrainian government",
+        "text": "Valentina Lisista's online remarks disparaged the Ukrainian government."
+      },
+      {
+        "context_anchor": "whose online remarks disparaging the Ukrainian government led to the cancellation of a planned concert at the Toronto Symphony Orchestra",
+        "entities_resolved": true,
+        "id": "sc4",
+        "logical_relation": "CAUSAL",
+        "source_span": "whose online remarks disparaging the Ukrainian government led to the cancellation of a planned concert at the Toronto Symphony Orchestra",
+        "text": "Valentina Lisista's online remarks led to the cancellation of a planned concert at the Toronto Symphony Orchestra."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "They also came to the defense of pianist Valentina Lisista",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "They also came to the defense of pianist Valentina Lisista",
+          "text": "They also came to the defense of Valentina Lisista."
+        },
+        {
+          "context_anchor": "pianist Valentina Lisista",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "pianist Valentina Lisista",
+          "text": "Valentina Lisista is a pianist."
+        },
+        {
+          "context_anchor": "whose online remarks disparaging the Ukrainian government",
+          "entities_resolved": true,
+          "id": "sc3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "whose online remarks disparaging the Ukrainian government",
+          "text": "Valentina Lisista's online remarks disparaged the Ukrainian government."
+        },
+        {
+          "context_anchor": "whose online remarks disparaging the Ukrainian government led to the cancellation of a planned concert at the Toronto Symphony Orchestra",
+          "entities_resolved": true,
+          "id": "sc4",
+          "logical_relation": "CAUSAL",
+          "source_span": "whose online remarks disparaging the Ukrainian government led to the cancellation of a planned concert at the Toronto Symphony Orchestra",
+          "text": "Valentina Lisista's online remarks led to the cancellation of a planned concert at the Toronto Symphony Orchestra."
+        }
+      ]
+    },
+    "raw": " {\n    \"subclaims\": [\n      {\n        \"context_anchor\": \"They also came to the defense of pianist Valentina Lisista\",\n        \"entities_resolved\": false,\n        \"id\": \"sc1\",\n        \"logical_relation\": \"CONJUNCTION\",\n        \"source_span\": \"They also came to the defense of pianist Valentina Lisista\",\n        \"text\": \"They also came to the defense of Valentina Lisista.\"\n      },\n      {\n        \"context_anchor\": \"pianist Valentina Lisista\",\n        \"entities_resolved\": false,\n        \"id\": \"sc2\",\n        \"logical_relation\": \"CONJUNCTION\",\n        \"source_span\": \"pianist Valentina Lisista\",\n        \"text\": \"Valentina Lisista is a pianist.\"\n      },\n      {\n        \"context_anchor\": \"whose online remarks disparaging the Ukrainian government\",\n        \"entities_resolved\": true,\n        \"id\": \"sc3\",\n        \"logical_relation\": \"CONJUNCTION\",\n        \"source_span\": \"whose online remarks disparaging the Ukrainian government\",\n        \"text\": \"Valentina Lisista's online remarks disparaged the Ukrainian government.\"\n      },\n      {\n        \"context_anchor\": \"whose online remarks disparaging the Ukrainian government led to the cancellation of a planned concert at the Toronto Symphony Orchestra\",\n        \"entities_resolved\": true,\n        \"id\": \"sc4\",\n        \"logical_relation\": \"CAUSAL\",\n        \"source_span\": \"whose online remarks disparaging the Ukrainian government led to the cancellation of a planned concert at the Toronto Symphony Orchestra\",\n        \"text\": \"Valentina Lisista's online remarks led to the cancellation of a planned concert at the Toronto Symphony Orchestra.\"\n      }\n    ]\n  }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 123,
+      "completion_tokens": 9042,
+      "total_tokens": 9165,
+      "cost": 0.00590067,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00590067,
+        "upstream_inference_prompt_cost": 2.337e-05,
+        "upstream_inference_completions_cost": 0.0058773
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8648,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795859431-RiN1MGBlDP3cpprvZME8",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 32.17,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

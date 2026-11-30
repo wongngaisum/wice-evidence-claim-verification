@@ -1,0 +1,103 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04091"
+  },
+  "cache_key_hash": "0ed20e6e2a264917dafe50707b4603400a9303470e2f4b30c101f6b0e610a4b8",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "Per Mertesacker was club captain and will become academy manager",
+          "evidence_ids": [
+            4
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "The announcement was the first in a sequence of announcements",
+          "evidence_ids": [
+            4
+          ],
+          "status": "not_supported"
+        },
+        {
+          "component": "Per Mertesacker retired",
+          "evidence_ids": [
+            4
+          ],
+          "status": "not_supported"
+        },
+        {
+          "component": "The new role was academy coach",
+          "evidence_ids": [
+            4
+          ],
+          "status": "partially_supported"
+        }
+      ],
+      "evidence_ids": [
+        4
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence confirms Mertesacker, club captain, will become academy manager in a year, but does not establish that this began the announcements, that he retired, or that the role is coach."
+    },
+    "raw": "{\"audit\":[{\"component\":\"Per Mertesacker was club captain and will become academy manager\",\"evidence_ids\":[4],\"status\":\"supported\"},{\"component\":\"The announcement was the first in a sequence of announcements\",\"evidence_ids\":[4],\"status\":\"not_supported\"},{\"component\":\"Per Mertesacker retired\",\"evidence_ids\":[4],\"status\":\"not_supported\"},{\"component\":\"The new role was academy coach\",\"evidence_ids\":[4],\"status\":\"partially_supported\"}],\"evidence_ids\":[4],\"label\":\"partially_supported\",\"rationale\":\"Evidence confirms Mertesacker, club captain, will become academy manager in a year, but does not establish that this began the announcements, that he retired, or that the role is coach.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 998,
+      "completion_tokens": 884,
+      "total_tokens": 1882,
+      "cost": 0.000191714952,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000191714952,
+        "upstream_inference_prompt_cost": 1.2439752e-05,
+        "upstream_inference_completions_cost": 0.0001792752
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 732,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Baidu",
+    "endpoint_id": "gen-1795539199-pnhgFaUIts5W4lyKH1fc",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.025,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    2,
+    4,
+    0,
+    14,
+    11
+  ]
+}

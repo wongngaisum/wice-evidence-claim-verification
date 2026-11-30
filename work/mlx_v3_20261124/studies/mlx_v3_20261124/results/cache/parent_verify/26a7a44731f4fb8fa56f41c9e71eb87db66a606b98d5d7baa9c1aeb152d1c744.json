@@ -1,0 +1,97 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01220"
+  },
+  "cache_key_hash": "26a7a44731f4fb8fa56f41c9e71eb87db66a606b98d5d7baa9c1aeb152d1c744",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "They toured in 2006",
+          "evidence_ids": [],
+          "status": "not_supported"
+        },
+        {
+          "component": "William DuVall joined in 2006",
+          "evidence_ids": [
+            6
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "William DuVall took over as lead vocalist full-time",
+          "evidence_ids": [
+            5,
+            6
+          ],
+          "status": "partially_supported"
+        }
+      ],
+      "evidence_ids": [
+        5,
+        6,
+        17
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [6] supports DuVall joined in 2006, but no evidence establishes a 2006 tour or that he took over as lead vocalist full-time; [17] mentions a tour without date."
+    },
+    "raw": "{\n  \"audit\": [\n    {\n      \"component\": \"They toured in 2006\",\n      \"evidence_ids\": [],\n      \"status\": \"not_supported\"\n    },\n    {\n      \"component\": \"William DuVall joined in 2006\",\n      \"evidence_ids\": [6],\n      \"status\": \"supported\"\n    },\n    {\n      \"component\": \"William DuVall took over as lead vocalist full-time\",\n      \"evidence_ids\": [5, 6],\n      \"status\": \"partially_supported\"\n    }\n  ],\n  \"evidence_ids\": [5, 6, 17],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [6] supports DuVall joined in 2006, but no evidence establishes a 2006 tour or that he took over as lead vocalist full-time; [17] mentions a tour without date.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 422,
+      "completion_tokens": 2222,
+      "total_tokens": 2644,
+      "cost": 0.001277172,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001277172,
+        "upstream_inference_prompt_cost": 1.7298e-05,
+        "upstream_inference_completions_cost": 0.001259874
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2027,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795532335-hhngl2seykNeyjezZErX",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.361,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    6,
+    17,
+    3,
+    0,
+    5
+  ]
+}

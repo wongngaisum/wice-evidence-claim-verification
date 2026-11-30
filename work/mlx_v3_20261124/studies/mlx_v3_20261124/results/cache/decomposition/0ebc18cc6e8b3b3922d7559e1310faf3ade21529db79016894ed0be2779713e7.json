@@ -1,0 +1,94 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02641"
+  },
+  "cache_key_hash": "0ebc18cc6e8b3b3922d7559e1310faf3ade21529db79016894ed0be2779713e7",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "She provided guest vocals for Tim McGraw's song \"Highway Don't Care\".",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "SINGLE",
+        "source_span": "She provided guest vocals for Tim McGraw's song \"Highway Don't Care\"",
+        "text": "She provided guest vocals for Tim McGraw's song \"Highway Don't Care\"."
+      },
+      {
+        "context_anchor": "Tim McGraw's song \"Highway Don't Care\" features guitar work by Keith Urban.",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "SINGLE",
+        "source_span": "Tim McGraw's song \"Highway Don't Care\", featuring guitar work by Keith Urban",
+        "text": "Tim McGraw's song \"Highway Don't Care\" features guitar work by Keith Urban."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "She provided guest vocals for Tim McGraw's song \"Highway Don't Care\".",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "SINGLE",
+          "source_span": "She provided guest vocals for Tim McGraw's song \"Highway Don't Care\"",
+          "text": "She provided guest vocals for Tim McGraw's song \"Highway Don't Care\"."
+        },
+        {
+          "context_anchor": "Tim McGraw's song \"Highway Don't Care\" features guitar work by Keith Urban.",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "SINGLE",
+          "source_span": "Tim McGraw's song \"Highway Don't Care\", featuring guitar work by Keith Urban",
+          "text": "Tim McGraw's song \"Highway Don't Care\" features guitar work by Keith Urban."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"She provided guest vocals for Tim McGraw's song \\\"Highway Don't Care\\\".\",\n      \"entities_resolved\": false,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"SINGLE\",\n      \"source_span\": \"She provided guest vocals for Tim McGraw's song \\\"Highway Don't Care\\\"\",\n      \"text\": \"She provided guest vocals for Tim McGraw's song \\\"Highway Don't Care\\\".\"\n    },\n    {\n      \"context_anchor\": \"Tim McGraw's song \\\"Highway Don't Care\\\" features guitar work by Keith Urban.\",\n      \"entities_resolved\": false,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"SINGLE\",\n      \"source_span\": \"Tim McGraw's song \\\"Highway Don't Care\\\", featuring guitar work by Keith Urban\",\n      \"text\": \"Tim McGraw's song \\\"Highway Don't Care\\\" features guitar work by Keith Urban.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 111,
+      "completion_tokens": 4992,
+      "total_tokens": 5103,
+      "cost": 0.00326589,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00326589,
+        "upstream_inference_prompt_cost": 2.109e-05,
+        "upstream_inference_completions_cost": 0.0032448
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4765,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795678045-qXuSYZ33x7btOjKwa0PM",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 18.566,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

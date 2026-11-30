@@ -1,0 +1,78 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02788"
+  },
+  "cache_key_hash": "253160da9c82ef6ea18b8c1a7422ca7d21686fea05f9682b5186ad7906757211",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Number 10 Policy Unit",
+        "entities_resolved": true,
+        "id": "sc1",
+        "logical_relation": "SINGLE",
+        "source_span": "She replaced James Marshall on 24 July 2019.",
+        "text": "Munira Mirza replaced James Marshall on 24 July 2019."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Number 10 Policy Unit",
+          "entities_resolved": true,
+          "id": "sc1",
+          "logical_relation": "SINGLE",
+          "source_span": "She replaced James Marshall on 24 July 2019.",
+          "text": "Munira Mirza replaced James Marshall on 24 July 2019."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Number 10 Policy Unit\",\n      \"entities_resolved\": true,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"SINGLE\",\n      \"source_span\": \"She replaced James Marshall on 24 July 2019.\",\n      \"text\": \"Munira Mirza replaced James Marshall on 24 July 2019.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 441,
+      "completion_tokens": 11623,
+      "total_tokens": 12064,
+      "cost": 0.006612732,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.006612732,
+        "upstream_inference_prompt_cost": 2.2491e-05,
+        "upstream_inference_completions_cost": 0.006590241
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 11525,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795537697-GgWtNniMWXIwPk609bRt",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 41.891,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

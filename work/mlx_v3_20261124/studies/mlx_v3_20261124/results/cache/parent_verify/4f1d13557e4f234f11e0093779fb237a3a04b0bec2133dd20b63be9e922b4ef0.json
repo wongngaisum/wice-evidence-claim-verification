@@ -1,0 +1,75 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02849"
+  },
+  "cache_key_hash": "4f1d13557e4f234f11e0093779fb237a3a04b0bec2133dd20b63be9e922b4ef0",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        43,
+        69,
+        70
+      ],
+      "rationale": "[43] and [70] establish that Pepsi-Cola sponsored the tour and that the sponsorship extended only through the current tour. However, [69] only says the end of the tour “could mean” the end of Jackson’s relationship with Pepsi-Cola, not that it definitively concluded the relationship."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[43,69,70],\"rationale\":\"[43] and [70] establish that Pepsi-Cola sponsored the tour and that the sponsorship extended only through the current tour. However, [69] only says the end of the tour “could mean” the end of Jackson’s relationship with Pepsi-Cola, not that it definitively concluded the relationship.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 350,
+      "completion_tokens": 843,
+      "total_tokens": 1193,
+      "cost": 0.00054185,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00054185,
+        "upstream_inference_prompt_cost": 3.605e-05,
+        "upstream_inference_completions_cost": 0.0005058
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 757,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795525691-2s29GUtK1WElJss50IKb",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.372,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    69,
+    43,
+    70,
+    74,
+    42
+  ]
+}

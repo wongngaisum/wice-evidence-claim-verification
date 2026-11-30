@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03864"
+  },
+  "cache_key_hash": "bd3f4a7d793285c80ebac83ec81688b43311c66e9dfefa479e6c8c9c667ced7d",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        44,
+        63
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence shows Anne Hathaway and Grounded listed among Distinguished Performance Award nominees, which supports a nomination for Grounded. However, it does not establish that the nomination was for a fighter-pilot role or that Grounded was performed in 2015, and it does not explicitly name the Drama League Award. Thus only part of the parent claim is supported."
+    },
+    "raw": "{\"evidence_ids\": [44, 63], \"label\": \"partially_supported\", \"rationale\": \"The evidence shows Anne Hathaway and Grounded listed among Distinguished Performance Award nominees, which supports a nomination for Grounded. However, it does not establish that the nomination was for a fighter-pilot role or that Grounded was performed in 2015, and it does not explicitly name the Drama League Award. Thus only part of the parent claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 496,
+      "completion_tokens": 2128,
+      "total_tokens": 2624,
+      "cost": 0.001227648,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001227648,
+        "upstream_inference_prompt_cost": 2.1072e-05,
+        "upstream_inference_completions_cost": 0.001206576
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2030,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733475-HyWA97ANOgHbe1wINq7P",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.149,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            44,
+            63
+          ],
+          "label": "partially_supported",
+          "rationale": "The evidence shows Anne Hathaway and Grounded listed among Distinguished Performance Award nominees, which supports a nomination for Grounded. However, it does not establish that the nomination was for a fighter-pilot role or that Grounded was performed in 2015, and it does not explicitly name the Drama League Award. Thus only part of the parent claim is supported."
+        },
+        "raw": "{\"evidence_ids\": [44, 63], \"label\": \"partially_supported\", \"rationale\": \"The evidence shows Anne Hathaway and Grounded listed among Distinguished Performance Award nominees, which supports a nomination for Grounded. However, it does not establish that the nomination was for a fighter-pilot role or that Grounded was performed in 2015, and it does not explicitly name the Drama League Award. Thus only part of the parent claim is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 496,
+          "completion_tokens": 2128,
+          "total_tokens": 2624,
+          "cost": 0.001227648,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001227648,
+            "upstream_inference_prompt_cost": 2.1072e-05,
+            "upstream_inference_completions_cost": 0.001206576
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2030,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795733475-HyWA97ANOgHbe1wINq7P",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 8.149,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    44,
+    63
+  ]
+}

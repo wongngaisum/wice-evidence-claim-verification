@@ -1,0 +1,170 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev00831"
+  },
+  "cache_key_hash": "82392e477115156e1bfe96495453a048d0607f0dffcb3887dd420af9db74c1ae",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        4,
+        7
+      ],
+      "rationale": "The child assessments indicate that none of the key components of the parent claim are supported by the provided evidence. Specifically: (1) There is no evidence (IDs 4, 7) confirming that the Russian Ministry of Defence released a video in September 2017 (dev00831-gen-0 labeled 'not_supported'). (2) The evidence does not support the subclaim that the video showed two Su-25s rescuing Russian troops; instead, Evidence [7] mentions Su-25 sorties but specifies that helicopters extracted soldiers, and no video is referenced (dev00831-gen-1 labeled 'not_supported'). (3) While the subclaim about Russian troops being encircled by Tahrir al-Sham militants is supported by Evidence [4], this alone is insufficient to validate the broader parent claim, which requires all factual components to be established. Thus, the parent claim is not supported by the cited evidence.",
+      "audit": [
+        {
+          "component": "In September 2017, the Russian Ministry of Defence released a video.",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The video showed two Su-25s helping to rescue Russian troops.",
+          "status": "not_supported",
+          "evidence_ids": [
+            7
+          ]
+        },
+        {
+          "component": "The Russian troops were encircled by Tahrir al-Sham militants.",
+          "status": "supported",
+          "evidence_ids": [
+            4
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [4, 7], \"rationale\": \"The child assessments indicate that none of the key components of the parent claim are supported by the provided evidence. Specifically: (1) There is no evidence (IDs 4, 7) confirming that the Russian Ministry of Defence released a video in September 2017 (dev00831-gen-0 labeled 'not_supported'). (2) The evidence does not support the subclaim that the video showed two Su-25s rescuing Russian troops; instead, Evidence [7] mentions Su-25 sorties but specifies that helicopters extracted soldiers, and no video is referenced (dev00831-gen-1 labeled 'not_supported'). (3) While the subclaim about Russian troops being encircled by Tahrir al-Sham militants is supported by Evidence [4], this alone is insufficient to validate the broader parent claim, which requires all factual components to be established. Thus, the parent claim is not supported by the cited evidence.\", \"audit\": [{\"component\": \"In September 2017, the Russian Ministry of Defence released a video.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The video showed two Su-25s helping to rescue Russian troops.\", \"status\": \"not_supported\", \"evidence_ids\": [7]}, {\"component\": \"The Russian troops were encircled by Tahrir al-Sham militants.\", \"status\": \"supported\", \"evidence_ids\": [4]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 476,
+      "completion_tokens": 335,
+      "total_tokens": 811,
+      "cost": 0.00027291,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 180,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00027291,
+        "upstream_inference_prompt_cost": 5.181e-05,
+        "upstream_inference_completions_cost": 0.0002211
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738092-IPC93OKA07tts50AFGWQ",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.325,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            4,
+            7
+          ],
+          "rationale": "The child assessments indicate that none of the key components of the parent claim are supported by the provided evidence. Specifically: (1) There is no evidence (IDs 4, 7) confirming that the Russian Ministry of Defence released a video in September 2017 (dev00831-gen-0 labeled 'not_supported'). (2) The evidence does not support the subclaim that the video showed two Su-25s rescuing Russian troops; instead, Evidence [7] mentions Su-25 sorties but specifies that helicopters extracted soldiers, and no video is referenced (dev00831-gen-1 labeled 'not_supported'). (3) While the subclaim about Russian troops being encircled by Tahrir al-Sham militants is supported by Evidence [4], this alone is insufficient to validate the broader parent claim, which requires all factual components to be established. Thus, the parent claim is not supported by the cited evidence.",
+          "audit": [
+            {
+              "component": "In September 2017, the Russian Ministry of Defence released a video.",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "The video showed two Su-25s helping to rescue Russian troops.",
+              "status": "not_supported",
+              "evidence_ids": [
+                7
+              ]
+            },
+            {
+              "component": "The Russian troops were encircled by Tahrir al-Sham militants.",
+              "status": "supported",
+              "evidence_ids": [
+                4
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [4, 7], \"rationale\": \"The child assessments indicate that none of the key components of the parent claim are supported by the provided evidence. Specifically: (1) There is no evidence (IDs 4, 7) confirming that the Russian Ministry of Defence released a video in September 2017 (dev00831-gen-0 labeled 'not_supported'). (2) The evidence does not support the subclaim that the video showed two Su-25s rescuing Russian troops; instead, Evidence [7] mentions Su-25 sorties but specifies that helicopters extracted soldiers, and no video is referenced (dev00831-gen-1 labeled 'not_supported'). (3) While the subclaim about Russian troops being encircled by Tahrir al-Sham militants is supported by Evidence [4], this alone is insufficient to validate the broader parent claim, which requires all factual components to be established. Thus, the parent claim is not supported by the cited evidence.\", \"audit\": [{\"component\": \"In September 2017, the Russian Ministry of Defence released a video.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The video showed two Su-25s helping to rescue Russian troops.\", \"status\": \"not_supported\", \"evidence_ids\": [7]}, {\"component\": \"The Russian troops were encircled by Tahrir al-Sham militants.\", \"status\": \"supported\", \"evidence_ids\": [4]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 476,
+          "completion_tokens": 335,
+          "total_tokens": 811,
+          "cost": 0.00027291,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 180,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00027291,
+            "upstream_inference_prompt_cost": 5.181e-05,
+            "upstream_inference_completions_cost": 0.0002211
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738092-IPC93OKA07tts50AFGWQ",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.325,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    4,
+    7
+  ]
+}

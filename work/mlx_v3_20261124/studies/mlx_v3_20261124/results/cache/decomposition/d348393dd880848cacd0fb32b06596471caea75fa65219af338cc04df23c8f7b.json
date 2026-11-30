@@ -1,0 +1,146 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02628"
+  },
+  "cache_key_hash": "d348393dd880848cacd0fb32b06596471caea75fa65219af338cc04df23c8f7b",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "Howard lives in Camden, London.",
+        "text": "Howard lives in Camden, London.",
+        "source_span": "Howard lives in Camden, London",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "Howard lives with his wife Cerys.",
+        "text": "Howard lives with his wife Cerys.",
+        "source_span": "Howard lives in Camden, London with his wife Cerys",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "Cerys is a doctor.",
+        "text": "Cerys is a doctor.",
+        "source_span": "Cerys, a doctor",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "Howard lives with their dog.",
+        "text": "Howard lives with their dog.",
+        "source_span": "Howard lives in Camden, London with his wife Cerys, a doctor, and their dog",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "Their dog is a Jack Russell Terrier.",
+        "text": "Their dog is a Jack Russell Terrier.",
+        "source_span": "their dog, a Jack Russell Terrier",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "Their dog is named Archie.",
+        "text": "Their dog is named Archie.",
+        "source_span": "their dog, a Jack Russell Terrier named Archie",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "Howard lives in Camden, London.",
+          "text": "Howard lives in Camden, London.",
+          "source_span": "Howard lives in Camden, London",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "Howard lives with his wife Cerys.",
+          "text": "Howard lives with his wife Cerys.",
+          "source_span": "Howard lives in Camden, London with his wife Cerys",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "Cerys is a doctor.",
+          "text": "Cerys is a doctor.",
+          "source_span": "Cerys, a doctor",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "Howard lives with their dog.",
+          "text": "Howard lives with their dog.",
+          "source_span": "Howard lives in Camden, London with his wife Cerys, a doctor, and their dog",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "Their dog is a Jack Russell Terrier.",
+          "text": "Their dog is a Jack Russell Terrier.",
+          "source_span": "their dog, a Jack Russell Terrier",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "Their dog is named Archie.",
+          "text": "Their dog is named Archie.",
+          "source_span": "their dog, a Jack Russell Terrier named Archie",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"Howard lives in Camden, London.\",\n      \"text\": \"Howard lives in Camden, London.\",\n      \"source_span\": \"Howard lives in Camden, London\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"Howard lives with his wife Cerys.\",\n      \"text\": \"Howard lives with his wife Cerys.\",\n      \"source_span\": \"Howard lives in Camden, London with his wife Cerys\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"Cerys is a doctor.\",\n      \"text\": \"Cerys is a doctor.\",\n      \"source_span\": \"Cerys, a doctor\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"Howard lives with their dog.\",\n      \"text\": \"Howard lives with their dog.\",\n      \"source_span\": \"Howard lives in Camden, London with his wife Cerys, a doctor, and their dog\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"Their dog is a Jack Russell Terrier.\",\n      \"text\": \"Their dog is a Jack Russell Terrier.\",\n      \"source_span\": \"their dog, a Jack Russell Terrier\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"Their dog is named Archie.\",\n      \"text\": \"Their dog is named Archie.\",\n      \"source_span\": \"their dog, a Jack Russell Terrier named Archie\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 115,
+      "completion_tokens": 14271,
+      "total_tokens": 14386,
+      "cost": 0.009441285,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.009441285,
+        "upstream_inference_prompt_cost": 2.2425e-05,
+        "upstream_inference_completions_cost": 0.00941886
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 13833,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795677813-V53GNoonNO6uS3ztyjoV",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 52.156,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00764"
+  },
+  "cache_key_hash": "ddd6b971d81f04e97548a8148193c9848401275bc683d8d6f76a0eaab1576590",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "She",
+        "entities_resolved": true,
+        "id": "1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "She still bowls for the Whitchurch Bowling Club in North Cardiff",
+        "text": "Nina Shipperlee still bowls for the Whitchurch Bowling Club in North Cardiff."
+      },
+      {
+        "context_anchor": "the clubs",
+        "entities_resolved": true,
+        "id": "2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "in 1988 became the clubs first member to be capped by Wales",
+        "text": "In 1988, Nina Shipperlee became the Whitchurch Bowling Club's first member to be capped by Wales."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "She",
+          "entities_resolved": true,
+          "id": "1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "She still bowls for the Whitchurch Bowling Club in North Cardiff",
+          "text": "Nina Shipperlee still bowls for the Whitchurch Bowling Club in North Cardiff."
+        },
+        {
+          "context_anchor": "the clubs",
+          "entities_resolved": true,
+          "id": "2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "in 1988 became the clubs first member to be capped by Wales",
+          "text": "In 1988, Nina Shipperlee became the Whitchurch Bowling Club's first member to be capped by Wales."
+        }
+      ]
+    },
+    "raw": "{\t\"subclaims\":\t[\t{\t\"context_anchor\":\t\"She\",\t\"entities_resolved\":\ttrue,\t\"id\":\t\"1\",\t\"logical_relation\":\t\"CONJUNCTION\",\t\"source_span\":\t\"She still bowls for the Whitchurch Bowling Club in North Cardiff\",\t\"text\":\t\"Nina Shipperlee still bowls for the Whitchurch Bowling Club in North Cardiff.\"\t},\t{\t\"context_anchor\":\t\"the clubs\",\t\"entities_resolved\":\ttrue,\t\"id\":\t\"2\",\t\"logical_relation\":\t\"CONJUNCTION\",\t\"source_span\":\t\"in 1988 became the clubs first member to be capped by Wales\",\t\"text\":\t\"In 1988, Nina Shipperlee became the Whitchurch Bowling Club's first member to be capped by Wales.\"\t}\t]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 199,
+      "completion_tokens": 8254,
+      "total_tokens": 8453,
+      "cost": 0.00540291,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00540291,
+        "upstream_inference_prompt_cost": 3.781e-05,
+        "upstream_inference_completions_cost": 0.0053651
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8045,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795532671-1BppEWOirG0o47kWU8sl",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 29.678,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

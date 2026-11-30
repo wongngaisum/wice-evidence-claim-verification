@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03910"
+  },
+  "cache_key_hash": "74589bae25b59c3b878a88e26579b79582d9823b965530750cf995173d3c1cf3",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "This group of counties also elects boards for regional planning.",
+        "source_span": "This group of counties also elects boards for regional planning",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "This group of counties also elects boards for air quality control regulation.",
+        "source_span": "This group of counties also elects boards for regional planning and air quality control regulation",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "This group of counties also elects boards for regional planning.",
+          "source_span": "This group of counties also elects boards for regional planning",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "This group of counties also elects boards for air quality control regulation.",
+          "source_span": "This group of counties also elects boards for regional planning and air quality control regulation",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"This group of counties also elects boards for regional planning.\",\n      \"source_span\": \"This group of counties also elects boards for regional planning\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"This group of counties also elects boards for air quality control regulation.\",\n      \"source_span\": \"This group of counties also elects boards for regional planning and air quality control regulation\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 336,
+      "completion_tokens": 4928,
+      "total_tokens": 5264,
+      "cost": 0.003703539,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 231,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003703539,
+        "upstream_inference_prompt_cost": 7.539e-06,
+        "upstream_inference_completions_cost": 0.003696
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4763,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "OpenInference",
+    "endpoint_id": "gen-1795684522-e5USnd0ANeYDaD7Gs9d0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 24.279,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

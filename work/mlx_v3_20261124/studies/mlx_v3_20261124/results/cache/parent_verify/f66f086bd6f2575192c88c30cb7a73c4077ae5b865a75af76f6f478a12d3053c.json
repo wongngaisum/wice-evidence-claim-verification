@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_coverage_openrouter_dev349",
+    "condition": "J5_prompt_coverage",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03529"
+  },
+  "cache_key_hash": "f66f086bd6f2575192c88c30cb7a73c4077ae5b865a75af76f6f478a12d3053c",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The child assessment only covers the 2014 debate with Michael Gove and is itself only partially supported because the date is not established. It also omits Gove's role as British education secretary and the specific topics: history teaching content/style, curriculum structure, and First World War portrayal. Thus some related factual content is supported, but not all parent components."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The child assessment only covers the 2014 debate with Michael Gove and is itself only partially supported because the date is not established. It also omits Gove's role as British education secretary and the specific topics: history teaching content/style, curriculum structure, and First World War portrayal. Thus some related factual content is supported, but not all parent components.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 367,
+      "completion_tokens": 1960,
+      "total_tokens": 2327,
+      "cost": 0.00098484,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00098484,
+        "upstream_inference_prompt_cost": 4.404e-05,
+        "upstream_inference_completions_cost": 0.0009408
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1862,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795738331-SWnuWR5zScp1Z3mqEFnE",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.141,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The child assessment only covers the 2014 debate with Michael Gove and is itself only partially supported because the date is not established. It also omits Gove's role as British education secretary and the specific topics: history teaching content/style, curriculum structure, and First World War portrayal. Thus some related factual content is supported, but not all parent components."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The child assessment only covers the 2014 debate with Michael Gove and is itself only partially supported because the date is not established. It also omits Gove's role as British education secretary and the specific topics: history teaching content/style, curriculum structure, and First World War portrayal. Thus some related factual content is supported, but not all parent components.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 367,
+          "completion_tokens": 1960,
+          "total_tokens": 2327,
+          "cost": 0.00098484,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00098484,
+            "upstream_inference_prompt_cost": 4.404e-05,
+            "upstream_inference_completions_cost": 0.0009408
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1862,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "River",
+        "endpoint_id": "gen-1795738331-SWnuWR5zScp1Z3mqEFnE",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 11.141,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00280"
+  },
+  "cache_key_hash": "daff34f536ea3a6329b4e1e36ac6b531a06c18b20d61e3afeef3386c84ea79e0",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        151
+      ],
+      "rationale": "Evidence [151] establishes only that Crunchyroll screened the film in the United States and Canada in May. It does not establish that the film was streamed, that the May event was in 2018, or that Crunchyroll later streamed it starting in November of that year. Thus some location/month content overlaps, but the parent claim's streaming and temporal components remain unsupported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[151],\"rationale\":\"Evidence [151] establishes only that Crunchyroll screened the film in the United States and Canada in May. It does not establish that the film was streamed, that the May event was in 2018, or that Crunchyroll later streamed it starting in November of that year. Thus some location/month content overlaps, but the parent claim's streaming and temporal components remain unsupported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 440,
+      "completion_tokens": 3123,
+      "total_tokens": 3563,
+      "cost": 0.00191912,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00191912,
+        "upstream_inference_prompt_cost": 4.532e-05,
+        "upstream_inference_completions_cost": 0.0018738
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3023,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795733230-u8oL6M4veqpfJil3BuTM",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 17.934,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            151
+          ],
+          "rationale": "Evidence [151] establishes only that Crunchyroll screened the film in the United States and Canada in May. It does not establish that the film was streamed, that the May event was in 2018, or that Crunchyroll later streamed it starting in November of that year. Thus some location/month content overlaps, but the parent claim's streaming and temporal components remain unsupported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[151],\"rationale\":\"Evidence [151] establishes only that Crunchyroll screened the film in the United States and Canada in May. It does not establish that the film was streamed, that the May event was in 2018, or that Crunchyroll later streamed it starting in November of that year. Thus some location/month content overlaps, but the parent claim's streaming and temporal components remain unsupported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 440,
+          "completion_tokens": 3123,
+          "total_tokens": 3563,
+          "cost": 0.00191912,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00191912,
+            "upstream_inference_prompt_cost": 4.532e-05,
+            "upstream_inference_completions_cost": 0.0018738
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3023,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795733230-u8oL6M4veqpfJil3BuTM",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 17.934,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    151
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00126"
+  },
+  "cache_key_hash": "b04c78988fb0d6ad1a5faf500715863b4fa91dce258bc0c1cd5d45fd213c210e",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        8
+      ],
+      "rationale": "Evidence [8] explicitly describes Mad Love as a cult classic film, which supports the cult-classic status component. However, it does not establish that the film's reputation has grown over the years or that modern film critics view it more positively."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[8],\"rationale\":\"Evidence [8] explicitly describes Mad Love as a cult classic film, which supports the cult-classic status component. However, it does not establish that the film's reputation has grown over the years or that modern film critics view it more positively.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 482,
+      "completion_tokens": 577,
+      "total_tokens": 1059,
+      "cost": 0.00047481,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00047481,
+        "upstream_inference_prompt_cost": 9.399e-05,
+        "upstream_inference_completions_cost": 0.00038082
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 509,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795733220-ayGpTJjEHs8Zitc8y1l2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.721,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            8
+          ],
+          "rationale": "Evidence [8] explicitly describes Mad Love as a cult classic film, which supports the cult-classic status component. However, it does not establish that the film's reputation has grown over the years or that modern film critics view it more positively."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[8],\"rationale\":\"Evidence [8] explicitly describes Mad Love as a cult classic film, which supports the cult-classic status component. However, it does not establish that the film's reputation has grown over the years or that modern film critics view it more positively.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 482,
+          "completion_tokens": 577,
+          "total_tokens": 1059,
+          "cost": 0.00047481,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00047481,
+            "upstream_inference_prompt_cost": 9.399e-05,
+            "upstream_inference_completions_cost": 0.00038082
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 509,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795733220-ayGpTJjEHs8Zitc8y1l2",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.721,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    8
+  ]
+}

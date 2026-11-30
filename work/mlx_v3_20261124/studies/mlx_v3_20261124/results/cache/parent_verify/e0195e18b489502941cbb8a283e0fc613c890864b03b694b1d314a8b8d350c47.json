@@ -1,0 +1,109 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03310"
+  },
+  "cache_key_hash": "e0195e18b489502941cbb8a283e0fc613c890864b03b694b1d314a8b8d350c47",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        22,
+        82,
+        0,
+        143,
+        130
+      ],
+      "rationale": "Marriage in New York/Dec 2012 is supported [22][82][143]; Bear's Dec 2013 birth is supported [130]. But [130] says Kate's son, not Ned's, so 'their son' is unsupported.",
+      "audit": [
+        {
+          "component": "Couple married in New York",
+          "status": "supported",
+          "evidence_ids": [
+            22,
+            82,
+            0
+          ]
+        },
+        {
+          "component": "Marriage in December 2012",
+          "status": "supported",
+          "evidence_ids": [
+            143
+          ]
+        },
+        {
+          "component": "Bear is their son",
+          "status": "partially_supported",
+          "evidence_ids": [
+            130
+          ]
+        },
+        {
+          "component": "Bear was born the next year (2013)",
+          "status": "supported",
+          "evidence_ids": [
+            130
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[22,82,0,143,130],\"rationale\":\"Marriage in New York/Dec 2012 is supported [22][82][143]; Bear's Dec 2013 birth is supported [130]. But [130] says Kate's son, not Ned's, so 'their son' is unsupported.\",\"audit\":[{\"component\":\"Couple married in New York\",\"status\":\"supported\",\"evidence_ids\":[22,82,0]},{\"component\":\"Marriage in December 2012\",\"status\":\"supported\",\"evidence_ids\":[143]},{\"component\":\"Bear is their son\",\"status\":\"partially_supported\",\"evidence_ids\":[130]},{\"component\":\"Bear was born the next year (2013)\",\"status\":\"supported\",\"evidence_ids\":[130]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 328,
+      "completion_tokens": 4712,
+      "total_tokens": 5040,
+      "cost": 0.002860984,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002860984,
+        "upstream_inference_prompt_cost": 3.3784e-05,
+        "upstream_inference_completions_cost": 0.0028272
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4541,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795534476-BA5XLpEUTp2H7zYs17F9",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 30.986,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    82,
+    143,
+    130,
+    22,
+    0
+  ]
+}

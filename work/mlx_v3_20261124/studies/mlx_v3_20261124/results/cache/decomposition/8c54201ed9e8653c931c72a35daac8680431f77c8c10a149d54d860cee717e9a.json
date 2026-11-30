@@ -1,0 +1,91 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02891"
+  },
+  "cache_key_hash": "8c54201ed9e8653c931c72a35daac8680431f77c8c10a149d54d860cee717e9a",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "He subsequently appeared with the words \"Gimme a fix\" on his chest.",
+        "source_span": "He subsequently appeared with the words \"Gimme a fix\" on his chest",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "Accounts vary as to whether the words \"Gimme a fix\" were written or carved on his chest.",
+        "source_span": "accounts vary as to whether the words were written or carved there",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "He subsequently appeared with the words \"Gimme a fix\" on his chest.",
+          "source_span": "He subsequently appeared with the words \"Gimme a fix\" on his chest",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "Accounts vary as to whether the words \"Gimme a fix\" were written or carved on his chest.",
+          "source_span": "accounts vary as to whether the words were written or carved there",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"He subsequently appeared with the words \\\"Gimme a fix\\\" on his chest.\",\n      \"source_span\": \"He subsequently appeared with the words \\\"Gimme a fix\\\" on his chest\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"Accounts vary as to whether the words \\\"Gimme a fix\\\" were written or carved on his chest.\",\n      \"source_span\": \"accounts vary as to whether the words were written or carved there\"\n    ,\n    \"entities_resolved\": true\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 118,
+      "completion_tokens": 8504,
+      "total_tokens": 8622,
+      "cost": 0.0059764,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0059764,
+        "upstream_inference_prompt_cost": 2.36e-05,
+        "upstream_inference_completions_cost": 0.0059528
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8323,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795582931-llQLezkz2mgLJLD8vPu8",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 40.599,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

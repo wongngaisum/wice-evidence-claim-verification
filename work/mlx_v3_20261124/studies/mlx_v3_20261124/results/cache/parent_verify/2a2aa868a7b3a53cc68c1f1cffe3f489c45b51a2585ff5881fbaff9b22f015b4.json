@@ -1,0 +1,193 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_qwen_openrouter_dev349",
+    "condition": "J5_child_qwen",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02260"
+  },
+  "cache_key_hash": "2a2aa868a7b3a53cc68c1f1cffe3f489c45b51a2585ff5881fbaff9b22f015b4",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        9
+      ],
+      "rationale": "The child decomposition preserves the parent claim’s main components: the Medal of Honor award, the 1997 date, the description of the medal, the causal link to his actions, and the date/location of those actions. The evidence subset supports the award, the December 26, 1944 date, and the Sommocolonia, Italy location, but it does not fully establish the 1997 award year, that the Medal of Honor is the nation’s highest military decoration for valor, or that the award was explicitly for those actions. Evidence ID 9 mentions an award but does not establish 1997. Therefore, some but not all factual content of the parent claim is supported.",
+      "audit": [
+        {
+          "component": "He was awarded the Medal of Honor",
+          "status": "supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The award was in 1997",
+          "status": "partially_supported",
+          "evidence_ids": [
+            9
+          ]
+        },
+        {
+          "component": "The Medal of Honor is the nation's highest military decoration for valor",
+          "status": "partially_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The award was for his actions",
+          "status": "partially_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "His actions were on December 26, 1944",
+          "status": "supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "His actions were in the vicinity of Sommocolonia, Italy",
+          "status": "supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[9],\"rationale\":\"The child decomposition preserves the parent claim’s main components: the Medal of Honor award, the 1997 date, the description of the medal, the causal link to his actions, and the date/location of those actions. The evidence subset supports the award, the December 26, 1944 date, and the Sommocolonia, Italy location, but it does not fully establish the 1997 award year, that the Medal of Honor is the nation’s highest military decoration for valor, or that the award was explicitly for those actions. Evidence ID 9 mentions an award but does not establish 1997. Therefore, some but not all factual content of the parent claim is supported.\",\"audit\":[{\"component\":\"He was awarded the Medal of Honor\",\"status\":\"supported\",\"evidence_ids\":[]},{\"component\":\"The award was in 1997\",\"status\":\"partially_supported\",\"evidence_ids\":[9]},{\"component\":\"The Medal of Honor is the nation's highest military decoration for valor\",\"status\":\"partially_supported\",\"evidence_ids\":[]},{\"component\":\"The award was for his actions\",\"status\":\"partially_supported\",\"evidence_ids\":[]},{\"component\":\"His actions were on December 26, 1944\",\"status\":\"supported\",\"evidence_ids\":[]},{\"component\":\"His actions were in the vicinity of Sommocolonia, Italy\",\"status\":\"supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 831,
+      "completion_tokens": 2059,
+      "total_tokens": 2890,
+      "cost": 0.001320654,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 268,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001320654,
+        "upstream_inference_prompt_cost": 8.5254e-05,
+        "upstream_inference_completions_cost": 0.0012354
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1754,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795739747-lpnNZy8mFhLpcgndtEGa",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.775,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            9
+          ],
+          "rationale": "The child decomposition preserves the parent claim’s main components: the Medal of Honor award, the 1997 date, the description of the medal, the causal link to his actions, and the date/location of those actions. The evidence subset supports the award, the December 26, 1944 date, and the Sommocolonia, Italy location, but it does not fully establish the 1997 award year, that the Medal of Honor is the nation’s highest military decoration for valor, or that the award was explicitly for those actions. Evidence ID 9 mentions an award but does not establish 1997. Therefore, some but not all factual content of the parent claim is supported.",
+          "audit": [
+            {
+              "component": "He was awarded the Medal of Honor",
+              "status": "supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "The award was in 1997",
+              "status": "partially_supported",
+              "evidence_ids": [
+                9
+              ]
+            },
+            {
+              "component": "The Medal of Honor is the nation's highest military decoration for valor",
+              "status": "partially_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "The award was for his actions",
+              "status": "partially_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "His actions were on December 26, 1944",
+              "status": "supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "His actions were in the vicinity of Sommocolonia, Italy",
+              "status": "supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[9],\"rationale\":\"The child decomposition preserves the parent claim’s main components: the Medal of Honor award, the 1997 date, the description of the medal, the causal link to his actions, and the date/location of those actions. The evidence subset supports the award, the December 26, 1944 date, and the Sommocolonia, Italy location, but it does not fully establish the 1997 award year, that the Medal of Honor is the nation’s highest military decoration for valor, or that the award was explicitly for those actions. Evidence ID 9 mentions an award but does not establish 1997. Therefore, some but not all factual content of the parent claim is supported.\",\"audit\":[{\"component\":\"He was awarded the Medal of Honor\",\"status\":\"supported\",\"evidence_ids\":[]},{\"component\":\"The award was in 1997\",\"status\":\"partially_supported\",\"evidence_ids\":[9]},{\"component\":\"The Medal of Honor is the nation's highest military decoration for valor\",\"status\":\"partially_supported\",\"evidence_ids\":[]},{\"component\":\"The award was for his actions\",\"status\":\"partially_supported\",\"evidence_ids\":[]},{\"component\":\"His actions were on December 26, 1944\",\"status\":\"supported\",\"evidence_ids\":[]},{\"component\":\"His actions were in the vicinity of Sommocolonia, Italy\",\"status\":\"supported\",\"evidence_ids\":[]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 831,
+          "completion_tokens": 2059,
+          "total_tokens": 2890,
+          "cost": 0.001320654,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 268,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001320654,
+            "upstream_inference_prompt_cost": 8.5254e-05,
+            "upstream_inference_completions_cost": 0.0012354
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1754,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795739747-lpnNZy8mFhLpcgndtEGa",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 11.775,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    9
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02851"
+  },
+  "cache_key_hash": "537a7aa9059e43d1e8e4780e54bf8cec0138dda37ecb398d0bfad7a715bc3ac4",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "Shuttleworth Collection owns a Supermarine Spitfire Vc",
+          "evidence_ids": [
+            169
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "Shuttleworth Collection owns a Sea Hurricane",
+          "evidence_ids": [
+            169
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "Sea Hurricane is a Merlin-powered Hawker Sea Hurricane IB",
+          "evidence_ids": [
+            169
+          ],
+          "status": "not_supported"
+        },
+        {
+          "component": "Shuttleworth Collection operates these aircraft",
+          "evidence_ids": [
+            169
+          ],
+          "status": "not_supported"
+        },
+        {
+          "component": "In England",
+          "evidence_ids": [
+            169
+          ],
+          "status": "not_supported"
+        },
+        {
+          "component": "Both can be seen flying at home displays throughout summer months",
+          "evidence_ids": [
+            169
+          ],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        169
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [169] shows Shuttleworth acquired a Spitfire Vc and had a Sea Hurricane, but it does not establish Merlin/Hawker IB details, operation, England, or summer flying displays."
+    },
+    "raw": "{\n  \"audit\": [\n    {\n      \"component\": \"Shuttleworth Collection owns a Supermarine Spitfire Vc\",\n      \"evidence_ids\": [169],\n      \"status\": \"supported\"\n    },\n    {\n      \"component\": \"Shuttleworth Collection owns a Sea Hurricane\",\n      \"evidence_ids\": [169],\n      \"status\": \"supported\"\n    },\n    {\n      \"component\": \"Sea Hurricane is a Merlin-powered Hawker Sea Hurricane IB\",\n      \"evidence_ids\": [169],\n      \"status\": \"not_supported\"\n    },\n    {\n      \"component\": \"Shuttleworth Collection operates these aircraft\",\n      \"evidence_ids\": [169],\n      \"status\": \"not_supported\"\n    },\n    {\n      \"component\": \"In England\",\n      \"evidence_ids\": [169],\n      \"status\": \"not_supported\"\n    },\n    {\n      \"component\": \"Both can be seen flying at home displays throughout summer months\",\n      \"evidence_ids\": [169],\n      \"status\": \"not_supported\"\n    }\n  ],\n  \"evidence_ids\": [169],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [169] shows Shuttleworth acquired a Spitfire Vc and had a Sea Hurricane, but it does not establish Merlin/Hawker IB details, operation, England, or summer flying displays.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 323,
+      "completion_tokens": 2515,
+      "total_tokens": 2838,
+      "cost": 0.001438254,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001438254,
+        "upstream_inference_prompt_cost": 1.2249e-05,
+        "upstream_inference_completions_cost": 0.001426005
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2224,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795533910-N43JSidqban3H5qurzIh",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 12.021,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    125,
+    169,
+    285,
+    154,
+    151
+  ]
+}

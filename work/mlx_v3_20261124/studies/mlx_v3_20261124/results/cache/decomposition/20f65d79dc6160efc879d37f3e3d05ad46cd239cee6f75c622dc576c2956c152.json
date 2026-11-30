@@ -1,0 +1,110 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04101"
+  },
+  "cache_key_hash": "20f65d79dc6160efc879d37f3e3d05ad46cd239cee6f75c622dc576c2956c152",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "subclaim_1",
+        "text": "The ditcher is a flatcar-mounted crane.",
+        "source_span": "The ditcher, a flatcar-mounted crane",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "context_anchor": "none"
+      },
+      {
+        "id": "subclaim_2",
+        "text": "The ditcher is designed to excavate soil on either side of a railroad.",
+        "source_span": "designed to excavate soil on either side of a railroad",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "context_anchor": "none"
+      },
+      {
+        "id": "subclaim_3",
+        "text": "The ditcher was invented by Oliver Crosby in 1904.",
+        "source_span": "was invented by Oliver Crosby in 1904",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "context_anchor": "none"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "subclaim_1",
+          "text": "The ditcher is a flatcar-mounted crane.",
+          "source_span": "The ditcher, a flatcar-mounted crane",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "context_anchor": "none"
+        },
+        {
+          "id": "subclaim_2",
+          "text": "The ditcher is designed to excavate soil on either side of a railroad.",
+          "source_span": "designed to excavate soil on either side of a railroad",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "context_anchor": "none"
+        },
+        {
+          "id": "subclaim_3",
+          "text": "The ditcher was invented by Oliver Crosby in 1904.",
+          "source_span": "was invented by Oliver Crosby in 1904",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "context_anchor": "none"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"subclaim_1\",\n      \"text\": \"The ditcher is a flatcar-mounted crane.\",\n      \"source_span\": \"The ditcher, a flatcar-mounted crane\"\n    ,\n    \"entities_resolved\": true\n    , \"logical_relation\": \"CONJUNCTION\"\n    , \"context_anchor\": \"none\"\n    },\n    {\n      \"id\": \"subclaim_2\",\n      \"text\": \"The ditcher is designed to excavate soil on either side of a railroad.\",\n      \"source_span\": \"designed to excavate soil on either side of a railroad\"\n    ,\n    \"entities_resolved\": true\n    , \"logical_relation\": \"CONJUNCTION\"\n    , \"context_anchor\": \"none\"\n    },\n    {\n      \"id\": \"subclaim_3\",\n      \"text\": \"The ditcher was invented by Oliver Crosby in 1904.\",\n      \"source_span\": \"was invented by Oliver Crosby in 1904\"\n    ,\n    \"entities_resolved\": true\n    , \"logical_relation\": \"CONJUNCTION\"\n    , \"context_anchor\": \"none\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 119,
+      "completion_tokens": 13605,
+      "total_tokens": 13724,
+      "cost": 0.008175257,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.008175257,
+        "upstream_inference_prompt_cost": 1.2257e-05,
+        "upstream_inference_completions_cost": 0.008163
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 13336,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795600352-q0PLMtuKD22k8hpWq2EE",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 120.136,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

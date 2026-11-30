@@ -1,0 +1,181 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03832"
+  },
+  "cache_key_hash": "4eeb598aa951be65d5cedcc7b4b07f3e8848459603afa089ad0eb4b131304785",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        9,
+        54,
+        8
+      ],
+      "rationale": "Evidence [9] states she assumed the post when she returned to the Freer|Sackler in 2014. Evidence [54] identifies Jan Stuart as the Melvin R. Seiden Curator of Chinese Art at the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C., and [8] confirms she is the first Melvin R. Seiden Curator of Chinese Art. Together these establish the claim.",
+      "audit": [
+        {
+          "component": "Returned to the Freer and Sackler Galleries in 2014",
+          "status": "supported",
+          "evidence_ids": [
+            9
+          ]
+        },
+        {
+          "component": "Currently the Melvin R. Seiden Curator of Chinese Art",
+          "status": "supported",
+          "evidence_ids": [
+            54,
+            8
+          ]
+        },
+        {
+          "component": "At the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C.",
+          "status": "supported",
+          "evidence_ids": [
+            54
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [9, 54, 8], \"rationale\": \"Evidence [9] states she assumed the post when she returned to the Freer|Sackler in 2014. Evidence [54] identifies Jan Stuart as the Melvin R. Seiden Curator of Chinese Art at the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C., and [8] confirms she is the first Melvin R. Seiden Curator of Chinese Art. Together these establish the claim.\", \"audit\": [{\"component\": \"Returned to the Freer and Sackler Galleries in 2014\", \"status\": \"supported\", \"evidence_ids\": [9]}, {\"component\": \"Currently the Melvin R. Seiden Curator of Chinese Art\", \"status\": \"supported\", \"evidence_ids\": [54, 8]}, {\"component\": \"At the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C.\", \"status\": \"supported\", \"evidence_ids\": [54]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 977,
+      "completion_tokens": 796,
+      "total_tokens": 1773,
+      "cost": 0.001098284,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001098284,
+        "upstream_inference_prompt_cost": 0.000143084,
+        "upstream_inference_completions_cost": 0.0009552
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 565,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795575860-0woYscyJV4LPSau1fc3h",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.274,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "evidence_ids_presented": [
+    54,
+    6,
+    9,
+    60,
+    8
+  ],
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            9,
+            54,
+            8
+          ],
+          "rationale": "Evidence [9] states she assumed the post when she returned to the Freer|Sackler in 2014. Evidence [54] identifies Jan Stuart as the Melvin R. Seiden Curator of Chinese Art at the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C., and [8] confirms she is the first Melvin R. Seiden Curator of Chinese Art. Together these establish the claim.",
+          "audit": [
+            {
+              "component": "Returned to the Freer and Sackler Galleries in 2014",
+              "status": "supported",
+              "evidence_ids": [
+                9
+              ]
+            },
+            {
+              "component": "Currently the Melvin R. Seiden Curator of Chinese Art",
+              "status": "supported",
+              "evidence_ids": [
+                54,
+                8
+              ]
+            },
+            {
+              "component": "At the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C.",
+              "status": "supported",
+              "evidence_ids": [
+                54
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"supported\", \"evidence_ids\": [9, 54, 8], \"rationale\": \"Evidence [9] states she assumed the post when she returned to the Freer|Sackler in 2014. Evidence [54] identifies Jan Stuart as the Melvin R. Seiden Curator of Chinese Art at the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C., and [8] confirms she is the first Melvin R. Seiden Curator of Chinese Art. Together these establish the claim.\", \"audit\": [{\"component\": \"Returned to the Freer and Sackler Galleries in 2014\", \"status\": \"supported\", \"evidence_ids\": [9]}, {\"component\": \"Currently the Melvin R. Seiden Curator of Chinese Art\", \"status\": \"supported\", \"evidence_ids\": [54, 8]}, {\"component\": \"At the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C.\", \"status\": \"supported\", \"evidence_ids\": [54]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 977,
+          "completion_tokens": 796,
+          "total_tokens": 1773,
+          "cost": 0.001098284,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 512,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001098284,
+            "upstream_inference_prompt_cost": 0.000143084,
+            "upstream_inference_completions_cost": 0.0009552
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 565,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "BaseTen",
+        "endpoint_id": "gen-1795575860-0woYscyJV4LPSau1fc3h",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.274,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1
+}

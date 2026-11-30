@@ -1,0 +1,155 @@
+{
+  "cache_key": {
+    "experiment_id": "H2_openrouter_pilot_v25",
+    "condition": "H2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01552",
+    "child_id": "dev01552-1"
+  },
+  "cache_key_hash": "08ec780cef75014979c16953a514f928ab720c806871a78e33eac0dc16e2f47d",
+  "prediction": "partially_supported",
+  "success": true,
+  "attempts": [
+    {
+      "phase": "initial",
+      "request_max_tokens": 4096,
+      "reasoning_effort": null,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 297,
+        "completion_tokens": 2201,
+        "total_tokens": 2498,
+        "cost": 0.00109212,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00109212,
+          "upstream_inference_prompt_cost": 3.564e-05,
+          "upstream_inference_completions_cost": 0.00105648
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2139,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "River",
+      "validation_error": null,
+      "raw_response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            102,
+            22,
+            44
+          ],
+          "rationale": "[102] shows replacement after backlash over Newton's history; [22][44] show criticism about working with Newton, but not against Newton for choosing him."
+        },
+        "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [102, 22, 44], \"rationale\": \"[102] shows replacement after backlash over Newton's history; [22][44] show criticism about working with Newton, but not against Newton for choosing him.\" }",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 297,
+          "completion_tokens": 2201,
+          "total_tokens": 2498,
+          "cost": 0.00109212,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00109212,
+            "upstream_inference_prompt_cost": 3.564e-05,
+            "upstream_inference_completions_cost": 0.00105648
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2139,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "River",
+        "endpoint_id": "gen-1795511639-PAG6mYPOyaP7neE8ioPX",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 12.35,
+        "validation_error": null,
+        "request_max_tokens": 4096,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "failure_reasons": [],
+  "attempt_count": 1,
+  "final_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        102,
+        22,
+        44
+      ],
+      "rationale": "[102] shows replacement after backlash over Newton's history; [22][44] show criticism about working with Newton, but not against Newton for choosing him."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [102, 22, 44], \"rationale\": \"[102] shows replacement after backlash over Newton's history; [22][44] show criticism about working with Newton, but not against Newton for choosing him.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 297,
+      "completion_tokens": 2201,
+      "total_tokens": 2498,
+      "cost": 0.00109212,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00109212,
+        "upstream_inference_prompt_cost": 3.564e-05,
+        "upstream_inference_completions_cost": 0.00105648
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2139,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795511639-PAG6mYPOyaP7neE8ioPX",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 12.35,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "validation_status": {
+      "json_ok": true,
+      "schema_ok": true,
+      "semantic_ok": true,
+      "errors": []
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J4_openrouter_dev349",
+    "condition": "J4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01786"
+  },
+  "cache_key_hash": "8486d05111611aa1380fe39695e334ca82257c7c319fe2d8872c5fe28b8a0ade",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [],
+      "rationale": "The parent claim is a conjunction of two components: the law applied to private employee unions and the law applied to public. Both child assessments mark those components as supported, and the decomposition covers the parent’s stated components without adding a missing factual element. Therefore the parent claim is supported relative to the supplied evidence."
+    },
+    "raw": "{\"label\":\"supported\",\"evidence_ids\":[],\"rationale\":\"The parent claim is a conjunction of two components: the law applied to private employee unions and the law applied to public. Both child assessments mark those components as supported, and the decomposition covers the parent’s stated components without adding a missing factual element. Therefore the parent claim is supported relative to the supplied evidence.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 526,
+      "completion_tokens": 3136,
+      "total_tokens": 3662,
+      "cost": 0.002369591,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 227,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002369591,
+        "upstream_inference_prompt_cost": 1.7591e-05,
+        "upstream_inference_completions_cost": 0.002352
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3059,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "OpenInference",
+    "endpoint_id": "gen-1795706326-WTBr0ztfHXSaDDJck55U",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 27.845,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [],
+          "rationale": "The parent claim is a conjunction of two components: the law applied to private employee unions and the law applied to public. Both child assessments mark those components as supported, and the decomposition covers the parent’s stated components without adding a missing factual element. Therefore the parent claim is supported relative to the supplied evidence."
+        },
+        "raw": "{\"label\":\"supported\",\"evidence_ids\":[],\"rationale\":\"The parent claim is a conjunction of two components: the law applied to private employee unions and the law applied to public. Both child assessments mark those components as supported, and the decomposition covers the parent’s stated components without adding a missing factual element. Therefore the parent claim is supported relative to the supplied evidence.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 526,
+          "completion_tokens": 3136,
+          "total_tokens": 3662,
+          "cost": 0.002369591,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 227,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002369591,
+            "upstream_inference_prompt_cost": 1.7591e-05,
+            "upstream_inference_completions_cost": 0.002352
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3059,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "OpenInference",
+        "endpoint_id": "gen-1795706326-WTBr0ztfHXSaDDJck55U",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 27.845,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

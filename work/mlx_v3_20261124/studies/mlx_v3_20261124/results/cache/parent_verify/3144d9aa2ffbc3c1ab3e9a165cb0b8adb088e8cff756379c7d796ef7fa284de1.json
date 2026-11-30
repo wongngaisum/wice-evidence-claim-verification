@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_vote_qwen_mistral_openrouter_dev349",
+    "condition": "J5_child_vote_qwen_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02203"
+  },
+  "cache_key_hash": "3144d9aa2ffbc3c1ab3e9a165cb0b8adb088e8cff756379c7d796ef7fa284de1",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        42,
+        45
+      ],
+      "rationale": "The decomposition preserves all factual components of the parent claim: debut date, start, 2-1 loss to Real Salt Lake, 8 saves, and 2 goals allowed. The supplied evidence does not establish these specific match facts. Evidence [42] only reports 25 saves in 2018, not 8 saves, and [45] only provides GAA, not goals allowed; no shown evidence confirms the August 4, 2018 debut, the start, or the 2-1 loss. Therefore the parent claim is not supported by the retrieved evidence."
+    },
+    "raw": "{\"label\":\"not_supported\",\"evidence_ids\":[42,45],\"rationale\":\"The decomposition preserves all factual components of the parent claim: debut date, start, 2-1 loss to Real Salt Lake, 8 saves, and 2 goals allowed. The supplied evidence does not establish these specific match facts. Evidence [42] only reports 25 saves in 2018, not 8 saves, and [45] only provides GAA, not goals allowed; no shown evidence confirms the August 4, 2018 debut, the start, or the 2-1 loss. Therefore the parent claim is not supported by the retrieved evidence.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 752,
+      "completion_tokens": 3387,
+      "total_tokens": 4139,
+      "cost": 0.002085336,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002085336,
+        "upstream_inference_prompt_cost": 5.3136e-05,
+        "upstream_inference_completions_cost": 0.0020322
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3251,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795740329-0CH6lauRhVFItiNRDzPt",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 19.341,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            42,
+            45
+          ],
+          "rationale": "The decomposition preserves all factual components of the parent claim: debut date, start, 2-1 loss to Real Salt Lake, 8 saves, and 2 goals allowed. The supplied evidence does not establish these specific match facts. Evidence [42] only reports 25 saves in 2018, not 8 saves, and [45] only provides GAA, not goals allowed; no shown evidence confirms the August 4, 2018 debut, the start, or the 2-1 loss. Therefore the parent claim is not supported by the retrieved evidence."
+        },
+        "raw": "{\"label\":\"not_supported\",\"evidence_ids\":[42,45],\"rationale\":\"The decomposition preserves all factual components of the parent claim: debut date, start, 2-1 loss to Real Salt Lake, 8 saves, and 2 goals allowed. The supplied evidence does not establish these specific match facts. Evidence [42] only reports 25 saves in 2018, not 8 saves, and [45] only provides GAA, not goals allowed; no shown evidence confirms the August 4, 2018 debut, the start, or the 2-1 loss. Therefore the parent claim is not supported by the retrieved evidence.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 752,
+          "completion_tokens": 3387,
+          "total_tokens": 4139,
+          "cost": 0.002085336,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002085336,
+            "upstream_inference_prompt_cost": 5.3136e-05,
+            "upstream_inference_completions_cost": 0.0020322
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3251,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795740329-0CH6lauRhVFItiNRDzPt",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 19.341,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    42,
+    45
+  ]
+}

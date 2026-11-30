@@ -1,0 +1,106 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03613"
+  },
+  "cache_key_hash": "0d6735f6b7491109a5e6abf3f2146390b3eb8e7240e642d99c1daf812724c09f",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        51,
+        57
+      ],
+      "rationale": "Evidence [51] confirms bike ride, hearing Heartbreak Hotel, and rock 'n' roll epiphany, but does not date it to early 1956 or attribute the song to Elvis; [57] only shows later rock 'n' roll interest.",
+      "audit": [
+        {
+          "component": "He had a rock 'n' roll epiphany in early 1956",
+          "status": "partially_supported",
+          "evidence_ids": [
+            51
+          ]
+        },
+        {
+          "component": "While riding his bicycle, he heard 'Heartbreak Hotel' playing from a nearby house",
+          "status": "supported",
+          "evidence_ids": [
+            51
+          ]
+        },
+        {
+          "component": "The song was Elvis Presley's 'Heartbreak Hotel'",
+          "status": "not_supported",
+          "evidence_ids": [
+            51,
+            57
+          ]
+        },
+        {
+          "component": "The song piqued his interest in rock and roll",
+          "status": "supported",
+          "evidence_ids": [
+            51,
+            57
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[51,57],\"rationale\":\"Evidence [51] confirms bike ride, hearing Heartbreak Hotel, and rock 'n' roll epiphany, but does not date it to early 1956 or attribute the song to Elvis; [57] only shows later rock 'n' roll interest.\",\"audit\":[{\"component\":\"He had a rock 'n' roll epiphany in early 1956\",\"status\":\"partially_supported\",\"evidence_ids\":[51]},{\"component\":\"While riding his bicycle, he heard 'Heartbreak Hotel' playing from a nearby house\",\"status\":\"supported\",\"evidence_ids\":[51]},{\"component\":\"The song was Elvis Presley's 'Heartbreak Hotel'\",\"status\":\"not_supported\",\"evidence_ids\":[51,57]},{\"component\":\"The song piqued his interest in rock and roll\",\"status\":\"supported\",\"evidence_ids\":[51,57]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 678,
+      "completion_tokens": 2027,
+      "total_tokens": 2705,
+      "cost": 0.00256092,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00256092,
+        "upstream_inference_prompt_cost": 0.00012852,
+        "upstream_inference_completions_cost": 0.0024324
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1833,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Venice",
+    "endpoint_id": "gen-1795534802-xqYE8Y1VHWzUsdCwQS3G",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.387,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    51,
+    57,
+    67,
+    74,
+    49
+  ]
+}

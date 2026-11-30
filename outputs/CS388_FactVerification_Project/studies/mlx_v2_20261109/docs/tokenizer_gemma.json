@@ -1,0 +1,43 @@
+{
+  "model": {
+    "repo": "mlx-community/gemma-3-text-12b-it-4bit",
+    "revision": "83eda451975103fff6f11e97bf75cd0f1c61af2c",
+    "path": "/Users/wongngaisum/Documents/Codex/2026-11-04/autonomous-research-and-implementation-task-cs388-2/outputs/CS388_FactVerification_Project/models/mlx_v2/gemma",
+    "parameters_billion": 12,
+    "license": "gemma",
+    "quantization": {
+      "group_size": 64,
+      "bits": 4
+    },
+    "hashes": {
+      "added_tokens.json": "50b2f405ba56a26d4913fd772089992252d7f942123cc0a034d96424221ba946",
+      "tokenizer_config.json": "bfe25c2735e395407beb78456ea9a6984a1f00d8c16fa04a8b75f2a614cf53e1",
+      "special_tokens_map.json": "2f7b0adf4fb469770bb1490e3e35df87b1dc578246c5e7e6fc76ecf33213a397",
+      "model-00001-of-00002.safetensors": "c2c27928109500639b11e312e02563039dddbffb12da5926e8819b5dfeb84a88",
+      "config.json": "4c9fe5c1c2e72cc8c9dd0d7d7f5a863de7a273ed2d013ff7c9459707257c27b5",
+      "tokenizer.json": "4667f2089529e8e7657cfb6d1c19910ae71ff5f28aa7ab2ff2763330affad795",
+      "tokenizer.model": "1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c",
+      "README.md": "e60d14424648d155cfb02a8939f9f283ba7376df5e61344deedc95c01007a86c",
+      "model-00002-of-00002.safetensors": "7945a54eff12ef4023292933e8443090a27f85840f975e42b6a7d676c0501304",
+      "model.safetensors.index.json": "59605bf538aa43010f2fcb575096f851ab1e635ba51787caeb4fe2cdc0f60702"
+    },
+    "lineage": "mlx-community/gemma-3-12b-it-bf16",
+    "model_type": "gemma3"
+  },
+  "versions": {
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.22.1",
+    "tokenizers": "0.23.3"
+  },
+  "chat_template": "{{ bos_token }}\n{%- if messages[0]['role'] == 'system' -%}\n    {%- if messages[0]['content'] is string -%}\n        {%- set first_user_prefix = messages[0]['content'] + '\n\n' -%}\n    {%- else -%}\n        {%- set first_user_prefix = messages[0]['content'][0]['text'] + '\n\n' -%}\n    {%- endif -%}\n    {%- set loop_messages = messages[1:] -%}\n{%- else -%}\n    {%- set first_user_prefix = \"\" -%}\n    {%- set loop_messages = messages -%}\n{%- endif -%}\n{%- for message in loop_messages -%}\n    {%- if (message['role'] == 'user') != (loop.index0 % 2 == 0) -%}\n        {{ raise_exception(\"Conversation roles must alternate user/assistant/user/assistant/...\") }}\n    {%- endif -%}\n    {%- if (message['role'] == 'assistant') -%}\n        {%- set role = \"model\" -%}\n    {%- else -%}\n        {%- set role = message['role'] -%}\n    {%- endif -%}\n    {{ '<start_of_turn>' + role + '\n' + (first_user_prefix if loop.first else \"\") }}\n    {%- if message['content'] is string -%}\n        {{ message['content'] | trim }}\n    {%- elif message['content'] is iterable -%}\n        {%- for item in message['content'] -%}\n            {%- if item['type'] == 'image' -%}\n                {{ '<start_of_image>' }}\n            {%- elif item['type'] == 'text' -%}\n                {{ item['text'] | trim }}\n            {%- endif -%}\n        {%- endfor -%}\n    {%- else -%}\n        {{ raise_exception(\"Invalid content type\") }}\n    {%- endif -%}\n    {{ '<end_of_turn>\n' }}\n{%- endfor -%}\n{%- if add_generation_prompt -%}\n    {{'<start_of_turn>model\n'}}\n{%- endif -%}\n",
+  "bos_token": "<bos>",
+  "eos_token": "<eos>",
+  "eos_token_ids": [
+    1,
+    106
+  ],
+  "user_only_messages": true,
+  "enable_thinking": "not applicable",
+  "device": "Device(gpu, 0)"
+}

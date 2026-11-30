@@ -1,0 +1,157 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04119"
+  },
+  "cache_key_hash": "85fda1b2351941d39cb675ebc946927d747e956c08a072f08c3dc4411879ab2b",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        7,
+        17,
+        5
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence establishes the daily SiriusXM show and its name, but not the year 2018."
+    },
+    "raw": "{\"evidence_ids\": [7, 17, 5], \"label\": \"partially_supported\" \n  , \"rationale\": \"Evidence establishes the daily SiriusXM show and its name, but not the year 2018.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 702,
+      "completion_tokens": 761,
+      "total_tokens": 1463,
+      "cost": 0.000536894,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000536894,
+        "upstream_inference_prompt_cost": 4.2244e-05,
+        "upstream_inference_completions_cost": 0.00049465
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 710,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795576057-PnoruVCER8pTqORQFeVh",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.55,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 2
+  },
+  "evidence_ids_presented": [
+    7,
+    17,
+    5,
+    14,
+    0
+  ],
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 57.292,
+        "validation_error": "Expecting ',' delimiter: line 1 column 67 (char 66)",
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "parse_retry_1",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            7,
+            17,
+            5
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence establishes the daily SiriusXM show and its name, but not the year 2018."
+        },
+        "raw": "{\"evidence_ids\": [7, 17, 5], \"label\": \"partially_supported\" \n  , \"rationale\": \"Evidence establishes the daily SiriusXM show and its name, but not the year 2018.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 702,
+          "completion_tokens": 761,
+          "total_tokens": 1463,
+          "cost": 0.000536894,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 512,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000536894,
+            "upstream_inference_prompt_cost": 4.2244e-05,
+            "upstream_inference_completions_cost": 0.00049465
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 710,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795576057-PnoruVCER8pTqORQFeVh",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 4.55,
+        "validation_error": null,
+        "request_max_tokens": 32768,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 2
+}

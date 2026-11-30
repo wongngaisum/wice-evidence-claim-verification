@@ -1,0 +1,76 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01523"
+  },
+  "cache_key_hash": "8b77f442eb1af68ac4754b8ae69016a95dfccf9fbfc3c6d1a4f93e87d50eabc4",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        6,
+        10,
+        12,
+        13
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence establishes the date, Stewart's withdrawal from the Cheez-It 355 at The Glen, the prior-day sprint car incident, and that Regan Smith started in his place. However, it does not establish that Smith was specifically 'hired' to replace Stewart."
+    },
+    "raw": "{ \"evidence_ids\": [6, 10, 12, 13], \"label\": \"partially_supported\" , \"rationale\": \"The evidence establishes the date, Stewart's withdrawal from the Cheez-It 355 at The Glen, the prior-day sprint car incident, and that Regan Smith started in his place. However, it does not establish that Smith was specifically 'hired' to replace Stewart.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 357,
+      "completion_tokens": 6686,
+      "total_tokens": 7043,
+      "cost": 0.004390946,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004390946,
+        "upstream_inference_prompt_cost": 4.5046e-05,
+        "upstream_inference_completions_cost": 0.0043459
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6596,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795537268-rP5iHruRMHlwGOSEaLzn",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 41.626,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    6,
+    10,
+    12,
+    13,
+    17
+  ]
+}

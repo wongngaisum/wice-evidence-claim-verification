@@ -1,0 +1,157 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_confirmation200",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train45903"
+  },
+  "cache_key_hash": "d1a58625b0c6a7cd0aa3c9a963912f3074b8b08135832ff5ef9b62a3c83df66f",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        9,
+        76,
+        87
+      ],
+      "rationale": "[9] establishes that Santa Cruz County offers 29 miles of beaches, and [76]/[87] support the presence of wide beaches. However, the claim’s “over 29 miles” and “wide coastline” are not fully established by the shown evidence."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [9, 76, 87], \"rationale\": \"[9] establishes that Santa Cruz County offers 29 miles of beaches, and [76]/[87] support the presence of wide beaches. However, the claim’s “over 29 miles” and “wide coastline” are not fully established by the shown evidence.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 269,
+      "completion_tokens": 653,
+      "total_tokens": 922,
+      "cost": 0.000483435,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000483435,
+        "upstream_inference_prompt_cost": 5.2455e-05,
+        "upstream_inference_completions_cost": 0.00043098
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 569,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795858180-pUMY4dJ1oufkqCSDBuD2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.801,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 2
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 113.593,
+        "validation_error": "Expecting ',' delimiter: line 1 column 33 (char 32)",
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "parse_retry_1",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            9,
+            76,
+            87
+          ],
+          "rationale": "[9] establishes that Santa Cruz County offers 29 miles of beaches, and [76]/[87] support the presence of wide beaches. However, the claim’s “over 29 miles” and “wide coastline” are not fully established by the shown evidence."
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [9, 76, 87], \"rationale\": \"[9] establishes that Santa Cruz County offers 29 miles of beaches, and [76]/[87] support the presence of wide beaches. However, the claim’s “over 29 miles” and “wide coastline” are not fully established by the shown evidence.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 269,
+          "completion_tokens": 653,
+          "total_tokens": 922,
+          "cost": 0.000483435,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000483435,
+            "upstream_inference_prompt_cost": 5.2455e-05,
+            "upstream_inference_completions_cost": 0.00043098
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 569,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795858180-pUMY4dJ1oufkqCSDBuD2",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.801,
+        "validation_error": null,
+        "request_max_tokens": 32768,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 2,
+  "evidence_ids_presented": [
+    9,
+    76,
+    7,
+    87,
+    117
+  ]
+}

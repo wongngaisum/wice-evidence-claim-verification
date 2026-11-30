@@ -1,0 +1,192 @@
+{
+  "fit_split": "remaining Train excluding confirmation and smoke",
+  "fit_n": 1054,
+  "fit_counts": {
+    "partially_supported": 530,
+    "supported": 385,
+    "not_supported": 139
+  },
+  "selected_constant_label": "partially_supported",
+  "posthoc_diagnostic": true,
+  "model_calls": 0,
+  "cohorts": {
+    "dev": {
+      "n": 349,
+      "accuracy": 0.5472779369627507,
+      "macro_f1": 0.23580246913580247,
+      "per_class": {
+        "supported": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 115.0
+        },
+        "partially_supported": {
+          "precision": 0.5472779369627507,
+          "recall": 1.0,
+          "f1-score": 0.7074074074074074,
+          "support": 191.0
+        },
+        "not_supported": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 43.0
+        }
+      },
+      "confusion_labels": [
+        "supported",
+        "partially_supported",
+        "not_supported",
+        "__invalid__"
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          115,
+          0,
+          0
+        ],
+        [
+          0,
+          191,
+          0,
+          0
+        ],
+        [
+          0,
+          43,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "invalid_predictions": 0,
+      "instruction_noncompliance": 0,
+      "model_calls": 0,
+      "new_model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "model_calls_per_parent": 0.0,
+      "input_tokens_per_parent": 0.0,
+      "output_tokens_per_parent": 0.0,
+      "supported_claim_regressions": {
+        "C_plurality_dev": {
+          "baseline_correct_supported": 38,
+          "all_regressions": 0,
+          "valid_label_downgrades": 0,
+          "invalid_outputs": 0,
+          "rate": 0.0,
+          "parent_ids": []
+        },
+        "D2_A1_qwen_dev": {
+          "baseline_correct_supported": 38,
+          "all_regressions": 6,
+          "valid_label_downgrades": 6,
+          "invalid_outputs": 0,
+          "rate": 0.15789473684210525,
+          "parent_ids": [
+            "dev03784",
+            "dev01863",
+            "dev02041",
+            "dev02271",
+            "dev02246",
+            "dev03832"
+          ]
+        }
+      }
+    },
+    "confirmation": {
+      "n": 200,
+      "accuracy": 0.5,
+      "macro_f1": 0.2222222222222222,
+      "per_class": {
+        "supported": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 73.0
+        },
+        "partially_supported": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1-score": 0.6666666666666666,
+          "support": 100.0
+        },
+        "not_supported": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 27.0
+        }
+      },
+      "confusion_labels": [
+        "supported",
+        "partially_supported",
+        "not_supported",
+        "__invalid__"
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          73,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          27,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "invalid_predictions": 0,
+      "instruction_noncompliance": 0,
+      "model_calls": 0,
+      "new_model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "model_calls_per_parent": 0.0,
+      "input_tokens_per_parent": 0.0,
+      "output_tokens_per_parent": 0.0,
+      "supported_claim_regressions": {
+        "C_plurality_confirmation": {
+          "baseline_correct_supported": 18,
+          "all_regressions": 0,
+          "valid_label_downgrades": 0,
+          "invalid_outputs": 0,
+          "rate": 0.0,
+          "parent_ids": []
+        },
+        "D2_A1_qwen_confirmation": {
+          "baseline_correct_supported": 18,
+          "all_regressions": 2,
+          "valid_label_downgrades": 2,
+          "invalid_outputs": 0,
+          "rate": 0.1111111111111111,
+          "parent_ids": [
+            "train28804",
+            "train45230"
+          ]
+        }
+      }
+    }
+  }
+}

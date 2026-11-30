@@ -1,0 +1,100 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00866"
+  },
+  "cache_key_hash": "b4fdc973d96dd99233d1eb1edbdad562f126dadc079a181f551a39ca5440f4d5",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        29,
+        8,
+        2
+      ],
+      "rationale": "[29] says eMOTIVe hits stores on Election Day, November 2; [8] identifies APC's third album as eMOTIVe; [2] dates the article to 2004. This supports all components.",
+      "audit": [
+        {
+          "component": "The band's third album is eMOTIVe",
+          "status": "supported",
+          "evidence_ids": [
+            8
+          ]
+        },
+        {
+          "component": "Released on November 2, 2004",
+          "status": "supported",
+          "evidence_ids": [
+            29,
+            2
+          ]
+        },
+        {
+          "component": "Date was U.S. Presidential Election Day",
+          "status": "supported",
+          "evidence_ids": [
+            29,
+            2
+          ]
+        }
+      ]
+    },
+    "raw": "{ \"label\": \"supported\", \"evidence_ids\": [29, 8, 2], \"rationale\": \"[29] says eMOTIVe hits stores on Election Day, November 2; [8] identifies APC's third album as eMOTIVe; [2] dates the article to 2004. This supports all components.\", \"audit\": [ {\"component\": \"The band's third album is eMOTIVe\", \"status\": \"supported\", \"evidence_ids\": [8]}, {\"component\": \"Released on November 2, 2004\", \"status\": \"supported\", \"evidence_ids\": [29, 2]}, {\"component\": \"Date was U.S. Presidential Election Day\", \"status\": \"supported\", \"evidence_ids\": [29, 2]} ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 347,
+      "completion_tokens": 5421,
+      "total_tokens": 5768,
+      "cost": 0.003288341,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003288341,
+        "upstream_inference_prompt_cost": 3.5741e-05,
+        "upstream_inference_completions_cost": 0.0032526
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5248,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795532098-qvPqEmV8OPh2UliixLQB",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 48.731,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    29,
+    4,
+    8,
+    2,
+    27
+  ]
+}

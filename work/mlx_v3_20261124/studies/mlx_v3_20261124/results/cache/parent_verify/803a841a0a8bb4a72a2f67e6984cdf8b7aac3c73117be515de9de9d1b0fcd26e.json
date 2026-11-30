@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_scope_openrouter_dev349",
+    "condition": "J5_prompt_scope",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02638"
+  },
+  "cache_key_hash": "803a841a0a8bb4a72a2f67e6984cdf8b7aac3c73117be515de9de9d1b0fcd26e",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [],
+      "label": "supported",
+      "rationale": "Child 1 establishes she voted against the 13% CEO salary increase. Child 2 establishes that all but one member voted in favor, so she was the only member voting against. Child 0's not_supported label is overly strict: voting on the exchange board motion and being the sole dissenter implies she was a member. The November 2013 date is mentioned in child 0's evidence. Thus all components are established. No integer evidence IDs were provided."
+    },
+    "raw": "{\n  \"evidence_ids\": [],\n  \"label\": \"supported\",\n  \"rationale\": \"Child 1 establishes she voted against the 13% CEO salary increase. Child 2 establishes that all but one member voted in favor, so she was the only member voting against. Child 0's not_supported label is overly strict: voting on the exchange board motion and being the sole dissenter implies she was a member. The November 2013 date is mentioned in child 0's evidence. Thus all components are established. No integer evidence IDs were provided.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 510,
+      "completion_tokens": 6818,
+      "total_tokens": 7328,
+      "cost": 0.003887592,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003887592,
+        "upstream_inference_prompt_cost": 2.1786e-05,
+        "upstream_inference_completions_cost": 0.003865806
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6701,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795738586-Rd7bEtZXtd3smLSsFYTI",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 26.567,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [],
+          "label": "supported",
+          "rationale": "Child 1 establishes she voted against the 13% CEO salary increase. Child 2 establishes that all but one member voted in favor, so she was the only member voting against. Child 0's not_supported label is overly strict: voting on the exchange board motion and being the sole dissenter implies she was a member. The November 2013 date is mentioned in child 0's evidence. Thus all components are established. No integer evidence IDs were provided."
+        },
+        "raw": "{\n  \"evidence_ids\": [],\n  \"label\": \"supported\",\n  \"rationale\": \"Child 1 establishes she voted against the 13% CEO salary increase. Child 2 establishes that all but one member voted in favor, so she was the only member voting against. Child 0's not_supported label is overly strict: voting on the exchange board motion and being the sole dissenter implies she was a member. The November 2013 date is mentioned in child 0's evidence. Thus all components are established. No integer evidence IDs were provided.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 510,
+          "completion_tokens": 6818,
+          "total_tokens": 7328,
+          "cost": 0.003887592,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.003887592,
+            "upstream_inference_prompt_cost": 2.1786e-05,
+            "upstream_inference_completions_cost": 0.003865806
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 6701,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795738586-Rd7bEtZXtd3smLSsFYTI",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 26.567,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

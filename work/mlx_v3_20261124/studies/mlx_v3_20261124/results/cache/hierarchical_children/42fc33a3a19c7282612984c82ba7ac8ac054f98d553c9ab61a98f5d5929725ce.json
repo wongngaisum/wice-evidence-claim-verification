@@ -1,0 +1,151 @@
+{
+  "cache_key": {
+    "experiment_id": "H2_openrouter_dev349",
+    "condition": "H2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02628",
+    "child_id": "dev02628-2"
+  },
+  "cache_key_hash": "42fc33a3a19c7282612984c82ba7ac8ac054f98d553c9ab61a98f5d5929725ce",
+  "prediction": "partially_supported",
+  "success": true,
+  "attempts": [
+    {
+      "phase": "initial",
+      "request_max_tokens": 4096,
+      "reasoning_effort": null,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 356,
+        "completion_tokens": 336,
+        "total_tokens": 692,
+        "cost": 0.00051,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00051,
+          "upstream_inference_prompt_cost": 0.0001068,
+          "upstream_inference_completions_cost": 0.0004032
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 329,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Modal",
+      "validation_error": null,
+      "raw_response": {
+        "parsed": {
+          "evidence_ids": [
+            328
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence says Cerys is Howard's doctor girlfriend, supporting that she is a doctor, but it does not establish she is his wife."
+        },
+        "raw": "{\"evidence_ids\":[328],\"label\":\"partially_supported\",\"rationale\":\"Evidence says Cerys is Howard's doctor girlfriend, supporting that she is a doctor, but it does not establish she is his wife.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 356,
+          "completion_tokens": 336,
+          "total_tokens": 692,
+          "cost": 0.00051,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00051,
+            "upstream_inference_prompt_cost": 0.0001068,
+            "upstream_inference_completions_cost": 0.0004032
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 329,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Modal",
+        "endpoint_id": "gen-1795525870-oJ6KKla4JZMwPPpUNxku",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.59,
+        "validation_error": null,
+        "request_max_tokens": 4096,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "failure_reasons": [],
+  "attempt_count": 1,
+  "final_response": {
+    "parsed": {
+      "evidence_ids": [
+        328
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence says Cerys is Howard's doctor girlfriend, supporting that she is a doctor, but it does not establish she is his wife."
+    },
+    "raw": "{\"evidence_ids\":[328],\"label\":\"partially_supported\",\"rationale\":\"Evidence says Cerys is Howard's doctor girlfriend, supporting that she is a doctor, but it does not establish she is his wife.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 356,
+      "completion_tokens": 336,
+      "total_tokens": 692,
+      "cost": 0.00051,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00051,
+        "upstream_inference_prompt_cost": 0.0001068,
+        "upstream_inference_completions_cost": 0.0004032
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 329,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Modal",
+    "endpoint_id": "gen-1795525870-oJ6KKla4JZMwPPpUNxku",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.59,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "validation_status": {
+      "json_ok": true,
+      "schema_ok": true,
+      "semantic_ok": true,
+      "errors": []
+    }
+  }
+}

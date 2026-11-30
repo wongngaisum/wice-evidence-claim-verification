@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_qwen_openrouter_dev349",
+    "condition": "J5_child_qwen",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04471"
+  },
+  "cache_key_hash": "80d5fb2bc9d9912ff3f8e0a41c7e42e0402d584b11a27830555c470c08aad374",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The parent claim has two factual components. The first component, that Wellington was chosen for its central location, is not supported by the shown evidence. The second component is only partially supported: the evidence confirms Parliament's first Wellington sitting, but the supplied snippets omit the 1865 date. Therefore, some but not all of the parent claim's factual content is established."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The parent claim has two factual components. The first component, that Wellington was chosen for its central location, is not supported by the shown evidence. The second component is only partially supported: the evidence confirms Parliament's first Wellington sitting, but the supplied snippets omit the 1865 date. Therefore, some but not all of the parent claim's factual content is established.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 369,
+      "completion_tokens": 1212,
+      "total_tokens": 1581,
+      "cost": 0.000765207,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000765207,
+        "upstream_inference_prompt_cost": 3.8007e-05,
+        "upstream_inference_completions_cost": 0.0007272
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1113,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795739882-jtOC2Gwxu1cX0UjaJTq2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.833,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The parent claim has two factual components. The first component, that Wellington was chosen for its central location, is not supported by the shown evidence. The second component is only partially supported: the evidence confirms Parliament's first Wellington sitting, but the supplied snippets omit the 1865 date. Therefore, some but not all of the parent claim's factual content is established."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The parent claim has two factual components. The first component, that Wellington was chosen for its central location, is not supported by the shown evidence. The second component is only partially supported: the evidence confirms Parliament's first Wellington sitting, but the supplied snippets omit the 1865 date. Therefore, some but not all of the parent claim's factual content is established.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 369,
+          "completion_tokens": 1212,
+          "total_tokens": 1581,
+          "cost": 0.000765207,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000765207,
+            "upstream_inference_prompt_cost": 3.8007e-05,
+            "upstream_inference_completions_cost": 0.0007272
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1113,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795739882-jtOC2Gwxu1cX0UjaJTq2",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 7.833,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

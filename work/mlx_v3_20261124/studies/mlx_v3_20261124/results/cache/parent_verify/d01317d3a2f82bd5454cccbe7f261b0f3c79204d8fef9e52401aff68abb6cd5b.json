@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_openrouter_dev349",
+    "condition": "J3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02061"
+  },
+  "cache_key_hash": "d01317d3a2f82bd5454cccbe7f261b0f3c79204d8fef9e52401aff68abb6cd5b",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        278,
+        151
+      ],
+      "rationale": "The location component is supported: [278] states the 2018 ICC Women's World T20 was in the Caribbean, i.e. the West Indies. However, the evidence does not identify 'she' or establish that the naming occurred in October 2018; [278][151] only announce India's squad. Thus some but not all factual content in the parent claim is established."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[278,151],\"rationale\":\"The location component is supported: [278] states the 2018 ICC Women's World T20 was in the Caribbean, i.e. the West Indies. However, the evidence does not identify 'she' or establish that the naming occurred in October 2018; [278][151] only announce India's squad. Thus some but not all factual content in the parent claim is established.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 656,
+      "completion_tokens": 1038,
+      "total_tokens": 1694,
+      "cost": 0.000813,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000813,
+        "upstream_inference_prompt_cost": 0.00012792,
+        "upstream_inference_completions_cost": 0.00068508
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 938,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795707687-HGX3q8y4CGvaX5NMZ09F",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.454,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            278,
+            151
+          ],
+          "rationale": "The location component is supported: [278] states the 2018 ICC Women's World T20 was in the Caribbean, i.e. the West Indies. However, the evidence does not identify 'she' or establish that the naming occurred in October 2018; [278][151] only announce India's squad. Thus some but not all factual content in the parent claim is established."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[278,151],\"rationale\":\"The location component is supported: [278] states the 2018 ICC Women's World T20 was in the Caribbean, i.e. the West Indies. However, the evidence does not identify 'she' or establish that the naming occurred in October 2018; [278][151] only announce India's squad. Thus some but not all factual content in the parent claim is established.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 656,
+          "completion_tokens": 1038,
+          "total_tokens": 1694,
+          "cost": 0.000813,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000813,
+            "upstream_inference_prompt_cost": 0.00012792,
+            "upstream_inference_completions_cost": 0.00068508
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 938,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795707687-HGX3q8y4CGvaX5NMZ09F",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.454,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    148,
+    149,
+    151,
+    175,
+    278
+  ]
+}

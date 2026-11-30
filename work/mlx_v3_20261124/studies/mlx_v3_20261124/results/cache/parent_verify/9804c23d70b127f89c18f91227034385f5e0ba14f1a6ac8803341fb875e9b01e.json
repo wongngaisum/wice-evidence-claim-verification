@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_off_openrouter_confirmation200",
+    "condition": "L2_off",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train32924"
+  },
+  "cache_key_hash": "9804c23d70b127f89c18f91227034385f5e0ba14f1a6ac8803341fb875e9b01e",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        69,
+        85
+      ],
+      "label": "partially_supported",
+      "rationale": "The claim states 86% of global palladium production was used in automotive catalytic converters, but the cited evidence says approximately 83% of global palladium consumption was used for that purpose. The percentage and production-vs-consumption distinction are not fully established, and the remaining usage categories are not supported by the shown evidence."
+    },
+    "raw": "{\n  \"evidence_ids\": [69, 85],\n  \"label\": \"partially_supported\"\n  \n  ,\"rationale\": \"The claim states 86% of global palladium production was used in automotive catalytic converters, but the cited evidence says approximately 83% of global palladium consumption was used for that purpose. The percentage and production-vs-consumption distinction are not fully established, and the remaining usage categories are not supported by the shown evidence.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 274,
+      "completion_tokens": 97,
+      "total_tokens": 371,
+      "cost": 9.2326e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 9.2326e-05,
+        "upstream_inference_prompt_cost": 2.9276e-05,
+        "upstream_inference_completions_cost": 6.305e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795864105-9vnivSuoljVX8i2otc37",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 0.717,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": "none",
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "reasoning",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            69,
+            85
+          ],
+          "label": "partially_supported",
+          "rationale": "The claim states 86% of global palladium production was used in automotive catalytic converters, but the cited evidence says approximately 83% of global palladium consumption was used for that purpose. The percentage and production-vs-consumption distinction are not fully established, and the remaining usage categories are not supported by the shown evidence."
+        },
+        "raw": "{\n  \"evidence_ids\": [69, 85],\n  \"label\": \"partially_supported\"\n  \n  ,\"rationale\": \"The claim states 86% of global palladium production was used in automotive catalytic converters, but the cited evidence says approximately 83% of global palladium consumption was used for that purpose. The percentage and production-vs-consumption distinction are not fully established, and the remaining usage categories are not supported by the shown evidence.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 274,
+          "completion_tokens": 97,
+          "total_tokens": 371,
+          "cost": 9.2326e-05,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 9.2326e-05,
+            "upstream_inference_prompt_cost": 2.9276e-05,
+            "upstream_inference_completions_cost": 6.305e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795864105-9vnivSuoljVX8i2otc37",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 0.717,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": "none",
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "reasoning",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    69,
+    85,
+    64,
+    71,
+    143
+  ]
+}

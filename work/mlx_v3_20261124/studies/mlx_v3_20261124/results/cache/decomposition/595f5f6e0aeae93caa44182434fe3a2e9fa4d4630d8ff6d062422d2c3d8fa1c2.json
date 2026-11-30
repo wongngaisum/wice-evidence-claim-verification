@@ -1,0 +1,107 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00116"
+  },
+  "cache_key_hash": "595f5f6e0aeae93caa44182434fe3a2e9fa4d4630d8ff6d062422d2c3d8fa1c2",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Kate Winslet received a nomination for a Primetime Emmy Award.",
+        "source_span": "She received a Primetime Emmy Award ... nomination",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "2",
+        "text": "Kate Winslet's Primetime Emmy Award nomination was in the category Outstanding Guest Actress in a Comedy Series.",
+        "source_span": "for Outstanding Guest Actress in a Comedy Series nomination",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "3",
+        "text": "Kate Winslet's Primetime Emmy Award nomination was for her guest role in the British comedy sitcom Extras.",
+        "source_span": "discourse context: In 2005, Winslet took on a guest role in an episode of the British comedy sitcom Extras",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "context_anchor": "Extras"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Kate Winslet received a nomination for a Primetime Emmy Award.",
+          "source_span": "She received a Primetime Emmy Award ... nomination",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "2",
+          "text": "Kate Winslet's Primetime Emmy Award nomination was in the category Outstanding Guest Actress in a Comedy Series.",
+          "source_span": "for Outstanding Guest Actress in a Comedy Series nomination",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "3",
+          "text": "Kate Winslet's Primetime Emmy Award nomination was for her guest role in the British comedy sitcom Extras.",
+          "source_span": "discourse context: In 2005, Winslet took on a guest role in an episode of the British comedy sitcom Extras",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "context_anchor": "Extras"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"Kate Winslet received a nomination for a Primetime Emmy Award.\",\n      \"source_span\": \"She received a Primetime Emmy Award ... nomination\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"Kate Winslet's Primetime Emmy Award nomination was in the category Outstanding Guest Actress in a Comedy Series.\",\n      \"source_span\": \"for Outstanding Guest Actress in a Comedy Series nomination\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"Kate Winslet's Primetime Emmy Award nomination was for her guest role in the British comedy sitcom Extras.\",\n      \"source_span\": \"discourse context: In 2005, Winslet took on a guest role in an episode of the British comedy sitcom Extras\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\",\n      \"context_anchor\": \"Extras\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 404,
+      "completion_tokens": 7460,
+      "total_tokens": 7864,
+      "cost": 0.00482288,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00482288,
+        "upstream_inference_prompt_cost": 4.848e-05,
+        "upstream_inference_completions_cost": 0.0047744
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7202,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795613697-SebxYXSNUK1e08KJhD60",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 67.075,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

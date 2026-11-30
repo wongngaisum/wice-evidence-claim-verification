@@ -1,0 +1,91 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00025"
+  },
+  "cache_key_hash": "40774789215b7df13bee2d0718ccd5b0033f25d5b5acdbc12507e6087372811b",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "In 2015, Michelle Phan raised $100 million.",
+        "source_span": "The same year, she raised $100 million",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL"
+      },
+      {
+        "id": "2",
+        "text": "In 2015, the $100 million raised by Michelle Phan valued the company Ipsy at over $500 million.",
+        "source_span": "raised $100 million to value the company Ipsy at over $500 million",
+        "entities_resolved": true,
+        "logical_relation": "CAUSAL"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "In 2015, Michelle Phan raised $100 million.",
+          "source_span": "The same year, she raised $100 million",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL"
+        },
+        {
+          "id": "2",
+          "text": "In 2015, the $100 million raised by Michelle Phan valued the company Ipsy at over $500 million.",
+          "source_span": "raised $100 million to value the company Ipsy at over $500 million",
+          "entities_resolved": true,
+          "logical_relation": "CAUSAL"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"In 2015, Michelle Phan raised $100 million.\"\n    ,\n      \"source_span\": \"The same year, she raised $100 million\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"TEMPORAL\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"In 2015, the $100 million raised by Michelle Phan valued the company Ipsy at over $500 million.\"\n    ,\n      \"source_span\": \"raised $100 million to value the company Ipsy at over $500 million\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"CAUSAL\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 354,
+      "completion_tokens": 7419,
+      "total_tokens": 7773,
+      "cost": 0.00496557,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00496557,
+        "upstream_inference_prompt_cost": 6.903e-05,
+        "upstream_inference_completions_cost": 0.00489654
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7243,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795530844-X6tpr4L0tYwRFKoupxEl",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 32.122,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

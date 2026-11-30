@@ -1,0 +1,139 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J6_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00831"
+  },
+  "cache_key_hash": "8f3d0f0ff0ee19c1ca59117051350848a742a51d049edd59278ca3de0b046643",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        3,
+        4,
+        7
+      ],
+      "rationale": "Evidence [4], with date context from [3] (October 2, 2017), supports that 29 Russians were encircled by Tahrir al-Sham in Idlib earlier that month, i.e. September 2017. However, no evidence establishes that the Russian Ministry of Defence released a video in September 2017. Evidence [7] mentions Su-25 sorties and helicopters extracting soldiers, but it does not show a video or that two Su-25s helped rescue the encircled troops. Thus only part of the parent claim is supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [3, 4, 7],\n  \"rationale\": \"Evidence [4], with date context from [3] (October 2, 2017), supports that 29 Russians were encircled by Tahrir al-Sham in Idlib earlier that month, i.e. September 2017. However, no evidence establishes that the Russian Ministry of Defence released a video in September 2017. Evidence [7] mentions Su-25 sorties and helicopters extracting soldiers, but it does not show a video or that two Su-25s helped rescue the encircled troops. Thus only part of the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 937,
+      "completion_tokens": 2786,
+      "total_tokens": 3723,
+      "cost": 0.001731631,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 384,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001731631,
+        "upstream_inference_prompt_cost": 6.0031e-05,
+        "upstream_inference_completions_cost": 0.0016716
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2636,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795740928-upNBYSkmd8CvHmfGgu7y",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 16.021,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            3,
+            4,
+            7
+          ],
+          "rationale": "Evidence [4], with date context from [3] (October 2, 2017), supports that 29 Russians were encircled by Tahrir al-Sham in Idlib earlier that month, i.e. September 2017. However, no evidence establishes that the Russian Ministry of Defence released a video in September 2017. Evidence [7] mentions Su-25 sorties and helicopters extracting soldiers, but it does not show a video or that two Su-25s helped rescue the encircled troops. Thus only part of the parent claim is supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [3, 4, 7],\n  \"rationale\": \"Evidence [4], with date context from [3] (October 2, 2017), supports that 29 Russians were encircled by Tahrir al-Sham in Idlib earlier that month, i.e. September 2017. However, no evidence establishes that the Russian Ministry of Defence released a video in September 2017. Evidence [7] mentions Su-25 sorties and helicopters extracting soldiers, but it does not show a video or that two Su-25s helped rescue the encircled troops. Thus only part of the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 937,
+          "completion_tokens": 2786,
+          "total_tokens": 3723,
+          "cost": 0.001731631,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 384,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001731631,
+            "upstream_inference_prompt_cost": 6.0031e-05,
+            "upstream_inference_completions_cost": 0.0016716
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2636,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795740928-upNBYSkmd8CvHmfGgu7y",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 16.021,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    3,
+    13,
+    44,
+    36,
+    50,
+    7,
+    55,
+    53,
+    4,
+    52,
+    22
+  ]
+}

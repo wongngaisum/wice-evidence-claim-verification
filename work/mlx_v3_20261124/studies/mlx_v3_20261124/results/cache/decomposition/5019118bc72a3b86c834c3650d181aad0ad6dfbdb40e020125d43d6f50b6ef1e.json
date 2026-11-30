@@ -1,0 +1,118 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01455"
+  },
+  "cache_key_hash": "5019118bc72a3b86c834c3650d181aad0ad6dfbdb40e020125d43d6f50b6ef1e",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The film The Monk and the Fish has a specially created music score.",
+        "source_span": "The specially created music score",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "2",
+        "text": "Serge Besset created the music score for The Monk and the Fish.",
+        "source_span": "by Serge Besset",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "3",
+        "text": "The music score for The Monk and the Fish is based on \"La Follia\".",
+        "source_span": "is based on \"La Follia\"",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "4",
+        "text": "\"La Follia\" is by Arcangelo Corelli.",
+        "source_span": "\"La Follia\" by Arcangelo Corelli",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The film The Monk and the Fish has a specially created music score.",
+          "source_span": "The specially created music score",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "2",
+          "text": "Serge Besset created the music score for The Monk and the Fish.",
+          "source_span": "by Serge Besset",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "3",
+          "text": "The music score for The Monk and the Fish is based on \"La Follia\".",
+          "source_span": "is based on \"La Follia\"",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "4",
+          "text": "\"La Follia\" is by Arcangelo Corelli.",
+          "source_span": "\"La Follia\" by Arcangelo Corelli",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"The film The Monk and the Fish has a specially created music score.\",\n      \"source_span\": \"The specially created music score\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"Serge Besset created the music score for The Monk and the Fish.\",\n      \"source_span\": \"by Serge Besset\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"The music score for The Monk and the Fish is based on \\\"La Follia\\\".\",\n      \"source_span\": \"is based on \\\"La Follia\\\"\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"4\",\n      \"text\": \"\\\"La Follia\\\" is by Arcangelo Corelli.\",\n      \"source_span\": \"\\\"La Follia\\\" by Arcangelo Corelli\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 188,
+      "completion_tokens": 3481,
+      "total_tokens": 3669,
+      "cost": 0.00169344,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00169344,
+        "upstream_inference_prompt_cost": 2.256e-05,
+        "upstream_inference_completions_cost": 0.00167088
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3203,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795534077-F1qP4SfkFr6qUcXgvay3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 25.928,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

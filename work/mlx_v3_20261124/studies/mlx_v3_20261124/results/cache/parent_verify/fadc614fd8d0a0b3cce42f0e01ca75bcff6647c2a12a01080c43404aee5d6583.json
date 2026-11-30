@@ -1,0 +1,87 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_dev349",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01043"
+  },
+  "cache_key_hash": "fadc614fd8d0a0b3cce42f0e01ca75bcff6647c2a12a01080c43404aee5d6583",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        14
+      ],
+      "rationale": "Evidence 14 establishes that by the time police arrived, the members were gone, which supports the claim that the members left before police arrived. However, the evidence does not explicitly establish that police were called; it only states that police arrived. Therefore, only part of the claim is supported.",
+      "audit": [
+        {
+          "component": "Police were called",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Members left before police arrived",
+          "status": "supported",
+          "evidence_ids": [
+            14
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [14], \"rationale\": \"Evidence 14 establishes that by the time police arrived, the members were gone, which supports the claim that the members left before police arrived. However, the evidence does not explicitly establish that police were called; it only states that police arrived. Therefore, only part of the claim is supported.\", \"audit\": [{\"component\": \"Police were called\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Members left before police arrived\", \"status\": \"supported\", \"evidence_ids\": [14]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 498,
+      "completion_tokens": 643,
+      "total_tokens": 1141,
+      "cost": 0.000852792,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 232,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000852792,
+        "upstream_inference_prompt_cost": 8.1192e-05,
+        "upstream_inference_completions_cost": 0.0007716
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 510,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795528505-ZL5ui7BhI5hHZK1njEeK",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.513,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    14,
+    16,
+    6,
+    20,
+    22
+  ]
+}

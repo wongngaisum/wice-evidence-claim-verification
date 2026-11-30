@@ -1,0 +1,144 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_L3_openrouter_dev349",
+    "condition": "J3_L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00624"
+  },
+  "cache_key_hash": "c02d9dec2d1b36677a2b9b45bc22bc892fc49375af71babd5e8df89982ade6f0",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        11,
+        42,
+        1,
+        49
+      ],
+      "rationale": "The evidence establishes that Portola High School opened to 400 freshmen, all of whom are 9th-grade students, and the article date/text place the opening in 2016. However, the retrieved evidence does not explicitly establish that the opening was in fall 2016; the 'fall' temporal qualifier is not directly supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[11,42,1,49],\"rationale\":\"The evidence establishes that Portola High School opened to 400 freshmen, all of whom are 9th-grade students, and the article date/text place the opening in 2016. However, the retrieved evidence does not explicitly establish that the opening was in fall 2016; the 'fall' temporal qualifier is not directly supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 985,
+      "completion_tokens": 2687,
+      "total_tokens": 3672,
+      "cost": 0.002056709,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 227,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002056709,
+        "upstream_inference_prompt_cost": 4.1459e-05,
+        "upstream_inference_completions_cost": 0.00201525
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2594,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "OpenInference",
+    "endpoint_id": "gen-1795734904-mqfcHEVzyhpObkhFazAs",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 20.646,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            11,
+            42,
+            1,
+            49
+          ],
+          "rationale": "The evidence establishes that Portola High School opened to 400 freshmen, all of whom are 9th-grade students, and the article date/text place the opening in 2016. However, the retrieved evidence does not explicitly establish that the opening was in fall 2016; the 'fall' temporal qualifier is not directly supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[11,42,1,49],\"rationale\":\"The evidence establishes that Portola High School opened to 400 freshmen, all of whom are 9th-grade students, and the article date/text place the opening in 2016. However, the retrieved evidence does not explicitly establish that the opening was in fall 2016; the 'fall' temporal qualifier is not directly supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 985,
+          "completion_tokens": 2687,
+          "total_tokens": 3672,
+          "cost": 0.002056709,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 227,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002056709,
+            "upstream_inference_prompt_cost": 4.1459e-05,
+            "upstream_inference_completions_cost": 0.00201525
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2594,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "OpenInference",
+        "endpoint_id": "gen-1795734904-mqfcHEVzyhpObkhFazAs",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 20.646,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    10,
+    11,
+    12,
+    0,
+    1,
+    41,
+    42,
+    43,
+    49,
+    50,
+    51,
+    31,
+    32,
+    33
+  ]
+}

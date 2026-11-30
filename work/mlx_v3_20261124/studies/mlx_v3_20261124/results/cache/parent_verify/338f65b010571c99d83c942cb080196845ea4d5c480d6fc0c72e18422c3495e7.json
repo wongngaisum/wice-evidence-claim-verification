@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03421"
+  },
+  "cache_key_hash": "338f65b010571c99d83c942cb080196845ea4d5c480d6fc0c72e18422c3495e7",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [2] identifies ICRC 2016 as the IEEE International Conference on Rebooting Computing, and [4] establishes it was held 17-19 October 2016 at the Hilton San Diego/Del Mar, in Del Mar, California. Thus the conference identity and October 2016 date are supported. However, the evidence does not establish that it was a 'larger, open' conference, and it states the location as Del Mar, California rather than San Diego, California, so the parent claim is only partially supported."
+    },
+    "raw": "{\"evidence_ids\": [2, 4], \"label\": \"partially_supported\", \"rationale\": \"Evidence [2] identifies ICRC 2016 as the IEEE International Conference on Rebooting Computing, and [4] establishes it was held 17-19 October 2016 at the Hilton San Diego/Del Mar, in Del Mar, California. Thus the conference identity and October 2016 date are supported. However, the evidence does not establish that it was a 'larger, open' conference, and it states the location as Del Mar, California rather than San Diego, California, so the parent claim is only partially supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 568,
+      "completion_tokens": 868,
+      "total_tokens": 1436,
+      "cost": 0.0005169,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005169,
+        "upstream_inference_prompt_cost": 2.4744e-05,
+        "upstream_inference_completions_cost": 0.000492156
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 733,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733427-BZ2vSQwhvnwLWcEwHJMy",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.86,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            2,
+            4
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [2] identifies ICRC 2016 as the IEEE International Conference on Rebooting Computing, and [4] establishes it was held 17-19 October 2016 at the Hilton San Diego/Del Mar, in Del Mar, California. Thus the conference identity and October 2016 date are supported. However, the evidence does not establish that it was a 'larger, open' conference, and it states the location as Del Mar, California rather than San Diego, California, so the parent claim is only partially supported."
+        },
+        "raw": "{\"evidence_ids\": [2, 4], \"label\": \"partially_supported\", \"rationale\": \"Evidence [2] identifies ICRC 2016 as the IEEE International Conference on Rebooting Computing, and [4] establishes it was held 17-19 October 2016 at the Hilton San Diego/Del Mar, in Del Mar, California. Thus the conference identity and October 2016 date are supported. However, the evidence does not establish that it was a 'larger, open' conference, and it states the location as Del Mar, California rather than San Diego, California, so the parent claim is only partially supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 568,
+          "completion_tokens": 868,
+          "total_tokens": 1436,
+          "cost": 0.0005169,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0005169,
+            "upstream_inference_prompt_cost": 2.4744e-05,
+            "upstream_inference_completions_cost": 0.000492156
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 733,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795733427-BZ2vSQwhvnwLWcEwHJMy",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.86,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    2,
+    4
+  ]
+}

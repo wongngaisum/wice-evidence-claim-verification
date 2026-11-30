@@ -1,0 +1,103 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02060"
+  },
+  "cache_key_hash": "1ae24ef63ded5caab5cfef83fa8a10b4d92423e64e0c0056a95ae802c874276d",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        6,
+        7,
+        4,
+        3,
+        0
+      ],
+      "rationale": "Evidence shows Charlotte won CBB 2013 and finished ahead of Abz Love [6][7][4], but omits 13 September and does not explicitly state Love was CBB12 runner-up.",
+      "audit": [
+        {
+          "component": "Charlotte Crosby was winner / ahead of Abz Love",
+          "status": "supported",
+          "evidence_ids": [
+            6,
+            7,
+            4,
+            3,
+            0
+          ]
+        },
+        {
+          "component": "Love was CBB12 runner-up behind Crosby",
+          "status": "partially_supported",
+          "evidence_ids": [
+            7,
+            4
+          ]
+        },
+        {
+          "component": "Announced on 13 September",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[6,7,4,3,0],\"rationale\":\"Evidence shows Charlotte won CBB 2013 and finished ahead of Abz Love [6][7][4], but omits 13 September and does not explicitly state Love was CBB12 runner-up.\",\"audit\":[{\"component\":\"Charlotte Crosby was winner / ahead of Abz Love\",\"status\":\"supported\",\"evidence_ids\":[6,7,4,3,0]},{\"component\":\"Love was CBB12 runner-up behind Crosby\",\"status\":\"partially_supported\",\"evidence_ids\":[7,4]},{\"component\":\"Announced on 13 September\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 326,
+      "completion_tokens": 2276,
+      "total_tokens": 2602,
+      "cost": 0.001399178,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001399178,
+        "upstream_inference_prompt_cost": 3.3578e-05,
+        "upstream_inference_completions_cost": 0.0013656
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2124,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795533102-HyB9ge6E6H7vNXcA2aix",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.113,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    6,
+    3,
+    7,
+    0,
+    4
+  ]
+}

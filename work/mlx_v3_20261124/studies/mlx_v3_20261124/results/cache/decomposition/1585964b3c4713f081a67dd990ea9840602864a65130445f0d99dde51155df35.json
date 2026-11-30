@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03019"
+  },
+  "cache_key_hash": "1585964b3c4713f081a67dd990ea9840602864a65130445f0d99dde51155df35",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "subclaim_1",
+        "text": "Mark England was Chef de Mission of Team GB at the 2016 Olympics.",
+        "source_span": "He was Chef de Mission of Team GB at the 2016 Olympics",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "subclaim_2",
+        "text": "Mark England was appointed as Chef de Mission of Team GB for the 2016 Olympics on 29 April 2014.",
+        "source_span": "being appointed on 29 April 2014",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "subclaim_1",
+          "text": "Mark England was Chef de Mission of Team GB at the 2016 Olympics.",
+          "source_span": "He was Chef de Mission of Team GB at the 2016 Olympics",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "subclaim_2",
+          "text": "Mark England was appointed as Chef de Mission of Team GB for the 2016 Olympics on 29 April 2014.",
+          "source_span": "being appointed on 29 April 2014",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"subclaim_1\",\n      \"text\": \"Mark England was Chef de Mission of Team GB at the 2016 Olympics.\"\n    ,\n      \"source_span\": \"He was Chef de Mission of Team GB at the 2016 Olympics\"\n    ,\n      \"entities_resolved\":  true,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\":  \"subclaim_2\",\n      \"text\": \"Mark England was appointed as Chef de Mission of Team GB for the 2016 Olympics on 29 April 2014.\"\n    ,\n      \"source_span\": \"being appointed on 29 April 2014\"\n    ,\n      \"entities_resolved\":  true,\n      \"logical_relation\": \"SINGLE\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 142,
+      "completion_tokens": 2804,
+      "total_tokens": 2946,
+      "cost": 0.001697026,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001697026,
+        "upstream_inference_prompt_cost": 1.4626e-05,
+        "upstream_inference_completions_cost": 0.0016824
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2621,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795538508-KaeS5xkPR2Aj9WUVkYnE",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 22.242,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

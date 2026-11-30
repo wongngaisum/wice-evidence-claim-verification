@@ -1,0 +1,76 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03919"
+  },
+  "cache_key_hash": "080c74967785d1769fb04f1c929bc9c751b2c575aa1163c3cf90c7569609e15d",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        15,
+        10,
+        11,
+        39
+      ],
+      "rationale": "Evidence [15] shows Upton co-sponsored a bill, but [10][11][39] describe background checks/exemptions, not a ban on private sales; no 2019 date. Thus partially_supported."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [15, 10, 11, 39], \"rationale\": \"Evidence [15] shows Upton co-sponsored a bill, but [10][11][39] describe background checks/exemptions, not a ban on private sales; no 2019 date. Thus partially_supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 697,
+      "completion_tokens": 1523,
+      "total_tokens": 2220,
+      "cost": 0.001042791,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001042791,
+        "upstream_inference_prompt_cost": 3.7611e-05,
+        "upstream_inference_completions_cost": 0.00100518
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1445,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795538982-PqpQ5nBTCDDV9YIjZ1T5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.662,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    39,
+    15,
+    10,
+    11,
+    14
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_qwen_openrouter_dev349",
+    "condition": "J5_judge_qwen",
+    "model": "qwen/qwen3.8-flash",
+    "parent_id": "dev03793"
+  },
+  "cache_key_hash": "6c7d5788c55238aade76ecd901c1ad68bc2416b1ac0bb50a307b836bcb163830",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        17
+      ],
+      "rationale": "The child subclaims preserve the main asserted components: that Washington’s last tooth was given as a gift and keepsake to John Greenwood, and that Greenwood was his dentist. Evidence [17] supports only that Washington had one tooth left, which partially supports the existence/identity of a last tooth, but it does not establish that the tooth was given as a gift or keepsake, nor that John Greenwood was Washington’s dentist. Thus some factual content is supported, but not all."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [17],\n  \"rationale\": \"The child subclaims preserve the main asserted components: that Washington’s last tooth was given as a gift and keepsake to John Greenwood, and that Greenwood was his dentist. Evidence [17] supports only that Washington had one tooth left, which partially supports the existence/identity of a last tooth, but it does not establish that the tooth was given as a gift or keepsake, nor that John Greenwood was Washington’s dentist. Thus some factual content is supported, but not all.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 462,
+      "completion_tokens": 3153,
+      "total_tokens": 3615,
+      "cost": 0.00155121,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00155121,
+        "upstream_inference_prompt_cost": 6.93e-05,
+        "upstream_inference_completions_cost": 0.00148191
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3022,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Alibaba",
+    "endpoint_id": "gen-1795737917-cstIZtTD4Eo9k1T3bWll",
+    "model": "qwen/qwen3.8-flash",
+    "latency_s": 63.817,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            17
+          ],
+          "rationale": "The child subclaims preserve the main asserted components: that Washington’s last tooth was given as a gift and keepsake to John Greenwood, and that Greenwood was his dentist. Evidence [17] supports only that Washington had one tooth left, which partially supports the existence/identity of a last tooth, but it does not establish that the tooth was given as a gift or keepsake, nor that John Greenwood was Washington’s dentist. Thus some factual content is supported, but not all."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [17],\n  \"rationale\": \"The child subclaims preserve the main asserted components: that Washington’s last tooth was given as a gift and keepsake to John Greenwood, and that Greenwood was his dentist. Evidence [17] supports only that Washington had one tooth left, which partially supports the existence/identity of a last tooth, but it does not establish that the tooth was given as a gift or keepsake, nor that John Greenwood was Washington’s dentist. Thus some factual content is supported, but not all.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 462,
+          "completion_tokens": 3153,
+          "total_tokens": 3615,
+          "cost": 0.00155121,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00155121,
+            "upstream_inference_prompt_cost": 6.93e-05,
+            "upstream_inference_completions_cost": 0.00148191
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3022,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Alibaba",
+        "endpoint_id": "gen-1795737917-cstIZtTD4Eo9k1T3bWll",
+        "model": "qwen/qwen3.8-flash",
+        "latency_s": 63.817,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    17
+  ]
+}

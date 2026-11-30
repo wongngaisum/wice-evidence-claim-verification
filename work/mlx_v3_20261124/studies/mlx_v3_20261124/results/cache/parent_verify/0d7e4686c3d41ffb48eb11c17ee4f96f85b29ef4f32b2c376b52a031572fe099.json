@@ -1,0 +1,97 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03640"
+  },
+  "cache_key_hash": "0d7e4686c3d41ffb48eb11c17ee4f96f85b29ef4f32b2c376b52a031572fe099",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        9,
+        12
+      ],
+      "rationale": "Evidence [9] shows PKK-affiliated media posted a video purporting to show a MANPADS downing a Cobra; [12] only says the fighter stands to fire, not that the rocket fired/struck. Thus partially supported.",
+      "audit": [
+        {
+          "component": "PKK later released video footage",
+          "status": "partially_supported",
+          "evidence_ids": [
+            9
+          ]
+        },
+        {
+          "component": "video footage of the rocket being fired",
+          "status": "not_supported",
+          "evidence_ids": [
+            12
+          ]
+        },
+        {
+          "component": "video footage of the rocket striking the helicopter",
+          "status": "supported",
+          "evidence_ids": [
+            9
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[9,12],\"rationale\":\"Evidence [9] shows PKK-affiliated media posted a video purporting to show a MANPADS downing a Cobra; [12] only says the fighter stands to fire, not that the rocket fired/struck. Thus partially supported.\",\"audit\":[{\"component\":\"PKK later released video footage\",\"status\":\"partially_supported\",\"evidence_ids\":[9]},{\"component\":\"video footage of the rocket being fired\",\"status\":\"not_supported\",\"evidence_ids\":[12]},{\"component\":\"video footage of the rocket striking the helicopter\",\"status\":\"supported\",\"evidence_ids\":[9]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 560,
+      "completion_tokens": 2789,
+      "total_tokens": 3349,
+      "cost": 0.003439792,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003439792,
+        "upstream_inference_prompt_cost": 9.2992e-05,
+        "upstream_inference_completions_cost": 0.0033468
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2648,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795534849-TOi8lTIXddVJrkp7dpug",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.4,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    9,
+    24,
+    12,
+    0,
+    18
+  ]
+}

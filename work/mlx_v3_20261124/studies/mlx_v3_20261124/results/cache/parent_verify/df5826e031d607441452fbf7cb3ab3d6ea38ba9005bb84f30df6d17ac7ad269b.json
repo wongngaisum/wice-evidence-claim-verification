@@ -1,0 +1,77 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00388"
+  },
+  "cache_key_hash": "df5826e031d607441452fbf7cb3ab3d6ea38ba9005bb84f30df6d17ac7ad269b",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        0,
+        1,
+        2,
+        15,
+        48
+      ],
+      "rationale": "The evidence only identifies London Box Office as a source/title/author and mentions theatre news and reviews. It does not establish that the claimant is chief theatre reviewer for 'Mind The Gap' or chief critic for London Box Office."
+    },
+    "raw": "{ \"label\": \"not_supported\" \n  , \"evidence_ids\": [0, 1, 2, 15, 48] \n  , \"rationale\": \"The evidence only identifies London Box Office as a source/title/author and mentions theatre news and reviews. It does not establish that the claimant is chief theatre reviewer for 'Mind The Gap' or chief critic for London Box Office.\" \n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 278,
+      "completion_tokens": 688,
+      "total_tokens": 966,
+      "cost": 0.0003636,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003636,
+        "upstream_inference_prompt_cost": 3.336e-05,
+        "upstream_inference_completions_cost": 0.00033024
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 599,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795523850-soipYPCOJoX8HrVDVyOO",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.458,
+    "validation_error": null,
+    "request_max_tokens": 2048,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    0,
+    1,
+    2,
+    48,
+    15
+  ]
+}

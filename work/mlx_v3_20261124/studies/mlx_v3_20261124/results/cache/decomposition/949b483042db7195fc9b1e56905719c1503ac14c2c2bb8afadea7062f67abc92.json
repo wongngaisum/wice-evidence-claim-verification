@@ -1,0 +1,110 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00164"
+  },
+  "cache_key_hash": "949b483042db7195fc9b1e56905719c1503ac14c2c2bb8afadea7062f67abc92",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "This company is also home to historic imprints including Verve Forecast Records.",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Verve Forecast Records",
+        "text": "This company is also home to historic imprints including Verve Forecast Records."
+      },
+      {
+        "context_anchor": "This company is also home to historic imprints including Impulse! Records.",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Impulse! Records",
+        "text": "This company is also home to historic imprints including Impulse! Records."
+      },
+      {
+        "context_anchor": "This company is also home to historic imprints including Decca Records.",
+        "entities_resolved": false,
+        "id": "sc3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Decca Records",
+        "text": "This company is also home to historic imprints including Decca Records."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "This company is also home to historic imprints including Verve Forecast Records.",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Verve Forecast Records",
+          "text": "This company is also home to historic imprints including Verve Forecast Records."
+        },
+        {
+          "context_anchor": "This company is also home to historic imprints including Impulse! Records.",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Impulse! Records",
+          "text": "This company is also home to historic imprints including Impulse! Records."
+        },
+        {
+          "context_anchor": "This company is also home to historic imprints including Decca Records.",
+          "entities_resolved": false,
+          "id": "sc3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Decca Records",
+          "text": "This company is also home to historic imprints including Decca Records."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"This company is also home to historic imprints including Verve Forecast Records.\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"Verve Forecast Records\"\n    ,\n    \"text\": \"This company is also home to historic imprints including Verve Forecast Records.\"\n    },\n    {\n      \"context_anchor\": \"This company is also home to historic imprints including Impulse! Records.\",\n      \"entities_resolved\": false,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"Impulse! Records\",\n      \"text\": \"This company is also home to historic imprints including Impulse! Records.\"\n    },\n    {\n      \"context_anchor\": \"This company is also home to historic imprints including Decca Records.\",\n      \"entities_resolved\": false,\n      \"id\": \"sc3\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"Decca Records\",\n      \"text\": \"This company is also home to historic imprints including Decca Records.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 112,
+      "completion_tokens": 9717,
+      "total_tokens": 9829,
+      "cost": 0.005515251,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005515251,
+        "upstream_inference_prompt_cost": 5.712e-06,
+        "upstream_inference_completions_cost": 0.005509539
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9443,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795579302-eGUEBC0CmfxVjLQcSQdZ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 46.543,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

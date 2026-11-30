@@ -1,0 +1,110 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04446"
+  },
+  "cache_key_hash": "a5930910dd9b606f8bf85fc688b7a13ffe3233a5e0049b522325d78fab49e238",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "MyHeritage",
+        "entities_resolved": true,
+        "id": "subclaim_1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "MyHeritage launched its genetic testing service in 2016, allowing users to use cheek swabs to collect samples.",
+        "text": "MyHeritage launched a genetic testing service."
+      },
+      {
+        "context_anchor": "MyHeritage",
+        "entities_resolved": true,
+        "id": "subclaim_2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "MyHeritage launched its genetic testing service in 2016, allowing users to use cheek swabs to collect samples.",
+        "text": "The launch of MyHeritage's genetic testing service occurred in 2016."
+      },
+      {
+        "context_anchor": "MyHeritage",
+        "entities_resolved": true,
+        "id": "subclaim_3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "MyHeritage launched its genetic testing service in 2016, allowing users to use cheek swabs to collect samples.",
+        "text": "MyHeritage's genetic testing service allows users to collect samples using cheek swabs."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "MyHeritage",
+          "entities_resolved": true,
+          "id": "subclaim_1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "MyHeritage launched its genetic testing service in 2016, allowing users to use cheek swabs to collect samples.",
+          "text": "MyHeritage launched a genetic testing service."
+        },
+        {
+          "context_anchor": "MyHeritage",
+          "entities_resolved": true,
+          "id": "subclaim_2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "MyHeritage launched its genetic testing service in 2016, allowing users to use cheek swabs to collect samples.",
+          "text": "The launch of MyHeritage's genetic testing service occurred in 2016."
+        },
+        {
+          "context_anchor": "MyHeritage",
+          "entities_resolved": true,
+          "id": "subclaim_3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "MyHeritage launched its genetic testing service in 2016, allowing users to use cheek swabs to collect samples.",
+          "text": "MyHeritage's genetic testing service allows users to collect samples using cheek swabs."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"MyHeritage\",\n      \"entities_resolved\": true,\n      \"id\": \"subclaim_1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"MyHeritage launched its genetic testing service in 2016, allowing users to use cheek swabs to collect samples.\",\n      \"text\": \"MyHeritage launched a genetic testing service.\"\n    },\n    {\n      \"context_anchor\": \"MyHeritage\",\n      \"entities_resolved\": true,\n      \"id\": \"subclaim_2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"MyHeritage launched its genetic testing service in 2016, allowing users to use cheek swabs to collect samples.\",\n      \"text\": \"The launch of MyHeritage's genetic testing service occurred in 2016.\"\n    },\n    {\n      \"context_anchor\": \"MyHeritage\",\n      \"entities_resolved\": true,\n      \"id\": \"subclaim_3\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"MyHeritage launched its genetic testing service in 2016, allowing users to use cheek swabs to collect samples.\",\n      \"text\": \"MyHeritage's genetic testing service allows users to collect samples using cheek swabs.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 359,
+      "completion_tokens": 3654,
+      "total_tokens": 4013,
+      "cost": 0.003369375,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003369375,
+        "upstream_inference_prompt_cost": 8.0775e-05,
+        "upstream_inference_completions_cost": 0.0032886
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3347,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "DigitalOcean",
+    "endpoint_id": "gen-1795575957-BU6mGHYGO7HpWNZG1DoZ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 17.196,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

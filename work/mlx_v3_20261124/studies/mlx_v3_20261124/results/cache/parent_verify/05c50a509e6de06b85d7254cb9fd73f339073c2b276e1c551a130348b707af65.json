@@ -1,0 +1,226 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev03713"
+  },
+  "cache_key_hash": "05c50a509e6de06b85d7254cb9fd73f339073c2b276e1c551a130348b707af65",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        3,
+        6,
+        8
+      ],
+      "rationale": "The parent claim asserts a five-round title rematch between Young and Kedzie with specific details (date, location, event). The child assessments show that while the evidence supports the occurrence of a five-round title fight at Jackson's MMA Series 4 on April 9, 2011, in Albuquerque, New Mexico, it does not explicitly confirm that this bout was a rematch. Thus, the factual components of the event (five-round title fight, date, location, event) are supported, but the 'rematch' aspect lacks direct evidence in the cited sources. The decomposition preserves the original factual components, but the 'rematch' claim remains unsupported by the provided evidence.",
+      "audit": [
+        {
+          "component": "Young faced Kedzie again.",
+          "status": "not_supported",
+          "evidence_ids": [
+            3,
+            6,
+            8
+          ]
+        },
+        {
+          "component": "The rematch was a five-round title rematch.",
+          "status": "partially_supported",
+          "evidence_ids": [
+            3,
+            6,
+            8
+          ]
+        },
+        {
+          "component": "The rematch was at Jackson's MMA Series 4.",
+          "status": "partially_supported",
+          "evidence_ids": [
+            3,
+            6,
+            8
+          ]
+        },
+        {
+          "component": "The rematch was on April 9, 2011.",
+          "status": "partially_supported",
+          "evidence_ids": [
+            3,
+            6,
+            8
+          ]
+        },
+        {
+          "component": "The rematch was in Albuquerque, New Mexico.",
+          "status": "partially_supported",
+          "evidence_ids": [
+            3,
+            6,
+            8
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [3, 6, 8], \"rationale\": \"The parent claim asserts a five-round title rematch between Young and Kedzie with specific details (date, location, event). The child assessments show that while the evidence supports the occurrence of a five-round title fight at Jackson's MMA Series 4 on April 9, 2011, in Albuquerque, New Mexico, it does not explicitly confirm that this bout was a rematch. Thus, the factual components of the event (five-round title fight, date, location, event) are supported, but the 'rematch' aspect lacks direct evidence in the cited sources. The decomposition preserves the original factual components, but the 'rematch' claim remains unsupported by the provided evidence.\", \"audit\": [{\"component\": \"Young faced Kedzie again.\", \"status\": \"not_supported\", \"evidence_ids\": [3, 6, 8]}, {\"component\": \"The rematch was a five-round title rematch.\", \"status\": \"partially_supported\", \"evidence_ids\": [3, 6, 8]}, {\"component\": \"The rematch was at Jackson's MMA Series 4.\", \"status\": \"partially_supported\", \"evidence_ids\": [3, 6, 8]}, {\"component\": \"The rematch was on April 9, 2011.\", \"status\": \"partially_supported\", \"evidence_ids\": [3, 6, 8]}, {\"component\": \"The rematch was in Albuquerque, New Mexico.\", \"status\": \"partially_supported\", \"evidence_ids\": [3, 6, 8]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 584,
+      "completion_tokens": 356,
+      "total_tokens": 940,
+      "cost": 0.00027906,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00027906,
+        "upstream_inference_prompt_cost": 6.546e-05,
+        "upstream_inference_completions_cost": 0.0002136
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738127-IGpyyRoTmygcEhephcDt",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.498,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            3,
+            6,
+            8
+          ],
+          "rationale": "The parent claim asserts a five-round title rematch between Young and Kedzie with specific details (date, location, event). The child assessments show that while the evidence supports the occurrence of a five-round title fight at Jackson's MMA Series 4 on April 9, 2011, in Albuquerque, New Mexico, it does not explicitly confirm that this bout was a rematch. Thus, the factual components of the event (five-round title fight, date, location, event) are supported, but the 'rematch' aspect lacks direct evidence in the cited sources. The decomposition preserves the original factual components, but the 'rematch' claim remains unsupported by the provided evidence.",
+          "audit": [
+            {
+              "component": "Young faced Kedzie again.",
+              "status": "not_supported",
+              "evidence_ids": [
+                3,
+                6,
+                8
+              ]
+            },
+            {
+              "component": "The rematch was a five-round title rematch.",
+              "status": "partially_supported",
+              "evidence_ids": [
+                3,
+                6,
+                8
+              ]
+            },
+            {
+              "component": "The rematch was at Jackson's MMA Series 4.",
+              "status": "partially_supported",
+              "evidence_ids": [
+                3,
+                6,
+                8
+              ]
+            },
+            {
+              "component": "The rematch was on April 9, 2011.",
+              "status": "partially_supported",
+              "evidence_ids": [
+                3,
+                6,
+                8
+              ]
+            },
+            {
+              "component": "The rematch was in Albuquerque, New Mexico.",
+              "status": "partially_supported",
+              "evidence_ids": [
+                3,
+                6,
+                8
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [3, 6, 8], \"rationale\": \"The parent claim asserts a five-round title rematch between Young and Kedzie with specific details (date, location, event). The child assessments show that while the evidence supports the occurrence of a five-round title fight at Jackson's MMA Series 4 on April 9, 2011, in Albuquerque, New Mexico, it does not explicitly confirm that this bout was a rematch. Thus, the factual components of the event (five-round title fight, date, location, event) are supported, but the 'rematch' aspect lacks direct evidence in the cited sources. The decomposition preserves the original factual components, but the 'rematch' claim remains unsupported by the provided evidence.\", \"audit\": [{\"component\": \"Young faced Kedzie again.\", \"status\": \"not_supported\", \"evidence_ids\": [3, 6, 8]}, {\"component\": \"The rematch was a five-round title rematch.\", \"status\": \"partially_supported\", \"evidence_ids\": [3, 6, 8]}, {\"component\": \"The rematch was at Jackson's MMA Series 4.\", \"status\": \"partially_supported\", \"evidence_ids\": [3, 6, 8]}, {\"component\": \"The rematch was on April 9, 2011.\", \"status\": \"partially_supported\", \"evidence_ids\": [3, 6, 8]}, {\"component\": \"The rematch was in Albuquerque, New Mexico.\", \"status\": \"partially_supported\", \"evidence_ids\": [3, 6, 8]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 584,
+          "completion_tokens": 356,
+          "total_tokens": 940,
+          "cost": 0.00027906,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00027906,
+            "upstream_inference_prompt_cost": 6.546e-05,
+            "upstream_inference_completions_cost": 0.0002136
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738127-IGpyyRoTmygcEhephcDt",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.498,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    3,
+    4,
+    6,
+    8
+  ]
+}

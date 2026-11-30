@@ -1,0 +1,132 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01152"
+  },
+  "cache_key_hash": "7c66f9d8e2aa04e373c90455c02e644f697a042a19685a64d012224e1551263e",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "In the 1940s and 50s, the Québec government was responsible for a significant number of healthy older children being diagnosed as mentally incompetent.",
+        "source_span": "In the 1940s and 50s, the Québec government was responsible for a significant number of healthy older children being diagnosed as mentally incompetent",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "In the 1940s and 50s, the Québec government was responsible for a significant number of healthy older children being sent to psychiatric hospitals.",
+        "source_span": "In the 1940s and 50s, the Québec government was responsible for a significant number of healthy older children being diagnosed as mentally incompetent and sent to psychiatric hospitals",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "The diagnoses were superficial.",
+        "source_span": "superficial diagnoses",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "4",
+        "text": "The diagnoses were made for fiscal reasons.",
+        "source_span": "diagnoses made for fiscal reasons",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "5",
+        "text": "A significant number of healthy older children being diagnosed as mentally incompetent and sent to psychiatric hospitals was based on the diagnoses.",
+        "source_span": "based on superficial diagnoses made for fiscal reasons",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "In the 1940s and 50s, the Québec government was responsible for a significant number of healthy older children being diagnosed as mentally incompetent.",
+          "source_span": "In the 1940s and 50s, the Québec government was responsible for a significant number of healthy older children being diagnosed as mentally incompetent",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "In the 1940s and 50s, the Québec government was responsible for a significant number of healthy older children being sent to psychiatric hospitals.",
+          "source_span": "In the 1940s and 50s, the Québec government was responsible for a significant number of healthy older children being diagnosed as mentally incompetent and sent to psychiatric hospitals",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "The diagnoses were superficial.",
+          "source_span": "superficial diagnoses",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "4",
+          "text": "The diagnoses were made for fiscal reasons.",
+          "source_span": "diagnoses made for fiscal reasons",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "5",
+          "text": "A significant number of healthy older children being diagnosed as mentally incompetent and sent to psychiatric hospitals was based on the diagnoses.",
+          "source_span": "based on superficial diagnoses made for fiscal reasons",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"In the 1940s and 50s, the Québec government was responsible for a significant number of healthy older children being diagnosed as mentally incompetent.\",\n      \"source_span\": \"In the 1940s and 50s, the Québec government was responsible for a significant number of healthy older children being diagnosed as mentally incompetent\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"In the 1940s and 50s, the Québec government was responsible for a significant number of healthy older children being sent to psychiatric hospitals.\",\n      \"source_span\": \"In the 1940s and 50s, the Québec government was responsible for a significant number of healthy older children being diagnosed as mentally incompetent and sent to psychiatric hospitals\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"The diagnoses were superficial.\",\n      \"source_span\": \"superficial diagnoses\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"4\",\n      \"text\": \"The diagnoses were made for fiscal reasons.\",\n      \"source_span\": \"diagnoses made for fiscal reasons\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"5\",\n      \"text\": \"A significant number of healthy older children being diagnosed as mentally incompetent and sent to psychiatric hospitals was based on the diagnoses.\",\n      \"source_span\": \"based on superficial diagnoses made for fiscal reasons\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 132,
+      "completion_tokens": 20069,
+      "total_tokens": 20201,
+      "cost": 0.01327128,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.01327128,
+        "upstream_inference_prompt_cost": 2.574e-05,
+        "upstream_inference_completions_cost": 0.01324554
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 19634,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795528586-2JIO3yWWPvFb0xJI4DuR",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 98.587,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

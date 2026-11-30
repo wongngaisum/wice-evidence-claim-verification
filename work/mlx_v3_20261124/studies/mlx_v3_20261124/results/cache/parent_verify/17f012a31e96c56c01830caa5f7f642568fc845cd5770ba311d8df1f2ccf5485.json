@@ -1,0 +1,76 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03536"
+  },
+  "cache_key_hash": "17f012a31e96c56c01830caa5f7f642568fc845cd5770ba311d8df1f2ccf5485",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        10,
+        11,
+        13,
+        16
+      ],
+      "label": "supported",
+      "rationale": "The evidence states Hoffman was nearly finished shooting the Hunger Games, that the majority of his scenes were completed with seven days left to shoot on Mockingjay — Part 2, and that this was part of the final installments. This supports the full claim."
+    },
+    "raw": "{\"evidence_ids\": [10, 11, 13, 16], \"label\": \"supported\" \n \t, \"rationale\": \"The evidence states Hoffman was nearly finished shooting the Hunger Games, that the majority of his scenes were completed with seven days left to shoot on Mockingjay — Part 2, and that this was part of the final installments. This supports the full claim.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 335,
+      "completion_tokens": 1167,
+      "total_tokens": 1502,
+      "cost": 0.000799416,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000799416,
+        "upstream_inference_prompt_cost": 4.0866e-05,
+        "upstream_inference_completions_cost": 0.00075855
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1079,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795539276-7mo4YD9DSyDulymQrwkq",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.137,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    10,
+    11,
+    13,
+    23,
+    16
+  ]
+}

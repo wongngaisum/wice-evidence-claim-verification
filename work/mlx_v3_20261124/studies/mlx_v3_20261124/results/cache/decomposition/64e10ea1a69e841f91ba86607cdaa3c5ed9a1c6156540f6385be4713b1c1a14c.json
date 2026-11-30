@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02187"
+  },
+  "cache_key_hash": "64e10ea1a69e841f91ba86607cdaa3c5ed9a1c6156540f6385be4713b1c1a14c",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The Flames retired Jarome Iginla's No. 12 on March 2, 2019.",
+        "source_span": "The Flames retired Jarome Iginla's No. 12 on March 2, 2019",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "Jarome Iginla played right wing for the Flames from 1996 to 2013.",
+        "source_span": "he played right wing for the Flames from 1996 to 2013",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "Jarome Iginla also served as the Flames' captain from 2003 to 2013.",
+        "source_span": "also served as the team's captain from 2003 to 2013",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The Flames retired Jarome Iginla's No. 12 on March 2, 2019.",
+          "source_span": "The Flames retired Jarome Iginla's No. 12 on March 2, 2019",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "Jarome Iginla played right wing for the Flames from 1996 to 2013.",
+          "source_span": "he played right wing for the Flames from 1996 to 2013",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "Jarome Iginla also served as the Flames' captain from 2003 to 2013.",
+          "source_span": "also served as the team's captain from 2003 to 2013",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"The Flames retired Jarome Iginla's No. 12 on March 2, 2019.\",\n      \"source_span\": \"The Flames retired Jarome Iginla's No. 12 on March 2, 2019\"\n    ,\n    \"entities_resolved\":  false\n    ,\"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"Jarome Iginla played right wing for the Flames from 1996 to 2013.\",\n      \"source_span\": \"he played right wing for the Flames from 1996 to 2013\"\n    ,\n    \"entities_resolved\":  true\n    ,\"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"Jarome Iginla also served as the Flames' captain from 2003 to 2013.\",\n      \"source_span\": \"also served as the team's captain from 2003 to 2013\"\n    ,\n    \"entities_resolved\":  true\n    ,\"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 144,
+      "completion_tokens": 5558,
+      "total_tokens": 5702,
+      "cost": 0.003349632,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003349632,
+        "upstream_inference_prompt_cost": 1.4832e-05,
+        "upstream_inference_completions_cost": 0.0033348
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5275,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795579947-EgKUwSgqSle2yqpbwJRi",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 30.923,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

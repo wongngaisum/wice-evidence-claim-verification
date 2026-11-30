@@ -1,0 +1,91 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03756"
+  },
+  "cache_key_hash": "fe35846b4d14cdd08206f762a5a8f973a248c2d96747f637e9616bbf94e2cbfc",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Increase of coal usage would greatly increase air pollution especially in areas surrounding the facilities.",
+        "source_span": "Increase of coal usage would greatly increase air pollution especially in areas surrounding the facilities",
+        "entities_resolved": false,
+        "logical_relation": "CONDITIONAL"
+      },
+      {
+        "id": "2",
+        "text": "Many of the facilities are located in communities of color and low-income.",
+        "source_span": "the facilities many of which are located in communities of color and low-income",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Increase of coal usage would greatly increase air pollution especially in areas surrounding the facilities.",
+          "source_span": "Increase of coal usage would greatly increase air pollution especially in areas surrounding the facilities",
+          "entities_resolved": false,
+          "logical_relation": "CONDITIONAL"
+        },
+        {
+          "id": "2",
+          "text": "Many of the facilities are located in communities of color and low-income.",
+          "source_span": "the facilities many of which are located in communities of color and low-income",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"Increase of coal usage would greatly increase air pollution especially in areas surrounding the facilities.\",\n      \"source_span\": \"Increase of coal usage would greatly increase air pollution especially in areas surrounding the facilities\"\n    ,\n    \"entities_resolved\": false\n  ,\n    \"logical_relation\": \"CONDITIONAL\"\n  },\n    {\n      \"id\":  \"2\",\n      \"text\": \"Many of the facilities are located in communities of color and low-income.\",\n      \"source_span\": \"the facilities many of which are located in communities of color and low-income\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 116,
+      "completion_tokens": 8039,
+      "total_tokens": 8155,
+      "cost": 0.004835348,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004835348,
+        "upstream_inference_prompt_cost": 1.1948e-05,
+        "upstream_inference_completions_cost": 0.0048234
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7871,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795597527-XQbAY2xPMOjjw0o2vRVx",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 54.363,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

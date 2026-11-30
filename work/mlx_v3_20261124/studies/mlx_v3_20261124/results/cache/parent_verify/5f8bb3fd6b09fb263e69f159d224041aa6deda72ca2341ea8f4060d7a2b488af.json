@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_qwen_openrouter_dev349",
+    "condition": "J5_child_qwen",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01351"
+  },
+  "cache_key_hash": "5f8bb3fd6b09fb263e69f159d224041aa6deda72ca2341ea8f4060d7a2b488af",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        62,
+        37
+      ],
+      "rationale": "The 1992 professional-start component is supported by evidence 62 and 37. However, the top-seven-seeds component is not fully established by the shown evidence/rationale, so the parent claim is only partially supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[62,37],\"rationale\":\"The 1992 professional-start component is supported by evidence 62 and 37. However, the top-seven-seeds component is not fully established by the shown evidence/rationale, so the parent claim is only partially supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 366,
+      "completion_tokens": 3392,
+      "total_tokens": 3758,
+      "cost": 0.002072898,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002072898,
+        "upstream_inference_prompt_cost": 3.7698e-05,
+        "upstream_inference_completions_cost": 0.0020352
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3325,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795739696-40FnPQ47iQVYRtTeHhlT",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 19.02,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            62,
+            37
+          ],
+          "rationale": "The 1992 professional-start component is supported by evidence 62 and 37. However, the top-seven-seeds component is not fully established by the shown evidence/rationale, so the parent claim is only partially supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[62,37],\"rationale\":\"The 1992 professional-start component is supported by evidence 62 and 37. However, the top-seven-seeds component is not fully established by the shown evidence/rationale, so the parent claim is only partially supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 366,
+          "completion_tokens": 3392,
+          "total_tokens": 3758,
+          "cost": 0.002072898,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002072898,
+            "upstream_inference_prompt_cost": 3.7698e-05,
+            "upstream_inference_completions_cost": 0.0020352
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3325,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795739696-40FnPQ47iQVYRtTeHhlT",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 19.02,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    37,
+    62
+  ]
+}

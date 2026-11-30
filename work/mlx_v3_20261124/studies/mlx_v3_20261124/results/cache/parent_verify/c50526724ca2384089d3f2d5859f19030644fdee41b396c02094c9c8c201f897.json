@@ -1,0 +1,99 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04376"
+  },
+  "cache_key_hash": "c50526724ca2384089d3f2d5859f19030644fdee41b396c02094c9c8c201f897",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        40,
+        37,
+        48
+      ],
+      "rationale": "Evidence shows Germany planned/strategized to phase out nuclear by 2020, not 2021, and never mentions an agreement with the nuclear power industry. Only the phase-out plan is partly supported.",
+      "audit": [
+        {
+          "component": "The government and the nuclear power industry agreed",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "To phase out all nuclear power plants",
+          "status": "supported",
+          "evidence_ids": [
+            40,
+            37,
+            48
+          ]
+        },
+        {
+          "component": "By 2021",
+          "status": "partially_supported",
+          "evidence_ids": [
+            40,
+            37
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[40,37,48],\"rationale\":\"Evidence shows Germany planned/strategized to phase out nuclear by 2020, not 2021, and never mentions an agreement with the nuclear power industry. Only the phase-out plan is partly supported.\",\"audit\":[{\"component\":\"The government and the nuclear power industry agreed\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"To phase out all nuclear power plants\",\"status\":\"supported\",\"evidence_ids\":[40,37,48]},{\"component\":\"By 2021\",\"status\":\"partially_supported\",\"evidence_ids\":[40,37]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 548,
+      "completion_tokens": 2106,
+      "total_tokens": 2654,
+      "cost": 0.001310226,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 242,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001310226,
+        "upstream_inference_prompt_cost": 4.6626e-05,
+        "upstream_inference_completions_cost": 0.0012636
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1969,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795535769-e1JKJ5BvonEQoD5YrDmg",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.371,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    40,
+    48,
+    44,
+    64,
+    37
+  ]
+}

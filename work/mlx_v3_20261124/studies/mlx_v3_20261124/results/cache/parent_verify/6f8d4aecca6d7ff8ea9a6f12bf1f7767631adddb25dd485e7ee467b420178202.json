@@ -1,0 +1,193 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J6_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04101"
+  },
+  "cache_key_hash": "6f8d4aecca6d7ff8ea9a6f12bf1f7767631adddb25dd485e7ee467b420178202",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        7,
+        1
+      ],
+      "rationale": "Evidence [7] supports that the ditcher was a flatcar-mounted crane that could scoop out dirt forming ditches on either side of the track, and [1] identifies the subject as Oliver Crosby. However, [7] says Crosby 'designed' the ditcher, not that he 'invented' it, and no evidence supplies the 1904 date. Thus some but not all factual components of the parent claim are established.",
+      "audit": [
+        {
+          "component": "ditcher is a flatcar-mounted crane",
+          "status": "supported",
+          "evidence_ids": [
+            7
+          ]
+        },
+        {
+          "component": "designed to excavate soil on either side of a railroad",
+          "status": "supported",
+          "evidence_ids": [
+            7
+          ]
+        },
+        {
+          "component": "invented by Oliver Crosby",
+          "status": "not_supported",
+          "evidence_ids": [
+            7
+          ]
+        },
+        {
+          "component": "in 1904",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[7,1],\"rationale\":\"Evidence [7] supports that the ditcher was a flatcar-mounted crane that could scoop out dirt forming ditches on either side of the track, and [1] identifies the subject as Oliver Crosby. However, [7] says Crosby 'designed' the ditcher, not that he 'invented' it, and no evidence supplies the 1904 date. Thus some but not all factual components of the parent claim are established.\",\"audit\":[{\"component\":\"ditcher is a flatcar-mounted crane\",\"status\":\"supported\",\"evidence_ids\":[7]},{\"component\":\"designed to excavate soil on either side of a railroad\",\"status\":\"supported\",\"evidence_ids\":[7]},{\"component\":\"invented by Oliver Crosby\",\"status\":\"not_supported\",\"evidence_ids\":[7]},{\"component\":\"in 1904\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 924,
+      "completion_tokens": 3739,
+      "total_tokens": 4663,
+      "cost": 0.002342898,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002342898,
+        "upstream_inference_prompt_cost": 9.9498e-05,
+        "upstream_inference_completions_cost": 0.0022434
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3538,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795741125-46XXgX5qtvSsBjdmEtt8",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 23.253,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            7,
+            1
+          ],
+          "rationale": "Evidence [7] supports that the ditcher was a flatcar-mounted crane that could scoop out dirt forming ditches on either side of the track, and [1] identifies the subject as Oliver Crosby. However, [7] says Crosby 'designed' the ditcher, not that he 'invented' it, and no evidence supplies the 1904 date. Thus some but not all factual components of the parent claim are established.",
+          "audit": [
+            {
+              "component": "ditcher is a flatcar-mounted crane",
+              "status": "supported",
+              "evidence_ids": [
+                7
+              ]
+            },
+            {
+              "component": "designed to excavate soil on either side of a railroad",
+              "status": "supported",
+              "evidence_ids": [
+                7
+              ]
+            },
+            {
+              "component": "invented by Oliver Crosby",
+              "status": "not_supported",
+              "evidence_ids": [
+                7
+              ]
+            },
+            {
+              "component": "in 1904",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[7,1],\"rationale\":\"Evidence [7] supports that the ditcher was a flatcar-mounted crane that could scoop out dirt forming ditches on either side of the track, and [1] identifies the subject as Oliver Crosby. However, [7] says Crosby 'designed' the ditcher, not that he 'invented' it, and no evidence supplies the 1904 date. Thus some but not all factual components of the parent claim are established.\",\"audit\":[{\"component\":\"ditcher is a flatcar-mounted crane\",\"status\":\"supported\",\"evidence_ids\":[7]},{\"component\":\"designed to excavate soil on either side of a railroad\",\"status\":\"supported\",\"evidence_ids\":[7]},{\"component\":\"invented by Oliver Crosby\",\"status\":\"not_supported\",\"evidence_ids\":[7]},{\"component\":\"in 1904\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 924,
+          "completion_tokens": 3739,
+          "total_tokens": 4663,
+          "cost": 0.002342898,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 266,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002342898,
+            "upstream_inference_prompt_cost": 9.9498e-05,
+            "upstream_inference_completions_cost": 0.0022434
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3538,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795741125-46XXgX5qtvSsBjdmEtt8",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 23.253,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    7,
+    6,
+    14,
+    15,
+    16,
+    8,
+    4,
+    10,
+    9,
+    1,
+    0
+  ]
+}

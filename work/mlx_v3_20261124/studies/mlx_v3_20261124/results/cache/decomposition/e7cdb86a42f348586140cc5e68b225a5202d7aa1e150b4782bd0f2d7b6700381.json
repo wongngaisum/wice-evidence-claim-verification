@@ -1,0 +1,117 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01552"
+  },
+  "cache_key_hash": "e7cdb86a42f348586140cc5e68b225a5202d7aa1e150b4782bd0f2d7b6700381",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "Jessica Chastain was criticized for choosing to work with Matthew Newton.",
+        "source_span": "Following criticism against her for choosing to work with him",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "Chastain will star in and produce the action film 'Eve', penned and initially scheduled to be directed by Matthew Newton, who has a history of alleged domestic violence."
+      },
+      {
+        "id": "c2",
+        "text": "Matthew Newton was replaced by Tate Taylor as director of the action film 'Eve'.",
+        "source_span": "Newton was replaced by Tate Taylor",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "Chastain will star in and produce the action film 'Eve', penned and initially scheduled to be directed by Matthew Newton, who has a history of alleged domestic violence."
+      },
+      {
+        "id": "c3",
+        "text": "The replacement of Matthew Newton by Tate Taylor as director of the action film 'Eve' occurred after the criticism against Jessica Chastain for choosing to work with Matthew Newton.",
+        "source_span": "Following criticism against her for choosing to work with him, Newton was replaced by Tate Taylor",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": false,
+        "context_anchor": "Chastain will star in and produce the action film 'Eve', penned and initially scheduled to be directed by Matthew Newton, who has a history of alleged domestic violence."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "Jessica Chastain was criticized for choosing to work with Matthew Newton.",
+          "source_span": "Following criticism against her for choosing to work with him",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "Chastain will star in and produce the action film 'Eve', penned and initially scheduled to be directed by Matthew Newton, who has a history of alleged domestic violence."
+        },
+        {
+          "id": "c2",
+          "text": "Matthew Newton was replaced by Tate Taylor as director of the action film 'Eve'.",
+          "source_span": "Newton was replaced by Tate Taylor",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "Chastain will star in and produce the action film 'Eve', penned and initially scheduled to be directed by Matthew Newton, who has a history of alleged domestic violence."
+        },
+        {
+          "id": "c3",
+          "text": "The replacement of Matthew Newton by Tate Taylor as director of the action film 'Eve' occurred after the criticism against Jessica Chastain for choosing to work with Matthew Newton.",
+          "source_span": "Following criticism against her for choosing to work with him, Newton was replaced by Tate Taylor",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": false,
+          "context_anchor": "Chastain will star in and produce the action film 'Eve', penned and initially scheduled to be directed by Matthew Newton, who has a history of alleged domestic violence."
+        }
+      ]
+    },
+    "raw": "{\n\"subclaims\": [\n{\n\"id\": \"c1\",\n\"text\": \"Jessica Chastain was criticized for choosing to work with Matthew Newton.\",\n\"source_span\": \"Following criticism against her for choosing to work with him\",\n\"entities_resolved\": true,\n\"logical_relation\": \"SINGLE\",\n\"unresolved_reference\": false,\n\"context_anchor\": \"Chastain will star in and produce the action film 'Eve', penned and initially scheduled to be directed by Matthew Newton, who has a history of alleged domestic violence.\"\n},\n{\n\"id\": \"c2\",\n\"text\": \"Matthew Newton was replaced by Tate Taylor as director of the action film 'Eve'.\",\n\"source_span\": \"Newton was replaced by Tate Taylor\",\n\"entities_resolved\": true,\n\"logical_relation\": \"SINGLE\",\n\"unresolved_reference\": false,\n\"context_anchor\": \"Chastain will star in and produce the action film 'Eve', penned and initially scheduled to be directed by Matthew Newton, who has a history of alleged domestic violence.\"\n},\n{\n\"id\": \"c3\",\n\"text\": \"The replacement of Matthew Newton by Tate Taylor as director of the action film 'Eve' occurred after the criticism against Jessica Chastain for choosing to work with Matthew Newton.\",\n\"source_span\": \"Following criticism against her for choosing to work with him, Newton was replaced by Tate Taylor\",\n\"entities_resolved\": true,\n\"logical_relation\": \"TEMPORAL\",\n\"unresolved_reference\": false,\n\"context_anchor\": \"Chastain will star in and produce the action film 'Eve', penned and initially scheduled to be directed by Matthew Newton, who has a history of alleged domestic violence.\"\n}\n]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 437,
+      "completion_tokens": 5067,
+      "total_tokens": 5504,
+      "cost": 0.003084582,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 144,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003084582,
+        "upstream_inference_prompt_cost": 4.4382e-05,
+        "upstream_inference_completions_cost": 0.0030402
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4693,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795534266-7C48JFkaN6sVFA9Q4pAp",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 30.733,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

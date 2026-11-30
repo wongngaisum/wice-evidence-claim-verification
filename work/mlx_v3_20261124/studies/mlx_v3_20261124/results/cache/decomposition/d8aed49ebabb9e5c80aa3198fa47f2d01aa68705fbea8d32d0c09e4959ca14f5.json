@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03640"
+  },
+  "cache_key_hash": "d8aed49ebabb9e5c80aa3198fa47f2d01aa68705fbea8d32d0c09e4959ca14f5",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "The PKK later released video footage",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "The PKK later released video footage",
+        "text": "The PKK later released video footage."
+      },
+      {
+        "context_anchor": "video footage of the rocket being fired",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "video footage of the rocket being fired",
+        "text": "The video footage was of the rocket being fired."
+      },
+      {
+        "context_anchor": "video footage of the rocket being fired and striking the helicopter",
+        "entities_resolved": false,
+        "id": "sc3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "video footage of the rocket being fired and striking the helicopter",
+        "text": "The video footage was of the rocket striking the helicopter."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "The PKK later released video footage",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "The PKK later released video footage",
+          "text": "The PKK later released video footage."
+        },
+        {
+          "context_anchor": "video footage of the rocket being fired",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "video footage of the rocket being fired",
+          "text": "The video footage was of the rocket being fired."
+        },
+        {
+          "context_anchor": "video footage of the rocket being fired and striking the helicopter",
+          "entities_resolved": false,
+          "id": "sc3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "video footage of the rocket being fired and striking the helicopter",
+          "text": "The video footage was of the rocket striking the helicopter."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"The PKK later released video footage\",\n      \"entities_resolved\": false,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"The PKK later released video footage\",\n      \"text\": \"The PKK later released video footage.\"\n    },\n    {\n      \"context_anchor\": \"video footage of the rocket being fired\",\n      \"entities_resolved\": false,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"video footage of the rocket being fired\",\n      \"text\": \"The video footage was of the rocket being fired.\"\n    },\n    {\n      \"context_anchor\": \"video footage of the rocket being fired and striking the helicopter\",\n      \"entities_resolved\": false,\n      \"id\": \"sc3\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"video footage of the rocket being fired and striking the helicopter\",\n      \"text\": \"The video footage was of the rocket striking the helicopter.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 105,
+      "completion_tokens": 8296,
+      "total_tokens": 8401,
+      "cost": 0.004709187,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004709187,
+        "upstream_inference_prompt_cost": 5.355e-06,
+        "upstream_inference_completions_cost": 0.004703832
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8030,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795683167-nGBAotjPMkm5cIKAytxj",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 38.852,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

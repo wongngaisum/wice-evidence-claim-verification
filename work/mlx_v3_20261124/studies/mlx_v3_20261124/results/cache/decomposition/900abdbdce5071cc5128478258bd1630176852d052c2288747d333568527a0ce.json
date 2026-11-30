@@ -1,0 +1,121 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train16699"
+  },
+  "cache_key_hash": "900abdbdce5071cc5128478258bd1630176852d052c2288747d333568527a0ce",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "subclaim_1",
+        "text": "Various ethnicities and religions arrived on George Town's shores.",
+        "source_span": "the various ethnicities and religions that arrived on its shores",
+        "entities_resolved": true,
+        "logical_relation": "DISJUNCTION",
+        "context_anchor": "George Town"
+      },
+      {
+        "id": "subclaim_2",
+        "text": "The various ethnicities and religions intermingled.",
+        "source_span": "the intermingling of the various ethnicities and religions",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "subclaim_3",
+        "text": "George Town acquired a large eclectic assortment of colonial and Asian architectural styles.",
+        "source_span": "George Town acquired a large eclectic assortment of colonial and Asian architectural styles",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "subclaim_4",
+        "text": "The intermingling of the various ethnicities and religions that arrived on George Town's shores caused George Town to acquire a large eclectic assortment of colonial and Asian architectural styles.",
+        "source_span": "Due to the intermingling of the various ethnicities and religions that arrived on its shores, George Town acquired a large eclectic assortment of colonial and Asian architectural styles",
+        "entities_resolved": true,
+        "logical_relation": "CAUSAL"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "subclaim_1",
+          "text": "Various ethnicities and religions arrived on George Town's shores.",
+          "source_span": "the various ethnicities and religions that arrived on its shores",
+          "entities_resolved": true,
+          "logical_relation": "DISJUNCTION",
+          "context_anchor": "George Town"
+        },
+        {
+          "id": "subclaim_2",
+          "text": "The various ethnicities and religions intermingled.",
+          "source_span": "the intermingling of the various ethnicities and religions",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "subclaim_3",
+          "text": "George Town acquired a large eclectic assortment of colonial and Asian architectural styles.",
+          "source_span": "George Town acquired a large eclectic assortment of colonial and Asian architectural styles",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "subclaim_4",
+          "text": "The intermingling of the various ethnicities and religions that arrived on George Town's shores caused George Town to acquire a large eclectic assortment of colonial and Asian architectural styles.",
+          "source_span": "Due to the intermingling of the various ethnicities and religions that arrived on its shores, George Town acquired a large eclectic assortment of colonial and Asian architectural styles",
+          "entities_resolved": true,
+          "logical_relation": "CAUSAL"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"subclaim_1\",\n      \"text\": \"Various ethnicities and religions arrived on George Town's shores.\",\n      \"source_span\": \"the various ethnicities and religions that arrived on its shores\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"DISJUNCTION\"\n    ,\n      \"context_anchor\": \"George Town\"\n    },\n    {\n      \"id\":  \"subclaim_2\",\n      \"text\": \"The various ethnicities and religions intermingled.\",\n      \"source_span\": \"the intermingling of the various ethnicities and religions\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"subclaim_3\",\n      \"text\": \"George Town acquired a large eclectic assortment of colonial and Asian architectural styles.\",\n      \"source_span\": \"George Town acquired a large eclectic assortment of colonial and Asian architectural styles\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"subclaim_4\",\n      \"text\": \"The intermingling of the various ethnicities and religions that arrived on George Town's shores caused George Town to acquire a large eclectic assortment of colonial and Asian architectural styles.\",\n      \"source_span\": \"Due to the intermingling of the various ethnicities and religions that arrived on its shores, George Town acquired a large eclectic assortment of colonial and Asian architectural styles\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"CAUSAL\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 121,
+      "completion_tokens": 14568,
+      "total_tokens": 14689,
+      "cost": 0.008753263,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.008753263,
+        "upstream_inference_prompt_cost": 1.2463e-05,
+        "upstream_inference_completions_cost": 0.0087408
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 14184,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795858787-zW5T0le8WJTUIWAbZzru",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 67.275,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

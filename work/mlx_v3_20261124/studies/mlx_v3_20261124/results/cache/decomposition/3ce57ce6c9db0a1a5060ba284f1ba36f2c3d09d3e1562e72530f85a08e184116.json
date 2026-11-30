@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02758"
+  },
+  "cache_key_hash": "3ce57ce6c9db0a1a5060ba284f1ba36f2c3d09d3e1562e72530f85a08e184116",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The term \"echolocation\" was coined by zoologist Donald Griffin in 1944.",
+        "source_span": "The term \"echolocation\" was coined by zoologist Donald Griffin in 1944",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "However, reports of blind humans being able to locate silent objects date back to 1749.",
+        "source_span": "however, reports of blind humans being able to locate silent objects date back to 1749.",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The term \"echolocation\" was coined by zoologist Donald Griffin in 1944.",
+          "source_span": "The term \"echolocation\" was coined by zoologist Donald Griffin in 1944",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "However, reports of blind humans being able to locate silent objects date back to 1749.",
+          "source_span": "however, reports of blind humans being able to locate silent objects date back to 1749.",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"The term \\\"echolocation\\\" was coined by zoologist Donald Griffin in 1944.\",\n      \"source_span\": \"The term \\\"echolocation\\\" was coined by zoologist Donald Griffin in 1944\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"However, reports of blind humans being able to locate silent objects date back to 1749.\",\n      \"source_span\": \"however, reports of blind humans being able to locate silent objects date back to 1749.\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 126,
+      "completion_tokens": 6374,
+      "total_tokens": 6500,
+      "cost": 0.00307464,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00307464,
+        "upstream_inference_prompt_cost": 1.512e-05,
+        "upstream_inference_completions_cost": 0.00305952
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6187,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795582335-Rit9JjCzJrecb2u22DT0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 34.494,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

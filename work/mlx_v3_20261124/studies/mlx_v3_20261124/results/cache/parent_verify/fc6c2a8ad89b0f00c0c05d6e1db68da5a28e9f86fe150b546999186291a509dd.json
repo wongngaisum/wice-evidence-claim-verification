@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J8_union_child_citations_openrouter_dev349",
+    "condition": "J8_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03142"
+  },
+  "cache_key_hash": "fc6c2a8ad89b0f00c0c05d6e1db68da5a28e9f86fe150b546999186291a509dd",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        24,
+        25,
+        26
+      ],
+      "rationale": "The evidence supports that the rivalry with Daniel LaRusso is reignited, that LaRusso is now successful, and that he struggles without guidance from his mentor Mr. Miyagi. However, no supplied evidence establishes that Mr. Miyagi's death in the series occurred seven years before episode 1; [25] only gives a 30-years-after-1984 setting, and [26] does not specify the timing of Mr. Miyagi's death."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[24,25,26],\"rationale\":\"The evidence supports that the rivalry with Daniel LaRusso is reignited, that LaRusso is now successful, and that he struggles without guidance from his mentor Mr. Miyagi. However, no supplied evidence establishes that Mr. Miyagi's death in the series occurred seven years before episode 1; [25] only gives a 30-years-after-1984 setting, and [26] does not specify the timing of Mr. Miyagi's death.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 907,
+      "completion_tokens": 1075,
+      "total_tokens": 1982,
+      "cost": 0.000738421,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000738421,
+        "upstream_inference_prompt_cost": 9.3421e-05,
+        "upstream_inference_completions_cost": 0.000645
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 957,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795733866-NJqEcbIwQOiptyJ4spxW",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.573,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            24,
+            25,
+            26
+          ],
+          "rationale": "The evidence supports that the rivalry with Daniel LaRusso is reignited, that LaRusso is now successful, and that he struggles without guidance from his mentor Mr. Miyagi. However, no supplied evidence establishes that Mr. Miyagi's death in the series occurred seven years before episode 1; [25] only gives a 30-years-after-1984 setting, and [26] does not specify the timing of Mr. Miyagi's death."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[24,25,26],\"rationale\":\"The evidence supports that the rivalry with Daniel LaRusso is reignited, that LaRusso is now successful, and that he struggles without guidance from his mentor Mr. Miyagi. However, no supplied evidence establishes that Mr. Miyagi's death in the series occurred seven years before episode 1; [25] only gives a 30-years-after-1984 setting, and [26] does not specify the timing of Mr. Miyagi's death.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 907,
+          "completion_tokens": 1075,
+          "total_tokens": 1982,
+          "cost": 0.000738421,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000738421,
+            "upstream_inference_prompt_cost": 9.3421e-05,
+            "upstream_inference_completions_cost": 0.000645
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 957,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795733866-NJqEcbIwQOiptyJ4spxW",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.573,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    24,
+    25,
+    26
+  ]
+}

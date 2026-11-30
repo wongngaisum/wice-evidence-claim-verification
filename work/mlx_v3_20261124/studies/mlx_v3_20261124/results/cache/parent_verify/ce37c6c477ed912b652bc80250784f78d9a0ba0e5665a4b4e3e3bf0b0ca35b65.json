@@ -1,0 +1,75 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02455"
+  },
+  "cache_key_hash": "ce37c6c477ed912b652bc80250784f78d9a0ba0e5665a4b4e3e3bf0b0ca35b65",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        25,
+        22,
+        20
+      ],
+      "rationale": "[25][22] show Lecque went to Scanlan, but [22] only calls it a “good school,” [20] does not establish the claimed choice, and the superior-program reason is unsupported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [25, 22, 20],\n  \"rationale\": \"[25][22] show Lecque went to Scanlan, but [22] only calls it a “good school,” [20] does not establish the claimed choice, and the superior-program reason is unsupported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 739,
+      "completion_tokens": 2752,
+      "total_tokens": 3491,
+      "cost": 0.001678677,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001678677,
+        "upstream_inference_prompt_cost": 2.7477e-05,
+        "upstream_inference_completions_cost": 0.0016512
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2675,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795537828-ar6bQHtldGeRTGF7LYWx",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 20.936,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    25,
+    20,
+    42,
+    22,
+    45
+  ]
+}

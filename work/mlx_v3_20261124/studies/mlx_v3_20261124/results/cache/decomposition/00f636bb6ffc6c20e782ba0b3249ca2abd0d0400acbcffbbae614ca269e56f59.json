@@ -1,0 +1,76 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03198"
+  },
+  "cache_key_hash": "00f636bb6ffc6c20e782ba0b3249ca2abd0d0400acbcffbbae614ca269e56f59",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "In 1905, William J. Seymour was a student of Charles Parham.",
+        "text": "In 1905, William J. Seymour was a student of Charles Parham.",
+        "source_span": "In 1905, William J. Seymour, the one-eyed 34-year-old son of freed slaves, was a student of well-known Pentecostal preacher Charles Parham",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "In 1905, William J. Seymour was a student of Charles Parham.",
+          "text": "In 1905, William J. Seymour was a student of Charles Parham.",
+          "source_span": "In 1905, William J. Seymour, the one-eyed 34-year-old son of freed slaves, was a student of well-known Pentecostal preacher Charles Parham",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"In 1905, William J. Seymour was a student of Charles Parham.\",\n      \"text\": \"In 1905, William J. Seymour was a student of Charles Parham.\",\n      \"source_span\": \"In 1905, William J. Seymour, the one-eyed 34-year-old son of freed slaves, was a student of well-known Pentecostal preacher Charles Parham\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 137,
+      "completion_tokens": 16271,
+      "total_tokens": 16408,
+      "cost": 0.009776711,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.009776711,
+        "upstream_inference_prompt_cost": 1.4111e-05,
+        "upstream_inference_completions_cost": 0.0097626
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 16140,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795584218-YViubkxtzy5nRthGUJw5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 95.958,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

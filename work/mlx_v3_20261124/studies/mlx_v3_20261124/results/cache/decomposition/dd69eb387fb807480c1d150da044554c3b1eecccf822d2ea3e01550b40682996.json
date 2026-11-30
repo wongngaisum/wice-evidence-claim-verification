@@ -1,0 +1,121 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01098"
+  },
+  "cache_key_hash": "dd69eb387fb807480c1d150da044554c3b1eecccf822d2ea3e01550b40682996",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "s1",
+        "text": "Swift was one of two comics merged with the original \"Eagle\" in 1963.",
+        "source_span": "two comics were merged with the original \"Eagle\", \"Swift\" in 1963",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "context_anchor": "In this way"
+      },
+      {
+        "id": "s2",
+        "text": "Boys' World was one of two comics merged with the original \"Eagle\" in 1964.",
+        "source_span": "two comics were merged with the original \"Eagle\", \"Swift\" in 1963 and \"Boys' World\" in 1964",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "s3",
+        "text": "The \"Eagle\" itself came to an end when it was merged with \"Lion\" in 1969.",
+        "source_span": "the \"Eagle\" itself came to an end when it was merged with \"Lion\" in 1969",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL"
+      },
+      {
+        "id": "s4",
+        "text": "The merges of \"Swift\" in 1963 and \"Boys' World\" in 1964 with the original \"Eagle\" occurred before the \"Eagle\" itself came to an end.",
+        "source_span": "two comics were merged with the original \"Eagle\", \"Swift\" in 1963 and \"Boys' World\" in 1964, before the \"Eagle\" itself came to an end",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "s1",
+          "text": "Swift was one of two comics merged with the original \"Eagle\" in 1963.",
+          "source_span": "two comics were merged with the original \"Eagle\", \"Swift\" in 1963",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "context_anchor": "In this way"
+        },
+        {
+          "id": "s2",
+          "text": "Boys' World was one of two comics merged with the original \"Eagle\" in 1964.",
+          "source_span": "two comics were merged with the original \"Eagle\", \"Swift\" in 1963 and \"Boys' World\" in 1964",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "s3",
+          "text": "The \"Eagle\" itself came to an end when it was merged with \"Lion\" in 1969.",
+          "source_span": "the \"Eagle\" itself came to an end when it was merged with \"Lion\" in 1969",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL"
+        },
+        {
+          "id": "s4",
+          "text": "The merges of \"Swift\" in 1963 and \"Boys' World\" in 1964 with the original \"Eagle\" occurred before the \"Eagle\" itself came to an end.",
+          "source_span": "two comics were merged with the original \"Eagle\", \"Swift\" in 1963 and \"Boys' World\" in 1964, before the \"Eagle\" itself came to an end",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"s1\",\n      \"text\": \"Swift was one of two comics merged with the original \\\"Eagle\\\" in 1963.\",\n      \"source_span\": \"two comics were merged with the original \\\"Eagle\\\", \\\"Swift\\\" in 1963\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\",\n      \"context_anchor\": \"In this way\"\n    },\n    {\n      \"id\": \"s2\",\n      \"text\": \"Boys' World was one of two comics merged with the original \\\"Eagle\\\" in 1964.\",\n      \"source_span\": \"two comics were merged with the original \\\"Eagle\\\", \\\"Swift\\\" in 1963 and \\\"Boys' World\\\" in 1964\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"s3\",\n      \"text\": \"The \\\"Eagle\\\" itself came to an end when it was merged with \\\"Lion\\\" in 1969.\",\n      \"source_span\": \"the \\\"Eagle\\\" itself came to an end when it was merged with \\\"Lion\\\" in 1969\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"TEMPORAL\"\n    },\n    {\n      \"id\": \"s4\",\n      \"text\": \"The merges of \\\"Swift\\\" in 1963 and \\\"Boys' World\\\" in 1964 with the original \\\"Eagle\\\" occurred before the \\\"Eagle\\\" itself came to an end.\",\n      \"source_span\": \"two comics were merged with the original \\\"Eagle\\\", \\\"Swift\\\" in 1963 and \\\"Boys' World\\\" in 1964, before the \\\"Eagle\\\" itself came to an end\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"TEMPORAL\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 350,
+      "completion_tokens": 10262,
+      "total_tokens": 10612,
+      "cost": 0.0124194,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0124194,
+        "upstream_inference_prompt_cost": 0.000105,
+        "upstream_inference_completions_cost": 0.0123144
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9841,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795528398-DvTldfi2gE4exEPmKgd8",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 41.907,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

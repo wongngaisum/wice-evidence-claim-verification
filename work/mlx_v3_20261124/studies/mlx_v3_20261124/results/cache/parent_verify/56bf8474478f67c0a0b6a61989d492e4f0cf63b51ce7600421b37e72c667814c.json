@@ -1,0 +1,157 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_coverage_openrouter_dev349",
+    "condition": "J5_prompt_coverage",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04169"
+  },
+  "cache_key_hash": "56bf8474478f67c0a0b6a61989d492e4f0cf63b51ce7600421b37e72c667814c",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        19
+      ],
+      "rationale": "The parent decomposes into (1) Petiver amassed a collection and (2) that collection was the largest natural history collection in his time. Child dev04169-gen-0 covers (1) and child dev04169-gen-1 covers (2). Both child rationales cite evidence 19, which states Petiver amassed the largest natural history collection in the world; this establishes the collection's existence and its superlative status during Petiver's lifetime. No factual component is left uncovered, and the 'in his time' scope is consistent with the evidence's 'in the world' superlative for a collection Petiver amassed.",
+      "audit": [
+        {
+          "component": "Petiver amassed a collection",
+          "status": "supported",
+          "evidence_ids": [
+            19
+          ]
+        },
+        {
+          "component": "The collection was the largest natural history collection in his time",
+          "status": "supported",
+          "evidence_ids": [
+            19
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [19], \"rationale\": \"The parent decomposes into (1) Petiver amassed a collection and (2) that collection was the largest natural history collection in his time. Child dev04169-gen-0 covers (1) and child dev04169-gen-1 covers (2). Both child rationales cite evidence 19, which states Petiver amassed the largest natural history collection in the world; this establishes the collection's existence and its superlative status during Petiver's lifetime. No factual component is left uncovered, and the 'in his time' scope is consistent with the evidence's 'in the world' superlative for a collection Petiver amassed.\", \"audit\": [{\"component\": \"Petiver amassed a collection\", \"status\": \"supported\", \"evidence_ids\": [19]}, {\"component\": \"The collection was the largest natural history collection in his time\", \"status\": \"supported\", \"evidence_ids\": [19]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 585,
+      "completion_tokens": 2150,
+      "total_tokens": 2735,
+      "cost": 0.001338648,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001338648,
+        "upstream_inference_prompt_cost": 4.8648e-05,
+        "upstream_inference_completions_cost": 0.00129
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1939,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795738401-mZUKVI7cMuL6XV9M9toA",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.407,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            19
+          ],
+          "rationale": "The parent decomposes into (1) Petiver amassed a collection and (2) that collection was the largest natural history collection in his time. Child dev04169-gen-0 covers (1) and child dev04169-gen-1 covers (2). Both child rationales cite evidence 19, which states Petiver amassed the largest natural history collection in the world; this establishes the collection's existence and its superlative status during Petiver's lifetime. No factual component is left uncovered, and the 'in his time' scope is consistent with the evidence's 'in the world' superlative for a collection Petiver amassed.",
+          "audit": [
+            {
+              "component": "Petiver amassed a collection",
+              "status": "supported",
+              "evidence_ids": [
+                19
+              ]
+            },
+            {
+              "component": "The collection was the largest natural history collection in his time",
+              "status": "supported",
+              "evidence_ids": [
+                19
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"supported\", \"evidence_ids\": [19], \"rationale\": \"The parent decomposes into (1) Petiver amassed a collection and (2) that collection was the largest natural history collection in his time. Child dev04169-gen-0 covers (1) and child dev04169-gen-1 covers (2). Both child rationales cite evidence 19, which states Petiver amassed the largest natural history collection in the world; this establishes the collection's existence and its superlative status during Petiver's lifetime. No factual component is left uncovered, and the 'in his time' scope is consistent with the evidence's 'in the world' superlative for a collection Petiver amassed.\", \"audit\": [{\"component\": \"Petiver amassed a collection\", \"status\": \"supported\", \"evidence_ids\": [19]}, {\"component\": \"The collection was the largest natural history collection in his time\", \"status\": \"supported\", \"evidence_ids\": [19]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 585,
+          "completion_tokens": 2150,
+          "total_tokens": 2735,
+          "cost": 0.001338648,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 266,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001338648,
+            "upstream_inference_prompt_cost": 4.8648e-05,
+            "upstream_inference_completions_cost": 0.00129
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1939,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795738401-mZUKVI7cMuL6XV9M9toA",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 14.407,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    19
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_mistral_openrouter_dev349",
+    "condition": "J5_child_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02827"
+  },
+  "cache_key_hash": "de623a366c2c4f2384bfdda1de62bceb160dd0ecb17e2679bd72a04592392590",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        4
+      ],
+      "label": "partially_supported",
+      "rationale": "The parent claim combines two components. The first component is reported as supported, but the cited rationale does not provide an evidence ID and only refers to unidentified bodies, which does not fully establish the specific man's identification status. The second component is only partially supported: evidence [4] indicates cases remain open until identification, but does not confirm the investigation remained open specifically in June 2018. Therefore, some but not all factual content of the parent claim is established."
+    },
+    "raw": "{\n  \"evidence_ids\": [4],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The parent claim combines two components. The first component is reported as supported, but the cited rationale does not provide an evidence ID and only refers to unidentified bodies, which does not fully establish the specific man's identification status. The second component is only partially supported: evidence [4] indicates cases remain open until identification, but does not confirm the investigation remained open specifically in June 2018. Therefore, some but not all factual content of the parent claim is established.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 361,
+      "completion_tokens": 2740,
+      "total_tokens": 3101,
+      "cost": 0.001826806,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001826806,
+        "upstream_inference_prompt_cost": 4.5806e-05,
+        "upstream_inference_completions_cost": 0.001781
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2620,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795740058-IO2ubghBzV3nxR1SdI9E",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.726,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            4
+          ],
+          "label": "partially_supported",
+          "rationale": "The parent claim combines two components. The first component is reported as supported, but the cited rationale does not provide an evidence ID and only refers to unidentified bodies, which does not fully establish the specific man's identification status. The second component is only partially supported: evidence [4] indicates cases remain open until identification, but does not confirm the investigation remained open specifically in June 2018. Therefore, some but not all factual content of the parent claim is established."
+        },
+        "raw": "{\n  \"evidence_ids\": [4],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The parent claim combines two components. The first component is reported as supported, but the cited rationale does not provide an evidence ID and only refers to unidentified bodies, which does not fully establish the specific man's identification status. The second component is only partially supported: evidence [4] indicates cases remain open until identification, but does not confirm the investigation remained open specifically in June 2018. Therefore, some but not all factual content of the parent claim is established.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 361,
+          "completion_tokens": 2740,
+          "total_tokens": 3101,
+          "cost": 0.001826806,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001826806,
+            "upstream_inference_prompt_cost": 4.5806e-05,
+            "upstream_inference_completions_cost": 0.001781
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2620,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795740058-IO2ubghBzV3nxR1SdI9E",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 14.726,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    4
+  ]
+}

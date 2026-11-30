@@ -1,0 +1,190 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev02905"
+  },
+  "cache_key_hash": "a6254e6b66c609b86325350a180635334fcf7f67148fb9d864c49aad8421cd73",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        131,
+        133
+      ],
+      "rationale": "The child subclaims collectively cover the parent claim's components: (1) exterior panel replacement is partially supported (evidence indicates a project but not completion), (2) the requirement for a laser scan is partially supported (evidence shows scans occurred but not that they were required for replacement), (3) fabrication of 673 panels is supported (evidence explicitly states this), and (4) the 93 shapes claim is not supported (evidence cites 91 shapes instead). The decomposition preserves the original factual components, but the evidence fails to fully establish the parent claim due to gaps in temporal/causal relations and numerical discrepancies.",
+      "audit": [
+        {
+          "component": "The exterior panels of the shell were replaced.",
+          "status": "partially_supported",
+          "evidence_ids": [
+            131
+          ]
+        },
+        {
+          "component": "The replacement required a laser scan of the shell.",
+          "status": "partially_supported",
+          "evidence_ids": [
+            131,
+            133
+          ]
+        },
+        {
+          "component": "The replacement required fabrication of 673 separate panels.",
+          "status": "supported",
+          "evidence_ids": [
+            133
+          ]
+        },
+        {
+          "component": "The 673 separate panels were in 93 different shapes.",
+          "status": "not_supported",
+          "evidence_ids": [
+            133
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [131, 133], \"rationale\": \"The child subclaims collectively cover the parent claim's components: (1) exterior panel replacement is partially supported (evidence indicates a project but not completion), (2) the requirement for a laser scan is partially supported (evidence shows scans occurred but not that they were required for replacement), (3) fabrication of 673 panels is supported (evidence explicitly states this), and (4) the 93 shapes claim is not supported (evidence cites 91 shapes instead). The decomposition preserves the original factual components, but the evidence fails to fully establish the parent claim due to gaps in temporal/causal relations and numerical discrepancies.\", \"audit\": [{\"component\": \"The exterior panels of the shell were replaced.\", \"status\": \"partially_supported\", \"evidence_ids\": [131]}, {\"component\": \"The replacement required a laser scan of the shell.\", \"status\": \"partially_supported\", \"evidence_ids\": [131, 133]}, {\"component\": \"The replacement required fabrication of 673 separate panels.\", \"status\": \"supported\", \"evidence_ids\": [133]}, {\"component\": \"The 673 separate panels were in 93 different shapes.\", \"status\": \"not_supported\", \"evidence_ids\": [133]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 509,
+      "completion_tokens": 306,
+      "total_tokens": 815,
+      "cost": 0.00023781,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00023781,
+        "upstream_inference_prompt_cost": 5.421e-05,
+        "upstream_inference_completions_cost": 0.0001836
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738117-kjax9Z0SeonAakPA1eFy",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.398,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            131,
+            133
+          ],
+          "rationale": "The child subclaims collectively cover the parent claim's components: (1) exterior panel replacement is partially supported (evidence indicates a project but not completion), (2) the requirement for a laser scan is partially supported (evidence shows scans occurred but not that they were required for replacement), (3) fabrication of 673 panels is supported (evidence explicitly states this), and (4) the 93 shapes claim is not supported (evidence cites 91 shapes instead). The decomposition preserves the original factual components, but the evidence fails to fully establish the parent claim due to gaps in temporal/causal relations and numerical discrepancies.",
+          "audit": [
+            {
+              "component": "The exterior panels of the shell were replaced.",
+              "status": "partially_supported",
+              "evidence_ids": [
+                131
+              ]
+            },
+            {
+              "component": "The replacement required a laser scan of the shell.",
+              "status": "partially_supported",
+              "evidence_ids": [
+                131,
+                133
+              ]
+            },
+            {
+              "component": "The replacement required fabrication of 673 separate panels.",
+              "status": "supported",
+              "evidence_ids": [
+                133
+              ]
+            },
+            {
+              "component": "The 673 separate panels were in 93 different shapes.",
+              "status": "not_supported",
+              "evidence_ids": [
+                133
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [131, 133], \"rationale\": \"The child subclaims collectively cover the parent claim's components: (1) exterior panel replacement is partially supported (evidence indicates a project but not completion), (2) the requirement for a laser scan is partially supported (evidence shows scans occurred but not that they were required for replacement), (3) fabrication of 673 panels is supported (evidence explicitly states this), and (4) the 93 shapes claim is not supported (evidence cites 91 shapes instead). The decomposition preserves the original factual components, but the evidence fails to fully establish the parent claim due to gaps in temporal/causal relations and numerical discrepancies.\", \"audit\": [{\"component\": \"The exterior panels of the shell were replaced.\", \"status\": \"partially_supported\", \"evidence_ids\": [131]}, {\"component\": \"The replacement required a laser scan of the shell.\", \"status\": \"partially_supported\", \"evidence_ids\": [131, 133]}, {\"component\": \"The replacement required fabrication of 673 separate panels.\", \"status\": \"supported\", \"evidence_ids\": [133]}, {\"component\": \"The 673 separate panels were in 93 different shapes.\", \"status\": \"not_supported\", \"evidence_ids\": [133]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 509,
+          "completion_tokens": 306,
+          "total_tokens": 815,
+          "cost": 0.00023781,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00023781,
+            "upstream_inference_prompt_cost": 5.421e-05,
+            "upstream_inference_completions_cost": 0.0001836
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738117-kjax9Z0SeonAakPA1eFy",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.398,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    131,
+    133
+  ]
+}

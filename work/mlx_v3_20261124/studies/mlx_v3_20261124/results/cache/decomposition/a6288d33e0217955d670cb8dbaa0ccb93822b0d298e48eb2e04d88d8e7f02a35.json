@@ -1,0 +1,76 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train14776"
+  },
+  "cache_key_hash": "a6288d33e0217955d670cb8dbaa0ccb93822b0d298e48eb2e04d88d8e7f02a35",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "He competed in the men's freestyle +100 kg at the 1980 Summer Olympics.",
+        "source_span": "He competed in the men's freestyle +100 kg at the 1980 Summer Olympics.",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "He competed in the men's freestyle +100 kg at the 1980 Summer Olympics.",
+          "source_span": "He competed in the men's freestyle +100 kg at the 1980 Summer Olympics.",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"He competed in the men's freestyle +100 kg at the 1980 Summer Olympics.\",\n      \"source_span\": \"He competed in the men's freestyle +100 kg at the 1980 Summer Olympics.\"\n    , \"entities_resolved\": false\n    , \"logical_relation\": \"SINGLE\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 107,
+      "completion_tokens": 7369,
+      "total_tokens": 7476,
+      "cost": 0.004884405,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004884405,
+        "upstream_inference_prompt_cost": 2.0865e-05,
+        "upstream_inference_completions_cost": 0.00486354
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7269,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795858692-f9NAsLXWKxspzO2XB4TM",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 29.332,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

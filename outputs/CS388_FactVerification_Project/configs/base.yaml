@@ -1,0 +1,26 @@
+seed: 42
+dataset: WiCE
+candidate_pool: per_example_evidence
+retrieval:
+  k: 5
+  bm25_k1: 1.5
+  bm25_b: 0.75
+  rrf_constant: 60
+embedding:
+  model: BAAI/bge-small-en-v1.5
+  device: cpu
+inference:
+  backend: llama.cpp
+  quantization: Q4_K_M
+  threads: 8
+  context_tokens: 4096
+  temperature: 0
+  max_tokens: 160
+  sentence_chars: 900
+  retries: 1
+stage1:
+  benchmark_claims: 25
+  component_split: dev
+stage2:
+  split: test
+  locked: true

@@ -1,0 +1,157 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03269"
+  },
+  "cache_key_hash": "93e7165f5a0863a6530460c01eb822ac7cabcbd9b9983f1c6cff6349d90dfa99",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        10,
+        0,
+        13
+      ],
+      "rationale": "Evidence [10] supports the death date and possibly Harberton/Haberton, but does not establish Dundrige or Devonshire."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [10, 0, 13]  \n  , \"rationale\": \"Evidence [10] supports the death date and possibly Harberton/Haberton, but does not establish Dundrige or Devonshire.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 665,
+      "completion_tokens": 901,
+      "total_tokens": 1566,
+      "cost": 0.000560455,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000560455,
+        "upstream_inference_prompt_cost": 1.9855e-05,
+        "upstream_inference_completions_cost": 0.0005406
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 839,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795575523-81cZ62YKnsyJ37zVnvZ2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.709,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 2
+  },
+  "evidence_ids_presented": [
+    10,
+    301,
+    13,
+    0,
+    323
+  ],
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 21.011,
+        "validation_error": "Expecting ',' delimiter: line 1 column 71 (char 70)",
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "parse_retry_1",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            10,
+            0,
+            13
+          ],
+          "rationale": "Evidence [10] supports the death date and possibly Harberton/Haberton, but does not establish Dundrige or Devonshire."
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [10, 0, 13]  \n  , \"rationale\": \"Evidence [10] supports the death date and possibly Harberton/Haberton, but does not establish Dundrige or Devonshire.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 665,
+          "completion_tokens": 901,
+          "total_tokens": 1566,
+          "cost": 0.000560455,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 512,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000560455,
+            "upstream_inference_prompt_cost": 1.9855e-05,
+            "upstream_inference_completions_cost": 0.0005406
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 839,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795575523-81cZ62YKnsyJ37zVnvZ2",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 4.709,
+        "validation_error": null,
+        "request_max_tokens": 32768,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 2
+}

@@ -1,0 +1,91 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train24698"
+  },
+  "cache_key_hash": "b879f2efda67ebcc429aa83c927800e60c4e792046191611cdc332207b6df843",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The 1921 State Premiers' Conference was in Australia.",
+        "source_span": "In Australia at the 1921 State Premiers' Conference",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "At the 1921 State Premiers' Conference, it was decided that Anzac Day would be observed on 25 April each year.",
+        "source_span": "at the 1921 State Premiers' Conference, it was decided that Anzac Day would be observed on 25 April each year",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The 1921 State Premiers' Conference was in Australia.",
+          "source_span": "In Australia at the 1921 State Premiers' Conference",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "At the 1921 State Premiers' Conference, it was decided that Anzac Day would be observed on 25 April each year.",
+          "source_span": "at the 1921 State Premiers' Conference, it was decided that Anzac Day would be observed on 25 April each year",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"The 1921 State Premiers' Conference was in Australia.\",\n      \"source_span\": \"In Australia at the 1921 State Premiers' Conference\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"At the 1921 State Premiers' Conference, it was decided that Anzac Day would be observed on 25 April each year.\",\n      \"source_span\": \"at the 1921 State Premiers' Conference, it was decided that Anzac Day would be observed on 25 April each year\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 118,
+      "completion_tokens": 10106,
+      "total_tokens": 10224,
+      "cost": 0.006075754,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.006075754,
+        "upstream_inference_prompt_cost": 1.2154e-05,
+        "upstream_inference_completions_cost": 0.0060636
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9915,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795859064-2CMvSi6ItlLcor6IXgzZ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 44.642,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

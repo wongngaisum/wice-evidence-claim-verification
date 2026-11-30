@@ -1,0 +1,72 @@
+{
+  "cache_key_hash": "f736b648b45199b143ab8ab5d9414bd50e8d38b76af09153703cf0833db892ca",
+  "cache_key": {
+    "experiment_id": "J5_openrouter_dev349",
+    "condition": "J5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02851"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        13,
+        7
+      ],
+      "label": "partially_supported",
+      "rationale": "The parent claim is a conjunction of location, ownership/operation of two aircraft, and flying-display claims. The child decomposition covers all components. The evidence partially supports the Sea Hurricane component (Shuttleworth has/acquired a Hawker Sea Hurricane 1B) but does not establish Merlin power or operation. The other components—England location, Spitfire VC ownership/operation, and both aircraft flying at home displays in summer—are not supported by the shown evidence. Thus some but not all factual content is established. Evidence IDs 13 and 7 are the only integer IDs in the child rationales and do not fill the missing components."
+    },
+    "raw": "{\n  \"evidence_ids\": [13, 7],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The parent claim is a conjunction of location, ownership/operation of two aircraft, and flying-display claims. The child decomposition covers all components. The evidence partially supports the Sea Hurricane component (Shuttleworth has/acquired a Hawker Sea Hurricane 1B) but does not establish Merlin power or operation. The other components—England location, Spitfire VC ownership/operation, and both aircraft flying at home displays in summer—are not supported by the shown evidence. Thus some but not all factual content is established. Evidence IDs 13 and 7 are the only integer IDs in the child rationales and do not fill the missing components.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 629,
+      "completion_tokens": 4196,
+      "total_tokens": 4825,
+      "cost": 0.002824126,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002824126,
+        "upstream_inference_prompt_cost": 9.6726e-05,
+        "upstream_inference_completions_cost": 0.0027274
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4035,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795706686-EzZ0VMDOysDL2Cqt2dvz",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 16.105,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    7,
+    13
+  ]
+}

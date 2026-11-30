@@ -1,0 +1,97 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03810"
+  },
+  "cache_key_hash": "bbf03f1f78c0e88314b21a3579e5ef78f261e4ee0911cb1d5aae4995811c84a4",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "Offer extended to Criss Oliva",
+          "evidence_ids": [
+            37
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "Criss declined",
+          "evidence_ids": [
+            38
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "Reason: did not want to leave Savatage",
+          "evidence_ids": [
+            38
+          ],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        37,
+        38
+      ],
+      "label": "partially_supported",
+      "rationale": "[37] shows Criss was offered Megadeth; [38] shows he turned it down and stayed with Savatage, but no evidence states his reason was not wanting to leave."
+    },
+    "raw": "{\"audit\": [{\"component\": \"Offer extended to Criss Oliva\", \"evidence_ids\": [37], \"status\": \"supported\"}, {\"component\": \"Criss declined\", \"evidence_ids\": [38], \"status\": \"supported\"}, {\"component\": \"Reason: did not want to leave Savatage\", \"evidence_ids\": [38], \"status\": \"not_supported\"}], \"evidence_ids\": [37, 38], \"label\": \"partially_supported\", \"rationale\": \"[37] shows Criss was offered Megadeth; [38] shows he turned it down and stayed with Savatage, but no evidence states his reason was not wanting to leave.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 661,
+      "completion_tokens": 1389,
+      "total_tokens": 2050,
+      "cost": 0.000804378,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000804378,
+        "upstream_inference_prompt_cost": 1.6815e-05,
+        "upstream_inference_completions_cost": 0.000787563
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1240,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795538905-Vd1Hw05mwzW2WimeoLcl",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.309,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    38,
+    35,
+    10,
+    37,
+    42
+  ]
+}

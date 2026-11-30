@@ -1,0 +1,179 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev01524"
+  },
+  "cache_key_hash": "1185360ba0daf69e2809d09bb43966dd7cca542feaf3ce6fe11b7d758be26361",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        18,
+        13,
+        14
+      ],
+      "rationale": "The parent claim asserts three factual components: (1) election to the Seattle City Council, (2) election in 2017, and (3) representation of the at-large position 8. Each subclaim is independently supported by the cited evidence: dev01524-gen-0 confirms election to the Seattle City Council (via re-election of González and election of Mosqueda), dev01524-gen-1 confirms the 2017 election date (Nov 7, 2017), and dev01524-gen-2 confirms representation of the at-large position 8 (Mosqueda winning Position 8). The decomposition preserves all original factual components, scope, and temporal relations, and the evidence-grounded rationales justify the child labels. No contradictions or omissions are detected in the retrieved subset.",
+      "audit": [
+        {
+          "component": "She was elected to the Seattle City Council.",
+          "status": "supported",
+          "evidence_ids": [
+            18
+          ]
+        },
+        {
+          "component": "She was elected in 2017.",
+          "status": "supported",
+          "evidence_ids": [
+            13,
+            14
+          ]
+        },
+        {
+          "component": "She was elected to represent the at-large position 8.",
+          "status": "supported",
+          "evidence_ids": [
+            18
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [18, 13, 14], \"rationale\": \"The parent claim asserts three factual components: (1) election to the Seattle City Council, (2) election in 2017, and (3) representation of the at-large position 8. Each subclaim is independently supported by the cited evidence: dev01524-gen-0 confirms election to the Seattle City Council (via re-election of González and election of Mosqueda), dev01524-gen-1 confirms the 2017 election date (Nov 7, 2017), and dev01524-gen-2 confirms representation of the at-large position 8 (Mosqueda winning Position 8). The decomposition preserves all original factual components, scope, and temporal relations, and the evidence-grounded rationales justify the child labels. No contradictions or omissions are detected in the retrieved subset.\", \"audit\": [{\"component\": \"She was elected to the Seattle City Council.\", \"status\": \"supported\", \"evidence_ids\": [18]}, {\"component\": \"She was elected in 2017.\", \"status\": \"supported\", \"evidence_ids\": [13, 14]}, {\"component\": \"She was elected to represent the at-large position 8.\", \"status\": \"supported\", \"evidence_ids\": [18]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 431,
+      "completion_tokens": 303,
+      "total_tokens": 734,
+      "cost": 0.000244365,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 180,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000244365,
+        "upstream_inference_prompt_cost": 4.4385e-05,
+        "upstream_inference_completions_cost": 0.00019998
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738098-u0MJhjv4fHRTcyKk6A0X",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.141,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            18,
+            13,
+            14
+          ],
+          "rationale": "The parent claim asserts three factual components: (1) election to the Seattle City Council, (2) election in 2017, and (3) representation of the at-large position 8. Each subclaim is independently supported by the cited evidence: dev01524-gen-0 confirms election to the Seattle City Council (via re-election of González and election of Mosqueda), dev01524-gen-1 confirms the 2017 election date (Nov 7, 2017), and dev01524-gen-2 confirms representation of the at-large position 8 (Mosqueda winning Position 8). The decomposition preserves all original factual components, scope, and temporal relations, and the evidence-grounded rationales justify the child labels. No contradictions or omissions are detected in the retrieved subset.",
+          "audit": [
+            {
+              "component": "She was elected to the Seattle City Council.",
+              "status": "supported",
+              "evidence_ids": [
+                18
+              ]
+            },
+            {
+              "component": "She was elected in 2017.",
+              "status": "supported",
+              "evidence_ids": [
+                13,
+                14
+              ]
+            },
+            {
+              "component": "She was elected to represent the at-large position 8.",
+              "status": "supported",
+              "evidence_ids": [
+                18
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"supported\", \"evidence_ids\": [18, 13, 14], \"rationale\": \"The parent claim asserts three factual components: (1) election to the Seattle City Council, (2) election in 2017, and (3) representation of the at-large position 8. Each subclaim is independently supported by the cited evidence: dev01524-gen-0 confirms election to the Seattle City Council (via re-election of González and election of Mosqueda), dev01524-gen-1 confirms the 2017 election date (Nov 7, 2017), and dev01524-gen-2 confirms representation of the at-large position 8 (Mosqueda winning Position 8). The decomposition preserves all original factual components, scope, and temporal relations, and the evidence-grounded rationales justify the child labels. No contradictions or omissions are detected in the retrieved subset.\", \"audit\": [{\"component\": \"She was elected to the Seattle City Council.\", \"status\": \"supported\", \"evidence_ids\": [18]}, {\"component\": \"She was elected in 2017.\", \"status\": \"supported\", \"evidence_ids\": [13, 14]}, {\"component\": \"She was elected to represent the at-large position 8.\", \"status\": \"supported\", \"evidence_ids\": [18]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 431,
+          "completion_tokens": 303,
+          "total_tokens": 734,
+          "cost": 0.000244365,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 180,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000244365,
+            "upstream_inference_prompt_cost": 4.4385e-05,
+            "upstream_inference_completions_cost": 0.00019998
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738098-u0MJhjv4fHRTcyKk6A0X",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.141,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    13,
+    14,
+    18
+  ]
+}

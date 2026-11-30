@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_openrouter_dev349",
+    "condition": "J3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02039"
+  },
+  "cache_key_hash": "5a4af90cb0cf729ff97165d8597253003e30acafc62fc66812d99b0841f01c4b",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        59,
+        219
+      ],
+      "rationale": "Evidence 59 establishes that Dee will play Liz in the film, and evidence 219 identifies Ray and Liz as Richard Billingham's film, supporting the director component. However, no supplied evidence establishes that the film is from 2019, so the parent claim is only partially supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[59,219],\"rationale\":\"Evidence 59 establishes that Dee will play Liz in the film, and evidence 219 identifies Ray and Liz as Richard Billingham's film, supporting the director component. However, no supplied evidence establishes that the film is from 2019, so the parent claim is only partially supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 603,
+      "completion_tokens": 884,
+      "total_tokens": 1487,
+      "cost": 0.000701025,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000701025,
+        "upstream_inference_prompt_cost": 0.000117585,
+        "upstream_inference_completions_cost": 0.00058344
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 805,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795707681-POF9LWxgQqhylHjqtTtT",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.501,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            59,
+            219
+          ],
+          "rationale": "Evidence 59 establishes that Dee will play Liz in the film, and evidence 219 identifies Ray and Liz as Richard Billingham's film, supporting the director component. However, no supplied evidence establishes that the film is from 2019, so the parent claim is only partially supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[59,219],\"rationale\":\"Evidence 59 establishes that Dee will play Liz in the film, and evidence 219 identifies Ray and Liz as Richard Billingham's film, supporting the director component. However, no supplied evidence establishes that the film is from 2019, so the parent claim is only partially supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 603,
+          "completion_tokens": 884,
+          "total_tokens": 1487,
+          "cost": 0.000701025,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000701025,
+            "upstream_inference_prompt_cost": 0.000117585,
+            "upstream_inference_completions_cost": 0.00058344
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 805,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795707681-POF9LWxgQqhylHjqtTtT",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.501,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    52,
+    59,
+    91,
+    103,
+    219
+  ]
+}

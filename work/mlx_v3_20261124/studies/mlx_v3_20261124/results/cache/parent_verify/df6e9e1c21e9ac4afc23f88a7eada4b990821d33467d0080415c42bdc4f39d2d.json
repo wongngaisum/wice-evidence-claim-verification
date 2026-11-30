@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_parent_top5_openrouter_dev349",
+    "condition": "J6_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02203"
+  },
+  "cache_key_hash": "df6e9e1c21e9ac4afc23f88a7eada4b990821d33467d0080415c42bdc4f39d2d",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        42,
+        41
+      ],
+      "rationale": "Evidence [42] and [41] support that he appeared in 2018 and did not play in 2017, so his MLS debut occurred in 2018. However, no evidence establishes the specific debut date August 4, 2018, the start, the 2-1 loss to Real Salt Lake, 8 saves, or allowing 2 goals; [42] reports 25 total saves, not 8."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [42, 41],\n  \"rationale\": \"Evidence [42] and [41] support that he appeared in 2018 and did not play in 2017, so his MLS debut occurred in 2018. However, no evidence establishes the specific debut date August 4, 2018, the start, the 2-1 loss to Real Salt Lake, 8 saves, or allowing 2 goals; [42] reports 25 total saves, not 8.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 800,
+      "completion_tokens": 3932,
+      "total_tokens": 4732,
+      "cost": 0.00275112,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00275112,
+        "upstream_inference_prompt_cost": 0.000156,
+        "upstream_inference_completions_cost": 0.00259512
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3812,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795734487-3zkgsYEIbrTr8ZRGWzSk",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 13.991,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            42,
+            41
+          ],
+          "rationale": "Evidence [42] and [41] support that he appeared in 2018 and did not play in 2017, so his MLS debut occurred in 2018. However, no evidence establishes the specific debut date August 4, 2018, the start, the 2-1 loss to Real Salt Lake, 8 saves, or allowing 2 goals; [42] reports 25 total saves, not 8."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [42, 41],\n  \"rationale\": \"Evidence [42] and [41] support that he appeared in 2018 and did not play in 2017, so his MLS debut occurred in 2018. However, no evidence establishes the specific debut date August 4, 2018, the start, the 2-1 loss to Real Salt Lake, 8 saves, or allowing 2 goals; [42] reports 25 total saves, not 8.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 800,
+          "completion_tokens": 3932,
+          "total_tokens": 4732,
+          "cost": 0.00275112,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00275112,
+            "upstream_inference_prompt_cost": 0.000156,
+            "upstream_inference_completions_cost": 0.00259512
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3812,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795734487-3zkgsYEIbrTr8ZRGWzSk",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 13.991,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    20,
+    42,
+    157,
+    41,
+    167
+  ]
+}

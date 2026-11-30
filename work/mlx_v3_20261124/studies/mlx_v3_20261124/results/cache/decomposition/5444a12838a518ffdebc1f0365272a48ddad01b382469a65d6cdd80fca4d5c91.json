@@ -1,0 +1,118 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04119"
+  },
+  "cache_key_hash": "5444a12838a518ffdebc1f0365272a48ddad01b382469a65d6cdd80fca4d5c91",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "In 2018 she began her show.",
+        "source_span": "In 2018 she began her daily SiriusXM show",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "Her show was daily.",
+        "source_span": "her daily SiriusXM show",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "Her show was a SiriusXM show.",
+        "source_span": "her daily SiriusXM show",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "4",
+        "text": "Her show was titled \"The Michelle Collins Show\".",
+        "source_span": "her daily SiriusXM show, \"The Michelle Collins Show\"",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "In 2018 she began her show.",
+          "source_span": "In 2018 she began her daily SiriusXM show",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "Her show was daily.",
+          "source_span": "her daily SiriusXM show",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "Her show was a SiriusXM show.",
+          "source_span": "her daily SiriusXM show",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "4",
+          "text": "Her show was titled \"The Michelle Collins Show\".",
+          "source_span": "her daily SiriusXM show, \"The Michelle Collins Show\"",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"In 2018 she began her show.\",\n      \"source_span\": \"In 2018 she began her daily SiriusXM show\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"Her show was daily.\",\n      \"source_span\": \"her daily SiriusXM show\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"Her show was a SiriusXM show.\",\n      \"source_span\": \"her daily SiriusXM show\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"4\",\n      \"text\": \"Her show was titled \\\"The Michelle Collins Show\\\".\",\n      \"source_span\": \"her daily SiriusXM show, \\\"The Michelle Collins Show\\\"\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 106,
+      "completion_tokens": 12006,
+      "total_tokens": 12112,
+      "cost": 0.0084254,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0084254,
+        "upstream_inference_prompt_cost": 2.12e-05,
+        "upstream_inference_completions_cost": 0.0084042
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 11726,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795686565-NOnGE5elerLPkoHppejH",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 63.021,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

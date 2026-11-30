@@ -1,0 +1,42 @@
+{
+  "model": {
+    "repo": "deepseek-ai/deepseek-llm-7b-chat",
+    "revision": "afbda8b347ec881666061fa67447046fc5164ec8",
+    "path": "/Users/wongngaisum/Documents/Codex/2026-11-04/autonomous-research-and-implementation-task-cs388-2/outputs/CS388_FactVerification_Project/models/mlx_v2/deepseek",
+    "parameters_billion": 7,
+    "license": "DeepSeek model license",
+    "lineage": "Original DeepSeek-LLM; not Qwen distillation",
+    "conversion": "Official bf16 PyTorch shards -> lossless safetensors -> mlx_lm.convert float16/affine4 group64; float16 matches Apple GPU-compatible activation/scales",
+    "quantization": {
+      "group_size": 64,
+      "bits": 4,
+      "mode": "affine"
+    },
+    "model_type": "llama",
+    "hashes": {
+      "model.safetensors": "3e56d041d2b05c40762dd841c6d8b550c80aaf6bddeb9e35bee588d8ff23eb52",
+      "tokenizer_config.json": "e6c5813dc78a4115cec0739fd0ebffc19af9d408e49808fe6b6fe6c01dcbdf3d",
+      "config.json": "cd42b19b260855cd3069bc56cf3b53fabcfc3fdc62dd82490a744a941d79850b",
+      "tokenizer.json": "8c2c97a74ef7f57e47ed0016dfc1340419eb67fdd02a780ff68a95a52aa23e74",
+      "generation_config.json": "61993b60064b2e8e4d5e2ae5a5b7ed107c34a4c1a90810433342176e0ab3509d",
+      "README.md": "748c964f9b7e5f2c3770ce013bbc0153be7c54311d9692c343b6188eefe77ac6",
+      "chat_template.jinja": "8aeba567270fa9a8d5372caf4b04affea947c4421d96adc01e3ff94021b0ae8e",
+      "model.safetensors.index.json": "f0b1e39524c76cf8f1235664335de4d33304ba745e3efab46014cc0a953f04ff"
+    }
+  },
+  "versions": {
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.22.1",
+    "tokenizers": "0.23.3"
+  },
+  "chat_template": "{% if not add_generation_prompt is defined %}{% set add_generation_prompt = false %}{% endif %}{{ bos_token }}{% for message in messages %}{% if message['role'] == 'user' %}{{ 'User: ' + message['content'] + '\n\n' }}{% elif message['role'] == 'assistant' %}{{ 'Assistant: ' + message['content'] + eos_token }}{% elif message['role'] == 'system' %}{{ message['content'] + '\n\n' }}{% endif %}{% endfor %}{% if add_generation_prompt %}{{ 'Assistant:' }}{% endif %}",
+  "bos_token": "<｜begin▁of▁sentence｜>",
+  "eos_token": "<｜end▁of▁sentence｜>",
+  "eos_token_ids": [
+    100001
+  ],
+  "user_only_messages": true,
+  "enable_thinking": "not applicable",
+  "device": "Device(gpu, 0)"
+}

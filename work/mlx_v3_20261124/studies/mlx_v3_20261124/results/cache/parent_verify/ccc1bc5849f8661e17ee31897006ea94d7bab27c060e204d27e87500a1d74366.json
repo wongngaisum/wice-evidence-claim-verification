@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "B0_openrouter_dev349",
+    "condition": "B0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04376"
+  },
+  "cache_key_hash": "ccc1bc5849f8661e17ee31897006ea94d7bab27c060e204d27e87500a1d74366",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [],
+      "rationale": "No source was supplied, so the cited source cannot be inspected directly. Based on prior knowledge, the claim aligns with the 2000 German government and nuclear industry agreement to phase out nuclear power by around 2021, so the unseen source would likely be judged as supporting the claim."
+    },
+    "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"No source was supplied, so the cited source cannot be inspected directly. Based on prior knowledge, the claim aligns with the 2000 German government and nuclear industry agreement to phase out nuclear power by around 2021, so the unseen source would likely be judged as supporting the claim.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 207,
+      "completion_tokens": 1185,
+      "total_tokens": 1392,
+      "cost": 0.0014841,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0014841,
+        "upstream_inference_prompt_cost": 6.21e-05,
+        "upstream_inference_completions_cost": 0.001422
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1105,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Together",
+    "endpoint_id": "gen-1795886354-TWmHWn5eJ57EgE2Ba7Ee",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.491,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [],
+          "rationale": "No source was supplied, so the cited source cannot be inspected directly. Based on prior knowledge, the claim aligns with the 2000 German government and nuclear industry agreement to phase out nuclear power by around 2021, so the unseen source would likely be judged as supporting the claim."
+        },
+        "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"No source was supplied, so the cited source cannot be inspected directly. Based on prior knowledge, the claim aligns with the 2000 German government and nuclear industry agreement to phase out nuclear power by around 2021, so the unseen source would likely be judged as supporting the claim.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 207,
+          "completion_tokens": 1185,
+          "total_tokens": 1392,
+          "cost": 0.0014841,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0014841,
+            "upstream_inference_prompt_cost": 6.21e-05,
+            "upstream_inference_completions_cost": 0.001422
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1105,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Together",
+        "endpoint_id": "gen-1795886354-TWmHWn5eJ57EgE2Ba7Ee",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.491,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

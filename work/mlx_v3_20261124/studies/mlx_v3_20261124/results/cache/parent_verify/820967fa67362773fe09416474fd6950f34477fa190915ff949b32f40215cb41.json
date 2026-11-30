@@ -1,0 +1,137 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_parent_top5_openrouter_dev349",
+    "condition": "J6_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00572"
+  },
+  "cache_key_hash": "820967fa67362773fe09416474fd6950f34477fa190915ff949b32f40215cb41",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        10,
+        14,
+        15,
+        16,
+        3
+      ],
+      "label": "partially_supported",
+      "rationale": "Some components are supported: [15] indicates Massachusetts r-dropping produced \"pissa\" from \"pisser\"; [16] says \"Wicked Pissa\" means really good; [10] shows \"wicked\" used as an intensifier. However, the evidence does not establish that \"wicked\" is widespread, that the spelling includes \"(h)\", or that \"pisser\" itself is an intensifier or uncountable noun for something highly regarded. [14] instead defines \"pisser\" as unpleasant/painful, and [15] locates the reversed positive meaning in \"pissa\". Thus only part of the parent claim is established."
+    },
+    "raw": "{\"evidence_ids\":[10,14,15,16,3],\"label\":\"partially_supported\",\"rationale\":\"Some components are supported: [15] indicates Massachusetts r-dropping produced \\\"pissa\\\" from \\\"pisser\\\"; [16] says \\\"Wicked Pissa\\\" means really good; [10] shows \\\"wicked\\\" used as an intensifier. However, the evidence does not establish that \\\"wicked\\\" is widespread, that the spelling includes \\\"(h)\\\", or that \\\"pisser\\\" itself is an intensifier or uncountable noun for something highly regarded. [14] instead defines \\\"pisser\\\" as unpleasant/painful, and [15] locates the reversed positive meaning in \\\"pissa\\\". Thus only part of the parent claim is established.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 724,
+      "completion_tokens": 6364,
+      "total_tokens": 7088,
+      "cost": 0.004228592,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004228592,
+        "upstream_inference_prompt_cost": 9.1992e-05,
+        "upstream_inference_completions_cost": 0.0041366
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6200,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795734393-QI8mRf7oHFQnHflXAqjV",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 20.267,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            10,
+            14,
+            15,
+            16,
+            3
+          ],
+          "label": "partially_supported",
+          "rationale": "Some components are supported: [15] indicates Massachusetts r-dropping produced \"pissa\" from \"pisser\"; [16] says \"Wicked Pissa\" means really good; [10] shows \"wicked\" used as an intensifier. However, the evidence does not establish that \"wicked\" is widespread, that the spelling includes \"(h)\", or that \"pisser\" itself is an intensifier or uncountable noun for something highly regarded. [14] instead defines \"pisser\" as unpleasant/painful, and [15] locates the reversed positive meaning in \"pissa\". Thus only part of the parent claim is established."
+        },
+        "raw": "{\"evidence_ids\":[10,14,15,16,3],\"label\":\"partially_supported\",\"rationale\":\"Some components are supported: [15] indicates Massachusetts r-dropping produced \\\"pissa\\\" from \\\"pisser\\\"; [16] says \\\"Wicked Pissa\\\" means really good; [10] shows \\\"wicked\\\" used as an intensifier. However, the evidence does not establish that \\\"wicked\\\" is widespread, that the spelling includes \\\"(h)\\\", or that \\\"pisser\\\" itself is an intensifier or uncountable noun for something highly regarded. [14] instead defines \\\"pisser\\\" as unpleasant/painful, and [15] locates the reversed positive meaning in \\\"pissa\\\". Thus only part of the parent claim is established.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 724,
+          "completion_tokens": 6364,
+          "total_tokens": 7088,
+          "cost": 0.004228592,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.004228592,
+            "upstream_inference_prompt_cost": 9.1992e-05,
+            "upstream_inference_completions_cost": 0.0041366
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 6200,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795734393-QI8mRf7oHFQnHflXAqjV",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 20.267,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    14,
+    15,
+    16,
+    3,
+    10
+  ]
+}

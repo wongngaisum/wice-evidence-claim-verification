@@ -1,0 +1,94 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03439"
+  },
+  "cache_key_hash": "b8735eae5127474575875aaef920f285646d1fe1b01b1aec6563df5c2704705e",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "It is based at Hamamatsu Air Base.",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "SINGLE",
+        "source_span": "It is based at Hamamatsu Air Base",
+        "text": "It is based at Hamamatsu Air Base."
+      },
+      {
+        "context_anchor": "Hamamatsu Air Base is in Shizuoka Prefecture.",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "SINGLE",
+        "source_span": "Hamamatsu Air Base in Shizuoka Prefecture",
+        "text": "Hamamatsu Air Base is in Shizuoka Prefecture."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "It is based at Hamamatsu Air Base.",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "SINGLE",
+          "source_span": "It is based at Hamamatsu Air Base",
+          "text": "It is based at Hamamatsu Air Base."
+        },
+        {
+          "context_anchor": "Hamamatsu Air Base is in Shizuoka Prefecture.",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "SINGLE",
+          "source_span": "Hamamatsu Air Base in Shizuoka Prefecture",
+          "text": "Hamamatsu Air Base is in Shizuoka Prefecture."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"It is based at Hamamatsu Air Base.\",\n      \"entities_resolved\": false,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"SINGLE\",\n      \"source_span\": \"It is based at Hamamatsu Air Base\",\n      \"text\": \"It is based at Hamamatsu Air Base.\"\n    },\n    {\n      \"context_anchor\": \"Hamamatsu Air Base is in Shizuoka Prefecture.\",\n      \"entities_resolved\": false,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"SINGLE\",\n      \"source_span\": \"Hamamatsu Air Base in Shizuoka Prefecture\",\n      \"text\": \"Hamamatsu Air Base is in Shizuoka Prefecture.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 104,
+      "completion_tokens": 2791,
+      "total_tokens": 2895,
+      "cost": 0.001587801,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001587801,
+        "upstream_inference_prompt_cost": 5.304e-06,
+        "upstream_inference_completions_cost": 0.001582497
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2601,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795681761-WM6QcJ21TAi2fCPjQ8lT",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 12.835,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

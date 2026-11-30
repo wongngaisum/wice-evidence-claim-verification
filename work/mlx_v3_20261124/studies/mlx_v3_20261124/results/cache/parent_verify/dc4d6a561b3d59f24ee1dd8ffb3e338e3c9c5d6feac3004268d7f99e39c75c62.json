@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03810"
+  },
+  "cache_key_hash": "dc4d6a561b3d59f24ee1dd8ffb3e338e3c9c5d6feac3004268d7f99e39c75c62",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        37,
+        38
+      ],
+      "label": "partially_supported",
+      "rationale": "[37] establishes that Criss Oliva was offered to join Megadeth, and [38] establishes that he turned it down and continued with Savatage. However, the evidence does not establish that his reason was that he did not want to leave Savatage."
+    },
+    "raw": "{\"evidence_ids\": [37, 38], \"label\": \"partially_supported\", \"rationale\": \"[37] establishes that Criss Oliva was offered to join Megadeth, and [38] establishes that he turned it down and continued with Savatage. However, the evidence does not establish that his reason was that he did not want to leave Savatage.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 289,
+      "completion_tokens": 589,
+      "total_tokens": 878,
+      "cost": 0.000344478,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000344478,
+        "upstream_inference_prompt_cost": 1.0515e-05,
+        "upstream_inference_completions_cost": 0.000333963
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 508,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795526627-fJilOGqNn6CqrPCxrAuT",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.778,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    38,
+    35,
+    10,
+    37,
+    42
+  ]
+}

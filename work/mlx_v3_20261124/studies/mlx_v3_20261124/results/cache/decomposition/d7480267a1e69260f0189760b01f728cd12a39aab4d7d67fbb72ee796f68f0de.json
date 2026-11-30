@@ -1,0 +1,118 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03051"
+  },
+  "cache_key_hash": "d7480267a1e69260f0189760b01f728cd12a39aab4d7d67fbb72ee796f68f0de",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Robert McCrum is a writer.",
+        "source_span": "The writer Robert McCrum",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "The list is a personal list of \"The 100 greatest novels of all time\".",
+        "source_span": "a personal list of \"The 100 greatest novels of all time\"",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "The list was published in \"The Observer\" newspaper.",
+        "source_span": "published in \"The Observer\" newspaper",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "4",
+        "text": "Robert McCrum listed the \"Diary\" at number 35 in the list.",
+        "source_span": "Robert McCrum, in a personal list of \"The 100 greatest novels of all time\" published in \"The Observer\" newspaper, listed the \"Diary\" at number 35",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Robert McCrum is a writer.",
+          "source_span": "The writer Robert McCrum",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "The list is a personal list of \"The 100 greatest novels of all time\".",
+          "source_span": "a personal list of \"The 100 greatest novels of all time\"",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "The list was published in \"The Observer\" newspaper.",
+          "source_span": "published in \"The Observer\" newspaper",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "4",
+          "text": "Robert McCrum listed the \"Diary\" at number 35 in the list.",
+          "source_span": "Robert McCrum, in a personal list of \"The 100 greatest novels of all time\" published in \"The Observer\" newspaper, listed the \"Diary\" at number 35",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"Robert McCrum is a writer.\",\n      \"source_span\": \"The writer Robert McCrum\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"The list is a personal list of \\\"The 100 greatest novels of all time\\\".\",\n      \"source_span\": \"a personal list of \\\"The 100 greatest novels of all time\\\"\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"The list was published in \\\"The Observer\\\" newspaper.\",\n      \"source_span\": \"published in \\\"The Observer\\\" newspaper\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"4\",\n      \"text\": \"Robert McCrum listed the \\\"Diary\\\" at number 35 in the list.\",\n      \"source_span\": \"Robert McCrum, in a personal list of \\\"The 100 greatest novels of all time\\\" published in \\\"The Observer\\\" newspaper, listed the \\\"Diary\\\" at number 35\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 128,
+      "completion_tokens": 14717,
+      "total_tokens": 14845,
+      "cost": 0.00707952,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00707952,
+        "upstream_inference_prompt_cost": 1.536e-05,
+        "upstream_inference_completions_cost": 0.00706416
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 14388,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795679884-W791gW22Vd3yLcI37A7U",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 72.141,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

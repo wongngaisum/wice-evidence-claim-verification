@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03358"
+  },
+  "cache_key_hash": "1cb6537761a4ff3fc6cfadc3de930c2d5c42e1b7f1ad8dbb49d25969deea8dbe",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "C1",
+        "text": "The number of Nobel laureates who have been affiliated with Johns Hopkins University over the course of its more than 140-year history is 37.",
+        "source_span": "37 Nobel laureates ... have been affiliated with Johns Hopkins",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false
+      },
+      {
+        "id": "C2",
+        "text": "The number of Fields Medalists who have been affiliated with Johns Hopkins University over the course of its more than 140-year history is 1.",
+        "source_span": "1 Fields Medalist ... have been affiliated with Johns Hopkins",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "C1",
+          "text": "The number of Nobel laureates who have been affiliated with Johns Hopkins University over the course of its more than 140-year history is 37.",
+          "source_span": "37 Nobel laureates ... have been affiliated with Johns Hopkins",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false
+        },
+        {
+          "id": "C2",
+          "text": "The number of Fields Medalists who have been affiliated with Johns Hopkins University over the course of its more than 140-year history is 1.",
+          "source_span": "1 Fields Medalist ... have been affiliated with Johns Hopkins",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false
+        }
+      ]
+    },
+    "raw": "{  \n  \"subclaims\": [  \n    {  \n      \"id\": \"C1\",  \n      \"text\": \"The number of Nobel laureates who have been affiliated with Johns Hopkins University over the course of its more than 140-year history is 37.\"  \n    ,  \n      \"source_span\": \"37 Nobel laureates ... have been affiliated with Johns Hopkins\"  \n    ,  \n      \"entities_resolved\": true  \n    ,  \n      \"logical_relation\": \"SINGLE\"  \n    ,  \n      \"unresolved_reference\": false  \n    },  \n    {  \n      \"id\": \"C2\",  \n      \"text\": \"The number of Fields Medalists who have been affiliated with Johns Hopkins University over the course of its more than 140-year history is 1.\"  \n    ,  \n      \"source_span\": \"1 Fields Medalist ... have been affiliated with Johns Hopkins\"  \n    ,  \n      \"entities_resolved\": true  \n    ,  \n      \"logical_relation\": \"SINGLE\"  \n    ,  \n      \"unresolved_reference\": false  \n    }  \n  ]  \n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 342,
+      "completion_tokens": 8449,
+      "total_tokens": 8791,
+      "cost": 0.005104626,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005104626,
+        "upstream_inference_prompt_cost": 3.5226e-05,
+        "upstream_inference_completions_cost": 0.0050694
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8208,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795539669-Hld8hVwndmhXzlp6ZILi",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 82.434,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

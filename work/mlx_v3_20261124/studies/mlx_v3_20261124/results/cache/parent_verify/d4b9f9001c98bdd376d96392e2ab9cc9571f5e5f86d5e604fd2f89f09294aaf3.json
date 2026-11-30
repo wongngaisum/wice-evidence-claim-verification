@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J4_openrouter_dev349",
+    "condition": "J4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03969"
+  },
+  "cache_key_hash": "d4b9f9001c98bdd376d96392e2ab9cc9571f5e5f86d5e604fd2f89f09294aaf3",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [],
+      "label": "partially_supported",
+      "rationale": "The only child subclaim covers the streaming-on-CBSN component and is labeled partially_supported. The parent claim also includes the additional factual component that CBSN is CBS News' 24/7 live, streaming news service, which is not covered by the child decomposition. Thus some but not all of the parent claim is established by the assessed evidence."
+    },
+    "raw": "{\"evidence_ids\": [], \"label\": \"partially_supported\", \"rationale\": \"The only child subclaim covers the streaming-on-CBSN component and is labeled partially_supported. The parent claim also includes the additional factual component that CBSN is CBS News' 24/7 live, streaming news service, which is not covered by the child decomposition. Thus some but not all of the parent claim is established by the assessed evidence.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 292,
+      "completion_tokens": 1285,
+      "total_tokens": 1577,
+      "cost": 0.000739263,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000739263,
+        "upstream_inference_prompt_cost": 1.0668e-05,
+        "upstream_inference_completions_cost": 0.000728595
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1193,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795706457-9t0MSCG9MGKoWdINCOh5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.056,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [],
+          "label": "partially_supported",
+          "rationale": "The only child subclaim covers the streaming-on-CBSN component and is labeled partially_supported. The parent claim also includes the additional factual component that CBSN is CBS News' 24/7 live, streaming news service, which is not covered by the child decomposition. Thus some but not all of the parent claim is established by the assessed evidence."
+        },
+        "raw": "{\"evidence_ids\": [], \"label\": \"partially_supported\", \"rationale\": \"The only child subclaim covers the streaming-on-CBSN component and is labeled partially_supported. The parent claim also includes the additional factual component that CBSN is CBS News' 24/7 live, streaming news service, which is not covered by the child decomposition. Thus some but not all of the parent claim is established by the assessed evidence.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 292,
+          "completion_tokens": 1285,
+          "total_tokens": 1577,
+          "cost": 0.000739263,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000739263,
+            "upstream_inference_prompt_cost": 1.0668e-05,
+            "upstream_inference_completions_cost": 0.000728595
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1193,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795706457-9t0MSCG9MGKoWdINCOh5",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.056,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

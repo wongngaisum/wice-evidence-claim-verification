@@ -1,0 +1,113 @@
+{
+  "cache_key": {
+    "experiment_id": "L3_openrouter_dev349",
+    "condition": "L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02208"
+  },
+  "cache_key_hash": "d54bafea867f25891d13cc1255ef22d4e3e48a7894f7a0020e872bc0d1dd5227",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        30,
+        31,
+        37,
+        40,
+        41
+      ],
+      "rationale": "The evidence establishes that the Festival commissioned and premiered a new work by Stephen Paulus, and that Music Director Donald Runnicles valued creating new music and was eager to bring the composer together with Lynn Harrell for a new concerto. However, the evidence does not establish that the Festival has seen an increase in premieres and commissions in recent years, nor does it directly support the causal claim that any such increase is due to Runnicles's emphasis on new works.",
+      "audit": [
+        {
+          "component": "The Festival commissioned/premiered new works",
+          "status": "supported",
+          "evidence_ids": [
+            30,
+            31,
+            40
+          ]
+        },
+        {
+          "component": "Donald Runnicles places importance on new works",
+          "status": "supported",
+          "evidence_ids": [
+            37,
+            41
+          ]
+        },
+        {
+          "component": "There has been an increase of premieres and commissions in recent years",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The increase is due to Runnicles's importance on new works",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [30, 31, 37, 40, 41], \"rationale\": \"The evidence establishes that the Festival commissioned and premiered a new work by Stephen Paulus, and that Music Director Donald Runnicles valued creating new music and was eager to bring the composer together with Lynn Harrell for a new concerto. However, the evidence does not establish that the Festival has seen an increase in premieres and commissions in recent years, nor does it directly support the causal claim that any such increase is due to Runnicles's emphasis on new works.\", \"audit\": [{\"component\": \"The Festival commissioned/premiered new works\", \"status\": \"supported\", \"evidence_ids\": [30, 31, 40]}, {\"component\": \"Donald Runnicles places importance on new works\", \"status\": \"supported\", \"evidence_ids\": [37, 41]}, {\"component\": \"There has been an increase of premieres and commissions in recent years\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The increase is due to Runnicles's importance on new works\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 865,
+      "completion_tokens": 881,
+      "total_tokens": 1746,
+      "cost": 0.000624246,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 232,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000624246,
+        "upstream_inference_prompt_cost": 9.5646e-05,
+        "upstream_inference_completions_cost": 0.0005286
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 617,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795533859-a4sShX0adMHQbushdnGw",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.521,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    40,
+    41,
+    42,
+    30,
+    31,
+    32,
+    39,
+    34,
+    35,
+    36,
+    37,
+    38
+  ]
+}

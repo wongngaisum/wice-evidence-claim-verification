@@ -1,0 +1,79 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01892"
+  },
+  "cache_key_hash": "2925a334caa1b58393cf3e46df8644935248f52ed7f48095f4542c1de9698975",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "This further decreased to 41.3 % in 2016",
+        "source_span": "This further decreased to 41.3 % in 2016",
+        "entities_resolved": false,
+        "logical_relation": "DISJUNCTION",
+        "unresolved_reference": true
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "This further decreased to 41.3 % in 2016",
+          "source_span": "This further decreased to 41.3 % in 2016",
+          "entities_resolved": false,
+          "logical_relation": "DISJUNCTION",
+          "unresolved_reference": true
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"This further decreased to 41.3 % in 2016\",\n      \"source_span\": \"This further decreased to 41.3 % in 2016\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"DISJUNCTION\"\n    ,\n    \"unresolved_reference\": true\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 121,
+      "completion_tokens": 7937,
+      "total_tokens": 8058,
+      "cost": 0.004774663,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004774663,
+        "upstream_inference_prompt_cost": 1.2463e-05,
+        "upstream_inference_completions_cost": 0.0047622
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7832,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795673863-45B7GcSvNQWFvSb2sZhN",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 69.003,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

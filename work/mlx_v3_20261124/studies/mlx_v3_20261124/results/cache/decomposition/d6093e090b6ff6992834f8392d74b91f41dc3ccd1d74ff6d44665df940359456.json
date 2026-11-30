@@ -1,0 +1,118 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train36701"
+  },
+  "cache_key_hash": "d6093e090b6ff6992834f8392d74b91f41dc3ccd1d74ff6d44665df940359456",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The Americans planned a counter-attack against Japanese positions in the southern Solomon Islands.",
+        "source_span": "The Americans planned a counter-attack against Japanese positions in the southern Solomon Islands",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "2",
+        "text": "The Japanese positions in the southern Solomon Islands were primarily Guadalcanal.",
+        "source_span": "Japanese positions in the southern Solomon Islands, primarily Guadalcanal",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "3",
+        "text": "The Americans planned a counter-attack as a first step towards capturing Rabaul.",
+        "source_span": "The Americans planned a counter-attack against Japanese positions in the southern Solomon Islands, primarily Guadalcanal, as a first step towards capturing Rabaul",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "4",
+        "text": "Rabaul was the main Japanese base in Southeast Asia.",
+        "source_span": "Rabaul, the main Japanese base in Southeast Asia",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The Americans planned a counter-attack against Japanese positions in the southern Solomon Islands.",
+          "source_span": "The Americans planned a counter-attack against Japanese positions in the southern Solomon Islands",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "2",
+          "text": "The Japanese positions in the southern Solomon Islands were primarily Guadalcanal.",
+          "source_span": "Japanese positions in the southern Solomon Islands, primarily Guadalcanal",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "3",
+          "text": "The Americans planned a counter-attack as a first step towards capturing Rabaul.",
+          "source_span": "The Americans planned a counter-attack against Japanese positions in the southern Solomon Islands, primarily Guadalcanal, as a first step towards capturing Rabaul",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "4",
+          "text": "Rabaul was the main Japanese base in Southeast Asia.",
+          "source_span": "Rabaul, the main Japanese base in Southeast Asia",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"The Americans planned a counter-attack against Japanese positions in the southern Solomon Islands.\",\n      \"source_span\": \"The Americans planned a counter-attack against Japanese positions in the southern Solomon Islands\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"The Japanese positions in the southern Solomon Islands were primarily Guadalcanal.\",\n      \"source_span\": \"Japanese positions in the southern Solomon Islands, primarily Guadalcanal\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"The Americans planned a counter-attack as a first step towards capturing Rabaul.\",\n      \"source_span\": \"The Americans planned a counter-attack against Japanese positions in the southern Solomon Islands, primarily Guadalcanal, as a first step towards capturing Rabaul\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\":  \"4\",\n      \"text\": \"Rabaul was the main Japanese base in Southeast Asia.\",\n      \"source_span\": \"Rabaul, the main Japanese base in Southeast Asia\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"SINGLE\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 128,
+      "completion_tokens": 14472,
+      "total_tokens": 14600,
+      "cost": 0.00927744,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00927744,
+        "upstream_inference_prompt_cost": 1.536e-05,
+        "upstream_inference_completions_cost": 0.00926208
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 14130,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795859453-OGKlFLbf5YtFly30pmZG",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 79.292,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

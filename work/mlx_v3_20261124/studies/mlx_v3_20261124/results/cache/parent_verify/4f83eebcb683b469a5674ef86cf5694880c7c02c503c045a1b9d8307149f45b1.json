@@ -1,0 +1,93 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02849"
+  },
+  "cache_key_hash": "4f83eebcb683b469a5674ef86cf5694880c7c02c503c045a1b9d8307149f45b1",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "Pepsi-Cola sponsored the tour",
+          "evidence_ids": [
+            43,
+            70
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "The end of the tour concluded Jackson's relationship with Pepsi-Cola",
+          "evidence_ids": [
+            69,
+            70
+          ],
+          "status": "partially_supported"
+        }
+      ],
+      "evidence_ids": [
+        43,
+        69,
+        70
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence confirms Pepsi sponsored the tour and sponsorship extended only through it, but [69] only says the tour's end 'could mean' the relationship ended, not that it concluded."
+    },
+    "raw": "{\n  \"audit\": [\n    {\n      \"component\": \"Pepsi-Cola sponsored the tour\",\n      \"evidence_ids\": [43, 70],\n      \"status\": \"supported\"\n    },\n    {\n      \"component\": \"The end of the tour concluded Jackson's relationship with Pepsi-Cola\",\n      \"evidence_ids\": [69, 70],\n      \"status\": \"partially_supported\"\n    }\n  ],\n  \"evidence_ids\": [43, 69, 70],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence confirms Pepsi sponsored the tour and sponsorship extended only through it, but [69] only says the tour's end 'could mean' the relationship ended, not that it concluded.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 360,
+      "completion_tokens": 1406,
+      "total_tokens": 1766,
+      "cost": 0.000811338,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000811338,
+        "upstream_inference_prompt_cost": 1.4136e-05,
+        "upstream_inference_completions_cost": 0.000797202
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1247,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795533902-c1L0GNc1k93saT35mrIN",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.109,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    69,
+    43,
+    70,
+    74,
+    42
+  ]
+}

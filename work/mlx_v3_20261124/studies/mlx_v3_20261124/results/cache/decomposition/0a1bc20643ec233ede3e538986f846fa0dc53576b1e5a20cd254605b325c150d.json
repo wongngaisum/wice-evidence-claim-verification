@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00520"
+  },
+  "cache_key_hash": "0a1bc20643ec233ede3e538986f846fa0dc53576b1e5a20cd254605b325c150d",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Maxime Lagacé",
+        "entities_resolved": true,
+        "id": "sc1",
+        "logical_relation": "TEMPORAL",
+        "source_span": "On December 10, Lagacé was reassigned to the Chicago Wolves",
+        "text": "Maxime Lagacé was reassigned to the Chicago Wolves on December 10."
+      },
+      {
+        "context_anchor": "Marc-André Fleury",
+        "entities_resolved": true,
+        "id": "sc2",
+        "logical_relation": "TEMPORAL",
+        "source_span": "following Marc-André Fleury's return from the injured reserve",
+        "text": "Marc-André Fleury returned from injured reserve."
+      },
+      {
+        "context_anchor": "Maxime Lagacé",
+        "entities_resolved": true,
+        "id": "sc3",
+        "logical_relation": "TEMPORAL",
+        "source_span": "following Marc-André Fleury's return from the injured reserve",
+        "text": "Maxime Lagacé's reassignment to the Chicago Wolves occurred after Marc-André Fleury returned from injured reserve."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Maxime Lagacé",
+          "entities_resolved": true,
+          "id": "sc1",
+          "logical_relation": "TEMPORAL",
+          "source_span": "On December 10, Lagacé was reassigned to the Chicago Wolves",
+          "text": "Maxime Lagacé was reassigned to the Chicago Wolves on December 10."
+        },
+        {
+          "context_anchor": "Marc-André Fleury",
+          "entities_resolved": true,
+          "id": "sc2",
+          "logical_relation": "TEMPORAL",
+          "source_span": "following Marc-André Fleury's return from the injured reserve",
+          "text": "Marc-André Fleury returned from injured reserve."
+        },
+        {
+          "context_anchor": "Maxime Lagacé",
+          "entities_resolved": true,
+          "id": "sc3",
+          "logical_relation": "TEMPORAL",
+          "source_span": "following Marc-André Fleury's return from the injured reserve",
+          "text": "Maxime Lagacé's reassignment to the Chicago Wolves occurred after Marc-André Fleury returned from injured reserve."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Maxime Lagacé\",\n      \"entities_resolved\": true,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"On December 10, Lagacé was reassigned to the Chicago Wolves\",\n      \"text\": \"Maxime Lagacé was reassigned to the Chicago Wolves on December 10.\"\n    },\n    {\n      \"context_anchor\": \"Marc-André Fleury\",\n      \"entities_resolved\": true,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"following Marc-André Fleury's return from the injured reserve\",\n      \"text\": \"Marc-André Fleury returned from injured reserve.\"\n    },\n    {\n      \"context_anchor\": \"Maxime Lagacé\",\n      \"entities_resolved\": true,\n      \"id\": \"sc3\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"following Marc-André Fleury's return from the injured reserve\",\n      \"text\": \"Maxime Lagacé's reassignment to the Chicago Wolves occurred after Marc-André Fleury returned from injured reserve.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 475,
+      "completion_tokens": 4108,
+      "total_tokens": 4583,
+      "cost": 0.00276045,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00276045,
+        "upstream_inference_prompt_cost": 9.025e-05,
+        "upstream_inference_completions_cost": 0.0026702
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3820,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795532209-KTjvYhf6rYPhqEp8G6et",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 17.588,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

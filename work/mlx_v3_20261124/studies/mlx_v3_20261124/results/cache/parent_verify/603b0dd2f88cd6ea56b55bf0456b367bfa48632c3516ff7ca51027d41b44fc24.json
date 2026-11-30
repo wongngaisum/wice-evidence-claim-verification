@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00956"
+  },
+  "cache_key_hash": "603b0dd2f88cd6ea56b55bf0456b367bfa48632c3516ff7ca51027d41b44fc24",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        10,
+        12,
+        9
+      ],
+      "rationale": "Evidence establishes Charlie Russell died May 7 in Calgary, Alberta, from complications after surgery; no evidence says the death occurred at a hospital.",
+      "audit": [
+        {
+          "component": "He is Charlie Russell",
+          "status": "supported",
+          "evidence_ids": [
+            10
+          ]
+        },
+        {
+          "component": "died on May 7, 2018",
+          "status": "supported",
+          "evidence_ids": [
+            10,
+            9
+          ]
+        },
+        {
+          "component": "in Calgary, Alberta",
+          "status": "supported",
+          "evidence_ids": [
+            10
+          ]
+        },
+        {
+          "component": "after complications from a surgery",
+          "status": "supported",
+          "evidence_ids": [
+            12
+          ]
+        },
+        {
+          "component": "at a hospital",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[10,12,9],\"rationale\":\"Evidence establishes Charlie Russell died May 7 in Calgary, Alberta, from complications after surgery; no evidence says the death occurred at a hospital.\",\"audit\":[{\"component\":\"He is Charlie Russell\",\"status\":\"supported\",\"evidence_ids\":[10]},{\"component\":\"died on May 7, 2018\",\"status\":\"supported\",\"evidence_ids\":[10,9]},{\"component\":\"in Calgary, Alberta\",\"status\":\"supported\",\"evidence_ids\":[10]},{\"component\":\"after complications from a surgery\",\"status\":\"supported\",\"evidence_ids\":[12]},{\"component\":\"at a hospital\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 556,
+      "completion_tokens": 848,
+      "total_tokens": 1404,
+      "cost": 0.00110952,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00110952,
+        "upstream_inference_prompt_cost": 9.192e-05,
+        "upstream_inference_completions_cost": 0.0010176
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 699,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Venice",
+    "endpoint_id": "gen-1795532202-sDx56MxSWJm7Lgkr1pHx",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.917,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    10,
+    12,
+    9,
+    30,
+    73
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_qwen_openrouter_dev349",
+    "condition": "J5_child_qwen",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00398"
+  },
+  "cache_key_hash": "bcd6df2f0313eac8814dcfdbd8a8ff4e1bff35da9e6d83aa6ab9e74128242720",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The parent claim has two factual components: (1) being waived on November 5, 2018, and (2) being re-signed to the practice squad. The child assessment for component (1) is supported, but the child assessment for component (2) is not supported by the shown evidence. Therefore, the combined parent claim is only partially supported. No integer evidence IDs were provided in the input to cite.",
+      "audit": [
+        {
+          "component": "He was waived on November 5, 2018.",
+          "status": "supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "He was re-signed to the practice squad.",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[],\"rationale\":\"The parent claim has two factual components: (1) being waived on November 5, 2018, and (2) being re-signed to the practice squad. The child assessment for component (1) is supported, but the child assessment for component (2) is not supported by the shown evidence. Therefore, the combined parent claim is only partially supported. No integer evidence IDs were provided in the input to cite.\",\"audit\":[{\"component\":\"He was waived on November 5, 2018.\",\"status\":\"supported\",\"evidence_ids\":[]},{\"component\":\"He was re-signed to the practice squad.\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 564,
+      "completion_tokens": 776,
+      "total_tokens": 1340,
+      "cost": 0.000987504,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 384,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000987504,
+        "upstream_inference_prompt_cost": 5.6304e-05,
+        "upstream_inference_completions_cost": 0.0009312
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 618,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795739657-VYlsXSLlxpYwkZnpQL2X",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.424,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The parent claim has two factual components: (1) being waived on November 5, 2018, and (2) being re-signed to the practice squad. The child assessment for component (1) is supported, but the child assessment for component (2) is not supported by the shown evidence. Therefore, the combined parent claim is only partially supported. No integer evidence IDs were provided in the input to cite.",
+          "audit": [
+            {
+              "component": "He was waived on November 5, 2018.",
+              "status": "supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "He was re-signed to the practice squad.",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[],\"rationale\":\"The parent claim has two factual components: (1) being waived on November 5, 2018, and (2) being re-signed to the practice squad. The child assessment for component (1) is supported, but the child assessment for component (2) is not supported by the shown evidence. Therefore, the combined parent claim is only partially supported. No integer evidence IDs were provided in the input to cite.\",\"audit\":[{\"component\":\"He was waived on November 5, 2018.\",\"status\":\"supported\",\"evidence_ids\":[]},{\"component\":\"He was re-signed to the practice squad.\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 564,
+          "completion_tokens": 776,
+          "total_tokens": 1340,
+          "cost": 0.000987504,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 384,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000987504,
+            "upstream_inference_prompt_cost": 5.6304e-05,
+            "upstream_inference_completions_cost": 0.0009312
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 618,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Parasail",
+        "endpoint_id": "gen-1795739657-VYlsXSLlxpYwkZnpQL2X",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.424,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

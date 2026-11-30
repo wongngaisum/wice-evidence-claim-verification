@@ -1,0 +1,155 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "condition": "D2H",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00030",
+    "child_id": "dev00030-gen-1"
+  },
+  "cache_key_hash": "afe64d6b43f474530fe0f0b1f58f87068200e7bc6d442efe736a043b1cdfe037",
+  "prediction": "partially_supported",
+  "success": true,
+  "attempts": [
+    {
+      "phase": "initial",
+      "request_max_tokens": 16384,
+      "reasoning_effort": null,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 362,
+        "completion_tokens": 3535,
+        "total_tokens": 3897,
+        "cost": 0.002018583,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 128,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.002018583,
+          "upstream_inference_prompt_cost": 1.4238e-05,
+          "upstream_inference_completions_cost": 0.002004345
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3472,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Wafer",
+      "validation_error": null,
+      "raw_response": {
+        "parsed": {
+          "evidence_ids": [
+            53,
+            8,
+            10
+          ],
+          "label": "partially_supported",
+          "rationale": "Quote is supported by [53] and Creem attribution by [8]/[10], but evidence names Kurt B. Reighley, not Riley."
+        },
+        "raw": "{\"evidence_ids\": [53, 8, 10], \"label\": \"partially_supported\", \"rationale\": \"Quote is supported by [53] and Creem attribution by [8]/[10], but evidence names Kurt B. Reighley, not Riley.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 362,
+          "completion_tokens": 3535,
+          "total_tokens": 3897,
+          "cost": 0.002018583,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002018583,
+            "upstream_inference_prompt_cost": 1.4238e-05,
+            "upstream_inference_completions_cost": 0.002004345
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3472,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795665736-KF2zP9QlabTmRAq9GLCK",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 18.887,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "failure_reasons": [],
+  "attempt_count": 1,
+  "final_response": {
+    "parsed": {
+      "evidence_ids": [
+        53,
+        8,
+        10
+      ],
+      "label": "partially_supported",
+      "rationale": "Quote is supported by [53] and Creem attribution by [8]/[10], but evidence names Kurt B. Reighley, not Riley."
+    },
+    "raw": "{\"evidence_ids\": [53, 8, 10], \"label\": \"partially_supported\", \"rationale\": \"Quote is supported by [53] and Creem attribution by [8]/[10], but evidence names Kurt B. Reighley, not Riley.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 362,
+      "completion_tokens": 3535,
+      "total_tokens": 3897,
+      "cost": 0.002018583,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002018583,
+        "upstream_inference_prompt_cost": 1.4238e-05,
+        "upstream_inference_completions_cost": 0.002004345
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3472,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795665736-KF2zP9QlabTmRAq9GLCK",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 18.887,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "validation_status": {
+      "json_ok": true,
+      "schema_ok": true,
+      "semantic_ok": true,
+      "errors": []
+    }
+  }
+}

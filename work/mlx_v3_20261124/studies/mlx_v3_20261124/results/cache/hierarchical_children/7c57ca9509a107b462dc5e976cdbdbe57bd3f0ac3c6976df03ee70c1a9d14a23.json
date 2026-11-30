@@ -1,0 +1,183 @@
+{
+  "cache_key": {
+    "experiment_id": "H2_openrouter_dev349",
+    "condition": "H2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03983",
+    "child_id": "dev03983-0"
+  },
+  "cache_key_hash": "7c57ca9509a107b462dc5e976cdbdbe57bd3f0ac3c6976df03ee70c1a9d14a23",
+  "prediction": "not_supported",
+  "success": true,
+  "attempts": [
+    {
+      "phase": "initial",
+      "request_max_tokens": 4096,
+      "reasoning_effort": null,
+      "finish_reason": "error",
+      "usage": {},
+      "provider": null,
+      "validation_error": "empty message content (finish_reason=length, reasoning_tokens=4096)",
+      "raw_response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 16.437,
+        "validation_error": "empty message content (finish_reason=length, reasoning_tokens=4096)",
+        "request_max_tokens": 4096,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "truncation_retry",
+      "request_max_tokens": 8192,
+      "reasoning_effort": null,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 273,
+        "completion_tokens": 7009,
+        "total_tokens": 7282,
+        "cost": 0.004562152,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.004562152,
+          "upstream_inference_prompt_cost": 6.302e-06,
+          "upstream_inference_completions_cost": 0.00455585
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 6955,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Wafer",
+      "validation_error": null,
+      "raw_response": {
+        "parsed": {
+          "evidence_ids": [
+            32,
+            22
+          ],
+          "label": "not_supported",
+          "rationale": "Evidence says head is elected by council and council is made of mayors/deputy mayors, but does not state head is a member."
+        },
+        "raw": "{\"evidence_ids\": [32, 22], \"label\": \"not_supported\", \"rationale\": \"Evidence says head is elected by council and council is made of mayors/deputy mayors, but does not state head is a member.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 273,
+          "completion_tokens": 7009,
+          "total_tokens": 7282,
+          "cost": 0.004562152,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.004562152,
+            "upstream_inference_prompt_cost": 6.302e-06,
+            "upstream_inference_completions_cost": 0.00455585
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 6955,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795528906-NMpHAvXQcxNgyDjOtlup",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 23.815,
+        "validation_error": null,
+        "request_max_tokens": 8192,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "failure_reasons": [],
+  "attempt_count": 2,
+  "final_response": {
+    "parsed": {
+      "evidence_ids": [
+        32,
+        22
+      ],
+      "label": "not_supported",
+      "rationale": "Evidence says head is elected by council and council is made of mayors/deputy mayors, but does not state head is a member."
+    },
+    "raw": "{\"evidence_ids\": [32, 22], \"label\": \"not_supported\", \"rationale\": \"Evidence says head is elected by council and council is made of mayors/deputy mayors, but does not state head is a member.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 273,
+      "completion_tokens": 7009,
+      "total_tokens": 7282,
+      "cost": 0.004562152,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004562152,
+        "upstream_inference_prompt_cost": 6.302e-06,
+        "upstream_inference_completions_cost": 0.00455585
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6955,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795528906-NMpHAvXQcxNgyDjOtlup",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 23.815,
+    "validation_error": null,
+    "request_max_tokens": 8192,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "validation_status": {
+      "json_ok": true,
+      "schema_ok": true,
+      "semantic_ok": true,
+      "errors": []
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_dev349",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00280"
+  },
+  "cache_key_hash": "3165c546282fbd77b3d6994b888cb81883b8319bfdbef001da65fff1089a24fa",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        151,
+        19
+      ],
+      "rationale": "The evidence establishes Crunchyroll screened/released the film in the United States and Canada in May, but it does not establish streaming or a November streaming start."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[151,19]\t, \"rationale\":\"The evidence establishes Crunchyroll screened/released the film in the United States and Canada in May, but it does not establish streaming or a November streaming start.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 614,
+      "completion_tokens": 1288,
+      "total_tokens": 1902,
+      "cost": 0.001052567,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 227,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001052567,
+        "upstream_inference_prompt_cost": 2.2167e-05,
+        "upstream_inference_completions_cost": 0.0010304
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1232,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "OpenInference",
+    "endpoint_id": "gen-1795528087-iUcTRFz96uZv83xvSbht",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.814,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    151,
+    19,
+    35,
+    34,
+    163
+  ]
+}

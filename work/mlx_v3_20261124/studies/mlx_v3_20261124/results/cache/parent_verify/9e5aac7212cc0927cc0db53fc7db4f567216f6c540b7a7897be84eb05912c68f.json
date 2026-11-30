@@ -1,0 +1,70 @@
+{
+  "cache_key_hash": "9e5aac7212cc0927cc0db53fc7db4f567216f6c540b7a7897be84eb05912c68f",
+  "cache_key": {
+    "experiment_id": "J5_openrouter_dev349",
+    "condition": "J5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02595"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        15
+      ],
+      "rationale": "Evidence [15] supports that Fitzpatrick graduated from Kent State University, but the parent claim also asserts a Bachelor of Arts degree in journalism and sociology. The child decomposition only covers the graduation component, so the degree and fields of study remain unsupported by the shown evidence."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [15],\n  \"rationale\": \"Evidence [15] supports that Fitzpatrick graduated from Kent State University, but the parent claim also asserts a Bachelor of Arts degree in journalism and sociology. The child decomposition only covers the graduation component, so the degree and fields of study remain unsupported by the shown evidence.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 298,
+      "completion_tokens": 437,
+      "total_tokens": 735,
+      "cost": 0.00034653,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00034653,
+        "upstream_inference_prompt_cost": 5.811e-05,
+        "upstream_inference_completions_cost": 0.00028842
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 355,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795706676-NrLewhK2yk68ZF4xQotS",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.827,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    15
+  ]
+}

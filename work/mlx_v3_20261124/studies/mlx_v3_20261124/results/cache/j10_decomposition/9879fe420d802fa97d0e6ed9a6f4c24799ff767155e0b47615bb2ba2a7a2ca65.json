@@ -1,0 +1,133 @@
+{
+  "parent_id": "dev03621",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "prompt": "Decompose the original claim into a minimal set of independently verifiable statements that together preserve its entire meaning. Work from the claim alone. Never add facts. In each subclaim's text, keep the original relation explicit, including its arguments, direction, polarity, modality, attribution and scope. A relation tag alone is insufficient.\nFor a causal statement, retain the asserted link from cause to effect in one statement. Separate statements that its endpoints occurred do not cover the causal assertion. For temporal statements, keep the events and their ordering, duration, or date anchor together. Do not infer a date that the claim leaves unspecified. For conditionals, retain the antecedent and consequent together and preserve distinctions such as \"if\", \"only if\", and \"unless\". Do not assert either side as an unconditional fact. Preserve disjunctions and negation as written. Do not invent any causal, temporal or conditional link in a claim that lacks it.\nSplit independent facts where useful. If splitting would weaken or change a relation, keep the linked clause intact, even if the result is one unit. Give each unit a logical_relation tag and a verbatim, contiguous source_span from the parent. Recheck that the units jointly cover the original claim before returning JSON.\n\nCLAIM: Also, resource mobilization applies because of the fact that the people who founded the organization knew how to utilize the resources available, which implies that anyone who uses the website to sign a petition or start a petition are rational social actors who act as utility maximizers, who weigh the costs and benefits before deciding to be a part of a social movement.",
+  "response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Also, resource mobilization applies because of the fact that the people who founded the organization knew how to utilize the resources available.",
+          "source_span": "Also, resource mobilization applies because of the fact that the people who founded the organization knew how to utilize the resources available,",
+          "entities_resolved": false,
+          "logical_relation": "CAUSAL"
+        },
+        {
+          "id": "2",
+          "text": "The fact that the people who founded the organization knew how to utilize the resources available implies that anyone who uses the website to sign a petition or start a petition are rational social actors who act as utility maximizers, who weigh the costs and benefits before deciding to be a part of a social movement.",
+          "source_span": "the fact that the people who founded the organization knew how to utilize the resources available, which implies that anyone who uses the website to sign a petition or start a petition are rational social actors who act as utility maximizers, who weigh the costs and benefits before deciding to be a part of a social movement.",
+          "entities_resolved": false,
+          "logical_relation": "CONDITIONAL"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"Also, resource mobilization applies because of the fact that the people who founded the organization knew how to utilize the resources available.\",\n      \"source_span\": \"Also, resource mobilization applies because of the fact that the people who founded the organization knew how to utilize the resources available,\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"CAUSAL\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"The fact that the people who founded the organization knew how to utilize the resources available implies that anyone who uses the website to sign a petition or start a petition are rational social actors who act as utility maximizers, who weigh the costs and benefits before deciding to be a part of a social movement.\",\n      \"source_span\": \"the fact that the people who founded the organization knew how to utilize the resources available, which implies that anyone who uses the website to sign a petition or start a petition are rational social actors who act as utility maximizers, who weigh the costs and benefits before deciding to be a part of a social movement.\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"CONDITIONAL\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 353,
+      "completion_tokens": 10093,
+      "total_tokens": 10446,
+      "cost": 0.006681063,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.006681063,
+        "upstream_inference_prompt_cost": 1.9683e-05,
+        "upstream_inference_completions_cost": 0.00666138
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9819,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795763582-3aieaE52ahjg3VgFaUPi",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 44.169,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "hierarchical_call_log": [
+      {
+        "phase": "initial",
+        "response": {
+          "parsed": {
+            "subclaims": [
+              {
+                "id": "1",
+                "text": "Also, resource mobilization applies because of the fact that the people who founded the organization knew how to utilize the resources available.",
+                "source_span": "Also, resource mobilization applies because of the fact that the people who founded the organization knew how to utilize the resources available,",
+                "entities_resolved": false,
+                "logical_relation": "CAUSAL"
+              },
+              {
+                "id": "2",
+                "text": "The fact that the people who founded the organization knew how to utilize the resources available implies that anyone who uses the website to sign a petition or start a petition are rational social actors who act as utility maximizers, who weigh the costs and benefits before deciding to be a part of a social movement.",
+                "source_span": "the fact that the people who founded the organization knew how to utilize the resources available, which implies that anyone who uses the website to sign a petition or start a petition are rational social actors who act as utility maximizers, who weigh the costs and benefits before deciding to be a part of a social movement.",
+                "entities_resolved": false,
+                "logical_relation": "CONDITIONAL"
+              }
+            ]
+          },
+          "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"Also, resource mobilization applies because of the fact that the people who founded the organization knew how to utilize the resources available.\",\n      \"source_span\": \"Also, resource mobilization applies because of the fact that the people who founded the organization knew how to utilize the resources available,\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"CAUSAL\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"The fact that the people who founded the organization knew how to utilize the resources available implies that anyone who uses the website to sign a petition or start a petition are rational social actors who act as utility maximizers, who weigh the costs and benefits before deciding to be a part of a social movement.\",\n      \"source_span\": \"the fact that the people who founded the organization knew how to utilize the resources available, which implies that anyone who uses the website to sign a petition or start a petition are rational social actors who act as utility maximizers, who weigh the costs and benefits before deciding to be a part of a social movement.\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"CONDITIONAL\"\n    }\n  ]\n}",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 353,
+            "completion_tokens": 10093,
+            "total_tokens": 10446,
+            "cost": 0.006681063,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 256,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": 0.006681063,
+              "upstream_inference_prompt_cost": 1.9683e-05,
+              "upstream_inference_completions_cost": 0.00666138
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 9819,
+              "image_tokens": 0,
+              "audio_tokens": 0
+            }
+          },
+          "provider": "Cohere",
+          "endpoint_id": "gen-1795763582-3aieaE52ahjg3VgFaUPi",
+          "model": "deepseek/deepseek-v4.1-flash",
+          "latency_s": 44.169,
+          "validation_error": null,
+          "request_max_tokens": 16384,
+          "reasoning_effort": null,
+          "request_body_keys": [
+            "max_tokens",
+            "messages",
+            "model",
+            "provider",
+            "response_format",
+            "temperature"
+          ]
+        }
+      }
+    ],
+    "attempt_count": 1
+  },
+  "errors": [],
+  "success": true
+}

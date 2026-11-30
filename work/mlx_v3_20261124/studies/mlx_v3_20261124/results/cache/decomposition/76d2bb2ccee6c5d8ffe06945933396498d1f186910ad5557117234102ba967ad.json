@@ -1,0 +1,99 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03609"
+  },
+  "cache_key_hash": "76d2bb2ccee6c5d8ffe06945933396498d1f186910ad5557117234102ba967ad",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "sc1",
+        "text": "Diabetes is becoming a rising epidemic.",
+        "source_span": "As diabetes becomes a rising epidemic",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "CLAIM_CONTEXT: diabetes mellitus is defined as a disease involving improper regulation of blood glucose."
+      },
+      {
+        "id": "sc2",
+        "text": "The Center for Disease Control and Prevention estimates that up to nearly 8 million U.S. citizens may have either undiagnosed diabetes or a precursor to diabetes.",
+        "source_span": "the Center for Disease Control and Prevention estimates that up to nearly 8 million U.S. citizens may have undiagnosed diabetes or its precursor.",
+        "entities_resolved": true,
+        "logical_relation": "DISJUNCTION",
+        "unresolved_reference": false,
+        "context_anchor": "CLAIM_SECTION: Diabetes in Los Angeles County Latino children; CLAIM_CONTEXT defines diabetes mellitus."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "sc1",
+          "text": "Diabetes is becoming a rising epidemic.",
+          "source_span": "As diabetes becomes a rising epidemic",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "CLAIM_CONTEXT: diabetes mellitus is defined as a disease involving improper regulation of blood glucose."
+        },
+        {
+          "id": "sc2",
+          "text": "The Center for Disease Control and Prevention estimates that up to nearly 8 million U.S. citizens may have either undiagnosed diabetes or a precursor to diabetes.",
+          "source_span": "the Center for Disease Control and Prevention estimates that up to nearly 8 million U.S. citizens may have undiagnosed diabetes or its precursor.",
+          "entities_resolved": true,
+          "logical_relation": "DISJUNCTION",
+          "unresolved_reference": false,
+          "context_anchor": "CLAIM_SECTION: Diabetes in Los Angeles County Latino children; CLAIM_CONTEXT defines diabetes mellitus."
+        }
+      ]
+    },
+    "raw": "{\"subclaims\":[{\"id\":\"sc1\",\"text\":\"Diabetes is becoming a rising epidemic.\",\"source_span\":\"As diabetes becomes a rising epidemic\",\"entities_resolved\":true,\"logical_relation\":\"SINGLE\",\"unresolved_reference\":false,\"context_anchor\":\"CLAIM_CONTEXT: diabetes mellitus is defined as a disease involving improper regulation of blood glucose.\"},{\"id\":\"sc2\",\"text\":\"The Center for Disease Control and Prevention estimates that up to nearly 8 million U.S. citizens may have either undiagnosed diabetes or a precursor to diabetes.\",\"source_span\":\"the Center for Disease Control and Prevention estimates that up to nearly 8 million U.S. citizens may have undiagnosed diabetes or its precursor.\",\"entities_resolved\":true,\"logical_relation\":\"DISJUNCTION\",\"unresolved_reference\":false,\"context_anchor\":\"CLAIM_SECTION: Diabetes in Los Angeles County Latino children; CLAIM_CONTEXT defines diabetes mellitus.\"}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 690,
+      "completion_tokens": 4221,
+      "total_tokens": 4911,
+      "cost": 0.000878282184,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000878282184,
+        "upstream_inference_prompt_cost": 2.2263384e-05,
+        "upstream_inference_completions_cost": 0.0008560188
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4018,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Baidu",
+    "endpoint_id": "gen-1795624958-qTT5wS1pzN2S1U17jWLt",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 20.679,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

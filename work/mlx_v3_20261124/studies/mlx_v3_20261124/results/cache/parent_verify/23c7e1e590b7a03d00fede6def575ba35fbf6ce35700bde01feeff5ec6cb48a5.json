@@ -1,0 +1,120 @@
+{
+  "cache_key": {
+    "experiment_id": "L3_openrouter_dev349",
+    "condition": "L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01523"
+  },
+  "cache_key_hash": "23c7e1e590b7a03d00fede6def575ba35fbf6ce35700bde01feeff5ec6cb48a5",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        12,
+        13,
+        25,
+        67,
+        78
+      ],
+      "rationale": "The evidence establishes that Regan Smith started in Tony Stewart's place in the Cheez-It 355 at The Glen after Stewart struck and killed Kevin Ward Jr. in a sprint car race the previous day, and the August 10, 2014 date is supported by [67]. However, the evidence says Smith 'started in his place' rather than explicitly stating he was 'hired' to replace Stewart, so that specific factual detail is not fully established.",
+      "audit": [
+        {
+          "component": "On August 10",
+          "status": "supported",
+          "evidence_ids": [
+            67
+          ]
+        },
+        {
+          "component": "Smith replaced Tony Stewart in the Cheez-It 355 at The Glen",
+          "status": "supported",
+          "evidence_ids": [
+            12,
+            13
+          ]
+        },
+        {
+          "component": "Stewart hit and killed a driver during a sprint car race the previous day",
+          "status": "supported",
+          "evidence_ids": [
+            12,
+            25,
+            78
+          ]
+        },
+        {
+          "component": "Smith was hired to replace Stewart",
+          "status": "not_supported",
+          "evidence_ids": [
+            13
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[12,13,25,67,78],\"rationale\":\"The evidence establishes that Regan Smith started in Tony Stewart's place in the Cheez-It 355 at The Glen after Stewart struck and killed Kevin Ward Jr. in a sprint car race the previous day, and the August 10, 2014 date is supported by [67]. However, the evidence says Smith 'started in his place' rather than explicitly stating he was 'hired' to replace Stewart, so that specific factual detail is not fully established.\",\"audit\":[{\"component\":\"On August 10\",\"status\":\"supported\",\"evidence_ids\":[67]},{\"component\":\"Smith replaced Tony Stewart in the Cheez-It 355 at The Glen\",\"status\":\"supported\",\"evidence_ids\":[12,13]},{\"component\":\"Stewart hit and killed a driver during a sprint car race the previous day\",\"status\":\"supported\",\"evidence_ids\":[12,25,78]},{\"component\":\"Smith was hired to replace Stewart\",\"status\":\"not_supported\",\"evidence_ids\":[13]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 822,
+      "completion_tokens": 2363,
+      "total_tokens": 3185,
+      "cost": 0.001506996,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 232,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001506996,
+        "upstream_inference_prompt_cost": 8.9196e-05,
+        "upstream_inference_completions_cost": 0.0014178
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2136,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795532980-y6z5K4RRWIFxzRhOMrIn",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 13.847,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    23,
+    24,
+    25,
+    11,
+    12,
+    13,
+    67,
+    68,
+    69,
+    77,
+    78,
+    79,
+    103,
+    104,
+    105
+  ]
+}

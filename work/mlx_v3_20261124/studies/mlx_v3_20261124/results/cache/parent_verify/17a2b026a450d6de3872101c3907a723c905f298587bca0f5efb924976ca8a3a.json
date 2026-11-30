@@ -1,0 +1,143 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_qwen_openrouter_dev349",
+    "condition": "J5_child_qwen",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01695"
+  },
+  "cache_key_hash": "17a2b026a450d6de3872101c3907a723c905f298587bca0f5efb924976ca8a3a",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The parent claim combines two factual components: (1) the April 20, 2018 switch to Long Island's \"Real-FM,\" and (2) the station's format as a mix of classic hits, 1970s–1980s rock, pop, and new wave hits. The child assessments preserve these components, but each is only partially supported: the date and Real-FM flip are established, while the exact \"Long Island's Real-FM\" branding is not; and the classic-hits/1970s–1980s focus is established, while rock, pop, and new wave are not. No child is fully supported, and there is no contradiction. Therefore the parent claim is partially supported. No integer evidence IDs were supplied in the input, so none are cited.",
+      "audit": [
+        {
+          "component": "April 20, 2018 switch to Long Island's \"Real-FM\"",
+          "status": "partially_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Format mix of classic hits, 1970s–1980s rock, pop, and new wave hits",
+          "status": "partially_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[],\"rationale\":\"The parent claim combines two factual components: (1) the April 20, 2018 switch to Long Island's \\\"Real-FM,\\\" and (2) the station's format as a mix of classic hits, 1970s–1980s rock, pop, and new wave hits. The child assessments preserve these components, but each is only partially supported: the date and Real-FM flip are established, while the exact \\\"Long Island's Real-FM\\\" branding is not; and the classic-hits/1970s–1980s focus is established, while rock, pop, and new wave are not. No child is fully supported, and there is no contradiction. Therefore the parent claim is partially supported. No integer evidence IDs were supplied in the input, so none are cited.\",\"audit\":[{\"component\":\"April 20, 2018 switch to Long Island's \\\"Real-FM\\\"\",\"status\":\"partially_supported\",\"evidence_ids\":[]},{\"component\":\"Format mix of classic hits, 1970s–1980s rock, pop, and new wave hits\",\"status\":\"partially_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 642,
+      "completion_tokens": 836,
+      "total_tokens": 1478,
+      "cost": 0.000558798,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000558798,
+        "upstream_inference_prompt_cost": 5.7198e-05,
+        "upstream_inference_completions_cost": 0.0005016
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 579,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795739711-ufihDrIhyZAPZbor66Qr",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.343,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The parent claim combines two factual components: (1) the April 20, 2018 switch to Long Island's \"Real-FM,\" and (2) the station's format as a mix of classic hits, 1970s–1980s rock, pop, and new wave hits. The child assessments preserve these components, but each is only partially supported: the date and Real-FM flip are established, while the exact \"Long Island's Real-FM\" branding is not; and the classic-hits/1970s–1980s focus is established, while rock, pop, and new wave are not. No child is fully supported, and there is no contradiction. Therefore the parent claim is partially supported. No integer evidence IDs were supplied in the input, so none are cited.",
+          "audit": [
+            {
+              "component": "April 20, 2018 switch to Long Island's \"Real-FM\"",
+              "status": "partially_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "Format mix of classic hits, 1970s–1980s rock, pop, and new wave hits",
+              "status": "partially_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[],\"rationale\":\"The parent claim combines two factual components: (1) the April 20, 2018 switch to Long Island's \\\"Real-FM,\\\" and (2) the station's format as a mix of classic hits, 1970s–1980s rock, pop, and new wave hits. The child assessments preserve these components, but each is only partially supported: the date and Real-FM flip are established, while the exact \\\"Long Island's Real-FM\\\" branding is not; and the classic-hits/1970s–1980s focus is established, while rock, pop, and new wave are not. No child is fully supported, and there is no contradiction. Therefore the parent claim is partially supported. No integer evidence IDs were supplied in the input, so none are cited.\",\"audit\":[{\"component\":\"April 20, 2018 switch to Long Island's \\\"Real-FM\\\"\",\"status\":\"partially_supported\",\"evidence_ids\":[]},{\"component\":\"Format mix of classic hits, 1970s–1980s rock, pop, and new wave hits\",\"status\":\"partially_supported\",\"evidence_ids\":[]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 642,
+          "completion_tokens": 836,
+          "total_tokens": 1478,
+          "cost": 0.000558798,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 266,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000558798,
+            "upstream_inference_prompt_cost": 5.7198e-05,
+            "upstream_inference_completions_cost": 0.0005016
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 579,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795739711-ufihDrIhyZAPZbor66Qr",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.343,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

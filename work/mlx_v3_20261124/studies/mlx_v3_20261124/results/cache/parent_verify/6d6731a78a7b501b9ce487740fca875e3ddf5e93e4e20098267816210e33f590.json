@@ -1,0 +1,97 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02875"
+  },
+  "cache_key_hash": "6d6731a78a7b501b9ce487740fca875e3ddf5e93e4e20098267816210e33f590",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "Wars of the Roses broke out in the later fifteenth century",
+          "evidence_ids": [
+            15
+          ],
+          "status": "partially_supported"
+        },
+        {
+          "component": "Beauforts were chief supporters of Henry VI",
+          "evidence_ids": [
+            12
+          ],
+          "status": "not_supported"
+        },
+        {
+          "component": "Beauforts were chief supporters of the House of Lancaster",
+          "evidence_ids": [
+            12
+          ],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        12,
+        15
+      ],
+      "label": "not_supported",
+      "rationale": "Evidence [15] dates Wars of the Roses to the 15th century, and [12] mentions a York–Beaufort feud, but none states Beauforts were Henry VI's or Lancaster's chief supporters."
+    },
+    "raw": "{\"audit\":[{\"component\":\"Wars of the Roses broke out in the later fifteenth century\",\"evidence_ids\":[15],\"status\":\"partially_supported\"},{\"component\":\"Beauforts were chief supporters of Henry VI\",\"evidence_ids\":[12],\"status\":\"not_supported\"},{\"component\":\"Beauforts were chief supporters of the House of Lancaster\",\"evidence_ids\":[12],\"status\":\"not_supported\"}],\"evidence_ids\":[12,15],\"label\":\"not_supported\",\"rationale\":\"Evidence [15] dates Wars of the Roses to the 15th century, and [12] mentions a York–Beaufort feud, but none states Beauforts were Henry VI's or Lancaster's chief supporters.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 885,
+      "completion_tokens": 4524,
+      "total_tokens": 5409,
+      "cost": 0.00284715,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00284715,
+        "upstream_inference_prompt_cost": 0.00013275,
+        "upstream_inference_completions_cost": 0.0027144
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4376,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Novita",
+    "endpoint_id": "gen-1795538181-ubMKROd7UceVvVJjHvgh",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 32.547,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    12,
+    121,
+    10,
+    11,
+    15
+  ]
+}

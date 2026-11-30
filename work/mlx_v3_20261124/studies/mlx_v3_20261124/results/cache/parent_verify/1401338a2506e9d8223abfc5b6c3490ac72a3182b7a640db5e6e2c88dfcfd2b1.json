@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_qwen_openrouter_dev349",
+    "condition": "J5_child_qwen",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02198"
+  },
+  "cache_key_hash": "1401338a2506e9d8223abfc5b6c3490ac72a3182b7a640db5e6e2c88dfcfd2b1",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The parent claim combines several components: Graham working with Tom Watkins, Graham writing songs with Watkins, Watkins being a music manager, and Graham suggesting Watkins meet the group. The child assessments indicate that working/writing with Watkins is only partially supported because Watkins is not identified as a music manager, and the suggestion component is not supported because the evidence instead indicates Tom suggested finding a group. Therefore, some but not all factual content in the parent claim is established."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[],\"rationale\":\"The parent claim combines several components: Graham working with Tom Watkins, Graham writing songs with Watkins, Watkins being a music manager, and Graham suggesting Watkins meet the group. The child assessments indicate that working/writing with Watkins is only partially supported because Watkins is not identified as a music manager, and the suggestion component is not supported because the evidence instead indicates Tom suggested finding a group. Therefore, some but not all factual content in the parent claim is established.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 418,
+      "completion_tokens": 1318,
+      "total_tokens": 1736,
+      "cost": 0.00095139,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00095139,
+        "upstream_inference_prompt_cost": 8.151e-05,
+        "upstream_inference_completions_cost": 0.00086988
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1209,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795739738-I9TRIXm6Wnf9eRb8BqWn",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.274,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The parent claim combines several components: Graham working with Tom Watkins, Graham writing songs with Watkins, Watkins being a music manager, and Graham suggesting Watkins meet the group. The child assessments indicate that working/writing with Watkins is only partially supported because Watkins is not identified as a music manager, and the suggestion component is not supported because the evidence instead indicates Tom suggested finding a group. Therefore, some but not all factual content in the parent claim is established."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[],\"rationale\":\"The parent claim combines several components: Graham working with Tom Watkins, Graham writing songs with Watkins, Watkins being a music manager, and Graham suggesting Watkins meet the group. The child assessments indicate that working/writing with Watkins is only partially supported because Watkins is not identified as a music manager, and the suggestion component is not supported because the evidence instead indicates Tom suggested finding a group. Therefore, some but not all factual content in the parent claim is established.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 418,
+          "completion_tokens": 1318,
+          "total_tokens": 1736,
+          "cost": 0.00095139,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00095139,
+            "upstream_inference_prompt_cost": 8.151e-05,
+            "upstream_inference_completions_cost": 0.00086988
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1209,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795739738-I9TRIXm6Wnf9eRb8BqWn",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.274,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

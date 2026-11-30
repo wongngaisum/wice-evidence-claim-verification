@@ -1,0 +1,153 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "condition": "H4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03946",
+    "child_id": "dev03946-gen-2"
+  },
+  "cache_key_hash": "0f8294b4ce99c634bc632dbaea308d6dd40169fdab83d692acaf6133ddd69785",
+  "prediction": "partially_supported",
+  "success": true,
+  "attempts": [
+    {
+      "phase": "initial",
+      "request_max_tokens": 16384,
+      "reasoning_effort": null,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 346,
+        "completion_tokens": 558,
+        "total_tokens": 904,
+        "cost": 0.00058005,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00058005,
+          "upstream_inference_prompt_cost": 7.785e-05,
+          "upstream_inference_completions_cost": 0.0005022
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 500,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "DigitalOcean",
+      "validation_error": null,
+      "raw_response": {
+        "parsed": {
+          "evidence_ids": [
+            100,
+            108
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [100] and [108] confirm main title, but no evidence shows subtitle 'Numbers, Diversity, and Change in the 21st Century.'"
+        },
+        "raw": "{\"evidence_ids\": [100, 108], \"label\": \"partially_supported\", \"rationale\": \"Evidence [100] and [108] confirm main title, but no evidence shows subtitle 'Numbers, Diversity, and Change in the 21st Century.'\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 346,
+          "completion_tokens": 558,
+          "total_tokens": 904,
+          "cost": 0.00058005,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00058005,
+            "upstream_inference_prompt_cost": 7.785e-05,
+            "upstream_inference_completions_cost": 0.0005022
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 500,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "DigitalOcean",
+        "endpoint_id": "gen-1795598664-Ml6aiBLo7sVqqAKjm4hk",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.804,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "failure_reasons": [],
+  "attempt_count": 1,
+  "final_response": {
+    "parsed": {
+      "evidence_ids": [
+        100,
+        108
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [100] and [108] confirm main title, but no evidence shows subtitle 'Numbers, Diversity, and Change in the 21st Century.'"
+    },
+    "raw": "{\"evidence_ids\": [100, 108], \"label\": \"partially_supported\", \"rationale\": \"Evidence [100] and [108] confirm main title, but no evidence shows subtitle 'Numbers, Diversity, and Change in the 21st Century.'\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 346,
+      "completion_tokens": 558,
+      "total_tokens": 904,
+      "cost": 0.00058005,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00058005,
+        "upstream_inference_prompt_cost": 7.785e-05,
+        "upstream_inference_completions_cost": 0.0005022
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 500,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "DigitalOcean",
+    "endpoint_id": "gen-1795598664-Ml6aiBLo7sVqqAKjm4hk",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.804,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "validation_status": {
+      "json_ok": true,
+      "schema_ok": true,
+      "semantic_ok": true,
+      "errors": []
+    }
+  }
+}

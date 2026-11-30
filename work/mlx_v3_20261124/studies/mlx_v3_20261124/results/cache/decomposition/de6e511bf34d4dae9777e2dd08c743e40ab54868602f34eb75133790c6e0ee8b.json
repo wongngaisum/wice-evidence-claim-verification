@@ -1,0 +1,98 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03296"
+  },
+  "cache_key_hash": "de6e511bf34d4dae9777e2dd08c743e40ab54868602f34eb75133790c6e0ee8b",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "Travis Tomasie is a previous member of the United States Army Marksmanship Unit.",
+        "source_span": "He is a previous member of the United States Army Marksmanship Unit",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false,
+        "context_anchor": "CLAIM_TITLE: Travis Tomasie"
+      },
+      {
+        "id": "c2",
+        "text": "Travis Tomasie is a current Captain for Team Remington.",
+        "source_span": "current Captain for Team Remington",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": true,
+        "context_anchor": "CLAIM_TITLE: Travis Tomasie; temporal anchor for 'current' is unspecified"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "Travis Tomasie is a previous member of the United States Army Marksmanship Unit.",
+          "source_span": "He is a previous member of the United States Army Marksmanship Unit",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false,
+          "context_anchor": "CLAIM_TITLE: Travis Tomasie"
+        },
+        {
+          "id": "c2",
+          "text": "Travis Tomasie is a current Captain for Team Remington.",
+          "source_span": "current Captain for Team Remington",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": true,
+          "context_anchor": "CLAIM_TITLE: Travis Tomasie; temporal anchor for 'current' is unspecified"
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"c1\", \"text\": \"Travis Tomasie is a previous member of the United States Army Marksmanship Unit.\", \"source_span\": \"He is a previous member of the United States Army Marksmanship Unit\", \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\", \"unresolved_reference\": false, \"context_anchor\": \"CLAIM_TITLE: Travis Tomasie\" }, { \"id\": \"c2\", \"text\": \"Travis Tomasie is a current Captain for Team Remington.\", \"source_span\": \"current Captain for Team Remington\", \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\", \"unresolved_reference\": true, \"context_anchor\": \"CLAIM_TITLE: Travis Tomasie; temporal anchor for 'current' is unspecified\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 181,
+      "completion_tokens": 2611,
+      "total_tokens": 2792,
+      "cost": 0.001585243,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001585243,
+        "upstream_inference_prompt_cost": 1.8643e-05,
+        "upstream_inference_completions_cost": 0.0015666
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2411,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795624166-qKKn0SWz18dICZhPwlLJ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.372,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

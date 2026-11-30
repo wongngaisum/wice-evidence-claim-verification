@@ -1,0 +1,137 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_citations_openrouter_dev349",
+    "condition": "J6_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00328"
+  },
+  "cache_key_hash": "f6a8b5afb3a0d2c0b0a41cca86c81021e1c82547e5997a01c2f5f869eb2a8ba2",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        3,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rationale": "The evidence identifies Liz Patterson, states she died Saturday, gives Nov 10, 2018 timestamps, and states she was 78. Since Nov 10, 2018 was Saturday, the date and age in the parent claim are established. The minor spelling variant Paterson/Patterson does not change the identity."
+    },
+    "raw": "{\"label\":\"supported\",\"evidence_ids\":[3,6,7,8,9],\"rationale\":\"The evidence identifies Liz Patterson, states she died Saturday, gives Nov 10, 2018 timestamps, and states she was 78. Since Nov 10, 2018 was Saturday, the date and age in the parent claim are established. The minor spelling variant Paterson/Patterson does not change the identity.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 472,
+      "completion_tokens": 3102,
+      "total_tokens": 3574,
+      "cost": 0.00224276,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00224276,
+        "upstream_inference_prompt_cost": 7.136e-05,
+        "upstream_inference_completions_cost": 0.0021714
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3012,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795733583-mQ6YsHQ3HTgKYh9HIvsp",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.897,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            3,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rationale": "The evidence identifies Liz Patterson, states she died Saturday, gives Nov 10, 2018 timestamps, and states she was 78. Since Nov 10, 2018 was Saturday, the date and age in the parent claim are established. The minor spelling variant Paterson/Patterson does not change the identity."
+        },
+        "raw": "{\"label\":\"supported\",\"evidence_ids\":[3,6,7,8,9],\"rationale\":\"The evidence identifies Liz Patterson, states she died Saturday, gives Nov 10, 2018 timestamps, and states she was 78. Since Nov 10, 2018 was Saturday, the date and age in the parent claim are established. The minor spelling variant Paterson/Patterson does not change the identity.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 472,
+          "completion_tokens": 3102,
+          "total_tokens": 3574,
+          "cost": 0.00224276,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00224276,
+            "upstream_inference_prompt_cost": 7.136e-05,
+            "upstream_inference_completions_cost": 0.0021714
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3012,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Ionstream",
+        "endpoint_id": "gen-1795733583-mQ6YsHQ3HTgKYh9HIvsp",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 15.897,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    3,
+    6,
+    7,
+    8,
+    9
+  ]
+}

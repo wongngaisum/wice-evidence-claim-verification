@@ -1,0 +1,100 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_dev349",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00971"
+  },
+  "cache_key_hash": "f27ee3c21138816511770b420d5bc28bf02d54b08b2e12d6a8ab8aa62d8416b2",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        158,
+        160,
+        4,
+        163
+      ],
+      "rationale": "Evidence [158] names a 'Murray D. Van Wagoner Building,' and [4] frames the article as about state office buildings' namesakes. Together with [160] and [163], which identify Murray D. Van Wagoner as a longtime state highway commissioner and one-term governor, this supports that a state building is named after him. However, the evidence does not establish that it is the Michigan Department of Transportation building in Lansing or that its name is specifically 'The Murray Van Wagoner Transportation Building.' Thus only part of the claim is supported.",
+      "audit": [
+        {
+          "component": "A building is named after Murray D. Van Wagoner",
+          "status": "supported",
+          "evidence_ids": [
+            158,
+            160,
+            4,
+            163
+          ]
+        },
+        {
+          "component": "The building is the Michigan Department of Transportation building in Lansing",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The building's name is 'The Murray Van Wagoner Transportation Building'",
+          "status": "not_supported",
+          "evidence_ids": [
+            158
+          ]
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [158, 160, 4, 163],\n  \"rationale\": \"Evidence [158] names a 'Murray D. Van Wagoner Building,' and [4] frames the article as about state office buildings' namesakes. Together with [160] and [163], which identify Murray D. Van Wagoner as a longtime state highway commissioner and one-term governor, this supports that a state building is named after him. However, the evidence does not establish that it is the Michigan Department of Transportation building in Lansing or that its name is specifically 'The Murray Van Wagoner Transportation Building.' Thus only part of the claim is supported.\",\n  \"audit\": [\n    {\n      \"component\": \"A building is named after Murray D. Van Wagoner\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [158, 160, 4, 163]\n    },\n    {\n      \"component\": \"The building is the Michigan Department of Transportation building in Lansing\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"The building's name is 'The Murray Van Wagoner Transportation Building'\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": [158]\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 511,
+      "completion_tokens": 2048,
+      "total_tokens": 2559,
+      "cost": 0.002535892,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002535892,
+        "upstream_inference_prompt_cost": 7.8292e-05,
+        "upstream_inference_completions_cost": 0.0024576
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1762,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795528480-bSTRNPhmUjJr3ZSJV0QH",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.059,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    158,
+    160,
+    16,
+    4,
+    163
+  ]
+}

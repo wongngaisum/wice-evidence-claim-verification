@@ -1,0 +1,153 @@
+{
+  "cache_key": {
+    "experiment_id": "J_child_vote_dev349",
+    "condition": "H4_per_child_top5",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev00292",
+    "child_id": "dev00292-gen-1"
+  },
+  "cache_key_hash": "5acd25f86abcea6ea0bc70db49e6c1b7affd857d49ec488f364a94b66affc10a",
+  "prediction": "partially_supported",
+  "success": true,
+  "attempts": [
+    {
+      "phase": "initial",
+      "request_max_tokens": 16384,
+      "reasoning_effort": null,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 248,
+        "completion_tokens": 65,
+        "total_tokens": 313,
+        "cost": 6.61485e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 119,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 6.61485e-05,
+          "upstream_inference_prompt_cost": 2.32485e-05,
+          "upstream_inference_completions_cost": 4.29e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Mistral",
+      "validation_error": null,
+      "raw_response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            28,
+            52
+          ],
+          "rationale": "Evidence [28] provides the date (6 June 2017) and [52] confirms a related confirmation event, but not explicitly the subclaim."
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [28, 52], \"rationale\": \"Evidence [28] provides the date (6 June 2017) and [52] confirms a related confirmation event, but not explicitly the subclaim.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 248,
+          "completion_tokens": 65,
+          "total_tokens": 313,
+          "cost": 6.61485e-05,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 119,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 6.61485e-05,
+            "upstream_inference_prompt_cost": 2.32485e-05,
+            "upstream_inference_completions_cost": 4.29e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738778-j7F15groS7pWAvNHPet6",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 1.376,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "failure_reasons": [],
+  "attempt_count": 1,
+  "final_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        28,
+        52
+      ],
+      "rationale": "Evidence [28] provides the date (6 June 2017) and [52] confirms a related confirmation event, but not explicitly the subclaim."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [28, 52], \"rationale\": \"Evidence [28] provides the date (6 June 2017) and [52] confirms a related confirmation event, but not explicitly the subclaim.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 248,
+      "completion_tokens": 65,
+      "total_tokens": 313,
+      "cost": 6.61485e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 119,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 6.61485e-05,
+        "upstream_inference_prompt_cost": 2.32485e-05,
+        "upstream_inference_completions_cost": 4.29e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738778-j7F15groS7pWAvNHPet6",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 1.376,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "validation_status": {
+      "json_ok": true,
+      "schema_ok": true,
+      "semantic_ok": true,
+      "errors": []
+    }
+  }
+}

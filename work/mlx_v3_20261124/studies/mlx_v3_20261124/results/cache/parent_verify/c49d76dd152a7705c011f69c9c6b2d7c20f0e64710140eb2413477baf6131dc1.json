@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_mistral_openrouter_dev349",
+    "condition": "J5_child_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04359"
+  },
+  "cache_key_hash": "c49d76dd152a7705c011f69c9c6b2d7c20f0e64710140eb2413477baf6131dc1",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        53
+      ],
+      "rationale": "Evidence [53] supports that the animals started training about three months prior to filming, but it does not establish that the training was specifically for the film. Therefore, the timing component is supported while the purpose component is not fully supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [53],\n  \"rationale\": \"Evidence [53] supports that the animals started training about three months prior to filming, but it does not establish that the training was specifically for the film. Therefore, the timing component is supported while the purpose component is not fully supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 369,
+      "completion_tokens": 3506,
+      "total_tokens": 3875,
+      "cost": 0.002141607,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002141607,
+        "upstream_inference_prompt_cost": 3.8007e-05,
+        "upstream_inference_completions_cost": 0.0021036
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3431,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795740160-usMllLELYHOmANs456f8",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 20.476,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            53
+          ],
+          "rationale": "Evidence [53] supports that the animals started training about three months prior to filming, but it does not establish that the training was specifically for the film. Therefore, the timing component is supported while the purpose component is not fully supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [53],\n  \"rationale\": \"Evidence [53] supports that the animals started training about three months prior to filming, but it does not establish that the training was specifically for the film. Therefore, the timing component is supported while the purpose component is not fully supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 369,
+          "completion_tokens": 3506,
+          "total_tokens": 3875,
+          "cost": 0.002141607,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002141607,
+            "upstream_inference_prompt_cost": 3.8007e-05,
+            "upstream_inference_completions_cost": 0.0021036
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3431,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795740160-usMllLELYHOmANs456f8",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 20.476,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    53
+  ]
+}

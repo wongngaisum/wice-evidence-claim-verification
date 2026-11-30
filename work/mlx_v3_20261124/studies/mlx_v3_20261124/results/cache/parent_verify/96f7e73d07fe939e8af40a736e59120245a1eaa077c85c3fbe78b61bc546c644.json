@@ -1,0 +1,137 @@
+{
+  "cache_key": {
+    "experiment_id": "J8_L3_openrouter_dev349",
+    "condition": "J8_L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03392"
+  },
+  "cache_key_hash": "96f7e73d07fe939e8af40a736e59120245a1eaa077c85c3fbe78b61bc546c644",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        97,
+        104,
+        105
+      ],
+      "label": "partially_supported",
+      "rationale": "The parent claim has three factual components. The announcement-location component is not established: [97] says only that the announcement occurred at a Thursday news conference, and no evidence states it took place in Bayamon. The other components are supported: [97] identifies Puerto Rico FC as a new club beginning play in 2016, [104] says it will begin play in the 2016 NASL fall season and play home matches at Juan Ramon Loubriel Stadium, and [105] locates that stadium in Bayamon. Thus some but not all of the parent claim is supported."
+    },
+    "raw": "{\"evidence_ids\": [97, 104, 105], \"label\": \"partially_supported\", \"rationale\": \"The parent claim has three factual components. The announcement-location component is not established: [97] says only that the announcement occurred at a Thursday news conference, and no evidence states it took place in Bayamon. The other components are supported: [97] identifies Puerto Rico FC as a new club beginning play in 2016, [104] says it will begin play in the 2016 NASL fall season and play home matches at Juan Ramon Loubriel Stadium, and [105] locates that stadium in Bayamon. Thus some but not all of the parent claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 868,
+      "completion_tokens": 1449,
+      "total_tokens": 2317,
+      "cost": 0.001386504,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001386504,
+        "upstream_inference_prompt_cost": 8.2404e-05,
+        "upstream_inference_completions_cost": 0.0013041
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1299,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "DigitalOcean",
+    "endpoint_id": "gen-1795735979-Xx1a4jz3RmQrmIIJOGbv",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.679,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            97,
+            104,
+            105
+          ],
+          "label": "partially_supported",
+          "rationale": "The parent claim has three factual components. The announcement-location component is not established: [97] says only that the announcement occurred at a Thursday news conference, and no evidence states it took place in Bayamon. The other components are supported: [97] identifies Puerto Rico FC as a new club beginning play in 2016, [104] says it will begin play in the 2016 NASL fall season and play home matches at Juan Ramon Loubriel Stadium, and [105] locates that stadium in Bayamon. Thus some but not all of the parent claim is supported."
+        },
+        "raw": "{\"evidence_ids\": [97, 104, 105], \"label\": \"partially_supported\", \"rationale\": \"The parent claim has three factual components. The announcement-location component is not established: [97] says only that the announcement occurred at a Thursday news conference, and no evidence states it took place in Bayamon. The other components are supported: [97] identifies Puerto Rico FC as a new club beginning play in 2016, [104] says it will begin play in the 2016 NASL fall season and play home matches at Juan Ramon Loubriel Stadium, and [105] locates that stadium in Bayamon. Thus some but not all of the parent claim is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 868,
+          "completion_tokens": 1449,
+          "total_tokens": 2317,
+          "cost": 0.001386504,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 512,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001386504,
+            "upstream_inference_prompt_cost": 8.2404e-05,
+            "upstream_inference_completions_cost": 0.0013041
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1299,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "DigitalOcean",
+        "endpoint_id": "gen-1795735979-Xx1a4jz3RmQrmIIJOGbv",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.679,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    103,
+    104,
+    105,
+    106,
+    96,
+    97,
+    98,
+    107,
+    102
+  ]
+}

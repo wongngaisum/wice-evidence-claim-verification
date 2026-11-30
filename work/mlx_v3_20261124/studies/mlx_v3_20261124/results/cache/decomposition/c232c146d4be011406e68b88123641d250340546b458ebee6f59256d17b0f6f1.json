@@ -1,0 +1,98 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03919"
+  },
+  "cache_key_hash": "c232c146d4be011406e68b88123641d250340546b458ebee6f59256d17b0f6f1",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Fred Upton",
+        "entities_resolved": true,
+        "id": "sc1",
+        "logical_relation": "SINGLE",
+        "source_span": "In 2019 Upton supported a bill",
+        "text": "In 2019, Fred Upton supported a bill.",
+        "unresolved_reference": true
+      },
+      {
+        "context_anchor": "Fred Upton",
+        "entities_resolved": true,
+        "id": "sc2",
+        "logical_relation": "SINGLE",
+        "source_span": "a bill banning sales between private individuals",
+        "text": "The bill that Fred Upton supported in 2019 would ban sales between private individuals.",
+        "unresolved_reference": true
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Fred Upton",
+          "entities_resolved": true,
+          "id": "sc1",
+          "logical_relation": "SINGLE",
+          "source_span": "In 2019 Upton supported a bill",
+          "text": "In 2019, Fred Upton supported a bill.",
+          "unresolved_reference": true
+        },
+        {
+          "context_anchor": "Fred Upton",
+          "entities_resolved": true,
+          "id": "sc2",
+          "logical_relation": "SINGLE",
+          "source_span": "a bill banning sales between private individuals",
+          "text": "The bill that Fred Upton supported in 2019 would ban sales between private individuals.",
+          "unresolved_reference": true
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Fred Upton\",\n      \"entities_resolved\": true,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"SINGLE\",\n      \"source_span\": \"In 2019 Upton supported a bill\",\n      \"text\": \"In 2019, Fred Upton supported a bill.\",\n      \"unresolved_reference\": true\n    },\n    {\n      \"context_anchor\": \"Fred Upton\",\n      \"entities_resolved\": true,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"SINGLE\",\n      \"source_span\": \"a bill banning sales between private individuals\",\n      \"text\": \"The bill that Fred Upton supported in 2019 would ban sales between private individuals.\",\n      \"unresolved_reference\": true\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 247,
+      "completion_tokens": 4135,
+      "total_tokens": 4382,
+      "cost": 0.003777075,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003777075,
+        "upstream_inference_prompt_cost": 5.5575e-05,
+        "upstream_inference_completions_cost": 0.0037215
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3945,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "DigitalOcean",
+    "endpoint_id": "gen-1795661541-LoNAqnfvnWfWhcfQObnS",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 16.746,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

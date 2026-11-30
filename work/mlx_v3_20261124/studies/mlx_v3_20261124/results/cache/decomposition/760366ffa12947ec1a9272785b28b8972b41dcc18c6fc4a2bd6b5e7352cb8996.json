@@ -1,0 +1,115 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01523"
+  },
+  "cache_key_hash": "760366ffa12947ec1a9272785b28b8972b41dcc18c6fc4a2bd6b5e7352cb8996",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "On August 10, 2014, Regan Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen.",
+        "source_span": "On August 10, Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": false
+      },
+      {
+        "id": "c2",
+        "text": "Tony Stewart hit and killed a driver during a sprint car race on August 9, 2014.",
+        "source_span": "after Stewart hit and killed a driver during a sprint car race the previous day",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": true,
+        "context_anchor": "August 10, 2014"
+      },
+      {
+        "id": "c3",
+        "text": "The hiring of Regan Smith to replace Tony Stewart in the Cheez-It 355 at The Glen occurred after Tony Stewart hit and killed a driver during a sprint car race on August 9, 2014.",
+        "source_span": "On August 10, Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen after Stewart hit and killed a driver during a sprint car race the previous day.",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": true,
+        "context_anchor": "August 10, 2014"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "On August 10, 2014, Regan Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen.",
+          "source_span": "On August 10, Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": false
+        },
+        {
+          "id": "c2",
+          "text": "Tony Stewart hit and killed a driver during a sprint car race on August 9, 2014.",
+          "source_span": "after Stewart hit and killed a driver during a sprint car race the previous day",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": true,
+          "context_anchor": "August 10, 2014"
+        },
+        {
+          "id": "c3",
+          "text": "The hiring of Regan Smith to replace Tony Stewart in the Cheez-It 355 at The Glen occurred after Tony Stewart hit and killed a driver during a sprint car race on August 9, 2014.",
+          "source_span": "On August 10, Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen after Stewart hit and killed a driver during a sprint car race the previous day.",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": true,
+          "context_anchor": "August 10, 2014"
+        }
+      ]
+    },
+    "raw": "{\"subclaims\": [ { \"id\": \"c1\", \"text\": \"On August 10, 2014, Regan Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen.\", \"source_span\": \"On August 10, Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen\", \"entities_resolved\": true, \"logical_relation\": \"TEMPORAL\", \"unresolved_reference\": false }, { \"id\": \"c2\", \"text\": \"Tony Stewart hit and killed a driver during a sprint car race on August 9, 2014.\", \"source_span\": \"after Stewart hit and killed a driver during a sprint car race the previous day\", \"entities_resolved\": true, \"logical_relation\": \"TEMPORAL\", \"unresolved_reference\": true, \"context_anchor\": \"August 10, 2014\" }, { \"id\": \"c3\", \"text\": \"The hiring of Regan Smith to replace Tony Stewart in the Cheez-It 355 at The Glen occurred after Tony Stewart hit and killed a driver during a sprint car race on August 9, 2014.\", \"source_span\": \"On August 10, Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen after Stewart hit and killed a driver during a sprint car race the previous day.\", \"entities_resolved\": true, \"logical_relation\": \"TEMPORAL\", \"unresolved_reference\": true, \"context_anchor\": \"August 10, 2014\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 232,
+      "completion_tokens": 4916,
+      "total_tokens": 5148,
+      "cost": 0.00317408,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00317408,
+        "upstream_inference_prompt_cost": 2.784e-05,
+        "upstream_inference_completions_cost": 0.00314624
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4564,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795534135-yXHjOm3KZKWcGKNX2RcJ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 35.586,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

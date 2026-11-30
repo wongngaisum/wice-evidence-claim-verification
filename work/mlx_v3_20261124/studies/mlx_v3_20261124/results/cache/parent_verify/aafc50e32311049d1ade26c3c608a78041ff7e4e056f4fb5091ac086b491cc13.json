@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01209"
+  },
+  "cache_key_hash": "aafc50e32311049d1ade26c3c608a78041ff7e4e056f4fb5091ac086b491cc13",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "John Tooth declared bankrupt",
+          "evidence_ids": [],
+          "status": "not_supported"
+        },
+        {
+          "component": "Kent Brewery leased to nephews Robert and Edwin Tooth",
+          "evidence_ids": [
+            38,
+            153,
+            33,
+            148,
+            77
+          ],
+          "status": "supported"
+        }
+      ],
+      "evidence_ids": [
+        38,
+        153,
+        33,
+        148,
+        77
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence shows John leased the brewery to nephews Robert and Edwin, but does not mention John Tooth being declared bankrupt."
+    },
+    "raw": "{\"audit\":[{\"component\":\"John Tooth declared bankrupt\",\"evidence_ids\":[],\"status\":\"not_supported\"},{\"component\":\"Kent Brewery leased to nephews Robert and Edwin Tooth\",\"evidence_ids\":[38,153,33,148,77],\"status\":\"supported\"}],\"evidence_ids\":[38,153,33,148,77],\"label\":\"partially_supported\",\"rationale\":\"Evidence shows John leased the brewery to nephews Robert and Edwin, but does not mention John Tooth being declared bankrupt.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1311,
+      "completion_tokens": 937,
+      "total_tokens": 2248,
+      "cost": 0.000218332452,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000218332452,
+        "upstream_inference_prompt_cost": 2.8308852e-05,
+        "upstream_inference_completions_cost": 0.0001900236
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 835,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Baidu",
+    "endpoint_id": "gen-1795536870-Jmd3WWdeaKMP3Up19W9e",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.71,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    38,
+    153,
+    33,
+    148,
+    77
+  ]
+}

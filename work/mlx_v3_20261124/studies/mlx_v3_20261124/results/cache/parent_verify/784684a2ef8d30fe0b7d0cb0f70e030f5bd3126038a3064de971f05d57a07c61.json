@@ -1,0 +1,129 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_parent_top5_openrouter_dev349",
+    "condition": "J6_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03983"
+  },
+  "cache_key_hash": "784684a2ef8d30fe0b7d0cb0f70e030f5bd3126038a3064de971f05d57a07c61",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        32
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence 32 supports that the head of county council is elected annually and by a vote at council, which corresponds to a one-year term and election by councillors. However, it does not establish that the head is one of the council's members, and it identifies the title as Warden rather than reeve. Therefore, only some components of the parent claim are supported."
+    },
+    "raw": "{\"evidence_ids\": [32], \"label\": \"partially_supported\", \"rationale\": \"Evidence 32 supports that the head of county council is elected annually and by a vote at council, which corresponds to a one-year term and election by councillors. However, it does not establish that the head is one of the council's members, and it identifies the title as Warden rather than reeve. Therefore, only some components of the parent claim are supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 605,
+      "completion_tokens": 2588,
+      "total_tokens": 3193,
+      "cost": 0.001774366,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001774366,
+        "upstream_inference_prompt_cost": 9.2166e-05,
+        "upstream_inference_completions_cost": 0.0016822
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2490,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795734606-K42VKXLbAi1Zqplvk4Sq",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.734,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            32
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence 32 supports that the head of county council is elected annually and by a vote at council, which corresponds to a one-year term and election by councillors. However, it does not establish that the head is one of the council's members, and it identifies the title as Warden rather than reeve. Therefore, only some components of the parent claim are supported."
+        },
+        "raw": "{\"evidence_ids\": [32], \"label\": \"partially_supported\", \"rationale\": \"Evidence 32 supports that the head of county council is elected annually and by a vote at council, which corresponds to a one-year term and election by councillors. However, it does not establish that the head is one of the council's members, and it identifies the title as Warden rather than reeve. Therefore, only some components of the parent claim are supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 605,
+          "completion_tokens": 2588,
+          "total_tokens": 3193,
+          "cost": 0.001774366,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001774366,
+            "upstream_inference_prompt_cost": 9.2166e-05,
+            "upstream_inference_completions_cost": 0.0016822
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2490,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795734606-K42VKXLbAi1Zqplvk4Sq",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 8.734,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    32,
+    34,
+    31,
+    33,
+    22
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_parent_top5_openrouter_dev349",
+    "condition": "J3_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04516"
+  },
+  "cache_key_hash": "02d5aff2d0ba969ab93b3e94565bab81af9378812e1838f2e03a6b5061244f42",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        42,
+        10,
+        11
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [42] establishes ST-Ericsson as a 50/50 joint venture between STMicroelectronics and Ericsson in February 2009, and [10]/[11] support the merger involving Ericsson Mobile Platforms and ST-NXP Wireless into ST-Ericsson. However, no supplied evidence establishes that the company existed for eight years or the exact 12 February 2009 announcement by Ericsson. Thus some but not all factual components are supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [42, 10, 11],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [42] establishes ST-Ericsson as a 50/50 joint venture between STMicroelectronics and Ericsson in February 2009, and [10]/[11] support the merger involving Ericsson Mobile Platforms and ST-NXP Wireless into ST-Ericsson. However, no supplied evidence establishes that the company existed for eight years or the exact 12 February 2009 announcement by Ericsson. Thus some but not all factual components are supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 700,
+      "completion_tokens": 2320,
+      "total_tokens": 3020,
+      "cost": 0.00135114,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00135114,
+        "upstream_inference_prompt_cost": 3.57e-05,
+        "upstream_inference_completions_cost": 0.00131544
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2194,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795734334-M8qAOxvowudQFfv8y7SH",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.454,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            42,
+            10,
+            11
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [42] establishes ST-Ericsson as a 50/50 joint venture between STMicroelectronics and Ericsson in February 2009, and [10]/[11] support the merger involving Ericsson Mobile Platforms and ST-NXP Wireless into ST-Ericsson. However, no supplied evidence establishes that the company existed for eight years or the exact 12 February 2009 announcement by Ericsson. Thus some but not all factual components are supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [42, 10, 11],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [42] establishes ST-Ericsson as a 50/50 joint venture between STMicroelectronics and Ericsson in February 2009, and [10]/[11] support the merger involving Ericsson Mobile Platforms and ST-NXP Wireless into ST-Ericsson. However, no supplied evidence establishes that the company existed for eight years or the exact 12 February 2009 announcement by Ericsson. Thus some but not all factual components are supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 700,
+          "completion_tokens": 2320,
+          "total_tokens": 3020,
+          "cost": 0.00135114,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00135114,
+            "upstream_inference_prompt_cost": 3.57e-05,
+            "upstream_inference_completions_cost": 0.00131544
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2194,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795734334-M8qAOxvowudQFfv8y7SH",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 7.454,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    42,
+    9,
+    10,
+    11,
+    39
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04159"
+  },
+  "cache_key_hash": "42c027c19920b113201b8870ed2d4f68f0c773f62ef8ac8413ef495dd7f487ee",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        18,
+        17,
+        38,
+        28,
+        14
+      ],
+      "rationale": "[18] supports the grandson relation; [17][38][28] support radiologist; [17][14] show “Sir” but do not establish Knight Commander of the Order of the British Empire specifically."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[18,17,38,28,14],\"rationale\":\"[18] supports the grandson relation; [17][38][28] support radiologist; [17][14] show “Sir” but do not establish Knight Commander of the Order of the British Empire specifically.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 573,
+      "completion_tokens": 1640,
+      "total_tokens": 2213,
+      "cost": 0.001332035,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 227,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001332035,
+        "upstream_inference_prompt_cost": 2.0035e-05,
+        "upstream_inference_completions_cost": 0.001312
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1571,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "OpenInference",
+    "endpoint_id": "gen-1795527092-6fYTEgPTTNYh2bZkw4s5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.216,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    17,
+    14,
+    18,
+    38,
+    28
+  ]
+}

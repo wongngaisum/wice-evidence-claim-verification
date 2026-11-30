@@ -1,0 +1,91 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03748"
+  },
+  "cache_key_hash": "7426f6d8f527d602622640056ee837b1f20e896953dd04fea009cf5eac3ef322",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "SC1",
+        "text": "Lady Amelia Windsor is a third cousin of Prince William, Duke of Cambridge.",
+        "source_span": "She is a third cousin of Prince William, Duke of Cambridge",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "SC2",
+        "text": "Lady Amelia Windsor is a third cousin of Prince Harry, Duke of Sussex.",
+        "source_span": "She is a third cousin of Prince Harry, Duke of Sussex",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "SC1",
+          "text": "Lady Amelia Windsor is a third cousin of Prince William, Duke of Cambridge.",
+          "source_span": "She is a third cousin of Prince William, Duke of Cambridge",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "SC2",
+          "text": "Lady Amelia Windsor is a third cousin of Prince Harry, Duke of Sussex.",
+          "source_span": "She is a third cousin of Prince Harry, Duke of Sussex",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"SC1\", \"text\": \"Lady Amelia Windsor is a third cousin of Prince William, Duke of Cambridge.\", \"source_span\": \"She is a third cousin of Prince William, Duke of Cambridge\", \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\" }, { \"id\": \"SC2\", \"text\": \"Lady Amelia Windsor is a third cousin of Prince Harry, Duke of Sussex.\", \"source_span\": \"She is a third cousin of Prince Harry, Duke of Sussex\", \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 567,
+      "completion_tokens": 991,
+      "total_tokens": 1558,
+      "cost": 0.000812351,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 231,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000812351,
+        "upstream_inference_prompt_cost": 1.9551e-05,
+        "upstream_inference_completions_cost": 0.0007928
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 851,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "OpenInference",
+    "endpoint_id": "gen-1795540828-SeC6c4qNQJnWPiH86hUA",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.559,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

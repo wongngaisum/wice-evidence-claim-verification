@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "B0_openrouter_dev349",
+    "condition": "B0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00219"
+  },
+  "cache_key_hash": "0a2ffd9ca3f95a442deb2c3e0c20758e23c2482a01e369a051673e0fe6e8335d",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "No source was supplied, so this prediction is made without inspecting any source. Based on the claim text and prior knowledge, the cited source would likely establish the David Denby praise of Winslet but not the separate assertion that Contagion was a commercial success, making the claim only partially supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"No source was supplied, so this prediction is made without inspecting any source. Based on the claim text and prior knowledge, the cited source would likely establish the David Denby praise of Winslet but not the separate assertion that Contagion was a commercial success, making the claim only partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 220,
+      "completion_tokens": 3140,
+      "total_tokens": 3360,
+      "cost": 0.00190666,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00190666,
+        "upstream_inference_prompt_cost": 2.266e-05,
+        "upstream_inference_completions_cost": 0.001884
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3055,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795884617-ntAiIuHcgw8tvXDPc8KG",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 19.128,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "No source was supplied, so this prediction is made without inspecting any source. Based on the claim text and prior knowledge, the cited source would likely establish the David Denby praise of Winslet but not the separate assertion that Contagion was a commercial success, making the claim only partially supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"No source was supplied, so this prediction is made without inspecting any source. Based on the claim text and prior knowledge, the cited source would likely establish the David Denby praise of Winslet but not the separate assertion that Contagion was a commercial success, making the claim only partially supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 220,
+          "completion_tokens": 3140,
+          "total_tokens": 3360,
+          "cost": 0.00190666,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00190666,
+            "upstream_inference_prompt_cost": 2.266e-05,
+            "upstream_inference_completions_cost": 0.001884
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3055,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795884617-ntAiIuHcgw8tvXDPc8KG",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 19.128,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

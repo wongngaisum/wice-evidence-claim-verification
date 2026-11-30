@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J2_openrouter_dev349",
+    "condition": "J2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02198"
+  },
+  "cache_key_hash": "6648ce43cbb0ae19cb6670a25ba2ad2f4f6e53c903239df87b35d5fdcaa055fd",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        10,
+        56,
+        15
+      ],
+      "label": "partially_supported",
+      "rationale": "The decomposition covers the main components: Graham working with Tom Watkins, writing songs with Tom Watkins, Watkins being a music manager, and Graham suggesting that Watkins meet the group. Evidence [10] and [56] support Graham working/co-writing with Tom Watkins, but they do not establish that Watkins was a music manager. For the suggestion component, [15] does not support Graham suggesting that Watkins meet the group; it instead indicates Tom suggested finding a group. Therefore some but not all factual content in the parent claim is established by the shown evidence."
+    },
+    "raw": "{\"evidence_ids\": [10, 56, 15], \"label\": \"partially_supported\", \"rationale\": \"The decomposition covers the main components: Graham working with Tom Watkins, writing songs with Tom Watkins, Watkins being a music manager, and Graham suggesting that Watkins meet the group. Evidence [10] and [56] support Graham working/co-writing with Tom Watkins, but they do not establish that Watkins was a music manager. For the suggestion component, [15] does not support Graham suggesting that Watkins meet the group; it instead indicates Tom suggested finding a group. Therefore some but not all factual content in the parent claim is established by the shown evidence.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 627,
+      "completion_tokens": 1173,
+      "total_tokens": 1800,
+      "cost": 0.000741402,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 384,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000741402,
+        "upstream_inference_prompt_cost": 3.7602e-05,
+        "upstream_inference_completions_cost": 0.0007038
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1034,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Novita",
+    "endpoint_id": "gen-1795707275-M3OPWajdc5hU7Xkw3wUh",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.38,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            10,
+            56,
+            15
+          ],
+          "label": "partially_supported",
+          "rationale": "The decomposition covers the main components: Graham working with Tom Watkins, writing songs with Tom Watkins, Watkins being a music manager, and Graham suggesting that Watkins meet the group. Evidence [10] and [56] support Graham working/co-writing with Tom Watkins, but they do not establish that Watkins was a music manager. For the suggestion component, [15] does not support Graham suggesting that Watkins meet the group; it instead indicates Tom suggested finding a group. Therefore some but not all factual content in the parent claim is established by the shown evidence."
+        },
+        "raw": "{\"evidence_ids\": [10, 56, 15], \"label\": \"partially_supported\", \"rationale\": \"The decomposition covers the main components: Graham working with Tom Watkins, writing songs with Tom Watkins, Watkins being a music manager, and Graham suggesting that Watkins meet the group. Evidence [10] and [56] support Graham working/co-writing with Tom Watkins, but they do not establish that Watkins was a music manager. For the suggestion component, [15] does not support Graham suggesting that Watkins meet the group; it instead indicates Tom suggested finding a group. Therefore some but not all factual content in the parent claim is established by the shown evidence.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 627,
+          "completion_tokens": 1173,
+          "total_tokens": 1800,
+          "cost": 0.000741402,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 384,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000741402,
+            "upstream_inference_prompt_cost": 3.7602e-05,
+            "upstream_inference_completions_cost": 0.0007038
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1034,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Novita",
+        "endpoint_id": "gen-1795707275-M3OPWajdc5hU7Xkw3wUh",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 9.38,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    10,
+    15,
+    56
+  ]
+}

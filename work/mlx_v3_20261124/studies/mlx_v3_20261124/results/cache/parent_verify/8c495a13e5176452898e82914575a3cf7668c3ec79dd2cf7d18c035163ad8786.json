@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "B0_openrouter_dev349",
+    "condition": "B0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03946"
+  },
+  "cache_key_hash": "8c495a13e5176452898e82914575a3cf7668c3ec79dd2cf7d18c035163ad8786",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "No source was supplied, so this prediction is based only on the claim and prior knowledge. The book was reportedly co-published by AsianWeek and the UCLA Asian American Studies Center, not an Asian American studies department, so the unseen source would likely establish most but not all factual components."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"No source was supplied, so this prediction is based only on the claim and prior knowledge. The book was reportedly co-published by AsianWeek and the UCLA Asian American Studies Center, not an Asian American studies department, so the unseen source would likely establish most but not all factual components.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 252,
+      "completion_tokens": 5039,
+      "total_tokens": 5291,
+      "cost": 0.003049356,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003049356,
+        "upstream_inference_prompt_cost": 2.5956e-05,
+        "upstream_inference_completions_cost": 0.0030234
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4956,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795886222-AFaZP3wFhmwPZUytZ9QS",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 28.903,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "No source was supplied, so this prediction is based only on the claim and prior knowledge. The book was reportedly co-published by AsianWeek and the UCLA Asian American Studies Center, not an Asian American studies department, so the unseen source would likely establish most but not all factual components."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"No source was supplied, so this prediction is based only on the claim and prior knowledge. The book was reportedly co-published by AsianWeek and the UCLA Asian American Studies Center, not an Asian American studies department, so the unseen source would likely establish most but not all factual components.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 252,
+          "completion_tokens": 5039,
+          "total_tokens": 5291,
+          "cost": 0.003049356,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.003049356,
+            "upstream_inference_prompt_cost": 2.5956e-05,
+            "upstream_inference_completions_cost": 0.0030234
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 4956,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795886222-AFaZP3wFhmwPZUytZ9QS",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 28.903,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

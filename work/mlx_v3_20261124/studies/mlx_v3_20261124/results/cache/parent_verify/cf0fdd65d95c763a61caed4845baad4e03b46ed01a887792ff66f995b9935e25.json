@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02718"
+  },
+  "cache_key_hash": "cf0fdd65d95c763a61caed4845baad4e03b46ed01a887792ff66f995b9935e25",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        367
+      ],
+      "rationale": "[367] establishes Denys Yurchenko of Ukraine ranked 3rd in Beijing 2008 and was disqualified, but not Miles's fourth place, the November 2016 date, or dehydrochlormethyltestosterone.",
+      "audit": [
+        {
+          "component": "Miles was originally at fourth place in the 2008 Summer Olympic Games in Beijing, China.",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Denys Yurchenko is Ukrainian.",
+          "status": "supported",
+          "evidence_ids": [
+            367
+          ]
+        },
+        {
+          "component": "Denys Yurchenko originally finished third.",
+          "status": "supported",
+          "evidence_ids": [
+            367
+          ]
+        },
+        {
+          "component": "Denys Yurchenko was disqualified.",
+          "status": "supported",
+          "evidence_ids": [
+            367
+          ]
+        },
+        {
+          "component": "The disqualification occurred in November 2016.",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The disqualification was due to use of dehydrochlormethyltestosterone.",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [367],\n  \"rationale\": \"[367] establishes Denys Yurchenko of Ukraine ranked 3rd in Beijing 2008 and was disqualified, but not Miles's fourth place, the November 2016 date, or dehydrochlormethyltestosterone.\",\n  \"audit\": [\n    {\n      \"component\": \"Miles was originally at fourth place in the 2008 Summer Olympic Games in Beijing, China.\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"Denys Yurchenko is Ukrainian.\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [367]\n    },\n    {\n      \"component\": \"Denys Yurchenko originally finished third.\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [367]\n    },\n    {\n      \"component\": \"Denys Yurchenko was disqualified.\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [367]\n    },\n    {\n      \"component\": \"The disqualification occurred in November 2016.\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"The disqualification was due to use of dehydrochlormethyltestosterone.\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 451,
+      "completion_tokens": 2991,
+      "total_tokens": 3442,
+      "cost": 0.00216086,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00216086,
+        "upstream_inference_prompt_cost": 6.716e-05,
+        "upstream_inference_completions_cost": 0.0020937
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2691,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795533740-T9W67OMTbFEGER7tWisA",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 16.858,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    367,
+    369,
+    256,
+    206,
+    210
+  ]
+}

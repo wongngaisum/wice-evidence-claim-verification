@@ -1,0 +1,135 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00217"
+  },
+  "cache_key_hash": "819f44b2bfd8885b46b1f04efdaa7515cccf9084c1bd5fdd57a415487c8a0277",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "rationale": "Evidence supports the $25M additional financing and the named new investors, but not the October 2015 date, Series B designation for the $25M, 8VC, or Sway Ventures.",
+      "audit": [
+        {
+          "component": "$25M additional financing",
+          "status": "supported",
+          "evidence_ids": [
+            6
+          ]
+        },
+        {
+          "component": "Series B for the $25M round",
+          "status": "not_supported",
+          "evidence_ids": [
+            6,
+            7
+          ]
+        },
+        {
+          "component": "October 2015",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Andreessen Horowitz",
+          "status": "supported",
+          "evidence_ids": [
+            8
+          ]
+        },
+        {
+          "component": "8VC",
+          "status": "not_supported",
+          "evidence_ids": [
+            8
+          ]
+        },
+        {
+          "component": "Thrive Capital",
+          "status": "supported",
+          "evidence_ids": [
+            8
+          ]
+        },
+        {
+          "component": "Sway Ventures",
+          "status": "not_supported",
+          "evidence_ids": [
+            8
+          ]
+        },
+        {
+          "component": "New investors Glynn Capital, Scott Cook, Sound Ventures",
+          "status": "supported",
+          "evidence_ids": [
+            9,
+            10
+          ]
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [6, 7, 8, 9, 10],\n  \"rationale\": \"Evidence supports the $25M additional financing and the named new investors, but not the October 2015 date, Series B designation for the $25M, 8VC, or Sway Ventures.\",\n  \"audit\": [\n    {\"component\": \"$25M additional financing\", \"status\": \"supported\", \"evidence_ids\": [6]},\n    {\"component\": \"Series B for the $25M round\", \"status\": \"not_supported\", \"evidence_ids\": [6, 7]},\n    {\"component\": \"October 2015\", \"status\": \"not_supported\", \"evidence_ids\": []},\n    {\"component\": \"Andreessen Horowitz\", \"status\": \"supported\", \"evidence_ids\": [8]},\n    {\"component\": \"8VC\", \"status\": \"not_supported\", \"evidence_ids\": [8]},\n    {\"component\": \"Thrive Capital\", \"status\": \"supported\", \"evidence_ids\": [8]},\n    {\"component\": \"Sway Ventures\", \"status\": \"not_supported\", \"evidence_ids\": [8]},\n    {\"component\": \"New investors Glynn Capital, Scott Cook, Sound Ventures\", \"status\": \"supported\", \"evidence_ids\": [9, 10]}\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 385,
+      "completion_tokens": 3990,
+      "total_tokens": 4375,
+      "cost": 0.002708475,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002708475,
+        "upstream_inference_prompt_cost": 7.5075e-05,
+        "upstream_inference_completions_cost": 0.0026334
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3689,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795531386-0SrB3rhWDu0pOYPrsSEM",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 25.069,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    10,
+    8,
+    9,
+    6,
+    7
+  ]
+}

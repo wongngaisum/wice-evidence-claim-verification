@@ -1,0 +1,76 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_dev349",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01152"
+  },
+  "cache_key_hash": "ef1262090ad8f5e6d80843c68bea9a2ed454d55488e0f3e654165da5a3e9daca",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        34,
+        36,
+        38,
+        42
+      ],
+      "rationale": "The evidence supports the time period, government responsibility, healthy children being diagnosed as mentally incompetent and sent to psychiatric hospitals, and fiscal rather than medical reasons. It does not explicitly establish that the children were 'older' or that the diagnoses were 'superficial.'"
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [34, 36, 38, 42], \"rationale\": \"The evidence supports the time period, government responsibility, healthy children being diagnosed as mentally incompetent and sent to psychiatric hospitals, and fiscal rather than medical reasons. It does not explicitly establish that the children were 'older' or that the diagnoses were 'superficial.'\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 379,
+      "completion_tokens": 915,
+      "total_tokens": 1294,
+      "cost": 0.00063108,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00063108,
+        "upstream_inference_prompt_cost": 4.548e-05,
+        "upstream_inference_completions_cost": 0.0005856
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 827,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795528522-lQ4pWriEegbS3AHQx0Zr",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.263,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    34,
+    36,
+    38,
+    53,
+    42
+  ]
+}

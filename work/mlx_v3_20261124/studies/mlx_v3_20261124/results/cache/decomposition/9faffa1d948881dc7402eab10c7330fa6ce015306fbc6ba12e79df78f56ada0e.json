@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train19939"
+  },
+  "cache_key_hash": "9faffa1d948881dc7402eab10c7330fa6ce015306fbc6ba12e79df78f56ada0e",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "subclaim_1",
+        "text": "Auckland South Corrections Facility (ASCF) is one New Zealand prison.",
+        "source_span": "One New Zealand prison, Auckland South Corrections Facility (ASCF)",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "subclaim_2",
+        "text": "Auckland South Corrections Facility (ASCF) is currently operated by Serco.",
+        "source_span": "Auckland South Corrections Facility (ASCF), is currently operated by Serco",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "subclaim_3",
+        "text": "Auckland South Corrections Facility (ASCF) is currently operated under a Public Private Partnership with the Department of Corrections.",
+        "source_span": "Auckland South Corrections Facility (ASCF), is currently operated by Serco under a Public Private Partnership with the Department of Corrections",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "subclaim_1",
+          "text": "Auckland South Corrections Facility (ASCF) is one New Zealand prison.",
+          "source_span": "One New Zealand prison, Auckland South Corrections Facility (ASCF)",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "subclaim_2",
+          "text": "Auckland South Corrections Facility (ASCF) is currently operated by Serco.",
+          "source_span": "Auckland South Corrections Facility (ASCF), is currently operated by Serco",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "subclaim_3",
+          "text": "Auckland South Corrections Facility (ASCF) is currently operated under a Public Private Partnership with the Department of Corrections.",
+          "source_span": "Auckland South Corrections Facility (ASCF), is currently operated by Serco under a Public Private Partnership with the Department of Corrections",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"subclaim_1\",\n      \"text\": \"Auckland South Corrections Facility (ASCF) is one New Zealand prison.\",\n      \"source_span\": \"One New Zealand prison, Auckland South Corrections Facility (ASCF)\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\":  \"subclaim_2\",\n      \"text\": \"Auckland South Corrections Facility (ASCF) is currently operated by Serco.\",\n      \"source_span\": \"Auckland South Corrections Facility (ASCF), is currently operated by Serco\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\":  \"subclaim_3\",\n      \"text\": \"Auckland South Corrections Facility (ASCF) is currently operated under a Public Private Partnership with the Department of Corrections.\",\n      \"source_span\": \"Auckland South Corrections Facility (ASCF), is currently operated by Serco under a Public Private Partnership with the Department of Corrections\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"SINGLE\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 120,
+      "completion_tokens": 11414,
+      "total_tokens": 11534,
+      "cost": 0.00686076,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00686076,
+        "upstream_inference_prompt_cost": 1.236e-05,
+        "upstream_inference_completions_cost": 0.0068484
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 11128,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795858878-ABbbAv3TmhYYqXNBtwdF",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 55.932,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

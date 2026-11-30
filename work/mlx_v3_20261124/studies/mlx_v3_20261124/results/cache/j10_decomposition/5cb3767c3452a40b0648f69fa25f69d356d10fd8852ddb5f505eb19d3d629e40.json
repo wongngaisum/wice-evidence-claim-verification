@@ -1,0 +1,133 @@
+{
+  "parent_id": "dev02246",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "prompt": "Decompose the original claim into a minimal set of independently verifiable statements that together preserve its entire meaning. Work from the claim alone. Never add facts. In each subclaim's text, keep the original relation explicit, including its arguments, direction, polarity, modality, attribution and scope. A relation tag alone is insufficient.\nFor a causal statement, retain the asserted link from cause to effect in one statement. Separate statements that its endpoints occurred do not cover the causal assertion. For temporal statements, keep the events and their ordering, duration, or date anchor together. Do not infer a date that the claim leaves unspecified. For conditionals, retain the antecedent and consequent together and preserve distinctions such as \"if\", \"only if\", and \"unless\". Do not assert either side as an unconditional fact. Preserve disjunctions and negation as written. Do not invent any causal, temporal or conditional link in a claim that lacks it.\nSplit independent facts where useful. If splitting would weaken or change a relation, keep the linked clause intact, even if the result is one unit. Give each unit a logical_relation tag and a verbatim, contiguous source_span from the parent. Recheck that the units jointly cover the original claim before returning JSON.\n\nCLAIM: Williams then pulled away once again, winning the final three frames to take a 10–7 lead overnight.",
+  "response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Williams then pulled away once again, winning the final three frames.",
+          "source_span": "Williams then pulled away once again, winning the final three frames",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL"
+        },
+        {
+          "id": "2",
+          "text": "Williams won the final three frames to take a 10–7 lead overnight.",
+          "source_span": "winning the final three frames to take a 10–7 lead overnight",
+          "entities_resolved": true,
+          "logical_relation": "CAUSAL"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"Williams then pulled away once again, winning the final three frames.\",\n      \"source_span\": \"Williams then pulled away once again, winning the final three frames\",\n      \"entities_resolved\":  true,\n      \"logical_relation\": \"TEMPORAL\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"Williams won the final three frames to take a 10–7 lead overnight.\",\n      \"source_span\": \"winning the final three frames to take a 10–7 lead overnight\",\n      \"entities_resolved\":  true,\n      \"logical_relation\": \"CAUSAL\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 307,
+      "completion_tokens": 9942,
+      "total_tokens": 10249,
+      "cost": 0.00697472,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00697472,
+        "upstream_inference_prompt_cost": 1.532e-05,
+        "upstream_inference_completions_cost": 0.0069594
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9780,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795763176-SVLh2XP71BRVZzpr6cSX",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 50.682,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "hierarchical_call_log": [
+      {
+        "phase": "initial",
+        "response": {
+          "parsed": {
+            "subclaims": [
+              {
+                "id": "1",
+                "text": "Williams then pulled away once again, winning the final three frames.",
+                "source_span": "Williams then pulled away once again, winning the final three frames",
+                "entities_resolved": true,
+                "logical_relation": "TEMPORAL"
+              },
+              {
+                "id": "2",
+                "text": "Williams won the final three frames to take a 10–7 lead overnight.",
+                "source_span": "winning the final three frames to take a 10–7 lead overnight",
+                "entities_resolved": true,
+                "logical_relation": "CAUSAL"
+              }
+            ]
+          },
+          "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"Williams then pulled away once again, winning the final three frames.\",\n      \"source_span\": \"Williams then pulled away once again, winning the final three frames\",\n      \"entities_resolved\":  true,\n      \"logical_relation\": \"TEMPORAL\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"Williams won the final three frames to take a 10–7 lead overnight.\",\n      \"source_span\": \"winning the final three frames to take a 10–7 lead overnight\",\n      \"entities_resolved\":  true,\n      \"logical_relation\": \"CAUSAL\"\n    }\n  ]\n}",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 307,
+            "completion_tokens": 9942,
+            "total_tokens": 10249,
+            "cost": 0.00697472,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 256,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": 0.00697472,
+              "upstream_inference_prompt_cost": 1.532e-05,
+              "upstream_inference_completions_cost": 0.0069594
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 9780,
+              "image_tokens": 0,
+              "audio_tokens": 0
+            }
+          },
+          "provider": "Ionstream",
+          "endpoint_id": "gen-1795763176-SVLh2XP71BRVZzpr6cSX",
+          "model": "deepseek/deepseek-v4.1-flash",
+          "latency_s": 50.682,
+          "validation_error": null,
+          "request_max_tokens": 16384,
+          "reasoning_effort": null,
+          "request_body_keys": [
+            "max_tokens",
+            "messages",
+            "model",
+            "provider",
+            "response_format",
+            "temperature"
+          ]
+        }
+      }
+    ],
+    "attempt_count": 1
+  },
+  "errors": [],
+  "success": true
+}

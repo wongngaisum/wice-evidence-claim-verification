@@ -1,0 +1,97 @@
+{
+  "cache_key": {
+    "experiment_id": "L3_openrouter_dev349",
+    "condition": "L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02854"
+  },
+  "cache_key_hash": "17b2e6ce2d0b25b9b330513667feec50d1bbc09e9d8e0dea51d943cdbae62c73",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        49,
+        50
+      ],
+      "rationale": "Evidence [49] states Hernandez roomed with Mike and Maurkice Pouncey off campus, and [50] states the three grew close and that staff generally considered the Pounceys a positive influence. Together these establish both parts of the claim.",
+      "audit": [
+        {
+          "component": "Hernandez roomed with the Pouncey twins and grew close with them",
+          "status": "supported",
+          "evidence_ids": [
+            49,
+            50
+          ]
+        },
+        {
+          "component": "Staff considered the Pounceys a positive influence on Hernandez",
+          "status": "supported",
+          "evidence_ids": [
+            50
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [49, 50], \"rationale\": \"Evidence [49] states Hernandez roomed with Mike and Maurkice Pouncey off campus, and [50] states the three grew close and that staff generally considered the Pounceys a positive influence. Together these establish both parts of the claim.\", \"audit\": [{\"component\": \"Hernandez roomed with the Pouncey twins and grew close with them\", \"status\": \"supported\", \"evidence_ids\": [49, 50]}, {\"component\": \"Staff considered the Pounceys a positive influence on Hernandez\", \"status\": \"supported\", \"evidence_ids\": [50]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 758,
+      "completion_tokens": 427,
+      "total_tokens": 1185,
+      "cost": 0.000335796,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 232,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000335796,
+        "upstream_inference_prompt_cost": 7.9596e-05,
+        "upstream_inference_completions_cost": 0.0002562
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 279,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795534328-sQ1FhS8lYQxzVh1crVda",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.753,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    49,
+    50,
+    51,
+    48,
+    66,
+    67,
+    68,
+    53,
+    54,
+    55,
+    52
+  ]
+}

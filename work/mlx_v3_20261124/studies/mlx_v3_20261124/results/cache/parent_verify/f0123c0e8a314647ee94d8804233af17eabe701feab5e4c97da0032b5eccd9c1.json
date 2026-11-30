@@ -1,0 +1,161 @@
+{
+  "cache_key": {
+    "experiment_id": "J8_union_child_citations_openrouter_dev349",
+    "condition": "J8_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01927"
+  },
+  "cache_key_hash": "f0123c0e8a314647ee94d8804233af17eabe701feab5e4c97da0032b5eccd9c1",
+  "prediction": null,
+  "success": false,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": false,
+    "errors": [
+      "cited evidence {10, 100} not in presented set set()"
+    ]
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        10,
+        100
+      ],
+      "rationale": "The parent claim has two core factual components: (1) a prior announcement that he would retire from racing in June, and (2) a signed six-month contract extension with Team Jumbo–Visma for 2016. The child decomposition covers both components. The cited evidence only indicates that retirement was looming when his contract ran out in June and that he planned to retire after the ZLM Tour later in the summer; it does not establish an announcement of June retirement or a signed six-month extension for 2016. Therefore, the supplied evidence does not establish the parent claim.",
+      "audit": [
+        {
+          "component": "He had previously announced that he would retire from racing in June.",
+          "status": "not_supported",
+          "evidence_ids": [
+            10,
+            100
+          ]
+        },
+        {
+          "component": "He had signed a six-month contract extension with Team Jumbo–Visma for 2016.",
+          "status": "not_supported",
+          "evidence_ids": [
+            10
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [10, 100], \"rationale\": \"The parent claim has two core factual components: (1) a prior announcement that he would retire from racing in June, and (2) a signed six-month contract extension with Team Jumbo–Visma for 2016. The child decomposition covers both components. The cited evidence only indicates that retirement was looming when his contract ran out in June and that he planned to retire after the ZLM Tour later in the summer; it does not establish an announcement of June retirement or a signed six-month extension for 2016. Therefore, the supplied evidence does not establish the parent claim.\", \"audit\": [{\"component\": \"He had previously announced that he would retire from racing in June.\", \"status\": \"not_supported\", \"evidence_ids\": [10, 100]}, {\"component\": \"He had signed a six-month contract extension with Team Jumbo–Visma for 2016.\", \"status\": \"not_supported\", \"evidence_ids\": [10]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 671,
+      "completion_tokens": 2714,
+      "total_tokens": 3385,
+      "cost": 0.001689948,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001689948,
+        "upstream_inference_prompt_cost": 6.1548e-05,
+        "upstream_inference_completions_cost": 0.0016284
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2490,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795733832-Mb5aJoJzb4nX23habeKr",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.566,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            10,
+            100
+          ],
+          "rationale": "The parent claim has two core factual components: (1) a prior announcement that he would retire from racing in June, and (2) a signed six-month contract extension with Team Jumbo–Visma for 2016. The child decomposition covers both components. The cited evidence only indicates that retirement was looming when his contract ran out in June and that he planned to retire after the ZLM Tour later in the summer; it does not establish an announcement of June retirement or a signed six-month extension for 2016. Therefore, the supplied evidence does not establish the parent claim.",
+          "audit": [
+            {
+              "component": "He had previously announced that he would retire from racing in June.",
+              "status": "not_supported",
+              "evidence_ids": [
+                10,
+                100
+              ]
+            },
+            {
+              "component": "He had signed a six-month contract extension with Team Jumbo–Visma for 2016.",
+              "status": "not_supported",
+              "evidence_ids": [
+                10
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [10, 100], \"rationale\": \"The parent claim has two core factual components: (1) a prior announcement that he would retire from racing in June, and (2) a signed six-month contract extension with Team Jumbo–Visma for 2016. The child decomposition covers both components. The cited evidence only indicates that retirement was looming when his contract ran out in June and that he planned to retire after the ZLM Tour later in the summer; it does not establish an announcement of June retirement or a signed six-month extension for 2016. Therefore, the supplied evidence does not establish the parent claim.\", \"audit\": [{\"component\": \"He had previously announced that he would retire from racing in June.\", \"status\": \"not_supported\", \"evidence_ids\": [10, 100]}, {\"component\": \"He had signed a six-month contract extension with Team Jumbo–Visma for 2016.\", \"status\": \"not_supported\", \"evidence_ids\": [10]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 671,
+          "completion_tokens": 2714,
+          "total_tokens": 3385,
+          "cost": 0.001689948,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 266,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001689948,
+            "upstream_inference_prompt_cost": 6.1548e-05,
+            "upstream_inference_completions_cost": 0.0016284
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2490,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795733832-Mb5aJoJzb4nX23habeKr",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 10.566,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

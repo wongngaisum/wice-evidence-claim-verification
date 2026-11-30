@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03450"
+  },
+  "cache_key_hash": "786a109e215521c04c7fe7cbce14e146ebbe0e8aea300c68776cf7645c4928eb",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Godfrey v. Georgia",
+        "entities_resolved": true,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "In the 1980 case \"Godfrey v. Georgia\"",
+        "text": "\"Godfrey v. Georgia\" is a 1980 U.S. Supreme Court case."
+      },
+      {
+        "context_anchor": "Godfrey v. Georgia",
+        "entities_resolved": true,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "the U.S. Supreme Court ruled that murder can be punished by death only if it involves a narrow and precise aggravating factor.",
+        "text": "In \"Godfrey v. Georgia\", the U.S. Supreme Court ruled that murder can be punished by death only if the murder involves a narrow and precise aggravating factor."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Godfrey v. Georgia",
+          "entities_resolved": true,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "In the 1980 case \"Godfrey v. Georgia\"",
+          "text": "\"Godfrey v. Georgia\" is a 1980 U.S. Supreme Court case."
+        },
+        {
+          "context_anchor": "Godfrey v. Georgia",
+          "entities_resolved": true,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "the U.S. Supreme Court ruled that murder can be punished by death only if it involves a narrow and precise aggravating factor.",
+          "text": "In \"Godfrey v. Georgia\", the U.S. Supreme Court ruled that murder can be punished by death only if the murder involves a narrow and precise aggravating factor."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Godfrey v. Georgia\",\n      \"entities_resolved\": true,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"In the 1980 case \\\"Godfrey v. Georgia\\\"\",\n      \"text\": \"\\\"Godfrey v. Georgia\\\" is a 1980 U.S. Supreme Court case.\"\n    },\n    {\n      \"context_anchor\": \"Godfrey v. Georgia\",\n      \"entities_resolved\": true,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"the U.S. Supreme Court ruled that murder can be punished by death only if it involves a narrow and precise aggravating factor.\",\n      \"text\": \"In \\\"Godfrey v. Georgia\\\", the U.S. Supreme Court ruled that murder can be punished by death only if the murder involves a narrow and precise aggravating factor.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 250,
+      "completion_tokens": 3786,
+      "total_tokens": 4036,
+      "cost": 0.0025084,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0025084,
+        "upstream_inference_prompt_cost": 4.75e-05,
+        "upstream_inference_completions_cost": 0.0024609
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3562,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795624527-5cgK51pwUezzus2Xd4Ol",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 21.32,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

@@ -1,0 +1,135 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03525"
+  },
+  "cache_key_hash": "eb6c52fece172158ba7e68e674f208c4a4c0bdfb02679c5d6f065053fb7d0419",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The company expanded to 180,000 square feet (17,000 m).",
+        "source_span": "The company expanded to 180,000 square feet (17,000 m)",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": true,
+        "context_anchor": "4 Times Square, Tenants section; 'The company' antecedent not specified in claim or context."
+      },
+      {
+        "id": "2",
+        "text": "The company's expansion to 180,000 square feet (17,000 m) occurred in May 2019.",
+        "source_span": "in May 2019",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": true,
+        "context_anchor": "4 Times Square, Tenants section; 'The company' antecedent not specified; date is explicit."
+      },
+      {
+        "id": "3",
+        "text": "The company leased the entire 28th floor.",
+        "source_span": "leasing the entire 28th floor",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": true,
+        "context_anchor": "4 Times Square, Tenants section; 'The company' antecedent not specified; 28th floor resolved to 4 Times Square from claim title."
+      },
+      {
+        "id": "4",
+        "text": "The company's expansion to 180,000 square feet (17,000 m) was accomplished by leasing the entire 28th floor.",
+        "source_span": "by leasing the entire 28th floor",
+        "entities_resolved": false,
+        "logical_relation": "CAUSAL",
+        "unresolved_reference": true,
+        "context_anchor": "4 Times Square, Tenants section; 'The company' antecedent not specified; 28th floor resolved to 4 Times Square."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The company expanded to 180,000 square feet (17,000 m).",
+          "source_span": "The company expanded to 180,000 square feet (17,000 m)",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": true,
+          "context_anchor": "4 Times Square, Tenants section; 'The company' antecedent not specified in claim or context."
+        },
+        {
+          "id": "2",
+          "text": "The company's expansion to 180,000 square feet (17,000 m) occurred in May 2019.",
+          "source_span": "in May 2019",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": true,
+          "context_anchor": "4 Times Square, Tenants section; 'The company' antecedent not specified; date is explicit."
+        },
+        {
+          "id": "3",
+          "text": "The company leased the entire 28th floor.",
+          "source_span": "leasing the entire 28th floor",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": true,
+          "context_anchor": "4 Times Square, Tenants section; 'The company' antecedent not specified; 28th floor resolved to 4 Times Square from claim title."
+        },
+        {
+          "id": "4",
+          "text": "The company's expansion to 180,000 square feet (17,000 m) was accomplished by leasing the entire 28th floor.",
+          "source_span": "by leasing the entire 28th floor",
+          "entities_resolved": false,
+          "logical_relation": "CAUSAL",
+          "unresolved_reference": true,
+          "context_anchor": "4 Times Square, Tenants section; 'The company' antecedent not specified; 28th floor resolved to 4 Times Square."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"The company expanded to 180,000 square feet (17,000 m).\",\n      \"source_span\": \"The company expanded to 180,000 square feet (17,000 m)\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"4 Times Square, Tenants section; 'The company' antecedent not specified in claim or context.\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"The company's expansion to 180,000 square feet (17,000 m) occurred in May 2019.\",\n      \"source_span\": \"in May 2019\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"TEMPORAL\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"4 Times Square, Tenants section; 'The company' antecedent not specified; date is explicit.\"\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"The company leased the entire 28th floor.\",\n      \"source_span\": \"leasing the entire 28th floor\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"4 Times Square, Tenants section; 'The company' antecedent not specified; 28th floor resolved to 4 Times Square from claim title.\"\n    },\n    {\n      \"id\": \"4\",\n      \"text\": \"The company's expansion to 180,000 square feet (17,000 m) was accomplished by leasing the entire 28th floor.\",\n      \"source_span\": \"by leasing the entire 28th floor\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"CAUSAL\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"4 Times Square, Tenants section; 'The company' antecedent not specified; 28th floor resolved to 4 Times Square.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 698,
+      "completion_tokens": 9336,
+      "total_tokens": 10034,
+      "cost": 0.0114126,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0114126,
+        "upstream_inference_prompt_cost": 0.0002094,
+        "upstream_inference_completions_cost": 0.0112032
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8869,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795539990-e8umXmGqIFrDtvyKznYF",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 29.906,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

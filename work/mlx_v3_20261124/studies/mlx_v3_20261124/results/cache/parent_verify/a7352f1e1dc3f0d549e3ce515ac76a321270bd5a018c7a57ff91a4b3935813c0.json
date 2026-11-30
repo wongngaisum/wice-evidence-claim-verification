@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J8_openrouter_dev349",
+    "condition": "J8",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04390"
+  },
+  "cache_key_hash": "a7352f1e1dc3f0d549e3ce515ac76a321270bd5a018c7a57ff91a4b3935813c0",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        21,
+        10
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [21] establishes that Eiji Oue served as Music Director of the Grand Teton Music Festival from 1997 to 2003, and [10] identifies him. However, no supplied evidence mentions Maestro Tung or a retirement in 1996, so the 'After Maestro Tung’s retirement in 1996' component and the resulting temporal relation are not established. Therefore, the parent claim is only partially supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [21, 10],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [21] establishes that Eiji Oue served as Music Director of the Grand Teton Music Festival from 1997 to 2003, and [10] identifies him. However, no supplied evidence mentions Maestro Tung or a retirement in 1996, so the 'After Maestro Tung’s retirement in 1996' component and the resulting temporal relation are not established. Therefore, the parent claim is only partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 731,
+      "completion_tokens": 1320,
+      "total_tokens": 2051,
+      "cost": 0.000781497,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000781497,
+        "upstream_inference_prompt_cost": 3.3057e-05,
+        "upstream_inference_completions_cost": 0.00074844
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1201,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733163-M3XBgAZ00zu3PANBImgZ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.882,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            21,
+            10
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [21] establishes that Eiji Oue served as Music Director of the Grand Teton Music Festival from 1997 to 2003, and [10] identifies him. However, no supplied evidence mentions Maestro Tung or a retirement in 1996, so the 'After Maestro Tung’s retirement in 1996' component and the resulting temporal relation are not established. Therefore, the parent claim is only partially supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [21, 10],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [21] establishes that Eiji Oue served as Music Director of the Grand Teton Music Festival from 1997 to 2003, and [10] identifies him. However, no supplied evidence mentions Maestro Tung or a retirement in 1996, so the 'After Maestro Tung’s retirement in 1996' component and the resulting temporal relation are not established. Therefore, the parent claim is only partially supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 731,
+          "completion_tokens": 1320,
+          "total_tokens": 2051,
+          "cost": 0.000781497,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000781497,
+            "upstream_inference_prompt_cost": 3.3057e-05,
+            "upstream_inference_completions_cost": 0.00074844
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1201,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795733163-M3XBgAZ00zu3PANBImgZ",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 4.882,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    0,
+    10,
+    19,
+    21,
+    22
+  ]
+}

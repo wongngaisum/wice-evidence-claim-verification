@@ -1,0 +1,73 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02276"
+  },
+  "cache_key_hash": "62b88101f17022f9711d43f1897624d614f36528076fe24b9ec4bba9a466d09f",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        12
+      ],
+      "rationale": "Evidence [12] establishes the documentary title and Steve Aoki's Grammy nomination, but not the claimed appearance, year, or DJ/producer description."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [12], \"rationale\": \"Evidence [12] establishes the documentary title and Steve Aoki's Grammy nomination, but not the claimed appearance, year, or DJ/producer description.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 734,
+      "completion_tokens": 2770,
+      "total_tokens": 3504,
+      "cost": 0.001873026,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001873026,
+        "upstream_inference_prompt_cost": 4.4826e-05,
+        "upstream_inference_completions_cost": 0.0018282
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2715,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795537746-a2U3vxhk37cHfUK70ulK",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 12.239,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    7,
+    5,
+    0,
+    11,
+    12
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "cache_key": {
+    "experiment_id": "J1_openrouter_dev349",
+    "condition": "J1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02057"
+  },
+  "cache_key_hash": "315193c5bf4e7274c7dce3590ec83efa278dc108aba02a7ffe8140466b763c73",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The child decomposition covers the key factual components: preparation of a business case for the North Auckland Line upgrade, preparation of a business case for the Marsden Point Branch construction, and publication in May 2019. The first two subclaims are labeled supported, but the publication-date subclaim is labeled not_supported. Therefore, the parent claim is only partially established by the supplied evidence. No integer evidence IDs were provided in the input to cite.",
+      "audit": [
+        {
+          "component": "Business case for North Auckland Line upgrade prepared by New Zealand Ministry of Transport",
+          "status": "supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Business case for Marsden Point Branch construction prepared by New Zealand Ministry of Transport",
+          "status": "supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Business cases published in May 2019",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [], \"rationale\": \"The child decomposition covers the key factual components: preparation of a business case for the North Auckland Line upgrade, preparation of a business case for the Marsden Point Branch construction, and publication in May 2019. The first two subclaims are labeled supported, but the publication-date subclaim is labeled not_supported. Therefore, the parent claim is only partially established by the supplied evidence. No integer evidence IDs were provided in the input to cite.\", \"audit\": [{\"component\": \"Business case for North Auckland Line upgrade prepared by New Zealand Ministry of Transport\", \"status\": \"supported\", \"evidence_ids\": []}, {\"component\": \"Business case for Marsden Point Branch construction prepared by New Zealand Ministry of Transport\", \"status\": \"supported\", \"evidence_ids\": []}, {\"component\": \"Business cases published in May 2019\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 581,
+      "completion_tokens": 1424,
+      "total_tokens": 2005,
+      "cost": 0.001770204,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 384,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001770204,
+        "upstream_inference_prompt_cost": 6.1404e-05,
+        "upstream_inference_completions_cost": 0.0017088
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1218,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795706887-xPezMtXrDTKMea2tAqwk",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.403,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The child decomposition covers the key factual components: preparation of a business case for the North Auckland Line upgrade, preparation of a business case for the Marsden Point Branch construction, and publication in May 2019. The first two subclaims are labeled supported, but the publication-date subclaim is labeled not_supported. Therefore, the parent claim is only partially established by the supplied evidence. No integer evidence IDs were provided in the input to cite.",
+          "audit": [
+            {
+              "component": "Business case for North Auckland Line upgrade prepared by New Zealand Ministry of Transport",
+              "status": "supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "Business case for Marsden Point Branch construction prepared by New Zealand Ministry of Transport",
+              "status": "supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "Business cases published in May 2019",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [], \"rationale\": \"The child decomposition covers the key factual components: preparation of a business case for the North Auckland Line upgrade, preparation of a business case for the Marsden Point Branch construction, and publication in May 2019. The first two subclaims are labeled supported, but the publication-date subclaim is labeled not_supported. Therefore, the parent claim is only partially established by the supplied evidence. No integer evidence IDs were provided in the input to cite.\", \"audit\": [{\"component\": \"Business case for North Auckland Line upgrade prepared by New Zealand Ministry of Transport\", \"status\": \"supported\", \"evidence_ids\": []}, {\"component\": \"Business case for Marsden Point Branch construction prepared by New Zealand Ministry of Transport\", \"status\": \"supported\", \"evidence_ids\": []}, {\"component\": \"Business cases published in May 2019\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 581,
+          "completion_tokens": 1424,
+          "total_tokens": 2005,
+          "cost": 0.001770204,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 384,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001770204,
+            "upstream_inference_prompt_cost": 6.1404e-05,
+            "upstream_inference_completions_cost": 0.0017088
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1218,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Parasail",
+        "endpoint_id": "gen-1795706887-xPezMtXrDTKMea2tAqwk",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.403,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

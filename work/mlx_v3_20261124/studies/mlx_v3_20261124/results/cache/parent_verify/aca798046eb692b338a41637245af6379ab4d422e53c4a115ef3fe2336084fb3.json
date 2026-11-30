@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03792"
+  },
+  "cache_key_hash": "aca798046eb692b338a41637245af6379ab4d422e53c4a115ef3fe2336084fb3",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        12,
+        25
+      ],
+      "label": "partially_supported",
+      "rationale": "[12] establishes that Milken was indicted by a grand jury, and [25] links the indictment to the charges, but the evidence does not explicitly establish that the case was 'highly publicized'."
+    },
+    "raw": "{\"evidence_ids\": [12, 25], \"label\": \"partially_supported\", \"rationale\": \"[12] establishes that Milken was indicted by a grand jury, and [25] links the indictment to the charges, but the evidence does not explicitly establish that the case was 'highly publicized'.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 350,
+      "completion_tokens": 3035,
+      "total_tokens": 3385,
+      "cost": 0.002016466,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002016466,
+        "upstream_inference_prompt_cost": 4.3716e-05,
+        "upstream_inference_completions_cost": 0.00197275
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2964,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795526547-ARoRypomjQr40ixseUiQ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 13.85,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    12,
+    25,
+    20,
+    21,
+    73
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01859"
+  },
+  "cache_key_hash": "6b71b7d04b382a117993340458a21a02ee5c2a408e14f41e3c60254cfbcbe71c",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        59
+      ],
+      "rationale": "No evidence shows the late-1890s engineer employment. [59] supports a later bequest/donation of Australiana to 'the library,' but does not explicitly name the State Library of NSW.",
+      "audit": [
+        {
+          "component": "In the late 1890s he employed William Dixson as an engineer",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "William Dixson later made a major donation of Australiana to the State Library of New South Wales",
+          "status": "partially_supported",
+          "evidence_ids": [
+            59
+          ]
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [59],\n  \"rationale\": \"No evidence shows the late-1890s engineer employment. [59] supports a later bequest/donation of Australiana to 'the library,' but does not explicitly name the State Library of NSW.\",\n  \"audit\": [\n    {\n      \"component\": \"In the late 1890s he employed William Dixson as an engineer\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"William Dixson later made a major donation of Australiana to the State Library of New South Wales\",\n      \"status\": \"partially_supported\",\n      \"evidence_ids\": [59]\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 700,
+      "completion_tokens": 2516,
+      "total_tokens": 3216,
+      "cost": 0.002039439,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 227,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002039439,
+        "upstream_inference_prompt_cost": 2.6639e-05,
+        "upstream_inference_completions_cost": 0.0020128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2353,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "OpenInference",
+    "endpoint_id": "gen-1795532812-uLkSNMEI0JDQLj7iRjbp",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 13.998,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    59,
+    32,
+    61,
+    54,
+    45
+  ]
+}

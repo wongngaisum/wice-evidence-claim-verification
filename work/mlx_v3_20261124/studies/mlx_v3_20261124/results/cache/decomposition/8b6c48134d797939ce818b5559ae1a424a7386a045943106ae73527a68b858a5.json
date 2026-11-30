@@ -1,0 +1,134 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03649"
+  },
+  "cache_key_hash": "8b6c48134d797939ce818b5559ae1a424a7386a045943106ae73527a68b858a5",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "This interactive educational website is interactive and educational.",
+        "source_span": "This interactive educational website",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": true,
+        "context_anchor": "This interactive educational website"
+      },
+      {
+        "id": "2",
+        "text": "This interactive educational website tells story of African-Americans.",
+        "source_span": "This interactive educational website tells story of African-Americans",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": true,
+        "context_anchor": "This interactive educational website"
+      },
+      {
+        "id": "3",
+        "text": "This interactive educational website tells story of the role African-Americans played in the horse industry.",
+        "source_span": "tells story of African-Americans and the role they played, and still play, in the horse industry",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": true,
+        "context_anchor": "This interactive educational website"
+      },
+      {
+        "id": "4",
+        "text": "This interactive educational website tells story of the role African-Americans still play in the horse industry.",
+        "source_span": "tells story of African-Americans and the role they played, and still play, in the horse industry",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": true,
+        "context_anchor": "This interactive educational website"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "This interactive educational website is interactive and educational.",
+          "source_span": "This interactive educational website",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": true,
+          "context_anchor": "This interactive educational website"
+        },
+        {
+          "id": "2",
+          "text": "This interactive educational website tells story of African-Americans.",
+          "source_span": "This interactive educational website tells story of African-Americans",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": true,
+          "context_anchor": "This interactive educational website"
+        },
+        {
+          "id": "3",
+          "text": "This interactive educational website tells story of the role African-Americans played in the horse industry.",
+          "source_span": "tells story of African-Americans and the role they played, and still play, in the horse industry",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": true,
+          "context_anchor": "This interactive educational website"
+        },
+        {
+          "id": "4",
+          "text": "This interactive educational website tells story of the role African-Americans still play in the horse industry.",
+          "source_span": "tells story of African-Americans and the role they played, and still play, in the horse industry",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": true,
+          "context_anchor": "This interactive educational website"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"This interactive educational website is interactive and educational.\",\n      \"source_span\": \"This interactive educational website\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"This interactive educational website\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"This interactive educational website tells story of African-Americans.\",\n      \"source_span\": \"This interactive educational website tells story of African-Americans\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"This interactive educational website\"\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"This interactive educational website tells story of the role African-Americans played in the horse industry.\",\n      \"source_span\": \"tells story of African-Americans and the role they played, and still play, in the horse industry\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"This interactive educational website\"\n    },\n    {\n      \"id\": \"4\",\n      \"text\": \"This interactive educational website tells story of the role African-Americans still play in the horse industry.\",\n      \"source_span\": \"tells story of African-Americans and the role they played, and still play, in the horse industry\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"This interactive educational website\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 308,
+      "completion_tokens": 12685,
+      "total_tokens": 12993,
+      "cost": 0.0153144,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0153144,
+        "upstream_inference_prompt_cost": 9.24e-05,
+        "upstream_inference_completions_cost": 0.015222
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 12302,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795597086-JhHkgV6HzWLMCrHLe0Ok",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 43.788,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

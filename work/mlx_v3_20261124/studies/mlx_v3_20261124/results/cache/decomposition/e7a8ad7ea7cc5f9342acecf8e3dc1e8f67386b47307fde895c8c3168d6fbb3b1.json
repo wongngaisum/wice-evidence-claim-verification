@@ -1,0 +1,110 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04117"
+  },
+  "cache_key_hash": "e7a8ad7ea7cc5f9342acecf8e3dc1e8f67386b47307fde895c8c3168d6fbb3b1",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "He stepped down in December to take up the post.",
+        "source_span": "He stepped down in December, to take up the financially lucrative post as advisor to the Saudi Arabia national football team.",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION",
+        "context_anchor": "none"
+      },
+      {
+        "id": "2",
+        "text": "The post was as advisor to the Saudi Arabia national football team.",
+        "source_span": "post as advisor to the Saudi Arabia national football team",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION",
+        "context_anchor": "none"
+      },
+      {
+        "id": "3",
+        "text": "The post was financially lucrative.",
+        "source_span": "financially lucrative post",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION",
+        "context_anchor": "none"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "He stepped down in December to take up the post.",
+          "source_span": "He stepped down in December, to take up the financially lucrative post as advisor to the Saudi Arabia national football team.",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "context_anchor": "none"
+        },
+        {
+          "id": "2",
+          "text": "The post was as advisor to the Saudi Arabia national football team.",
+          "source_span": "post as advisor to the Saudi Arabia national football team",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "context_anchor": "none"
+        },
+        {
+          "id": "3",
+          "text": "The post was financially lucrative.",
+          "source_span": "financially lucrative post",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "context_anchor": "none"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"He stepped down in December to take up the post.\",\n      \"source_span\": \"He stepped down in December, to take up the financially lucrative post as advisor to the Saudi Arabia national football team.\"\n    ,\"entities_resolved\": false\n    ,\"logical_relation\": \"CONJUNCTION\"\n    ,\"context_anchor\": \"none\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"The post was as advisor to the Saudi Arabia national football team.\",\n      \"source_span\": \"post as advisor to the Saudi Arabia national football team\"\n    ,\"entities_resolved\": false\n    ,\"logical_relation\": \"CONJUNCTION\"\n    ,\"context_anchor\": \"none\"\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"The post was financially lucrative.\",\n      \"source_span\": \"financially lucrative post\"\n    ,\"entities_resolved\": false\n    ,\"logical_relation\": \"CONJUNCTION\"\n    ,\"context_anchor\": \"none\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 111,
+      "completion_tokens": 12861,
+      "total_tokens": 12972,
+      "cost": 0.007728033,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.007728033,
+        "upstream_inference_prompt_cost": 1.1433e-05,
+        "upstream_inference_completions_cost": 0.0077166
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 12609,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795600477-sktKOYYH0x9afB3pIxWk",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 94.771,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

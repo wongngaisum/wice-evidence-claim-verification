@@ -1,0 +1,161 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_openrouter_dev349",
+    "condition": "J3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00388"
+  },
+  "cache_key_hash": "14cbad79b4e6c234783064266f548a03417a79c187c8489a708823fb74529fab",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [],
+      "rationale": "Neither subclaim is established by the shown evidence. The evidence only identifies London Box Office as a source/author/copyright holder and contains generic theatre news headings; it does not mention the person referred to as 'He', the role of chief theatre reviewer, the radio series 'Mind The Gap', or the role of chief critic. The decomposition preserves the original factual components, and both child labels are correctly not_supported.",
+      "audit": [
+        {
+          "component": "chief theatre reviewer for the British satirical radio series 'Mind The Gap'",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "chief critic for the online ticketing agency London Box Office",
+          "status": "not_supported",
+          "evidence_ids": [
+            0,
+            1,
+            2,
+            48,
+            15
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [], \"rationale\": \"Neither subclaim is established by the shown evidence. The evidence only identifies London Box Office as a source/author/copyright holder and contains generic theatre news headings; it does not mention the person referred to as 'He', the role of chief theatre reviewer, the radio series 'Mind The Gap', or the role of chief critic. The decomposition preserves the original factual components, and both child labels are correctly not_supported.\", \"audit\": [{\"component\": \"chief theatre reviewer for the British satirical radio series 'Mind The Gap'\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"chief critic for the online ticketing agency London Box Office\", \"status\": \"not_supported\", \"evidence_ids\": [0, 1, 2, 48, 15]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 792,
+      "completion_tokens": 798,
+      "total_tokens": 1590,
+      "cost": 0.000896768,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000896768,
+        "upstream_inference_prompt_cost": 0.000130688,
+        "upstream_inference_completions_cost": 0.00076608
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 611,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Nebius",
+    "endpoint_id": "gen-1795707547-Izu9UD77T8tvrgljLKm1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.067,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [],
+          "rationale": "Neither subclaim is established by the shown evidence. The evidence only identifies London Box Office as a source/author/copyright holder and contains generic theatre news headings; it does not mention the person referred to as 'He', the role of chief theatre reviewer, the radio series 'Mind The Gap', or the role of chief critic. The decomposition preserves the original factual components, and both child labels are correctly not_supported.",
+          "audit": [
+            {
+              "component": "chief theatre reviewer for the British satirical radio series 'Mind The Gap'",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "chief critic for the online ticketing agency London Box Office",
+              "status": "not_supported",
+              "evidence_ids": [
+                0,
+                1,
+                2,
+                48,
+                15
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [], \"rationale\": \"Neither subclaim is established by the shown evidence. The evidence only identifies London Box Office as a source/author/copyright holder and contains generic theatre news headings; it does not mention the person referred to as 'He', the role of chief theatre reviewer, the radio series 'Mind The Gap', or the role of chief critic. The decomposition preserves the original factual components, and both child labels are correctly not_supported.\", \"audit\": [{\"component\": \"chief theatre reviewer for the British satirical radio series 'Mind The Gap'\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"chief critic for the online ticketing agency London Box Office\", \"status\": \"not_supported\", \"evidence_ids\": [0, 1, 2, 48, 15]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 792,
+          "completion_tokens": 798,
+          "total_tokens": 1590,
+          "cost": 0.000896768,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000896768,
+            "upstream_inference_prompt_cost": 0.000130688,
+            "upstream_inference_completions_cost": 0.00076608
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 611,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Nebius",
+        "endpoint_id": "gen-1795707547-Izu9UD77T8tvrgljLKm1",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.067,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    0,
+    1,
+    2,
+    15,
+    48
+  ]
+}

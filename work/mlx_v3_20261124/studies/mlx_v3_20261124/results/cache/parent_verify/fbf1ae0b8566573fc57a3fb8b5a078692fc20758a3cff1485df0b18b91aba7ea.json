@@ -1,0 +1,75 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_dev349",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03245"
+  },
+  "cache_key_hash": "fbf1ae0b8566573fc57a3fb8b5a078692fc20758a3cff1485df0b18b91aba7ea",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        23,
+        22,
+        17
+      ],
+      "rationale": "[23] supports that the architect went crazy and connects the house/decorations to his daughter after her tragic death; [22] supports that he planned to construct the house after his daughter’s death. However, the evidence does not fully establish that he built the house specifically “in his daughter’s memory” or that it was “gloomy,” and [17] says he built it for his family."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [23, 22, 17], \"rationale\": \"[23] supports that the architect went crazy and connects the house/decorations to his daughter after her tragic death; [22] supports that he planned to construct the house after his daughter’s death. However, the evidence does not fully establish that he built the house specifically “in his daughter’s memory” or that it was “gloomy,” and [17] says he built it for his family.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 345,
+      "completion_tokens": 2259,
+      "total_tokens": 2604,
+      "cost": 0.001390935,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001390935,
+        "upstream_inference_prompt_cost": 3.5535e-05,
+        "upstream_inference_completions_cost": 0.0013554
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2145,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795529951-ZaT1yOVUCMfBemnXZcft",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.659,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    23,
+    17,
+    22,
+    31,
+    35
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00429"
+  },
+  "cache_key_hash": "84a8408269d7bc657a372261cdd2be84aacfa7e33618ca428a7bfeb63b62a9f2",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        72,
+        32
+      ],
+      "rationale": "Evidence [72] supports that Chung joined a nonfiction writing group in her mid-20s, but it does not establish that she took a nonfiction class. Evidence [32] supports that she developed confidence through essays, but does not specify that this began in her mid-20s or in a class. Thus, the claim is only partially supported.",
+      "audit": [
+        {
+          "component": "Chung was in her mid-20s",
+          "status": "supported",
+          "evidence_ids": [
+            72
+          ]
+        },
+        {
+          "component": "Chung took a nonfiction class",
+          "status": "not_supported",
+          "evidence_ids": [
+            72
+          ]
+        },
+        {
+          "component": "Chung started writing essays",
+          "status": "partially_supported",
+          "evidence_ids": [
+            32
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [72, 32], \"rationale\": \"Evidence [72] supports that Chung joined a nonfiction writing group in her mid-20s, but it does not establish that she took a nonfiction class. Evidence [32] supports that she developed confidence through essays, but does not specify that this began in her mid-20s or in a class. Thus, the claim is only partially supported.\", \"audit\": [{\"component\": \"Chung was in her mid-20s\", \"status\": \"supported\", \"evidence_ids\": [72]}, {\"component\": \"Chung took a nonfiction class\", \"status\": \"not_supported\", \"evidence_ids\": [72]}, {\"component\": \"Chung started writing essays\", \"status\": \"partially_supported\", \"evidence_ids\": [32]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 895,
+      "completion_tokens": 549,
+      "total_tokens": 1444,
+      "cost": 0.00073914,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 640,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00073914,
+        "upstream_inference_prompt_cost": 8.034e-05,
+        "upstream_inference_completions_cost": 0.0006588
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 365,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795527750-G0h1G9YeYTfcku9nzhRX",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.846,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    32,
+    72,
+    21,
+    23,
+    28
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03392"
+  },
+  "cache_key_hash": "327ba305ec117add3e6eb29b9f83786e808f40902cd01ab2f78a1ed1a4310ed5",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        97,
+        104,
+        105
+      ],
+      "rationale": "Evidence supports PRFC playing home matches at Juan Ramon Loubriel Stadium in Bayamon and beginning in 2016 fall, but no evidence locates the announcement in Bayamon.",
+      "audit": [
+        {
+          "component": "The announcement took place in Bayamon, Puerto Rico.",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Bayamon/Juan Ramon Loubriel Stadium is the future home base of Puerto Rico FC.",
+          "status": "supported",
+          "evidence_ids": [
+            104,
+            105
+          ]
+        },
+        {
+          "component": "Puerto Rico FC is scheduled to begin its first season at Juan Ramon Loubriel Stadium in the 2016 fall season.",
+          "status": "supported",
+          "evidence_ids": [
+            97,
+            104
+          ]
+        }
+      ]
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [97, 104, 105], \"rationale\": \"Evidence supports PRFC playing home matches at Juan Ramon Loubriel Stadium in Bayamon and beginning in 2016 fall, but no evidence locates the announcement in Bayamon.\", \"audit\": [ { \"component\": \"The announcement took place in Bayamon, Puerto Rico.\", \"status\": \"not_supported\", \"evidence_ids\": [] }, { \"component\": \"Bayamon/Juan Ramon Loubriel Stadium is the future home base of Puerto Rico FC.\", \"status\": \"supported\", \"evidence_ids\": [104, 105] }, { \"component\": \"Puerto Rico FC is scheduled to begin its first season at Juan Ramon Loubriel Stadium in the 2016 fall season.\", \"status\": \"supported\", \"evidence_ids\": [97, 104] } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 383,
+      "completion_tokens": 2280,
+      "total_tokens": 2663,
+      "cost": 0.00164956,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00164956,
+        "upstream_inference_prompt_cost": 5.356e-05,
+        "upstream_inference_completions_cost": 0.001596
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2088,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795534551-XU9vupwu2pd78Y7Gxu8Y",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 13.292,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    104,
+    105,
+    97,
+    106,
+    103
+  ]
+}

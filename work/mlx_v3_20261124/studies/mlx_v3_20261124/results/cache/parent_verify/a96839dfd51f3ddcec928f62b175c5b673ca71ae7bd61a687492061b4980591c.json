@@ -1,0 +1,165 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_parent_top5_openrouter_dev349",
+    "condition": "J3_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02064"
+  },
+  "cache_key_hash": "a96839dfd51f3ddcec928f62b175c5b673ca71ae7bd61a687492061b4980591c",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        63,
+        64,
+        65
+      ],
+      "rationale": "The parent claim has two factual components: (1) general editorship of the \"Corpus of British Medieval Library Catalogues\" and (2) editorship of a forthcoming edition of King Henry I's charters. The child decomposition preserves both components. However, the shown evidence only mentions research on medieval library catalogues [65] and on charters of the eleventh and twelfth centuries [64], along with a general concern for editorial process [63]. It does not establish the named Corpus, the general editor role, a forthcoming edition, editorship, or King Henry I's charters. Thus neither component is supported by the supplied evidence.",
+      "audit": [
+        {
+          "component": "general editor of the \"Corpus of British Medieval Library Catalogues\"",
+          "status": "not_supported",
+          "evidence_ids": [
+            65
+          ]
+        },
+        {
+          "component": "editor of a forthcoming edition of the charters of King Henry I of England",
+          "status": "not_supported",
+          "evidence_ids": [
+            64
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"not_supported\",\"evidence_ids\":[63,64,65],\"rationale\":\"The parent claim has two factual components: (1) general editorship of the \\\"Corpus of British Medieval Library Catalogues\\\" and (2) editorship of a forthcoming edition of King Henry I's charters. The child decomposition preserves both components. However, the shown evidence only mentions research on medieval library catalogues [65] and on charters of the eleventh and twelfth centuries [64], along with a general concern for editorial process [63]. It does not establish the named Corpus, the general editor role, a forthcoming edition, editorship, or King Henry I's charters. Thus neither component is supported by the supplied evidence.\",\"audit\":[{\"component\":\"general editor of the \\\"Corpus of British Medieval Library Catalogues\\\"\",\"status\":\"not_supported\",\"evidence_ids\":[65]},{\"component\":\"editor of a forthcoming edition of the charters of King Henry I of England\",\"status\":\"not_supported\",\"evidence_ids\":[64]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 837,
+      "completion_tokens": 1043,
+      "total_tokens": 1880,
+      "cost": 0.000712248,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000712248,
+        "upstream_inference_prompt_cost": 8.6448e-05,
+        "upstream_inference_completions_cost": 0.0006258
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 828,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795734075-hEtE0MG0EzDp99ASeK32",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.694,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            63,
+            64,
+            65
+          ],
+          "rationale": "The parent claim has two factual components: (1) general editorship of the \"Corpus of British Medieval Library Catalogues\" and (2) editorship of a forthcoming edition of King Henry I's charters. The child decomposition preserves both components. However, the shown evidence only mentions research on medieval library catalogues [65] and on charters of the eleventh and twelfth centuries [64], along with a general concern for editorial process [63]. It does not establish the named Corpus, the general editor role, a forthcoming edition, editorship, or King Henry I's charters. Thus neither component is supported by the supplied evidence.",
+          "audit": [
+            {
+              "component": "general editor of the \"Corpus of British Medieval Library Catalogues\"",
+              "status": "not_supported",
+              "evidence_ids": [
+                65
+              ]
+            },
+            {
+              "component": "editor of a forthcoming edition of the charters of King Henry I of England",
+              "status": "not_supported",
+              "evidence_ids": [
+                64
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\":\"not_supported\",\"evidence_ids\":[63,64,65],\"rationale\":\"The parent claim has two factual components: (1) general editorship of the \\\"Corpus of British Medieval Library Catalogues\\\" and (2) editorship of a forthcoming edition of King Henry I's charters. The child decomposition preserves both components. However, the shown evidence only mentions research on medieval library catalogues [65] and on charters of the eleventh and twelfth centuries [64], along with a general concern for editorial process [63]. It does not establish the named Corpus, the general editor role, a forthcoming edition, editorship, or King Henry I's charters. Thus neither component is supported by the supplied evidence.\",\"audit\":[{\"component\":\"general editor of the \\\"Corpus of British Medieval Library Catalogues\\\"\",\"status\":\"not_supported\",\"evidence_ids\":[65]},{\"component\":\"editor of a forthcoming edition of the charters of King Henry I of England\",\"status\":\"not_supported\",\"evidence_ids\":[64]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 837,
+          "completion_tokens": 1043,
+          "total_tokens": 1880,
+          "cost": 0.000712248,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 266,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000712248,
+            "upstream_inference_prompt_cost": 8.6448e-05,
+            "upstream_inference_completions_cost": 0.0006258
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 828,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795734075-hEtE0MG0EzDp99ASeK32",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.694,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    63,
+    65,
+    66,
+    64,
+    68
+  ]
+}

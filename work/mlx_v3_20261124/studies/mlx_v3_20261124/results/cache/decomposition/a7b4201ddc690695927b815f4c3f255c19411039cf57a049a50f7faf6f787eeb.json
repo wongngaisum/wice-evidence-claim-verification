@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00617"
+  },
+  "cache_key_hash": "a7b4201ddc690695927b815f4c3f255c19411039cf57a049a50f7faf6f787eeb",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "sc1",
+        "text": "The song \"Boss\" by Fifth Harmony is a dance-pop song.",
+        "source_span": "\"Boss\" is a dance-pop, hip hop and R&B song.",
+        "entities_resolved": true,
+        "logical_relation": "DISJUNCTION",
+        "unresolved_reference": false
+      },
+      {
+        "id": "sc2",
+        "text": "The song \"Boss\" by Fifth Harmony is a hip hop song.",
+        "source_span": "\"Boss\" is a dance-pop, hip hop and R&B song.",
+        "entities_resolved": true,
+        "logical_relation": "DISJUNCTION",
+        "unresolved_reference": false
+      },
+      {
+        "id": "sc3",
+        "text": "The song \"Boss\" by Fifth Harmony is an R&B song.",
+        "source_span": "\"Boss\" is a dance-pop, hip hop and R&B song.",
+        "entities_resolved": true,
+        "logical_relation": "DISJUNCTION",
+        "unresolved_reference": false
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "sc1",
+          "text": "The song \"Boss\" by Fifth Harmony is a dance-pop song.",
+          "source_span": "\"Boss\" is a dance-pop, hip hop and R&B song.",
+          "entities_resolved": true,
+          "logical_relation": "DISJUNCTION",
+          "unresolved_reference": false
+        },
+        {
+          "id": "sc2",
+          "text": "The song \"Boss\" by Fifth Harmony is a hip hop song.",
+          "source_span": "\"Boss\" is a dance-pop, hip hop and R&B song.",
+          "entities_resolved": true,
+          "logical_relation": "DISJUNCTION",
+          "unresolved_reference": false
+        },
+        {
+          "id": "sc3",
+          "text": "The song \"Boss\" by Fifth Harmony is an R&B song.",
+          "source_span": "\"Boss\" is a dance-pop, hip hop and R&B song.",
+          "entities_resolved": true,
+          "logical_relation": "DISJUNCTION",
+          "unresolved_reference": false
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"sc1\",\n      \"text\": \"The song \\\"Boss\\\" by Fifth Harmony is a dance-pop song.\",\n      \"source_span\": \"\\\"Boss\\\" is a dance-pop, hip hop and R&B song.\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"DISJUNCTION\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"id\": \"sc2\",\n      \"text\": \"The song \\\"Boss\\\" by Fifth Harmony is a hip hop song.\",\n      \"source_span\": \"\\\"Boss\\\" is a dance-pop, hip hop and R&B song.\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"DISJUNCTION\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"id\": \"sc3\",\n      \"text\": \"The song \\\"Boss\\\" by Fifth Harmony is an R&B song.\",\n      \"source_span\": \"\\\"Boss\\\" is a dance-pop, hip hop and R&B song.\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"DISJUNCTION\",\n      \"unresolved_reference\": false\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 133,
+      "completion_tokens": 1998,
+      "total_tokens": 2131,
+      "cost": 0.00129468,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00129468,
+        "upstream_inference_prompt_cost": 1.596e-05,
+        "upstream_inference_completions_cost": 0.00127872
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1726,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795532414-K3eAapRP6QNTF9z3a1RW",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 19.186,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

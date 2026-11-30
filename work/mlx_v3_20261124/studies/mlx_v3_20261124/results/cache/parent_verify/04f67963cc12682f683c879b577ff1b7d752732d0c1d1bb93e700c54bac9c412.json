@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J1_openrouter_dev349",
+    "condition": "J1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02908"
+  },
+  "cache_key_hash": "04f67963cc12682f683c879b577ff1b7d752732d0c1d1bb93e700c54bac9c412",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The parent claim contains multiple factual components. Only the final Neanderthal/Homo sapiens comparison is assessed as supported; the H. habilis starting point, H. habilis brain-size/chimpanzee comparison, H. erectus brain-size range, Neanderthal maximum, and Neanderthal average brain-size range are unsupported. Therefore, some but not all factual content in the parent claim is established."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The parent claim contains multiple factual components. Only the final Neanderthal/Homo sapiens comparison is assessed as supported; the H. habilis starting point, H. habilis brain-size/chimpanzee comparison, H. erectus brain-size range, Neanderthal maximum, and Neanderthal average brain-size range are unsupported. Therefore, some but not all factual content in the parent claim is established.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 611,
+      "completion_tokens": 2197,
+      "total_tokens": 2808,
+      "cost": 0.001381133,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001381133,
+        "upstream_inference_prompt_cost": 6.2933e-05,
+        "upstream_inference_completions_cost": 0.0013182
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2089,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795706966-ehwVmceV4hOKpcnILwCM",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.584,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The parent claim contains multiple factual components. Only the final Neanderthal/Homo sapiens comparison is assessed as supported; the H. habilis starting point, H. habilis brain-size/chimpanzee comparison, H. erectus brain-size range, Neanderthal maximum, and Neanderthal average brain-size range are unsupported. Therefore, some but not all factual content in the parent claim is established."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The parent claim contains multiple factual components. Only the final Neanderthal/Homo sapiens comparison is assessed as supported; the H. habilis starting point, H. habilis brain-size/chimpanzee comparison, H. erectus brain-size range, Neanderthal maximum, and Neanderthal average brain-size range are unsupported. Therefore, some but not all factual content in the parent claim is established.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 611,
+          "completion_tokens": 2197,
+          "total_tokens": 2808,
+          "cost": 0.001381133,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001381133,
+            "upstream_inference_prompt_cost": 6.2933e-05,
+            "upstream_inference_completions_cost": 0.0013182
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2089,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795706966-ehwVmceV4hOKpcnILwCM",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 10.584,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

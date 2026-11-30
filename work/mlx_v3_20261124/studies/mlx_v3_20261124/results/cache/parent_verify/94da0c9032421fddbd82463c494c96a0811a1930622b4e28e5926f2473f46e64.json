@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03245"
+  },
+  "cache_key_hash": "94da0c9032421fddbd82463c494c96a0811a1930622b4e28e5926f2473f46e64",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        22,
+        23
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [22] and [23] support that an architect planned the house after his daughter's death and went crazy, decorating it with Dnepr figures he associated with her. But they do not establish the named subject Horodecki, that he was only 'slightly' mad, that he actually built the house, that it was 'gloomy,' that it was explicitly in her memory, or the 'as a result' causal link. Thus only part of the parent claim is supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [22, 23],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [22] and [23] support that an architect planned the house after his daughter's death and went crazy, decorating it with Dnepr figures he associated with her. But they do not establish the named subject Horodecki, that he was only 'slightly' mad, that he actually built the house, that it was 'gloomy,' that it was explicitly in her memory, or the 'as a result' causal link. Thus only part of the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 472,
+      "completion_tokens": 4736,
+      "total_tokens": 5208,
+      "cost": 0.003145296,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003145296,
+        "upstream_inference_prompt_cost": 6.6896e-05,
+        "upstream_inference_completions_cost": 0.0030784
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4604,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733418-gWxtDk0QG5x7eozrK153",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 16.584,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            22,
+            23
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [22] and [23] support that an architect planned the house after his daughter's death and went crazy, decorating it with Dnepr figures he associated with her. But they do not establish the named subject Horodecki, that he was only 'slightly' mad, that he actually built the house, that it was 'gloomy,' that it was explicitly in her memory, or the 'as a result' causal link. Thus only part of the parent claim is supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [22, 23],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [22] and [23] support that an architect planned the house after his daughter's death and went crazy, decorating it with Dnepr figures he associated with her. But they do not establish the named subject Horodecki, that he was only 'slightly' mad, that he actually built the house, that it was 'gloomy,' that it was explicitly in her memory, or the 'as a result' causal link. Thus only part of the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 472,
+          "completion_tokens": 4736,
+          "total_tokens": 5208,
+          "cost": 0.003145296,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.003145296,
+            "upstream_inference_prompt_cost": 6.6896e-05,
+            "upstream_inference_completions_cost": 0.0030784
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 4604,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795733418-gWxtDk0QG5x7eozrK153",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 16.584,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    22,
+    23
+  ]
+}

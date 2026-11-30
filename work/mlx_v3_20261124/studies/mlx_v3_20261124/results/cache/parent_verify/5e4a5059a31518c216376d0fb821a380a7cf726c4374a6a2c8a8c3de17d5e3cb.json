@@ -1,0 +1,72 @@
+{
+  "cache_key_hash": "5e4a5059a31518c216376d0fb821a380a7cf726c4374a6a2c8a8c3de17d5e3cb",
+  "cache_key": {
+    "experiment_id": "J5_openrouter_dev349",
+    "condition": "J5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04425"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        6,
+        7
+      ],
+      "label": "partially_supported",
+      "rationale": "The child decomposition preserves the main factual components of the parent claim. Evidence 6 supports that Kai provides vocals on the track, and evidence 7 supports that \"Never Be Like You\" reached No. 1 and was Flume's first chart-topping song. However, the evidence does not establish that Kai is Canadian, that \"Never Be Like You\" was the first single, or that this occurred the following month. Thus some but not all factual content in the parent claim is supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [6, 7],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The child decomposition preserves the main factual components of the parent claim. Evidence 6 supports that Kai provides vocals on the track, and evidence 7 supports that \\\"Never Be Like You\\\" reached No. 1 and was Flume's first chart-topping song. However, the evidence does not establish that Kai is Canadian, that \\\"Never Be Like You\\\" was the first single, or that this occurred the following month. Thus some but not all factual content in the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 485,
+      "completion_tokens": 1468,
+      "total_tokens": 1953,
+      "cost": 0.001023566,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001023566,
+        "upstream_inference_prompt_cost": 6.9366e-05,
+        "upstream_inference_completions_cost": 0.0009542
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1339,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795706802-6QOAYAugN94ckhOgVYHW",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.852,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    6,
+    7
+  ]
+}

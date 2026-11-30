@@ -1,0 +1,76 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03529"
+  },
+  "cache_key_hash": "7290e33d1fb76b961ee7102c340d075e624c2eeefd3664eb94d593b957317956",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        16,
+        22,
+        25,
+        49
+      ],
+      "rationale": "The evidence supports that Michael Gove was education secretary and that a debate concerned history teaching, curriculum redrafting, and portrayal of the First World War. However, it does not establish the 2014 date or explicitly identify Evans as the person involved."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [16, 22, 25, 49], \"rationale\": \"The evidence supports that Michael Gove was education secretary and that a debate concerned history teaching, curriculum redrafting, and portrayal of the First World War. However, it does not establish the 2014 date or explicitly identify Evans as the person involved.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 484,
+      "completion_tokens": 1971,
+      "total_tokens": 2455,
+      "cost": 0.001232452,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001232452,
+        "upstream_inference_prompt_cost": 4.9852e-05,
+        "upstream_inference_completions_cost": 0.0011826
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1885,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795526240-F71sF7C58SzML1XScsql",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.131,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    16,
+    49,
+    22,
+    25,
+    28
+  ]
+}

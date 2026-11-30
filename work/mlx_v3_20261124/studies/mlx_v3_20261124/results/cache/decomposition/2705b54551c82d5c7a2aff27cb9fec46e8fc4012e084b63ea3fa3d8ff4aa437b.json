@@ -1,0 +1,110 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02470"
+  },
+  "cache_key_hash": "2705b54551c82d5c7a2aff27cb9fec46e8fc4012e084b63ea3fa3d8ff4aa437b",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "By 2018, he expressed regret for voting for Trump.",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "By 2018, he expressed regret for voting for Trump",
+        "text": "By 2018, he expressed regret for voting for Trump."
+      },
+      {
+        "context_anchor": "By 2018, he said that \"he hasn't done shit\".",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "By 2018, he expressed regret for voting for Trump, saying that \"he hasn't done shit\"",
+        "text": "By 2018, he said that \"he hasn't done shit\"."
+      },
+      {
+        "context_anchor": "By 2018, he said that he is \"taking care of the daggone people he's supposed to be getting rid of\".",
+        "entities_resolved": false,
+        "id": "sc3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "By 2018, he expressed regret for voting for Trump, saying that \"he hasn't done shit\" and he is \"taking care of the daggone people he's supposed to be getting rid of\"",
+        "text": "By 2018, he said that he is \"taking care of the daggone people he's supposed to be getting rid of\"."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "By 2018, he expressed regret for voting for Trump.",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "By 2018, he expressed regret for voting for Trump",
+          "text": "By 2018, he expressed regret for voting for Trump."
+        },
+        {
+          "context_anchor": "By 2018, he said that \"he hasn't done shit\".",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "By 2018, he expressed regret for voting for Trump, saying that \"he hasn't done shit\"",
+          "text": "By 2018, he said that \"he hasn't done shit\"."
+        },
+        {
+          "context_anchor": "By 2018, he said that he is \"taking care of the daggone people he's supposed to be getting rid of\".",
+          "entities_resolved": false,
+          "id": "sc3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "By 2018, he expressed regret for voting for Trump, saying that \"he hasn't done shit\" and he is \"taking care of the daggone people he's supposed to be getting rid of\"",
+          "text": "By 2018, he said that he is \"taking care of the daggone people he's supposed to be getting rid of\"."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"By 2018, he expressed regret for voting for Trump.\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"By 2018, he expressed regret for voting for Trump\"\n    ,\n      \"text\": \"By 2018, he expressed regret for voting for Trump.\"\n    },\n    {\n      \"context_anchor\": \"By 2018, he said that \\\"he hasn't done shit\\\".\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"By 2018, he expressed regret for voting for Trump, saying that \\\"he hasn't done shit\\\"\"\n    ,\n      \"text\": \"By 2018, he said that \\\"he hasn't done shit\\\".\"\n    },\n    {\n      \"context_anchor\": \"By 2018, he said that he is \\\"taking care of the daggone people he's supposed to be getting rid of\\\".\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc3\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"By 2018, he expressed regret for voting for Trump, saying that \\\"he hasn't done shit\\\" and he is \\\"taking care of the daggone people he's supposed to be getting rid of\\\"\"\n    ,\n      \"text\": \"By 2018, he said that he is \\\"taking care of the daggone people he's supposed to be getting rid of\\\".\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 131,
+      "completion_tokens": 11317,
+      "total_tokens": 11448,
+      "cost": 0.007358156,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.007358156,
+        "upstream_inference_prompt_cost": 2.106e-06,
+        "upstream_inference_completions_cost": 0.00735605
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 10935,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795677080-9tq60C6EtD9l8zTkqfyM",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 50.514,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

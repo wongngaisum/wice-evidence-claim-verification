@@ -1,0 +1,99 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03024"
+  },
+  "cache_key_hash": "ac9a5d1775fb7a7255788ad796c0a0377df1700be3101de01f576aeff33eadba",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "s1",
+        "text": "They then became a founding members of the Hampshire F.A.",
+        "source_span": "They then became a founding members of the Hampshire F.A.",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": true,
+        "context_anchor": "then"
+      },
+      {
+        "id": "s2",
+        "text": "The Hampshire F.A. was inaugurated the following year.",
+        "source_span": "it was inaugurated the following year",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": true,
+        "context_anchor": "the following year"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "s1",
+          "text": "They then became a founding members of the Hampshire F.A.",
+          "source_span": "They then became a founding members of the Hampshire F.A.",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": true,
+          "context_anchor": "then"
+        },
+        {
+          "id": "s2",
+          "text": "The Hampshire F.A. was inaugurated the following year.",
+          "source_span": "it was inaugurated the following year",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": true,
+          "context_anchor": "the following year"
+        }
+      ]
+    },
+    "raw": "{\"subclaims\":[{\"id\":\"s1\",\"text\":\"They then became a founding members of the Hampshire F.A.\",\"source_span\":\"They then became a founding members of the Hampshire F.A.\",\"entities_resolved\":false,\"logical_relation\":\"SINGLE\",\"unresolved_reference\":true,\"context_anchor\":\"then\"},{\"id\":\"s2\",\"text\":\"The Hampshire F.A. was inaugurated the following year.\",\"source_span\":\"it was inaugurated the following year\",\"entities_resolved\":true,\"logical_relation\":\"TEMPORAL\",\"unresolved_reference\":true,\"context_anchor\":\"the following year\"}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 311,
+      "completion_tokens": 4267,
+      "total_tokens": 4578,
+      "cost": 0.0052137,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0052137,
+        "upstream_inference_prompt_cost": 9.33e-05,
+        "upstream_inference_completions_cost": 0.0051204
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4130,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795593585-vOmOUKeSFRAbXumkYbhP",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.608,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

@@ -1,0 +1,162 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev04359"
+  },
+  "cache_key_hash": "178f8fdd1d8f981edfa853e3d70e07ec4f1eac6067f7915e32b08aa7ff7a824c",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        53,
+        16
+      ],
+      "rationale": "The child assessments correctly decompose the parent claim into its factual components. The first subclaim ('The animals started their training for the film.') is fully supported by evidence 53 (dogs started training about three months before) and evidence 16 (real dogs portray the film’s pooches). However, the second subclaim ('About three months prior to the start of filming, the animals started their training.') is only partially supported because evidence 53 specifies the training began 'about three months before' but does not explicitly state that this was 'prior to the start of filming.' The temporal relation to filming is implied but not directly confirmed in the cited evidence.",
+      "audit": [
+        {
+          "component": "The animals started their training for the film.",
+          "status": "supported",
+          "evidence_ids": [
+            53,
+            16
+          ]
+        },
+        {
+          "component": "About three months prior to the start of filming, the animals started their training.",
+          "status": "partially_supported",
+          "evidence_ids": [
+            53
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [53, 16], \"rationale\": \"The child assessments correctly decompose the parent claim into its factual components. The first subclaim ('The animals started their training for the film.') is fully supported by evidence 53 (dogs started training about three months before) and evidence 16 (real dogs portray the film’s pooches). However, the second subclaim ('About three months prior to the start of filming, the animals started their training.') is only partially supported because evidence 53 specifies the training began 'about three months before' but does not explicitly state that this was 'prior to the start of filming.' The temporal relation to filming is implied but not directly confirmed in the cited evidence.\", \"audit\": [{\"component\": \"The animals started their training for the film.\", \"status\": \"supported\", \"evidence_ids\": [53, 16]}, {\"component\": \"About three months prior to the start of filming, the animals started their training.\", \"status\": \"partially_supported\", \"evidence_ids\": [53]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 370,
+      "completion_tokens": 243,
+      "total_tokens": 613,
+      "cost": 0.00017916,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00017916,
+        "upstream_inference_prompt_cost": 3.336e-05,
+        "upstream_inference_completions_cost": 0.0001458
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738139-RuEzKJ98ll0K6snBN1Yj",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.053,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            53,
+            16
+          ],
+          "rationale": "The child assessments correctly decompose the parent claim into its factual components. The first subclaim ('The animals started their training for the film.') is fully supported by evidence 53 (dogs started training about three months before) and evidence 16 (real dogs portray the film’s pooches). However, the second subclaim ('About three months prior to the start of filming, the animals started their training.') is only partially supported because evidence 53 specifies the training began 'about three months before' but does not explicitly state that this was 'prior to the start of filming.' The temporal relation to filming is implied but not directly confirmed in the cited evidence.",
+          "audit": [
+            {
+              "component": "The animals started their training for the film.",
+              "status": "supported",
+              "evidence_ids": [
+                53,
+                16
+              ]
+            },
+            {
+              "component": "About three months prior to the start of filming, the animals started their training.",
+              "status": "partially_supported",
+              "evidence_ids": [
+                53
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [53, 16], \"rationale\": \"The child assessments correctly decompose the parent claim into its factual components. The first subclaim ('The animals started their training for the film.') is fully supported by evidence 53 (dogs started training about three months before) and evidence 16 (real dogs portray the film’s pooches). However, the second subclaim ('About three months prior to the start of filming, the animals started their training.') is only partially supported because evidence 53 specifies the training began 'about three months before' but does not explicitly state that this was 'prior to the start of filming.' The temporal relation to filming is implied but not directly confirmed in the cited evidence.\", \"audit\": [{\"component\": \"The animals started their training for the film.\", \"status\": \"supported\", \"evidence_ids\": [53, 16]}, {\"component\": \"About three months prior to the start of filming, the animals started their training.\", \"status\": \"partially_supported\", \"evidence_ids\": [53]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 370,
+          "completion_tokens": 243,
+          "total_tokens": 613,
+          "cost": 0.00017916,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00017916,
+            "upstream_inference_prompt_cost": 3.336e-05,
+            "upstream_inference_completions_cost": 0.0001458
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738139-RuEzKJ98ll0K6snBN1Yj",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.053,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    16,
+    53
+  ]
+}

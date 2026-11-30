@@ -1,0 +1,75 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01883"
+  },
+  "cache_key_hash": "cc417d007d51c2c1fb35ee0caf391cc4f814ff1e0d6ea0dc516b10a573657ffc",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        5,
+        24,
+        30
+      ],
+      "rationale": "[5] and [24] establish that Avenged Sevenfold was part of Kerrang!'s Maiden Heaven tribute featuring bands covering Iron Maiden tracks, but they do not establish that the specific song was \"Iron Maiden\" or that it was the same year; [30] only mentions a track listing without showing it."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [5, 24, 30], \"rationale\": \"[5] and [24] establish that Avenged Sevenfold was part of Kerrang!'s Maiden Heaven tribute featuring bands covering Iron Maiden tracks, but they do not establish that the specific song was \\\"Iron Maiden\\\" or that it was the same year; [30] only mentions a track listing without showing it.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 466,
+      "completion_tokens": 3076,
+      "total_tokens": 3542,
+      "cost": 0.00212103,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00212103,
+        "upstream_inference_prompt_cost": 9.087e-05,
+        "upstream_inference_completions_cost": 0.00203016
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2980,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795537586-gYTRhb5SVSBLAMtkInXX",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.369,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    5,
+    27,
+    28,
+    24,
+    30
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02595"
+  },
+  "cache_key_hash": "f12ce191cc1bb7979f38e82b750267d2719444e59df7a04329bfb3deb6b98128",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "Fitzpatrick graduated from Kent State University",
+          "evidence_ids": [
+            15
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "with a Bachelor of Arts degree",
+          "evidence_ids": [],
+          "status": "not_supported"
+        },
+        {
+          "component": "in journalism and sociology",
+          "evidence_ids": [
+            14
+          ],
+          "status": "supported"
+        }
+      ],
+      "evidence_ids": [
+        14,
+        15
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence shows he transferred to Kent State, majored in journalism and sociology, and graduated in 1956, but does not establish a Bachelor of Arts degree."
+    },
+    "raw": "{\n  \"audit\": [\n    {\n      \"component\": \"Fitzpatrick graduated from Kent State University\",\n      \"evidence_ids\": [15],\n      \"status\": \"supported\"\n    },\n    {\n      \"component\": \"with a Bachelor of Arts degree\",\n      \"evidence_ids\": [],\n      \"status\": \"not_supported\"\n    },\n    {\n      \"component\": \"in journalism and sociology\",\n      \"evidence_ids\": [14],\n      \"status\": \"supported\"\n    }\n  ],\n  \"evidence_ids\": [14, 15],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence shows he transferred to Kent State, majored in journalism and sociology, and graduated in 1956, but does not establish a Bachelor of Arts degree.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 369,
+      "completion_tokens": 863,
+      "total_tokens": 1232,
+      "cost": 0.000608276,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000608276,
+        "upstream_inference_prompt_cost": 4.7326e-05,
+        "upstream_inference_completions_cost": 0.00056095
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 699,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795533619-L9HyPVBoephlueTgwWN6",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.41,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    14,
+    15,
+    22,
+    10,
+    13
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02401"
+  },
+  "cache_key_hash": "7fbb1afef92eca3eb825476cf92bf856feef31cf5180f587ac1720aa5f749e88",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "In November of that year the City of Milwaukee's Arts Board said the original search for a new flag wasn't inclusive enough.",
+        "source_span": "In November of that year the City of Milwaukee's Arts Board said the original search for a new flag wasn't inclusive enough",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "In November of that year the City of Milwaukee's Arts Board said that the flag may go back to the drawing board.",
+        "source_span": "In November of that year the City of Milwaukee's Arts Board said the original search for a new flag wasn't inclusive enough, and that the flag may go back to the drawing board",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "In November of that year the City of Milwaukee's Arts Board said the original search for a new flag wasn't inclusive enough.",
+          "source_span": "In November of that year the City of Milwaukee's Arts Board said the original search for a new flag wasn't inclusive enough",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "In November of that year the City of Milwaukee's Arts Board said that the flag may go back to the drawing board.",
+          "source_span": "In November of that year the City of Milwaukee's Arts Board said the original search for a new flag wasn't inclusive enough, and that the flag may go back to the drawing board",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"In November of that year the City of Milwaukee's Arts Board said the original search for a new flag wasn't inclusive enough.\",\n      \"source_span\": \"In November of that year the City of Milwaukee's Arts Board said the original search for a new flag wasn't inclusive enough\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"In November of that year the City of Milwaukee's Arts Board said that the flag may go back to the drawing board.\",\n      \"source_span\": \"In November of that year the City of Milwaukee's Arts Board said the original search for a new flag wasn't inclusive enough, and that the flag may go back to the drawing board\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 125,
+      "completion_tokens": 5783,
+      "total_tokens": 5908,
+      "cost": 0.003841155,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003841155,
+        "upstream_inference_prompt_cost": 2.4375e-05,
+        "upstream_inference_completions_cost": 0.00381678
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5561,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795590818-6iRKkGVhk364Q9lfNxOL",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 222.611,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

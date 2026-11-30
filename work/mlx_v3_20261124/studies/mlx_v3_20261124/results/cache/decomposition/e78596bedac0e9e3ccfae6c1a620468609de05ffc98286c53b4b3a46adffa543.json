@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03994"
+  },
+  "cache_key_hash": "e78596bedac0e9e3ccfae6c1a620468609de05ffc98286c53b4b3a46adffa543",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "Steve Andriole is a contributor to \"Forbes\" Magazine.",
+        "source_span": "He is a contributor to \"Forbes\" Magazine",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "c2",
+        "text": "Steve Andriole publishes on all things digital in \"Forbes\" Magazine.",
+        "source_span": "where publishes on all things digital",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "Steve Andriole is a contributor to \"Forbes\" Magazine.",
+          "source_span": "He is a contributor to \"Forbes\" Magazine",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "c2",
+          "text": "Steve Andriole publishes on all things digital in \"Forbes\" Magazine.",
+          "source_span": "where publishes on all things digital",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"c1\", \"text\": \"Steve Andriole is a contributor to \\\"Forbes\\\" Magazine.\", \"source_span\": \"He is a contributor to \\\"Forbes\\\" Magazine\", \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\" }, { \"id\": \"c2\", \"text\": \"Steve Andriole publishes on all things digital in \\\"Forbes\\\" Magazine.\", \"source_span\": \"where publishes on all things digital\", \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 196,
+      "completion_tokens": 3129,
+      "total_tokens": 3325,
+      "cost": 0.001897588,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001897588,
+        "upstream_inference_prompt_cost": 2.0188e-05,
+        "upstream_inference_completions_cost": 0.0018774
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2997,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795661998-nGnGqRRJ5BD4WCHzYxYP",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.098,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

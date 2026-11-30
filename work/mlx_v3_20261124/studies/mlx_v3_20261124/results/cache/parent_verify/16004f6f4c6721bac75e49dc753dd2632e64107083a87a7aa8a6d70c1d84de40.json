@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02401"
+  },
+  "cache_key_hash": "16004f6f4c6721bac75e49dc753dd2632e64107083a87a7aa8a6d70c1d84de40",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        71,
+        70
+      ],
+      "rationale": "Evidence [71] confirms the Arts Board's inclusivity statement and [70] supports a possible return to the drawing board, but no evidence establishes the November date."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [71, 70],\n  \"rationale\": \"Evidence [71] confirms the Arts Board's inclusivity statement and [70] supports a possible return to the drawing board, but no evidence establishes the November date.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 691,
+      "completion_tokens": 937,
+      "total_tokens": 1628,
+      "cost": 0.000654861,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000654861,
+        "upstream_inference_prompt_cost": 3.6441e-05,
+        "upstream_inference_completions_cost": 0.00061842
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 874,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795537823-s2U8O6HVI5x27NmYixLL",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.075,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    71,
+    70,
+    65,
+    0,
+    73
+  ]
+}

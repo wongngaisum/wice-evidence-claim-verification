@@ -1,0 +1,140 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J6_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03910"
+  },
+  "cache_key_hash": "5b90e0587c51ef5597c6bdbc8da1d5d306ef1ecae03aa50a62f36d26b99277f1",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        11,
+        223,
+        224,
+        225
+      ],
+      "rationale": "Evidence [11] shows ABAG is a regional planning agency, and [223], [224], [225] show an air district covering the nine Bay Area counties with a board composed of locally elected officials from those counties that adopts air pollution control regulations. However, the evidence does not establish that the counties themselves elect boards for regional planning or that the counties elect the air quality board; it only shows board composition and regulatory authority. Thus some but not all of the parent claim is supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [11, 223, 224, 225],\n  \"rationale\": \"Evidence [11] shows ABAG is a regional planning agency, and [223], [224], [225] show an air district covering the nine Bay Area counties with a board composed of locally elected officials from those counties that adopts air pollution control regulations. However, the evidence does not establish that the counties themselves elect boards for regional planning or that the counties elect the air quality board; it only shows board composition and regulatory authority. Thus some but not all of the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 589,
+      "completion_tokens": 4737,
+      "total_tokens": 5326,
+      "cost": 0.003241275,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003241275,
+        "upstream_inference_prompt_cost": 0.000114855,
+        "upstream_inference_completions_cost": 0.00312642
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4602,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795741099-axV9PG0uIHxZ0uLUWqM7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 18.734,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            11,
+            223,
+            224,
+            225
+          ],
+          "rationale": "Evidence [11] shows ABAG is a regional planning agency, and [223], [224], [225] show an air district covering the nine Bay Area counties with a board composed of locally elected officials from those counties that adopts air pollution control regulations. However, the evidence does not establish that the counties themselves elect boards for regional planning or that the counties elect the air quality board; it only shows board composition and regulatory authority. Thus some but not all of the parent claim is supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [11, 223, 224, 225],\n  \"rationale\": \"Evidence [11] shows ABAG is a regional planning agency, and [223], [224], [225] show an air district covering the nine Bay Area counties with a board composed of locally elected officials from those counties that adopts air pollution control regulations. However, the evidence does not establish that the counties themselves elect boards for regional planning or that the counties elect the air quality board; it only shows board composition and regulatory authority. Thus some but not all of the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 589,
+          "completion_tokens": 4737,
+          "total_tokens": 5326,
+          "cost": 0.003241275,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.003241275,
+            "upstream_inference_prompt_cost": 0.000114855,
+            "upstream_inference_completions_cost": 0.00312642
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 4602,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795741099-axV9PG0uIHxZ0uLUWqM7",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 18.734,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    18,
+    11,
+    86,
+    9,
+    224,
+    225,
+    139,
+    96,
+    223,
+    143
+  ]
+}

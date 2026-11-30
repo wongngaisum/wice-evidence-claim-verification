@@ -1,0 +1,134 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_citations_openrouter_dev349",
+    "condition": "J6_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02849"
+  },
+  "cache_key_hash": "8956a1a72336ee1874e2393c24961c18a67f73fba5c0ce40e61d49071dca5c80",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        20,
+        43,
+        69,
+        70
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence establishes that Pepsi-Cola sponsored the tour (43,70) and that the tour ended/was canceled (20,69). However, the claim that the tour's end concluded Jackson's relationship with Pepsi-Cola is only hedged: evidence 69 says it 'could mean' the end of the relationship, and evidence 70 only states that Pepsi's sponsorship extended through the current tour. Thus some but not all factual content in the parent claim is supported."
+    },
+    "raw": "{\"evidence_ids\":[20,43,69,70],\"label\":\"partially_supported\",\"rationale\":\"The evidence establishes that Pepsi-Cola sponsored the tour (43,70) and that the tour ended/was canceled (20,69). However, the claim that the tour's end concluded Jackson's relationship with Pepsi-Cola is only hedged: evidence 69 says it 'could mean' the end of the relationship, and evidence 70 only states that Pepsi's sponsorship extended through the current tour. Thus some but not all factual content in the parent claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 504,
+      "completion_tokens": 1730,
+      "total_tokens": 2234,
+      "cost": 0.00100239,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00100239,
+        "upstream_inference_prompt_cost": 2.148e-05,
+        "upstream_inference_completions_cost": 0.00098091
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1610,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733681-1wLTNW5obNe7v3Qwvnfs",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.493,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            20,
+            43,
+            69,
+            70
+          ],
+          "label": "partially_supported",
+          "rationale": "The evidence establishes that Pepsi-Cola sponsored the tour (43,70) and that the tour ended/was canceled (20,69). However, the claim that the tour's end concluded Jackson's relationship with Pepsi-Cola is only hedged: evidence 69 says it 'could mean' the end of the relationship, and evidence 70 only states that Pepsi's sponsorship extended through the current tour. Thus some but not all factual content in the parent claim is supported."
+        },
+        "raw": "{\"evidence_ids\":[20,43,69,70],\"label\":\"partially_supported\",\"rationale\":\"The evidence establishes that Pepsi-Cola sponsored the tour (43,70) and that the tour ended/was canceled (20,69). However, the claim that the tour's end concluded Jackson's relationship with Pepsi-Cola is only hedged: evidence 69 says it 'could mean' the end of the relationship, and evidence 70 only states that Pepsi's sponsorship extended through the current tour. Thus some but not all factual content in the parent claim is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 504,
+          "completion_tokens": 1730,
+          "total_tokens": 2234,
+          "cost": 0.00100239,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00100239,
+            "upstream_inference_prompt_cost": 2.148e-05,
+            "upstream_inference_completions_cost": 0.00098091
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1610,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795733681-1wLTNW5obNe7v3Qwvnfs",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.493,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    20,
+    43,
+    69,
+    70
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04100"
+  },
+  "cache_key_hash": "633d77bc2984d564acada4ebd6fc820851c4279f88c575b815829e682705e29c",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        131,
+        32
+      ],
+      "rationale": "Withdrawal [131] and time off [32] support non-participation, but evidence lacks defending-champion status."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [131, 32],\n  \"rationale\": \"Withdrawal [131] and time off [32] support non-participation, but evidence lacks defending-champion status.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 663,
+      "completion_tokens": 1981,
+      "total_tokens": 2644,
+      "cost": 0.001208249,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001208249,
+        "upstream_inference_prompt_cost": 1.9649e-05,
+        "upstream_inference_completions_cost": 0.0011886
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1924,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795539217-nOfSNi3jlbUXOa6To2J6",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.573,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    29,
+    129,
+    131,
+    0,
+    32
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_mistral_openrouter_dev349",
+    "condition": "J5_child_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03568"
+  },
+  "cache_key_hash": "ec0d93680deb79ab707913d4c038c1351a826fce5cdd5406d77fd620fe0039a3",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        34,
+        0
+      ],
+      "rationale": "The parent claim combines nationality, occupations, and origin. The shown evidence supports the reality television personality component (IDs 34, 0) and the actress component is at least partially supported, but the evidence does not establish that Jasmine Waltz is American, a model, or from Las Vegas, Nevada. Therefore, some but not all factual content is supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [34, 0],\n  \"rationale\": \"The parent claim combines nationality, occupations, and origin. The shown evidence supports the reality television personality component (IDs 34, 0) and the actress component is at least partially supported, but the evidence does not establish that Jasmine Waltz is American, a model, or from Las Vegas, Nevada. Therefore, some but not all factual content is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 531,
+      "completion_tokens": 1362,
+      "total_tokens": 1893,
+      "cost": 0.001002465,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001002465,
+        "upstream_inference_prompt_cost": 0.000103545,
+        "upstream_inference_completions_cost": 0.00089892
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1259,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795740096-Hs3uBoriGtDudFoEZcWg",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.752,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            34,
+            0
+          ],
+          "rationale": "The parent claim combines nationality, occupations, and origin. The shown evidence supports the reality television personality component (IDs 34, 0) and the actress component is at least partially supported, but the evidence does not establish that Jasmine Waltz is American, a model, or from Las Vegas, Nevada. Therefore, some but not all factual content is supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [34, 0],\n  \"rationale\": \"The parent claim combines nationality, occupations, and origin. The shown evidence supports the reality television personality component (IDs 34, 0) and the actress component is at least partially supported, but the evidence does not establish that Jasmine Waltz is American, a model, or from Las Vegas, Nevada. Therefore, some but not all factual content is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 531,
+          "completion_tokens": 1362,
+          "total_tokens": 1893,
+          "cost": 0.001002465,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001002465,
+            "upstream_inference_prompt_cost": 0.000103545,
+            "upstream_inference_completions_cost": 0.00089892
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1259,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795740096-Hs3uBoriGtDudFoEZcWg",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.752,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    0,
+    34
+  ]
+}

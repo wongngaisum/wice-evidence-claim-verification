@@ -1,0 +1,76 @@
+{
+  "cache_key_hash": "723dd437effbdbcbd21402f875ac5843b0fe8baa4dfd2327c663f4d6e6298c44",
+  "cache_key": {
+    "experiment_id": "J5_openrouter_dev349",
+    "condition": "J5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01108"
+  },
+  "prediction": "supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        0,
+        2,
+        7,
+        8
+      ],
+      "label": "supported",
+      "rationale": "The child subclaims preserve all factual components of the parent claim. Evidence [8] supports that he is a keen tennis player, [7] supports that he lives in Leicestershire with his wife and two children, and [0]/[2] identify the subject as Alejandro Armellini. Thus the full claim is supported by the cited evidence."
+    },
+    "raw": "{\"evidence_ids\": [0, 2, 7, 8], \"label\": \"supported\", \"rationale\": \"The child subclaims preserve all factual components of the parent claim. Evidence [8] supports that he is a keen tennis player, [7] supports that he lives in Leicestershire with his wife and two children, and [0]/[2] identify the subject as Alejandro Armellini. Thus the full claim is supported by the cited evidence.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 482,
+      "completion_tokens": 671,
+      "total_tokens": 1153,
+      "cost": 0.000400815,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000400815,
+        "upstream_inference_prompt_cost": 2.0358e-05,
+        "upstream_inference_completions_cost": 0.000380457
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 571,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795706558-z1qufJ51QkDpgXhBtCXk",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.389,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    0,
+    2,
+    7,
+    8
+  ]
+}

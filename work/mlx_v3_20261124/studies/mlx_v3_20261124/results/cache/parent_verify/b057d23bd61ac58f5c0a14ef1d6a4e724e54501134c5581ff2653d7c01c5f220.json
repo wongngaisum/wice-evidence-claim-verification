@@ -1,0 +1,155 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev02300"
+  },
+  "cache_key_hash": "b057d23bd61ac58f5c0a14ef1d6a4e724e54501134c5581ff2653d7c01c5f220",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [],
+      "rationale": "The child assessments collectively fail to establish the parent claim. The first child ('She received a J.D. degree') is labeled not_supported due to lack of evidence mentioning a J.D. degree. The second child ('The J.D. degree was from Boston College Law School') is only partially_supported, as evidence indicates BC Law attendance but does not confirm the award of a J.D. degree. The third child ('She received the J.D. degree in 1994') is not_supported, with no evidence establishing either a J.D. degree or the year 1994. Since none of the subclaims are fully supported by the cited evidence, the parent claim cannot be supported.",
+      "audit": [
+        {
+          "component": "She received a J.D. degree.",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The J.D. degree was from Boston College Law School.",
+          "status": "partially_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "She received the J.D. degree in 1994.",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [], \"rationale\": \"The child assessments collectively fail to establish the parent claim. The first child ('She received a J.D. degree') is labeled not_supported due to lack of evidence mentioning a J.D. degree. The second child ('The J.D. degree was from Boston College Law School') is only partially_supported, as evidence indicates BC Law attendance but does not confirm the award of a J.D. degree. The third child ('She received the J.D. degree in 1994') is not_supported, with no evidence establishing either a J.D. degree or the year 1994. Since none of the subclaims are fully supported by the cited evidence, the parent claim cannot be supported.\", \"audit\": [{\"component\": \"She received a J.D. degree.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The J.D. degree was from Boston College Law School.\", \"status\": \"partially_supported\", \"evidence_ids\": []}, {\"component\": \"She received the J.D. degree in 1994.\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 442,
+      "completion_tokens": 263,
+      "total_tokens": 705,
+      "cost": 0.00020196,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00020196,
+        "upstream_inference_prompt_cost": 4.416e-05,
+        "upstream_inference_completions_cost": 0.0001578
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738110-b64pkwGpZYx6sf8M2wcO",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.225,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [],
+          "rationale": "The child assessments collectively fail to establish the parent claim. The first child ('She received a J.D. degree') is labeled not_supported due to lack of evidence mentioning a J.D. degree. The second child ('The J.D. degree was from Boston College Law School') is only partially_supported, as evidence indicates BC Law attendance but does not confirm the award of a J.D. degree. The third child ('She received the J.D. degree in 1994') is not_supported, with no evidence establishing either a J.D. degree or the year 1994. Since none of the subclaims are fully supported by the cited evidence, the parent claim cannot be supported.",
+          "audit": [
+            {
+              "component": "She received a J.D. degree.",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "The J.D. degree was from Boston College Law School.",
+              "status": "partially_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "She received the J.D. degree in 1994.",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [], \"rationale\": \"The child assessments collectively fail to establish the parent claim. The first child ('She received a J.D. degree') is labeled not_supported due to lack of evidence mentioning a J.D. degree. The second child ('The J.D. degree was from Boston College Law School') is only partially_supported, as evidence indicates BC Law attendance but does not confirm the award of a J.D. degree. The third child ('She received the J.D. degree in 1994') is not_supported, with no evidence establishing either a J.D. degree or the year 1994. Since none of the subclaims are fully supported by the cited evidence, the parent claim cannot be supported.\", \"audit\": [{\"component\": \"She received a J.D. degree.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The J.D. degree was from Boston College Law School.\", \"status\": \"partially_supported\", \"evidence_ids\": []}, {\"component\": \"She received the J.D. degree in 1994.\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 442,
+          "completion_tokens": 263,
+          "total_tokens": 705,
+          "cost": 0.00020196,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00020196,
+            "upstream_inference_prompt_cost": 4.416e-05,
+            "upstream_inference_completions_cost": 0.0001578
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738110-b64pkwGpZYx6sf8M2wcO",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.225,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    115
+  ]
+}

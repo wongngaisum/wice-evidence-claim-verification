@@ -1,0 +1,98 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03013"
+  },
+  "cache_key_hash": "d04b3fb8852334d924f8bd03b46d5b510597e1a4ec7397d858af8107642f9733",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Jaira Burns began singing at a young age.",
+        "source_span": "She began singing at a young age",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false,
+        "context_anchor": "Jaira Burns (CLAIM_TITLE); Burns (CLAIM_CONTEXT)"
+      },
+      {
+        "id": "2",
+        "text": "Jaira Burns learned guitar in her teenage years.",
+        "source_span": "learned guitar in her teenage years",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false,
+        "context_anchor": "Jaira Burns (CLAIM_TITLE); Burns (CLAIM_CONTEXT)"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Jaira Burns began singing at a young age.",
+          "source_span": "She began singing at a young age",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false,
+          "context_anchor": "Jaira Burns (CLAIM_TITLE); Burns (CLAIM_CONTEXT)"
+        },
+        {
+          "id": "2",
+          "text": "Jaira Burns learned guitar in her teenage years.",
+          "source_span": "learned guitar in her teenage years",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false,
+          "context_anchor": "Jaira Burns (CLAIM_TITLE); Burns (CLAIM_CONTEXT)"
+        }
+      ]
+    },
+    "raw": "{\n\"subclaims\": [\n{\n\"id\": \"1\",\n\"text\": \"Jaira Burns began singing at a young age.\",\n\"source_span\": \"She began singing at a young age\",\n\"entities_resolved\": true,\n\"logical_relation\": \"CONJUNCTION\",\n\"unresolved_reference\": false,\n\"context_anchor\": \"Jaira Burns (CLAIM_TITLE); Burns (CLAIM_CONTEXT)\"\n},\n{\n\"id\": \"2\",\n\"text\": \"Jaira Burns learned guitar in her teenage years.\",\n\"source_span\": \"learned guitar in her teenage years\",\n\"entities_resolved\": true,\n\"logical_relation\": \"CONJUNCTION\",\n\"unresolved_reference\": false,\n\"context_anchor\": \"Jaira Burns (CLAIM_TITLE); Burns (CLAIM_CONTEXT)\"\n}\n]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 357,
+      "completion_tokens": 4188,
+      "total_tokens": 4545,
+      "cost": 0.002545182,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 144,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002545182,
+        "upstream_inference_prompt_cost": 3.2382e-05,
+        "upstream_inference_completions_cost": 0.0025128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4008,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795538472-47hHgKORG1xcPxarq5yk",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 36.015,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

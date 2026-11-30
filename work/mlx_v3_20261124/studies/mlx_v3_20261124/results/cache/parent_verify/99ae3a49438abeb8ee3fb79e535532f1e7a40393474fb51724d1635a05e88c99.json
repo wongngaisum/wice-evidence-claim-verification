@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J7_openrouter_dev349",
+    "condition": "J7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02199"
+  },
+  "cache_key_hash": "99ae3a49438abeb8ee3fb79e535532f1e7a40393474fb51724d1635a05e88c99",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        16,
+        14
+      ],
+      "rationale": "Evidence [16] supports that Jose \"Dr. Drum\" Ortiz offers a free Afro-Puerto Rican drum workshop, which supports the music-lesson example and the free-of-charge component for that workshop. Evidence [14] mentions art program classes, but the supplied evidence does not establish that workshops include art-making lessons, and the general low-cost/free-of-charge claim for workshops is not fully established. Thus, some but not all factual components of the parent claim are supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[16,14],\"rationale\":\"Evidence [16] supports that Jose \\\"Dr. Drum\\\" Ortiz offers a free Afro-Puerto Rican drum workshop, which supports the music-lesson example and the free-of-charge component for that workshop. Evidence [14] mentions art program classes, but the supplied evidence does not establish that workshops include art-making lessons, and the general low-cost/free-of-charge claim for workshops is not fully established. Thus, some but not all factual components of the parent claim are supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 700,
+      "completion_tokens": 1479,
+      "total_tokens": 2179,
+      "cost": 0.0009595,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0009595,
+        "upstream_inference_prompt_cost": 7.21e-05,
+        "upstream_inference_completions_cost": 0.0008874
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1360,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795732935-fg57tOdwZ8sND97M9Mtr",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.348,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            16,
+            14
+          ],
+          "rationale": "Evidence [16] supports that Jose \"Dr. Drum\" Ortiz offers a free Afro-Puerto Rican drum workshop, which supports the music-lesson example and the free-of-charge component for that workshop. Evidence [14] mentions art program classes, but the supplied evidence does not establish that workshops include art-making lessons, and the general low-cost/free-of-charge claim for workshops is not fully established. Thus, some but not all factual components of the parent claim are supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[16,14],\"rationale\":\"Evidence [16] supports that Jose \\\"Dr. Drum\\\" Ortiz offers a free Afro-Puerto Rican drum workshop, which supports the music-lesson example and the free-of-charge component for that workshop. Evidence [14] mentions art program classes, but the supplied evidence does not establish that workshops include art-making lessons, and the general low-cost/free-of-charge claim for workshops is not fully established. Thus, some but not all factual components of the parent claim are supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 700,
+          "completion_tokens": 1479,
+          "total_tokens": 2179,
+          "cost": 0.0009595,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0009595,
+            "upstream_inference_prompt_cost": 7.21e-05,
+            "upstream_inference_completions_cost": 0.0008874
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1360,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795732935-fg57tOdwZ8sND97M9Mtr",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 9.348,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    14,
+    16
+  ]
+}

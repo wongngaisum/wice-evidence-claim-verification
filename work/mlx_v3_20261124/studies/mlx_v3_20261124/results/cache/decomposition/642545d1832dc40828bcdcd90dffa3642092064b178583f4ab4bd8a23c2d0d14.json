@@ -1,0 +1,118 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train28676"
+  },
+  "cache_key_hash": "642545d1832dc40828bcdcd90dffa3642092064b178583f4ab4bd8a23c2d0d14",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Trump spent the following years renegotiating his debts.",
+        "source_span": "Trump spent the following years renegotiating his debts",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "Trump gave up some properties.",
+        "source_span": "gave up some properties",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "Trump gave up the Trump Shuttle airline.",
+        "source_span": "gave up some properties, including the Trump Shuttle airline",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "4",
+        "text": "Trump gave up a stake in the Plaza Hotel in Manhattan.",
+        "source_span": "gave up some properties, including the Trump Shuttle airline and a stake in the Plaza Hotel in Manhattan",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Trump spent the following years renegotiating his debts.",
+          "source_span": "Trump spent the following years renegotiating his debts",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "Trump gave up some properties.",
+          "source_span": "gave up some properties",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "Trump gave up the Trump Shuttle airline.",
+          "source_span": "gave up some properties, including the Trump Shuttle airline",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "4",
+          "text": "Trump gave up a stake in the Plaza Hotel in Manhattan.",
+          "source_span": "gave up some properties, including the Trump Shuttle airline and a stake in the Plaza Hotel in Manhattan",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"Trump spent the following years renegotiating his debts.\",\n      \"source_span\": \"Trump spent the following years renegotiating his debts\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"Trump gave up some properties.\",\n      \"source_span\": \"gave up some properties\"\n    ,\n    \"entities_resolved\": true\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"Trump gave up the Trump Shuttle airline.\",\n      \"source_span\": \"gave up some properties, including the Trump Shuttle airline\"\n    ,\n    \"entities_resolved\": true\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"4\",\n      \"text\": \"Trump gave up a stake in the Plaza Hotel in Manhattan.\",\n      \"source_span\": \"gave up some properties, including the Trump Shuttle airline and a stake in the Plaza Hotel in Manhattan\"\n    ,\n    \"entities_resolved\": true\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 121,
+      "completion_tokens": 10129,
+      "total_tokens": 10250,
+      "cost": 0.006089863,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.006089863,
+        "upstream_inference_prompt_cost": 1.2463e-05,
+        "upstream_inference_completions_cost": 0.0060774
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9837,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795859183-tPwDnZFQF4IlhOdXLITD",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 48.504,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

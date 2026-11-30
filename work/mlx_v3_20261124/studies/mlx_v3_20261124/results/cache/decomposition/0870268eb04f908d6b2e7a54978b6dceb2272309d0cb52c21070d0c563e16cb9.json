@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train31440"
+  },
+  "cache_key_hash": "0870268eb04f908d6b2e7a54978b6dceb2272309d0cb52c21070d0c563e16cb9",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The Museum of Modern Art is in New York.",
+        "source_span": "The Museum of Modern Art in New York",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "The Museum of Modern Art has acquired about 30 Peyton drawings and paintings over the last years.",
+        "source_span": "The Museum of Modern Art in New York has acquired about 30 Peyton drawings and paintings over the last years",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The Museum of Modern Art is in New York.",
+          "source_span": "The Museum of Modern Art in New York",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "The Museum of Modern Art has acquired about 30 Peyton drawings and paintings over the last years.",
+          "source_span": "The Museum of Modern Art in New York has acquired about 30 Peyton drawings and paintings over the last years",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"The Museum of Modern Art is in New York.\",\n      \"source_span\": \"The Museum of Modern Art in New York\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"The Museum of Modern Art has acquired about 30 Peyton drawings and paintings over the last years.\",\n      \"source_span\": \"The Museum of Modern Art in New York has acquired about 30 Peyton drawings and paintings over the last years\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 111,
+      "completion_tokens": 7188,
+      "total_tokens": 7299,
+      "cost": 0.00461364,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00461364,
+        "upstream_inference_prompt_cost": 1.332e-05,
+        "upstream_inference_completions_cost": 0.00460032
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7015,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795859349-11uAD0PH7b4IJkxxenvn",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 36.826,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

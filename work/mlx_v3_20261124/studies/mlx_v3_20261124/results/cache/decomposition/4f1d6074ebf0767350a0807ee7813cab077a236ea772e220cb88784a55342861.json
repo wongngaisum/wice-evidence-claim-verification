@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train46556"
+  },
+  "cache_key_hash": "4f1d6074ebf0767350a0807ee7813cab077a236ea772e220cb88784a55342861",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Sandman hit him with the cane",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Sandman hit him with the cane",
+        "text": "Sandman hit him with the cane."
+      },
+      {
+        "context_anchor": "after the match",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "TEMPORAL",
+        "source_span": "after the match",
+        "text": "The hit was after the match."
+      },
+      {
+        "context_anchor": "making him bleed",
+        "entities_resolved": false,
+        "id": "sc3",
+        "logical_relation": "CAUSAL",
+        "source_span": "making him bleed",
+        "text": "The hit made him bleed."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Sandman hit him with the cane",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Sandman hit him with the cane",
+          "text": "Sandman hit him with the cane."
+        },
+        {
+          "context_anchor": "after the match",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "TEMPORAL",
+          "source_span": "after the match",
+          "text": "The hit was after the match."
+        },
+        {
+          "context_anchor": "making him bleed",
+          "entities_resolved": false,
+          "id": "sc3",
+          "logical_relation": "CAUSAL",
+          "source_span": "making him bleed",
+          "text": "The hit made him bleed."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Sandman hit him with the cane\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"Sandman hit him with the cane\",\n      \"text\": \"Sandman hit him with the cane.\"\n    },\n    {\n      \"context_anchor\": \"after the match\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc2\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"after the match\",\n      \"text\": \"The hit was after the match.\"\n    },\n    {\n      \"context_anchor\": \"making him bleed\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc3\",\n      \"logical_relation\": \"CAUSAL\",\n      \"source_span\": \"making him bleed\",\n      \"text\": \"The hit made him bleed.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 105,
+      "completion_tokens": 12777,
+      "total_tokens": 12882,
+      "cost": 0.008325,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.008325,
+        "upstream_inference_prompt_cost": 1.995e-05,
+        "upstream_inference_completions_cost": 0.00830505
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 12538,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795859706-CDBQSLXvRackYVGxgmfZ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 44.147,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

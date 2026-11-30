@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04519"
+  },
+  "cache_key_hash": "f705673a357703644fcf2a7ee5880ac420b59c46cefd748592fc49d45ab6d67d",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        11,
+        12
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [11] supports that Genealogy members were granted Armenian citizenship, and evidence [12] supports that President Serzh Sargsyan personally handed them their Armenian passports. However, the supplied evidence does not establish the specific date 28 April 2015, that the subject became a citizen along with the other foreign members on that date, or the claimed 'after being given passports' sequence. Thus some but not all factual components of the parent claim are supported."
+    },
+    "raw": "{\"evidence_ids\": [11, 12], \"label\": \"partially_supported\", \"rationale\": \"Evidence [11] supports that Genealogy members were granted Armenian citizenship, and evidence [12] supports that President Serzh Sargsyan personally handed them their Armenian passports. However, the supplied evidence does not establish the specific date 28 April 2015, that the subject became a citizen along with the other foreign members on that date, or the claimed 'after being given passports' sequence. Thus some but not all factual components of the parent claim are supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 474,
+      "completion_tokens": 1018,
+      "total_tokens": 1492,
+      "cost": 0.000597156,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000597156,
+        "upstream_inference_prompt_cost": 1.995e-05,
+        "upstream_inference_completions_cost": 0.000577206
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 899,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733537-FwzSltnUEGLgoHTbimTA",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.882,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            11,
+            12
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [11] supports that Genealogy members were granted Armenian citizenship, and evidence [12] supports that President Serzh Sargsyan personally handed them their Armenian passports. However, the supplied evidence does not establish the specific date 28 April 2015, that the subject became a citizen along with the other foreign members on that date, or the claimed 'after being given passports' sequence. Thus some but not all factual components of the parent claim are supported."
+        },
+        "raw": "{\"evidence_ids\": [11, 12], \"label\": \"partially_supported\", \"rationale\": \"Evidence [11] supports that Genealogy members were granted Armenian citizenship, and evidence [12] supports that President Serzh Sargsyan personally handed them their Armenian passports. However, the supplied evidence does not establish the specific date 28 April 2015, that the subject became a citizen along with the other foreign members on that date, or the claimed 'after being given passports' sequence. Thus some but not all factual components of the parent claim are supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 474,
+          "completion_tokens": 1018,
+          "total_tokens": 1492,
+          "cost": 0.000597156,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000597156,
+            "upstream_inference_prompt_cost": 1.995e-05,
+            "upstream_inference_completions_cost": 0.000577206
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 899,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795733537-FwzSltnUEGLgoHTbimTA",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.882,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    11,
+    12
+  ]
+}

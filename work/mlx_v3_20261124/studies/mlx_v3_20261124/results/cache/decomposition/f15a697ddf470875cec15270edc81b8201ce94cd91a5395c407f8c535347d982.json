@@ -1,0 +1,94 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03358"
+  },
+  "cache_key_hash": "f15a697ddf470875cec15270edc81b8201ce94cd91a5395c407f8c535347d982",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Over the course of more than 140 years, 37 Nobel laureates have been affiliated with Johns Hopkins.",
+        "entities_resolved": false,
+        "id": "subclaim_1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Over the course of more than 140 years, 37 Nobel laureates and 1 Fields Medalist have been affiliated with Johns Hopkins.",
+        "text": "Over the course of more than 140 years, 37 Nobel laureates have been affiliated with Johns Hopkins."
+      },
+      {
+        "context_anchor": "Over the course of more than 140 years, 1 Fields Medalist has been affiliated with Johns Hopkins.",
+        "entities_resolved": false,
+        "id": "subclaim_2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Over the course of more than 140 years, 37 Nobel laureates and 1 Fields Medalist have been affiliated with Johns Hopkins.",
+        "text": "Over the course of more than 140 years, 1 Fields Medalist has been affiliated with Johns Hopkins."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Over the course of more than 140 years, 37 Nobel laureates have been affiliated with Johns Hopkins.",
+          "entities_resolved": false,
+          "id": "subclaim_1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Over the course of more than 140 years, 37 Nobel laureates and 1 Fields Medalist have been affiliated with Johns Hopkins.",
+          "text": "Over the course of more than 140 years, 37 Nobel laureates have been affiliated with Johns Hopkins."
+        },
+        {
+          "context_anchor": "Over the course of more than 140 years, 1 Fields Medalist has been affiliated with Johns Hopkins.",
+          "entities_resolved": false,
+          "id": "subclaim_2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Over the course of more than 140 years, 37 Nobel laureates and 1 Fields Medalist have been affiliated with Johns Hopkins.",
+          "text": "Over the course of more than 140 years, 1 Fields Medalist has been affiliated with Johns Hopkins."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Over the course of more than 140 years, 37 Nobel laureates have been affiliated with Johns Hopkins.\",\n      \"entities_resolved\": false,\n      \"id\":  \"subclaim_1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"Over the course of more than 140 years, 37 Nobel laureates and 1 Fields Medalist have been affiliated with Johns Hopkins.\"\n    ,\n      \"text\": \"Over the course of more than 140 years, 37 Nobel laureates have been affiliated with Johns Hopkins.\"\n    },\n    {\n      \"context_anchor\": \"Over the course of more than 140 years, 1 Fields Medalist has been affiliated with Johns Hopkins.\",\n      \"entities_resolved\": false,\n      \"id\": \"subclaim_2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"Over the course of more than 140 years, 37 Nobel laureates and 1 Fields Medalist have been affiliated with Johns Hopkins.\",\n      \"text\": \"Over the course of more than 140 years, 1 Fields Medalist has been affiliated with Johns Hopkins.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 116,
+      "completion_tokens": 10173,
+      "total_tokens": 10289,
+      "cost": 0.005774007,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005774007,
+        "upstream_inference_prompt_cost": 5.916e-06,
+        "upstream_inference_completions_cost": 0.005768091
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9904,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795595267-6s9ssSC59XHsex3qRq84",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 26.712,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "cache_key_hash": "3cf28f164bbda12d90bcc0c638dc5219e61e5e4e8dea7720bbcdf4c0e25374c3",
+  "cache_key": {
+    "experiment_id": "J3_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J3_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00888"
+  },
+  "prediction": "not_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        94,
+        197,
+        159
+      ],
+      "label": "not_supported",
+      "rationale": "The supplied evidence does not establish either factual component of the parent claim. [94] only defines the pennant winner, not a playoff berth, and [197]/[159] mention Fort Wayne but do not describe a first-round loss to the Fort Wayne Daisies. The decomposition preserves both original components, and both remain unsupported."
+    },
+    "raw": "{\"evidence_ids\":[94,197,159],\"label\":\"not_supported\",\"rationale\":\"The supplied evidence does not establish either factual component of the parent claim. [94] only defines the pennant winner, not a playoff berth, and [197]/[159] mention Fort Wayne but do not describe a first-round loss to the Fort Wayne Daisies. The decomposition preserves both original components, and both remain unsupported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 537,
+      "completion_tokens": 2023,
+      "total_tokens": 2560,
+      "cost": 0.001394196,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001394196,
+        "upstream_inference_prompt_cost": 7.9246e-05,
+        "upstream_inference_completions_cost": 0.00131495
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1933,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733991-r711xKwsEfbkZSqcaKP1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.457,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    197,
+    159,
+    41,
+    179,
+    94
+  ]
+}

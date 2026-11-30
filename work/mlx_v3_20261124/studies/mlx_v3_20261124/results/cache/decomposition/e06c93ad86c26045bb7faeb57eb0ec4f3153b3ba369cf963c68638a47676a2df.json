@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02968"
+  },
+  "cache_key_hash": "e06c93ad86c26045bb7faeb57eb0ec4f3153b3ba369cf963c68638a47676a2df",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "On March 1, 2017 Powell was named as one of three potential applicants to fill the vacant Supreme Court seat.",
+        "source_span": "On March 1, 2017 Powell was named as one of three potential applicants to fill the vacant Supreme Court seat",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "The other two applicants were Judge Lisa White Hardwick and attorney  Benjamin A. Lipman.",
+        "source_span": "the other two applicants being Judge Lisa White Hardwick and attorney  Benjamin A. Lipman",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "On March 1, 2017 Powell was named as one of three potential applicants to fill the vacant Supreme Court seat.",
+          "source_span": "On March 1, 2017 Powell was named as one of three potential applicants to fill the vacant Supreme Court seat",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "The other two applicants were Judge Lisa White Hardwick and attorney  Benjamin A. Lipman.",
+          "source_span": "the other two applicants being Judge Lisa White Hardwick and attorney  Benjamin A. Lipman",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"On March 1, 2017 Powell was named as one of three potential applicants to fill the vacant Supreme Court seat.\",\n      \"source_span\": \"On March 1, 2017 Powell was named as one of three potential applicants to fill the vacant Supreme Court seat\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"The other two applicants were Judge Lisa White Hardwick and attorney  Benjamin A. Lipman.\",\n      \"source_span\": \"the other two applicants being Judge Lisa White Hardwick and attorney  Benjamin A. Lipman\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 132,
+      "completion_tokens": 5431,
+      "total_tokens": 5563,
+      "cost": 0.0036102,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0036102,
+        "upstream_inference_prompt_cost": 2.574e-05,
+        "upstream_inference_completions_cost": 0.00358446
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5235,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795593241-XJnR5PgcEEfbI0rDXL22",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 27.361,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03358"
+  },
+  "cache_key_hash": "a444e4cf3974fa5cb14eb4ff51314f90b5b64b8abdfcbb360158a9effed44134",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        70
+      ],
+      "rationale": "Evidence 70 states that twenty-seven people with ties to Johns Hopkins have received a Nobel Prize, not 37. It provides no support for 1 Fields Medalist or for the 'more than 140 years' span. Therefore the full claim is not established by the shown evidence.",
+      "audit": [
+        {
+          "component": "37 Nobel laureates affiliated with Johns Hopkins",
+          "status": "not_supported",
+          "evidence_ids": [
+            70
+          ]
+        },
+        {
+          "component": "1 Fields Medalist affiliated with Johns Hopkins",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "over the course of more than 140 years",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"not_supported\",\n  \"evidence_ids\": [70],\n  \"rationale\": \"Evidence 70 states that twenty-seven people with ties to Johns Hopkins have received a Nobel Prize, not 37. It provides no support for 1 Fields Medalist or for the 'more than 140 years' span. Therefore the full claim is not established by the shown evidence.\",\n  \"audit\": [\n    {\n      \"component\": \"37 Nobel laureates affiliated with Johns Hopkins\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": [70]\n    },\n    {\n      \"component\": \"1 Fields Medalist affiliated with Johns Hopkins\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"over the course of more than 140 years\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 501,
+      "completion_tokens": 5151,
+      "total_tokens": 5652,
+      "cost": 0.00625662,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00625662,
+        "upstream_inference_prompt_cost": 7.542e-05,
+        "upstream_inference_completions_cost": 0.0061812
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4957,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Venice",
+    "endpoint_id": "gen-1795539073-SxRxcanGHap4U7uJS5Vj",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 22.855,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    70,
+    34,
+    0,
+    32,
+    33
+  ]
+}

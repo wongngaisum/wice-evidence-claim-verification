@@ -1,0 +1,96 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02246"
+  },
+  "cache_key_hash": "88d5715a22904a0351a854bba31d2dc3166bb60a335ed58aa7d965f0ca0b6b28",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        17,
+        19,
+        30
+      ],
+      "rationale": "Evidence confirms Williams led 10–7 overnight [17][19][30], but does not establish he won the final three frames or the 'pulled away once again' sequence.",
+      "audit": [
+        {
+          "component": "Williams took a 10–7 lead overnight",
+          "status": "supported",
+          "evidence_ids": [
+            17,
+            19,
+            30
+          ]
+        },
+        {
+          "component": "Williams won the final three frames",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Williams pulled away once again",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [17, 19, 30], \"rationale\": \"Evidence confirms Williams led 10–7 overnight [17][19][30], but does not establish he won the final three frames or the 'pulled away once again' sequence.\", \"audit\": [ { \"component\": \"Williams took a 10–7 lead overnight\", \"status\": \"supported\", \"evidence_ids\": [17, 19, 30] }, { \"component\": \"Williams won the final three frames\", \"status\": \"not_supported\", \"evidence_ids\": [] }, { \"component\": \"Williams pulled away once again\", \"status\": \"not_supported\", \"evidence_ids\": [] } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 337,
+      "completion_tokens": 1908,
+      "total_tokens": 2245,
+      "cost": 0.00099444,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00099444,
+        "upstream_inference_prompt_cost": 4.044e-05,
+        "upstream_inference_completions_cost": 0.000954
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1804,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795533342-RjoSDTmU2oE1TYMEH1DK",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 13.446,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    17,
+    24,
+    0,
+    19,
+    30
+  ]
+}

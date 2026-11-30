@@ -1,0 +1,153 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev00224"
+  },
+  "cache_key_hash": "e82917cc6131043973fbc727e89a283ba31335fc9ad227f153698714c81f8114",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        34
+      ],
+      "rationale": "The child assessment for dev00224-gen-0 correctly notes that the evidence does not establish exclusivity to Jordanians, while dev00224-gen-1 confirms that the centre works with young 10-24 year old Jordanians from a range of backgrounds. Since the parent claim requires both exclusivity and a range of backgrounds, only the latter is supported by the evidence (ID 34). Thus, the claim is partially supported by the cited evidence.",
+      "audit": [
+        {
+          "component": "exclusivity to Jordanians",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "range of backgrounds for 10-24 year old Jordanians",
+          "status": "supported",
+          "evidence_ids": [
+            34
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [34], \"rationale\": \"The child assessment for dev00224-gen-0 correctly notes that the evidence does not establish exclusivity to Jordanians, while dev00224-gen-1 confirms that the centre works with young 10-24 year old Jordanians from a range of backgrounds. Since the parent claim requires both exclusivity and a range of backgrounds, only the latter is supported by the evidence (ID 34). Thus, the claim is partially supported by the cited evidence.\", \"audit\": [{\"component\": \"exclusivity to Jordanians\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"range of backgrounds for 10-24 year old Jordanians\", \"status\": \"supported\", \"evidence_ids\": [34]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 393,
+      "completion_tokens": 194,
+      "total_tokens": 587,
+      "cost": 0.000166155,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 180,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000166155,
+        "upstream_inference_prompt_cost": 3.8115e-05,
+        "upstream_inference_completions_cost": 0.00012804
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738085-zgD5GeHry2wxApxPg7G0",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 1.8,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            34
+          ],
+          "rationale": "The child assessment for dev00224-gen-0 correctly notes that the evidence does not establish exclusivity to Jordanians, while dev00224-gen-1 confirms that the centre works with young 10-24 year old Jordanians from a range of backgrounds. Since the parent claim requires both exclusivity and a range of backgrounds, only the latter is supported by the evidence (ID 34). Thus, the claim is partially supported by the cited evidence.",
+          "audit": [
+            {
+              "component": "exclusivity to Jordanians",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "range of backgrounds for 10-24 year old Jordanians",
+              "status": "supported",
+              "evidence_ids": [
+                34
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [34], \"rationale\": \"The child assessment for dev00224-gen-0 correctly notes that the evidence does not establish exclusivity to Jordanians, while dev00224-gen-1 confirms that the centre works with young 10-24 year old Jordanians from a range of backgrounds. Since the parent claim requires both exclusivity and a range of backgrounds, only the latter is supported by the evidence (ID 34). Thus, the claim is partially supported by the cited evidence.\", \"audit\": [{\"component\": \"exclusivity to Jordanians\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"range of backgrounds for 10-24 year old Jordanians\", \"status\": \"supported\", \"evidence_ids\": [34]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 393,
+          "completion_tokens": 194,
+          "total_tokens": 587,
+          "cost": 0.000166155,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 180,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000166155,
+            "upstream_inference_prompt_cost": 3.8115e-05,
+            "upstream_inference_completions_cost": 0.00012804
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738085-zgD5GeHry2wxApxPg7G0",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 1.8,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    34
+  ]
+}

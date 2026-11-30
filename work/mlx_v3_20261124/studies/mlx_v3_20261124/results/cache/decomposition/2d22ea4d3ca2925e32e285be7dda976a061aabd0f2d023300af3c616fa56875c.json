@@ -1,0 +1,143 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04063"
+  },
+  "cache_key_hash": "2d22ea4d3ca2925e32e285be7dda976a061aabd0f2d023300af3c616fa56875c",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Dick Parsons was a director on the Time Warner board in 1991.",
+        "source_span": "already a director on the board since 1991",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": false
+      },
+      {
+        "id": "2",
+        "text": "Dick Parsons was still a director on the Time Warner board in 1995.",
+        "source_span": "already a director on the board since 1991",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": false
+      },
+      {
+        "id": "3",
+        "text": "Dick Parsons was hired as Time Warner president in 1995.",
+        "source_span": "was hired as Time Warner president in 1995",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": false
+      },
+      {
+        "id": "4",
+        "text": "Gerald Levin was Chairman and CEO of Time Warner at the time of Dick Parsons' 1995 hiring as Time Warner president.",
+        "source_span": "Chairman and CEO Gerald Levin",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": false
+      },
+      {
+        "id": "5",
+        "text": "The operational heads of the divisions (the claim does not specify which divisions) continued to report directly to Gerald Levin at the time of Dick Parsons' 1995 hiring as Time Warner president.",
+        "source_span": "the division operational heads continued to report directly to Chairman and CEO Gerald Levin",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": true
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Dick Parsons was a director on the Time Warner board in 1991.",
+          "source_span": "already a director on the board since 1991",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": false
+        },
+        {
+          "id": "2",
+          "text": "Dick Parsons was still a director on the Time Warner board in 1995.",
+          "source_span": "already a director on the board since 1991",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": false
+        },
+        {
+          "id": "3",
+          "text": "Dick Parsons was hired as Time Warner president in 1995.",
+          "source_span": "was hired as Time Warner president in 1995",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": false
+        },
+        {
+          "id": "4",
+          "text": "Gerald Levin was Chairman and CEO of Time Warner at the time of Dick Parsons' 1995 hiring as Time Warner president.",
+          "source_span": "Chairman and CEO Gerald Levin",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": false
+        },
+        {
+          "id": "5",
+          "text": "The operational heads of the divisions (the claim does not specify which divisions) continued to report directly to Gerald Levin at the time of Dick Parsons' 1995 hiring as Time Warner president.",
+          "source_span": "the division operational heads continued to report directly to Chairman and CEO Gerald Levin",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": true
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"Dick Parsons was a director on the Time Warner board in 1991.\",\n      \"source_span\": \"already a director on the board since 1991\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"TEMPORAL\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"Dick Parsons was still a director on the Time Warner board in 1995.\",\n      \"source_span\": \"already a director on the board since 1991\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"TEMPORAL\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"Dick Parsons was hired as Time Warner president in 1995.\",\n      \"source_span\": \"was hired as Time Warner president in 1995\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"TEMPORAL\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"id\": \"4\",\n      \"text\": \"Gerald Levin was Chairman and CEO of Time Warner at the time of Dick Parsons' 1995 hiring as Time Warner president.\",\n      \"source_span\": \"Chairman and CEO Gerald Levin\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"TEMPORAL\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"id\": \"5\",\n      \"text\": \"The operational heads of the divisions (the claim does not specify which divisions) continued to report directly to Gerald Levin at the time of Dick Parsons' 1995 hiring as Time Warner president.\",\n      \"source_span\": \"the division operational heads continued to report directly to Chairman and CEO Gerald Levin\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"TEMPORAL\",\n      \"unresolved_reference\": true\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 507,
+      "completion_tokens": 8839,
+      "total_tokens": 9346,
+      "cost": 0.005932605,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005932605,
+        "upstream_inference_prompt_cost": 9.8865e-05,
+        "upstream_inference_completions_cost": 0.00583374
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8394,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795574971-edqkL3RyGSZBUFvzWM5n",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 33.924,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

@@ -1,0 +1,185 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_openrouter_dev349",
+    "condition": "J6",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04117"
+  },
+  "cache_key_hash": "c42c77fb2b83639aa678b8b5f50d9d15034b92fa61d97bc71f40114665c59b78",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        18,
+        90
+      ],
+      "rationale": "The evidence establishes that he was manager until December 1977 and then left to act as advisor to the Saudi Arabian national team, supporting the December departure and the advisory post. However, no cited evidence establishes that the post was financially lucrative, so the parent claim is only partially supported.",
+      "audit": [
+        {
+          "component": "He stepped down in December",
+          "status": "supported",
+          "evidence_ids": [
+            18,
+            90
+          ]
+        },
+        {
+          "component": "to take up the post as advisor to the Saudi Arabia national football team",
+          "status": "supported",
+          "evidence_ids": [
+            18,
+            90
+          ]
+        },
+        {
+          "component": "The post was financially lucrative",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[18,90],\"rationale\":\"The evidence establishes that he was manager until December 1977 and then left to act as advisor to the Saudi Arabian national team, supporting the December departure and the advisory post. However, no cited evidence establishes that the post was financially lucrative, so the parent claim is only partially supported.\",\"audit\":[{\"component\":\"He stepped down in December\",\"status\":\"supported\",\"evidence_ids\":[18,90]},{\"component\":\"to take up the post as advisor to the Saudi Arabia national football team\",\"status\":\"supported\",\"evidence_ids\":[18,90]},{\"component\":\"The post was financially lucrative\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1075,
+      "completion_tokens": 664,
+      "total_tokens": 1739,
+      "cost": 0.0011193,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0011193,
+        "upstream_inference_prompt_cost": 0.0003225,
+        "upstream_inference_completions_cost": 0.0007968
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 513,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795732426-6BOFEVtwEmJVgy6Y2khy",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.672,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            18,
+            90
+          ],
+          "rationale": "The evidence establishes that he was manager until December 1977 and then left to act as advisor to the Saudi Arabian national team, supporting the December departure and the advisory post. However, no cited evidence establishes that the post was financially lucrative, so the parent claim is only partially supported.",
+          "audit": [
+            {
+              "component": "He stepped down in December",
+              "status": "supported",
+              "evidence_ids": [
+                18,
+                90
+              ]
+            },
+            {
+              "component": "to take up the post as advisor to the Saudi Arabia national football team",
+              "status": "supported",
+              "evidence_ids": [
+                18,
+                90
+              ]
+            },
+            {
+              "component": "The post was financially lucrative",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[18,90],\"rationale\":\"The evidence establishes that he was manager until December 1977 and then left to act as advisor to the Saudi Arabian national team, supporting the December departure and the advisory post. However, no cited evidence establishes that the post was financially lucrative, so the parent claim is only partially supported.\",\"audit\":[{\"component\":\"He stepped down in December\",\"status\":\"supported\",\"evidence_ids\":[18,90]},{\"component\":\"to take up the post as advisor to the Saudi Arabia national football team\",\"status\":\"supported\",\"evidence_ids\":[18,90]},{\"component\":\"The post was financially lucrative\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 1075,
+          "completion_tokens": 664,
+          "total_tokens": 1739,
+          "cost": 0.0011193,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0011193,
+            "upstream_inference_prompt_cost": 0.0003225,
+            "upstream_inference_completions_cost": 0.0007968
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 513,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Parasail",
+        "endpoint_id": "gen-1795732426-6BOFEVtwEmJVgy6Y2khy",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.672,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    16,
+    18,
+    19,
+    41,
+    56,
+    59,
+    65,
+    78,
+    88,
+    90,
+    91,
+    102,
+    126
+  ]
+}

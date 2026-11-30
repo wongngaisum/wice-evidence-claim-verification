@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00704"
+  },
+  "cache_key_hash": "7b14ce1323bad6b40c7b48324e6f84ab10c3aabab078c7f731649596eb2aa137",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Mars also performed a shortened version of the song as part of his Super Bowl XLVIII halftime show.",
+        "source_span": "Mars also performed a shortened version of the song as part of his Super Bowl XLVIII halftime show",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "Mars performed with a reference to The Isley Brothers' \"Shout\".",
+        "source_span": "with a reference to The Isley Brothers' \"Shout\"",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "Mars performed with the James Brown-inspired choreography.",
+        "source_span": "the James Brown-inspired choreography",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Mars also performed a shortened version of the song as part of his Super Bowl XLVIII halftime show.",
+          "source_span": "Mars also performed a shortened version of the song as part of his Super Bowl XLVIII halftime show",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "Mars performed with a reference to The Isley Brothers' \"Shout\".",
+          "source_span": "with a reference to The Isley Brothers' \"Shout\"",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "Mars performed with the James Brown-inspired choreography.",
+          "source_span": "the James Brown-inspired choreography",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"Mars also performed a shortened version of the song as part of his Super Bowl XLVIII halftime show.\",\n      \"source_span\": \"Mars also performed a shortened version of the song as part of his Super Bowl XLVIII halftime show\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"Mars performed with a reference to The Isley Brothers' \\\"Shout\\\".\",\n      \"source_span\": \"with a reference to The Isley Brothers' \\\"Shout\\\"\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"Mars performed with the James Brown-inspired choreography.\",\n      \"source_span\": \"the James Brown-inspired choreography\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 130,
+      "completion_tokens": 6620,
+      "total_tokens": 6750,
+      "cost": 0.00466,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00466,
+        "upstream_inference_prompt_cost": 2.6e-05,
+        "upstream_inference_completions_cost": 0.004634
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6371,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795668042-zE1zPlbhCLkb7ji4iBVW",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 32.552,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

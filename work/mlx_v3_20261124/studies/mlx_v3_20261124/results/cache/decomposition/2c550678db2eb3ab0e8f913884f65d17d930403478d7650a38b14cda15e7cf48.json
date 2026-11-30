@@ -1,0 +1,91 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00782"
+  },
+  "cache_key_hash": "2c550678db2eb3ab0e8f913884f65d17d930403478d7650a38b14cda15e7cf48",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Gauthe was later jailed for violating the Texas sex offender registration law.",
+        "source_span": "Gauthe was later jailed for violating the Texas sex offender registration law",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "Gauthe was released in April 2010.",
+        "source_span": "released in April 2010",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Gauthe was later jailed for violating the Texas sex offender registration law.",
+          "source_span": "Gauthe was later jailed for violating the Texas sex offender registration law",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "Gauthe was released in April 2010.",
+          "source_span": "released in April 2010",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"Gauthe was later jailed for violating the Texas sex offender registration law.\",\n      \"source_span\": \"Gauthe was later jailed for violating the Texas sex offender registration law\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"Gauthe was released in April 2010.\",\n      \"source_span\": \"released in April 2010\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 109,
+      "completion_tokens": 5665,
+      "total_tokens": 5774,
+      "cost": 0.003760155,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003760155,
+        "upstream_inference_prompt_cost": 2.1255e-05,
+        "upstream_inference_completions_cost": 0.0037389
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5507,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795527359-TS069dhr1BQIJRzHQT89",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 30.922,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

@@ -1,0 +1,105 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00418"
+  },
+  "cache_key_hash": "0568e2ff8867e041f999d7cfd4efa024dba7db7c1c4152a595ae6e367ed148fa",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "In 1890, Dr. Alexander Bondurant rallied Ole Miss students to help form an athletic department.",
+        "source_span": "In 1890, Dr. Alexander Bondurant, later the dean of the Ole Miss Graduate School, rallied Ole Miss students to help form an athletic department",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "Dr. Alexander Bondurant was later the dean of the Ole Miss Graduate School.",
+        "source_span": "Dr. Alexander Bondurant, later the dean of the Ole Miss Graduate School",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "An athletic department was to encompass the sports of football, baseball and tennis.",
+        "source_span": "an athletic department to encompass the sports of football, baseball and tennis",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "In 1890, Dr. Alexander Bondurant rallied Ole Miss students to help form an athletic department.",
+          "source_span": "In 1890, Dr. Alexander Bondurant, later the dean of the Ole Miss Graduate School, rallied Ole Miss students to help form an athletic department",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "Dr. Alexander Bondurant was later the dean of the Ole Miss Graduate School.",
+          "source_span": "Dr. Alexander Bondurant, later the dean of the Ole Miss Graduate School",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "An athletic department was to encompass the sports of football, baseball and tennis.",
+          "source_span": "an athletic department to encompass the sports of football, baseball and tennis",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"In 1890, Dr. Alexander Bondurant rallied Ole Miss students to help form an athletic department.\",\n      \"source_span\": \"In 1890, Dr. Alexander Bondurant, later the dean of the Ole Miss Graduate School, rallied Ole Miss students to help form an athletic department\"\n    ,\n    \"entities_resolved\":  false\n  ,\n    \"logical_relation\":  \"CONJUNCTION\"\n  },\n    {\n      \"id\":  \"2\",\n      \"text\": \"Dr. Alexander Bondurant was later the dean of the Ole Miss Graduate School.\",\n      \"source_span\": \"Dr. Alexander Bondurant, later the dean of the Ole Miss Graduate School\"\n    ,\n    \"entities_resolved\":  false\n  ,\n    \"logical_relation\":  \"CONJUNCTION\"\n  },\n    {\n      \"id\":  \"3\",\n      \"text\": \"An athletic department was to encompass the sports of football, baseball and tennis.\",\n      \"source_span\": \"an athletic department to encompass the sports of football, baseball and tennis\"\n    ,\n    \"entities_resolved\":  false\n  ,\n    \"logical_relation\":  \"CONJUNCTION\"\n  }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 131,
+      "completion_tokens": 7106,
+      "total_tokens": 7237,
+      "cost": 0.004715505,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004715505,
+        "upstream_inference_prompt_cost": 2.5545e-05,
+        "upstream_inference_completions_cost": 0.00468996
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6823,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795526053-L6E2qSGfgZVpcw71ysAq",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 37.445,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

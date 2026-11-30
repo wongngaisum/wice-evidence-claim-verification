@@ -1,0 +1,130 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J6_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00617"
+  },
+  "cache_key_hash": "2cad37436acb1bea2e6bfc03a6c9c1e9d48f7d4b3216b97cacb23ac3efe7124e",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        11
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [11] identifies \"Bo$$\" as a hip-hop banger, supporting the hip hop component and implying it is a song. However, no shown evidence establishes that \"Boss\" is dance-pop or R&B; [7] only uses \"boss status\" figuratively. Thus only part of the parent claim is supported."
+    },
+    "raw": "{\"evidence_ids\": [11], \"label\": \"partially_supported\", \"rationale\": \"Evidence [11] identifies \\\"Bo$$\\\" as a hip-hop banger, supporting the hip hop component and implying it is a song. However, no shown evidence establishes that \\\"Boss\\\" is dance-pop or R&B; [7] only uses \\\"boss status\\\" figuratively. Thus only part of the parent claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 616,
+      "completion_tokens": 575,
+      "total_tokens": 1191,
+      "cost": 0.000353217,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000353217,
+        "upstream_inference_prompt_cost": 2.7192e-05,
+        "upstream_inference_completions_cost": 0.000326025
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 484,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795740915-b0oXxys5Uz4hwW7ALxi6",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.274,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            11
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [11] identifies \"Bo$$\" as a hip-hop banger, supporting the hip hop component and implying it is a song. However, no shown evidence establishes that \"Boss\" is dance-pop or R&B; [7] only uses \"boss status\" figuratively. Thus only part of the parent claim is supported."
+        },
+        "raw": "{\"evidence_ids\": [11], \"label\": \"partially_supported\", \"rationale\": \"Evidence [11] identifies \\\"Bo$$\\\" as a hip-hop banger, supporting the hip hop component and implying it is a song. However, no shown evidence establishes that \\\"Boss\\\" is dance-pop or R&B; [7] only uses \\\"boss status\\\" figuratively. Thus only part of the parent claim is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 616,
+          "completion_tokens": 575,
+          "total_tokens": 1191,
+          "cost": 0.000353217,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000353217,
+            "upstream_inference_prompt_cost": 2.7192e-05,
+            "upstream_inference_completions_cost": 0.000326025
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 484,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795740915-b0oXxys5Uz4hwW7ALxi6",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.274,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    7,
+    11,
+    0,
+    8,
+    4,
+    5
+  ]
+}

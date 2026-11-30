@@ -1,0 +1,85 @@
+{
+  "cache_key": {
+    "experiment_id": "L3_openrouter_dev349",
+    "condition": "L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03528"
+  },
+  "cache_key_hash": "a7ab62b682364f0c3e83c7195e852ef50f1d1cb28ac383b18680d9743ae8af77",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        3,
+        17,
+        18,
+        19
+      ],
+      "rationale": "The evidence shows Netflix streaming activity in 2013 and that Adventure Time was among titles added to Netflix, but it does not explicitly establish that “Season 1” was released on Netflix in 2013."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [3, 17, 18, 19]  , \"rationale\": \"The evidence shows Netflix streaming activity in 2013 and that Adventure Time was among titles added to Netflix, but it does not explicitly establish that “Season 1” was released on Netflix in 2013.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 657,
+      "completion_tokens": 10731,
+      "total_tokens": 11388,
+      "cost": 0.008609203,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 227,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.008609203,
+        "upstream_inference_prompt_cost": 2.4403e-05,
+        "upstream_inference_completions_cost": 0.0085848
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 10655,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "OpenInference",
+    "endpoint_id": "gen-1795535028-hZeqr0xuGBxo3DcjFJs5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 49.067,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    54,
+    55,
+    56,
+    2,
+    3,
+    4,
+    17,
+    18,
+    19,
+    57,
+    58,
+    50,
+    51,
+    52
+  ]
+}

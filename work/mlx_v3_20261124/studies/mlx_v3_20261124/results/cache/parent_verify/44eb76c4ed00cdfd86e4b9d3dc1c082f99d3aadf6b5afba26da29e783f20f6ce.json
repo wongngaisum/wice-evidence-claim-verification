@@ -1,0 +1,76 @@
+{
+  "cache_key_hash": "44eb76c4ed00cdfd86e4b9d3dc1c082f99d3aadf6b5afba26da29e783f20f6ce",
+  "cache_key": {
+    "experiment_id": "J3_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J3_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01220"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        6,
+        5,
+        17
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [6] establishes that DuVall joined in 2006 after Layne Staley's death, and [5] identifies him as singer/guitarist, but it does not explicitly establish that he took over as full-time lead vocalist. [17] mentions a tour but does not date it to 2006. Thus the claim is only partially supported."
+    },
+    "raw": "{\"evidence_ids\":[6,5,17],\"label\":\"partially_supported\",\"rationale\":\"Evidence [6] establishes that DuVall joined in 2006 after Layne Staley's death, and [5] identifies him as singer/guitarist, but it does not explicitly establish that he took over as full-time lead vocalist. [17] mentions a tour but does not date it to 2006. Thus the claim is only partially supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 611,
+      "completion_tokens": 3003,
+      "total_tokens": 3614,
+      "cost": 0.002840175,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002840175,
+        "upstream_inference_prompt_cost": 0.000137475,
+        "upstream_inference_completions_cost": 0.0027027
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2905,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "DigitalOcean",
+    "endpoint_id": "gen-1795734005-oZlrJoSMpiLUnBZO6tvv",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.413,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    6,
+    17,
+    3,
+    0,
+    5
+  ]
+}

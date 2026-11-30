@@ -1,0 +1,189 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev03920"
+  },
+  "cache_key_hash": "e96100f10c060db6e9d61a4f6a84a9fd6099ac0a0da1b9de9aee9257bc27127d",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        171,
+        172,
+        173,
+        71,
+        69
+      ],
+      "rationale": "The child assessments collectively cover the parent claim's components: (1) Glossopteris discoveries in Australia, New Zealand, Africa, and India are supported by evidence [171], (2) the subclaim that Glossopteris discoveries supported a warm Antarctic climate is only partially supported, as evidence [172] confirms a mild Permian climate for trees but [173] does not explicitly state Antarctica's climate supported trees, and (3) the subclaim that Antarctica was united to other landmasses is supported by evidence [71] and [171][69]. However, the parent claim's temporal/causal relation ('which supported not only that the climate... but that Antarctica itself was united...') is not fully justified by the evidence, as the causal link between Glossopteris discoveries and Antarctic climate warmth is not explicitly established. Thus, the parent claim is partially supported by the cited evidence.",
+      "audit": [
+        {
+          "component": "Discoveries of the fossil plant 'Glossopteris' also occur in Australia, New Zealand, Africa, India.",
+          "status": "supported",
+          "evidence_ids": [
+            171
+          ]
+        },
+        {
+          "component": "Discoveries of the fossil plant 'Glossopteris' supported that the climate of Antarctica once was warm enough to support trees.",
+          "status": "partially_supported",
+          "evidence_ids": [
+            172,
+            173
+          ]
+        },
+        {
+          "component": "Discoveries of the fossil plant 'Glossopteris' supported that Antarctica itself was united to the other landmasses.",
+          "status": "supported",
+          "evidence_ids": [
+            71,
+            69,
+            171
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [171, 172, 173, 71, 69], \"rationale\": \"The child assessments collectively cover the parent claim's components: (1) Glossopteris discoveries in Australia, New Zealand, Africa, and India are supported by evidence [171], (2) the subclaim that Glossopteris discoveries supported a warm Antarctic climate is only partially supported, as evidence [172] confirms a mild Permian climate for trees but [173] does not explicitly state Antarctica's climate supported trees, and (3) the subclaim that Antarctica was united to other landmasses is supported by evidence [71] and [171][69]. However, the parent claim's temporal/causal relation ('which supported not only that the climate... but that Antarctica itself was united...') is not fully justified by the evidence, as the causal link between Glossopteris discoveries and Antarctic climate warmth is not explicitly established. Thus, the parent claim is partially supported by the cited evidence.\", \"audit\": [{\"component\": \"Discoveries of the fossil plant 'Glossopteris' also occur in Australia, New Zealand, Africa, India.\", \"status\": \"supported\", \"evidence_ids\": [171]}, {\"component\": \"Discoveries of the fossil plant 'Glossopteris' supported that the climate of Antarctica once was warm enough to support trees.\", \"status\": \"partially_supported\", \"evidence_ids\": [172, 173]}, {\"component\": \"Discoveries of the fossil plant 'Glossopteris' supported that Antarctica itself was united to the other landmasses.\", \"status\": \"supported\", \"evidence_ids\": [71, 69, 171]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 567,
+      "completion_tokens": 399,
+      "total_tokens": 966,
+      "cost": 0.00030231,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00030231,
+        "upstream_inference_prompt_cost": 6.291e-05,
+        "upstream_inference_completions_cost": 0.0002394
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738130-md6x12fwutTRdUFU2N9w",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.68,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            171,
+            172,
+            173,
+            71,
+            69
+          ],
+          "rationale": "The child assessments collectively cover the parent claim's components: (1) Glossopteris discoveries in Australia, New Zealand, Africa, and India are supported by evidence [171], (2) the subclaim that Glossopteris discoveries supported a warm Antarctic climate is only partially supported, as evidence [172] confirms a mild Permian climate for trees but [173] does not explicitly state Antarctica's climate supported trees, and (3) the subclaim that Antarctica was united to other landmasses is supported by evidence [71] and [171][69]. However, the parent claim's temporal/causal relation ('which supported not only that the climate... but that Antarctica itself was united...') is not fully justified by the evidence, as the causal link between Glossopteris discoveries and Antarctic climate warmth is not explicitly established. Thus, the parent claim is partially supported by the cited evidence.",
+          "audit": [
+            {
+              "component": "Discoveries of the fossil plant 'Glossopteris' also occur in Australia, New Zealand, Africa, India.",
+              "status": "supported",
+              "evidence_ids": [
+                171
+              ]
+            },
+            {
+              "component": "Discoveries of the fossil plant 'Glossopteris' supported that the climate of Antarctica once was warm enough to support trees.",
+              "status": "partially_supported",
+              "evidence_ids": [
+                172,
+                173
+              ]
+            },
+            {
+              "component": "Discoveries of the fossil plant 'Glossopteris' supported that Antarctica itself was united to the other landmasses.",
+              "status": "supported",
+              "evidence_ids": [
+                71,
+                69,
+                171
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [171, 172, 173, 71, 69], \"rationale\": \"The child assessments collectively cover the parent claim's components: (1) Glossopteris discoveries in Australia, New Zealand, Africa, and India are supported by evidence [171], (2) the subclaim that Glossopteris discoveries supported a warm Antarctic climate is only partially supported, as evidence [172] confirms a mild Permian climate for trees but [173] does not explicitly state Antarctica's climate supported trees, and (3) the subclaim that Antarctica was united to other landmasses is supported by evidence [71] and [171][69]. However, the parent claim's temporal/causal relation ('which supported not only that the climate... but that Antarctica itself was united...') is not fully justified by the evidence, as the causal link between Glossopteris discoveries and Antarctic climate warmth is not explicitly established. Thus, the parent claim is partially supported by the cited evidence.\", \"audit\": [{\"component\": \"Discoveries of the fossil plant 'Glossopteris' also occur in Australia, New Zealand, Africa, India.\", \"status\": \"supported\", \"evidence_ids\": [171]}, {\"component\": \"Discoveries of the fossil plant 'Glossopteris' supported that the climate of Antarctica once was warm enough to support trees.\", \"status\": \"partially_supported\", \"evidence_ids\": [172, 173]}, {\"component\": \"Discoveries of the fossil plant 'Glossopteris' supported that Antarctica itself was united to the other landmasses.\", \"status\": \"supported\", \"evidence_ids\": [71, 69, 171]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 567,
+          "completion_tokens": 399,
+          "total_tokens": 966,
+          "cost": 0.00030231,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00030231,
+            "upstream_inference_prompt_cost": 6.291e-05,
+            "upstream_inference_completions_cost": 0.0002394
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738130-md6x12fwutTRdUFU2N9w",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.68,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    69,
+    71,
+    171,
+    172,
+    173
+  ]
+}

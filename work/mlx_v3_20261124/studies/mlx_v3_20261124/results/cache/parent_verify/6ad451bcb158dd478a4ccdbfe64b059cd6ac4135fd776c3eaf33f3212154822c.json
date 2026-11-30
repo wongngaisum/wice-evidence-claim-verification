@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J1_openrouter_dev349",
+    "condition": "J1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02311"
+  },
+  "cache_key_hash": "6ad451bcb158dd478a4ccdbfe64b059cd6ac4135fd776c3eaf33f3212154822c",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The parent claim is a conjunction of two factual components: the men's team won the national student cup in 2019 and the women's team won the national student cup in 2019. Both child subclaims are only partially_supported, so the combined parent claim is not fully established. Because each subclaim has some support, the parent claim is partially_supported overall. No integer evidence IDs were provided in the input."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[],\"rationale\":\"The parent claim is a conjunction of two factual components: the men's team won the national student cup in 2019 and the women's team won the national student cup in 2019. Both child subclaims are only partially_supported, so the combined parent claim is not fully established. Because each subclaim has some support, the parent claim is partially_supported overall. No integer evidence IDs were provided in the input.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 325,
+      "completion_tokens": 1430,
+      "total_tokens": 1755,
+      "cost": 0.0007254,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0007254,
+        "upstream_inference_prompt_cost": 3.9e-05,
+        "upstream_inference_completions_cost": 0.0006864
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1325,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795706921-nmSQQcLFo4TitqLTwf1M",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.089,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The parent claim is a conjunction of two factual components: the men's team won the national student cup in 2019 and the women's team won the national student cup in 2019. Both child subclaims are only partially_supported, so the combined parent claim is not fully established. Because each subclaim has some support, the parent claim is partially_supported overall. No integer evidence IDs were provided in the input."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[],\"rationale\":\"The parent claim is a conjunction of two factual components: the men's team won the national student cup in 2019 and the women's team won the national student cup in 2019. Both child subclaims are only partially_supported, so the combined parent claim is not fully established. Because each subclaim has some support, the parent claim is partially_supported overall. No integer evidence IDs were provided in the input.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 325,
+          "completion_tokens": 1430,
+          "total_tokens": 1755,
+          "cost": 0.0007254,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0007254,
+            "upstream_inference_prompt_cost": 3.9e-05,
+            "upstream_inference_completions_cost": 0.0006864
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1325,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "River",
+        "endpoint_id": "gen-1795706921-nmSQQcLFo4TitqLTwf1M",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 10.089,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

@@ -1,0 +1,75 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_dev349",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02670"
+  },
+  "cache_key_hash": "781e518641c7edb79723ce695fb4c47effd99f9da11710ac08500e9dbae6b365",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        30,
+        29,
+        31
+      ],
+      "rationale": "Evidence supports high speed and a fighter-jet-like maneuver, but does not establish that controllers initially thought it was a military fighter."
+    },
+    "raw": "{ \"label\": \"partially_supported\" \n  , \"evidence_ids\": [30, 29, 31] \n  , \"rationale\": \"Evidence supports high speed and a fighter-jet-like maneuver, but does not establish that controllers initially thought it was a military fighter.\" \n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 350,
+      "completion_tokens": 762,
+      "total_tokens": 1112,
+      "cost": 0.00057117,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00057117,
+        "upstream_inference_prompt_cost": 6.825e-05,
+        "upstream_inference_completions_cost": 0.00050292
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 698,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795529480-zeO5vf2p6lRXdfrfhknJ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.828,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    30,
+    27,
+    29,
+    63,
+    31
+  ]
+}

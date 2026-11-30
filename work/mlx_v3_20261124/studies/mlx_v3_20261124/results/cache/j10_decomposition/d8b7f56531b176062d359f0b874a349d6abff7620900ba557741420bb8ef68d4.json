@@ -1,0 +1,137 @@
+{
+  "parent_id": "dev01275",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "prompt": "Decompose the original claim into a minimal set of independently verifiable statements that together preserve its entire meaning. Work from the claim alone. Never add facts. In each subclaim's text, keep the original relation explicit, including its arguments, direction, polarity, modality, attribution and scope. A relation tag alone is insufficient.\nFor a causal statement, retain the asserted link from cause to effect in one statement. Separate statements that its endpoints occurred do not cover the causal assertion. For temporal statements, keep the events and their ordering, duration, or date anchor together. Do not infer a date that the claim leaves unspecified. For conditionals, retain the antecedent and consequent together and preserve distinctions such as \"if\", \"only if\", and \"unless\". Do not assert either side as an unconditional fact. Preserve disjunctions and negation as written. Do not invent any causal, temporal or conditional link in a claim that lacks it.\nSplit independent facts where useful. If splitting would weaken or change a relation, keep the linked clause intact, even if the result is one unit. Give each unit a logical_relation tag and a verbatim, contiguous source_span from the parent. Recheck that the units jointly cover the original claim before returning JSON.\n\nCLAIM: Three weeks before election day, Bender gave birth to her second daughter in October 2013.",
+  "response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Bender gave birth to her second daughter in October 2013.",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "TEMPORAL",
+          "source_span": "Bender gave birth to her second daughter in October 2013",
+          "text": "Bender gave birth to her second daughter in October 2013."
+        },
+        {
+          "context_anchor": "Three weeks before election day, Bender gave birth to her second daughter.",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "TEMPORAL",
+          "source_span": "Three weeks before election day, Bender gave birth to her second daughter",
+          "text": "Three weeks before election day, Bender gave birth to her second daughter."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Bender gave birth to her second daughter in October 2013.\",\n      \"entities_resolved\": false,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"Bender gave birth to her second daughter in October 2013\"\n    ,\n      \"text\": \"Bender gave birth to her second daughter in October 2013.\"\n    },\n    {\n      \"context_anchor\": \"Three weeks before election day, Bender gave birth to her second daughter.\",\n      \"entities_resolved\": false,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"Three weeks before election day, Bender gave birth to her second daughter\"\n    ,\n      \"text\": \"Three weeks before election day, Bender gave birth to her second daughter.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 305,
+      "completion_tokens": 5591,
+      "total_tokens": 5896,
+      "cost": 0.003177204,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003177204,
+        "upstream_inference_prompt_cost": 7.107e-06,
+        "upstream_inference_completions_cost": 0.003170097
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5372,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795762935-27pteOZ9QqPo4Gmg4ifa",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 22.098,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "hierarchical_call_log": [
+      {
+        "phase": "initial",
+        "response": {
+          "parsed": {
+            "subclaims": [
+              {
+                "context_anchor": "Bender gave birth to her second daughter in October 2013.",
+                "entities_resolved": false,
+                "id": "sc1",
+                "logical_relation": "TEMPORAL",
+                "source_span": "Bender gave birth to her second daughter in October 2013",
+                "text": "Bender gave birth to her second daughter in October 2013."
+              },
+              {
+                "context_anchor": "Three weeks before election day, Bender gave birth to her second daughter.",
+                "entities_resolved": false,
+                "id": "sc2",
+                "logical_relation": "TEMPORAL",
+                "source_span": "Three weeks before election day, Bender gave birth to her second daughter",
+                "text": "Three weeks before election day, Bender gave birth to her second daughter."
+              }
+            ]
+          },
+          "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Bender gave birth to her second daughter in October 2013.\",\n      \"entities_resolved\": false,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"Bender gave birth to her second daughter in October 2013\"\n    ,\n      \"text\": \"Bender gave birth to her second daughter in October 2013.\"\n    },\n    {\n      \"context_anchor\": \"Three weeks before election day, Bender gave birth to her second daughter.\",\n      \"entities_resolved\": false,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"Three weeks before election day, Bender gave birth to her second daughter\"\n    ,\n      \"text\": \"Three weeks before election day, Bender gave birth to her second daughter.\"\n    }\n  ]\n}",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 305,
+            "completion_tokens": 5591,
+            "total_tokens": 5896,
+            "cost": 0.003177204,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 256,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": 0.003177204,
+              "upstream_inference_prompt_cost": 7.107e-06,
+              "upstream_inference_completions_cost": 0.003170097
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 5372,
+              "image_tokens": 0,
+              "audio_tokens": 0
+            }
+          },
+          "provider": "Wafer",
+          "endpoint_id": "gen-1795762935-27pteOZ9QqPo4Gmg4ifa",
+          "model": "deepseek/deepseek-v4.1-flash",
+          "latency_s": 22.098,
+          "validation_error": null,
+          "request_max_tokens": 16384,
+          "reasoning_effort": null,
+          "request_body_keys": [
+            "max_tokens",
+            "messages",
+            "model",
+            "provider",
+            "response_format",
+            "temperature"
+          ]
+        }
+      }
+    ],
+    "attempt_count": 1
+  },
+  "errors": [],
+  "success": true
+}

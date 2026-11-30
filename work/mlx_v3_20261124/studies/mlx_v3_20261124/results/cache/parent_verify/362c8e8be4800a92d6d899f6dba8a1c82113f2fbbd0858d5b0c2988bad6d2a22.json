@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01275"
+  },
+  "cache_key_hash": "362c8e8be4800a92d6d899f6dba8a1c82113f2fbbd0858d5b0c2988bad6d2a22",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        8,
+        26
+      ],
+      "rationale": "Evidence [8] establishes Bender welcomed a baby girl one month before election, and [26] establishes an earlier daughter Alice, but the evidence does not establish the birth was three weeks before election day or in October 2013."
+    },
+    "raw": "{ \"label\": \"partially_supported\" , \"evidence_ids\": [8, 26] , \"rationale\": \"Evidence [8] establishes Bender welcomed a baby girl one month before election, and [26] establishes an earlier daughter Alice, but the evidence does not establish the birth was three weeks before election day or in October 2013.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 316,
+      "completion_tokens": 2372,
+      "total_tokens": 2688,
+      "cost": 0.00170056,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00170056,
+        "upstream_inference_prompt_cost": 4.016e-05,
+        "upstream_inference_completions_cost": 0.0016604
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2295,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795524495-JCLxxDBTbth8IYuPlC1l",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 17.231,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    8,
+    26,
+    0,
+    23,
+    45
+  ]
+}

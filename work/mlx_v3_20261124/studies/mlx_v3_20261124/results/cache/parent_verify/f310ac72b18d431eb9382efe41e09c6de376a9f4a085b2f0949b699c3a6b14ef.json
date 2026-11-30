@@ -1,0 +1,108 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03925"
+  },
+  "cache_key_hash": "f310ac72b18d431eb9382efe41e09c6de376a9f4a085b2f0949b699c3a6b14ef",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        11
+      ],
+      "rationale": "Evidence [11] confirms the seventh consecutive President's Trophy at the Atlanta Veterans' Day Parade, but no supplied evidence establishes that this occurred in 2016.",
+      "audit": [
+        {
+          "component": "Riverside Military Academy won",
+          "status": "supported",
+          "evidence_ids": [
+            11
+          ]
+        },
+        {
+          "component": "seventh consecutive",
+          "status": "supported",
+          "evidence_ids": [
+            11
+          ]
+        },
+        {
+          "component": "Atlanta Veterans Day",
+          "status": "supported",
+          "evidence_ids": [
+            11
+          ]
+        },
+        {
+          "component": "Presidents' Trophy",
+          "status": "supported",
+          "evidence_ids": [
+            11
+          ]
+        },
+        {
+          "component": "in 2016",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[11],\"rationale\":\"Evidence [11] confirms the seventh consecutive President's Trophy at the Atlanta Veterans' Day Parade, but no supplied evidence establishes that this occurred in 2016.\",\"audit\":[{\"component\":\"Riverside Military Academy won\",\"status\":\"supported\",\"evidence_ids\":[11]},{\"component\":\"seventh consecutive\",\"status\":\"supported\",\"evidence_ids\":[11]},{\"component\":\"Atlanta Veterans Day\",\"status\":\"supported\",\"evidence_ids\":[11]},{\"component\":\"Presidents' Trophy\",\"status\":\"supported\",\"evidence_ids\":[11]},{\"component\":\"in 2016\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 315,
+      "completion_tokens": 748,
+      "total_tokens": 1063,
+      "cost": 0.00051652,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00051652,
+        "upstream_inference_prompt_cost": 3.78e-05,
+        "upstream_inference_completions_cost": 0.00047872
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 605,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795535202-bbyDE45Y185aDfwVQD9c",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.625,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    11,
+    1,
+    7,
+    8,
+    14
+  ]
+}

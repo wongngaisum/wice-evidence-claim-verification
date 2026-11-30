@@ -1,0 +1,105 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03392"
+  },
+  "cache_key_hash": "a5bc3d1918e382654972525adb135eecfb63f1efbbc17b1a585b1dd3ecda36b2",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The announcement took place in Bayamon, Puerto Rico.",
+        "source_span": "The announcement took place in Bayamon, Puerto Rico",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL"
+      },
+      {
+        "id": "2",
+        "text": "Bayamon, Puerto Rico is the future home base of Puerto Rico FC.",
+        "source_span": "Bayamon, Puerto Rico; the future home base of Puerto Rico FC",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL"
+      },
+      {
+        "id": "3",
+        "text": "Puerto Rico FC is scheduled to begin its first season at Juan Ramon Loubriel Stadium in the 2016 fall season.",
+        "source_span": "Puerto Rico FC, scheduled to begin its first season at Juan Ramon Loubriel Stadium in the 2016 fall season",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The announcement took place in Bayamon, Puerto Rico.",
+          "source_span": "The announcement took place in Bayamon, Puerto Rico",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL"
+        },
+        {
+          "id": "2",
+          "text": "Bayamon, Puerto Rico is the future home base of Puerto Rico FC.",
+          "source_span": "Bayamon, Puerto Rico; the future home base of Puerto Rico FC",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL"
+        },
+        {
+          "id": "3",
+          "text": "Puerto Rico FC is scheduled to begin its first season at Juan Ramon Loubriel Stadium in the 2016 fall season.",
+          "source_span": "Puerto Rico FC, scheduled to begin its first season at Juan Ramon Loubriel Stadium in the 2016 fall season",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"The announcement took place in Bayamon, Puerto Rico.\",\n      \"source_span\": \"The announcement took place in Bayamon, Puerto Rico\"\n    ,\n    \"entities_resolved\":  false\n    ,\"logical_relation\": \"TEMPORAL\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"Bayamon, Puerto Rico is the future home base of Puerto Rico FC.\",\n      \"source_span\": \"Bayamon, Puerto Rico; the future home base of Puerto Rico FC\"\n    ,\n    \"entities_resolved\":  false\n    ,\"logical_relation\": \"TEMPORAL\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"Puerto Rico FC is scheduled to begin its first season at Juan Ramon Loubriel Stadium in the 2016 fall season.\",\n      \"source_span\": \"Puerto Rico FC, scheduled to begin its first season at Juan Ramon Loubriel Stadium in the 2016 fall season\"\n    ,\n    \"entities_resolved\":  true\n    ,\"logical_relation\": \"TEMPORAL\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 129,
+      "completion_tokens": 6521,
+      "total_tokens": 6650,
+      "cost": 0.003925887,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003925887,
+        "upstream_inference_prompt_cost": 1.3287e-05,
+        "upstream_inference_completions_cost": 0.0039126
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6259,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795585161-fXwSOgCts5CdQkIqZGir",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 36.052,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

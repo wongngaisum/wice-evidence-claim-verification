@@ -1,0 +1,100 @@
+{
+  "cache_key": {
+    "experiment_id": "L3_openrouter_dev349",
+    "condition": "L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03019"
+  },
+  "cache_key_hash": "2f4ef431904226f3b433bd3d1dea535a4bbdf1ea31bc4e93e2b77fdb9d6a2cd1",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        22,
+        23,
+        24,
+        26
+      ],
+      "rationale": "The evidence states that Mark England was appointed Team GB's Chef de Mission for the Rio 2016 Olympic Games, and the appointment is dated 29 April 2014. This establishes both the role and the appointment date in the claim.",
+      "audit": [
+        {
+          "component": "Chef de Mission of Team GB at the 2016 Olympics",
+          "status": "supported",
+          "evidence_ids": [
+            22,
+            24
+          ]
+        },
+        {
+          "component": "appointed on 29 April 2014",
+          "status": "supported",
+          "evidence_ids": [
+            23,
+            26
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [22, 23, 24, 26], \"rationale\": \"The evidence states that Mark England was appointed Team GB's Chef de Mission for the Rio 2016 Olympic Games, and the appointment is dated 29 April 2014. This establishes both the role and the appointment date in the claim.\", \"audit\": [{\"component\": \"Chef de Mission of Team GB at the 2016 Olympics\", \"status\": \"supported\", \"evidence_ids\": [22, 24]}, {\"component\": \"appointed on 29 April 2014\", \"status\": \"supported\", \"evidence_ids\": [23, 26]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 586,
+      "completion_tokens": 630,
+      "total_tokens": 1216,
+      "cost": 0.000856536,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000856536,
+        "upstream_inference_prompt_cost": 0.000100536,
+        "upstream_inference_completions_cost": 0.000756
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 481,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795534476-MoFTAKL1u4OcGrpodB4f",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.043,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    21,
+    22,
+    23,
+    0,
+    1,
+    2,
+    24,
+    25,
+    26,
+    3,
+    4
+  ]
+}

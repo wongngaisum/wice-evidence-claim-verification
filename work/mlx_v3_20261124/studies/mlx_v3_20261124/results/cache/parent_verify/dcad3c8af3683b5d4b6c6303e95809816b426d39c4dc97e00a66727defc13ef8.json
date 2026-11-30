@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_coverage_openrouter_dev349",
+    "condition": "J5_prompt_coverage",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04100"
+  },
+  "cache_key_hash": "dcad3c8af3683b5d4b6c6303e95809816b426d39c4dc97e00a66727defc13ef8",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        131,
+        32
+      ],
+      "rationale": "The parent claim has two factual components: (1) O'Sullivan was the defending champion, and (2) he decided not to compete this year. Child 0 correctly finds no support for component (1). Child 1 is only partially supported: the evidence shows withdrawal from one event and planned time off, but not a decision to sit out the entire year. Thus some but not all factual content of the parent claim is established, so the parent is partially_supported."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [131, 32], \"rationale\": \"The parent claim has two factual components: (1) O'Sullivan was the defending champion, and (2) he decided not to compete this year. Child 0 correctly finds no support for component (1). Child 1 is only partially supported: the evidence shows withdrawal from one event and planned time off, but not a decision to sit out the entire year. Thus some but not all factual content of the parent claim is established, so the parent is partially_supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 597,
+      "completion_tokens": 1497,
+      "total_tokens": 2094,
+      "cost": 0.000948648,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000948648,
+        "upstream_inference_prompt_cost": 5.0448e-05,
+        "upstream_inference_completions_cost": 0.0008982
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1374,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795738394-Bz84OdO7tFvglS48ASJ0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.002,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            131,
+            32
+          ],
+          "rationale": "The parent claim has two factual components: (1) O'Sullivan was the defending champion, and (2) he decided not to compete this year. Child 0 correctly finds no support for component (1). Child 1 is only partially supported: the evidence shows withdrawal from one event and planned time off, but not a decision to sit out the entire year. Thus some but not all factual content of the parent claim is established, so the parent is partially_supported."
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [131, 32], \"rationale\": \"The parent claim has two factual components: (1) O'Sullivan was the defending champion, and (2) he decided not to compete this year. Child 0 correctly finds no support for component (1). Child 1 is only partially supported: the evidence shows withdrawal from one event and planned time off, but not a decision to sit out the entire year. Thus some but not all factual content of the parent claim is established, so the parent is partially_supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 597,
+          "completion_tokens": 1497,
+          "total_tokens": 2094,
+          "cost": 0.000948648,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 266,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000948648,
+            "upstream_inference_prompt_cost": 5.0448e-05,
+            "upstream_inference_completions_cost": 0.0008982
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1374,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795738394-Bz84OdO7tFvglS48ASJ0",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 11.002,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    32,
+    131
+  ]
+}

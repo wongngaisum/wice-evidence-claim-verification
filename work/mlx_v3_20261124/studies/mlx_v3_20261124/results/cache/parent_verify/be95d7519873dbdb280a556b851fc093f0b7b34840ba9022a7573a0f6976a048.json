@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_coverage_openrouter_dev349",
+    "condition": "J5_prompt_coverage",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03910"
+  },
+  "cache_key_hash": "be95d7519873dbdb280a556b851fc093f0b7b34840ba9022a7573a0f6976a048",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        224,
+        11
+      ],
+      "rationale": "The two child subclaims jointly cover both parent components: regional planning boards and air quality control regulation boards for the county group. The cited evidence supports the existence/function of such boards and the nine-county grouping, but, as the child rationales note, it does not establish that the counties themselves elect those boards. Therefore some factual content is supported, while the 'elects boards' component remains unestablished."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [224, 11],\n  \"rationale\": \"The two child subclaims jointly cover both parent components: regional planning boards and air quality control regulation boards for the county group. The cited evidence supports the existence/function of such boards and the nine-county grouping, but, as the child rationales note, it does not establish that the counties themselves elect those boards. Therefore some factual content is supported, while the 'elects boards' component remains unestablished.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 408,
+      "completion_tokens": 1416,
+      "total_tokens": 1824,
+      "cost": 0.000891624,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000891624,
+        "upstream_inference_prompt_cost": 4.2024e-05,
+        "upstream_inference_completions_cost": 0.0008496
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1302,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795738361-MQF4c9tj11Wn1pbyAFhN",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.853,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            224,
+            11
+          ],
+          "rationale": "The two child subclaims jointly cover both parent components: regional planning boards and air quality control regulation boards for the county group. The cited evidence supports the existence/function of such boards and the nine-county grouping, but, as the child rationales note, it does not establish that the counties themselves elect those boards. Therefore some factual content is supported, while the 'elects boards' component remains unestablished."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [224, 11],\n  \"rationale\": \"The two child subclaims jointly cover both parent components: regional planning boards and air quality control regulation boards for the county group. The cited evidence supports the existence/function of such boards and the nine-county grouping, but, as the child rationales note, it does not establish that the counties themselves elect those boards. Therefore some factual content is supported, while the 'elects boards' component remains unestablished.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 408,
+          "completion_tokens": 1416,
+          "total_tokens": 1824,
+          "cost": 0.000891624,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000891624,
+            "upstream_inference_prompt_cost": 4.2024e-05,
+            "upstream_inference_completions_cost": 0.0008496
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1302,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795738361-MQF4c9tj11Wn1pbyAFhN",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 8.853,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    11,
+    224
+  ]
+}

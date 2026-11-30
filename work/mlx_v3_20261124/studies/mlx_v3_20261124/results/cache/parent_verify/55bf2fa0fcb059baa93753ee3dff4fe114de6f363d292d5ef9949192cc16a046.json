@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00971"
+  },
+  "cache_key_hash": "55bf2fa0fcb059baa93753ee3dff4fe114de6f363d292d5ef9949192cc16a046",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        4,
+        158,
+        160
+      ],
+      "rationale": "Evidence [4] and [158] indicate a state office building named 'Murray D. Van Wagoner Building,' and [160] identifies Murray D. Van Wagoner as a longtime state highway commissioner and governor, supporting a naming connection. However, the evidence does not establish that this is the Michigan Department of Transportation building in Lansing today, nor that the official name includes 'Transportation' as in the parent claim."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [4, 158, 160],\n  \"rationale\": \"Evidence [4] and [158] indicate a state office building named 'Murray D. Van Wagoner Building,' and [160] identifies Murray D. Van Wagoner as a longtime state highway commissioner and governor, supporting a naming connection. However, the evidence does not establish that this is the Michigan Department of Transportation building in Lansing today, nor that the official name includes 'Transportation' as in the parent claim.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 463,
+      "completion_tokens": 3474,
+      "total_tokens": 3937,
+      "cost": 0.002132089,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002132089,
+        "upstream_inference_prompt_cost": 4.7689e-05,
+        "upstream_inference_completions_cost": 0.0020844
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3353,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795733274-R5v55InJcE0Ok3HQBuFy",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 20.25,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            4,
+            158,
+            160
+          ],
+          "rationale": "Evidence [4] and [158] indicate a state office building named 'Murray D. Van Wagoner Building,' and [160] identifies Murray D. Van Wagoner as a longtime state highway commissioner and governor, supporting a naming connection. However, the evidence does not establish that this is the Michigan Department of Transportation building in Lansing today, nor that the official name includes 'Transportation' as in the parent claim."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [4, 158, 160],\n  \"rationale\": \"Evidence [4] and [158] indicate a state office building named 'Murray D. Van Wagoner Building,' and [160] identifies Murray D. Van Wagoner as a longtime state highway commissioner and governor, supporting a naming connection. However, the evidence does not establish that this is the Michigan Department of Transportation building in Lansing today, nor that the official name includes 'Transportation' as in the parent claim.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 463,
+          "completion_tokens": 3474,
+          "total_tokens": 3937,
+          "cost": 0.002132089,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002132089,
+            "upstream_inference_prompt_cost": 4.7689e-05,
+            "upstream_inference_completions_cost": 0.0020844
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3353,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795733274-R5v55InJcE0Ok3HQBuFy",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 20.25,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    4,
+    158,
+    160
+  ]
+}

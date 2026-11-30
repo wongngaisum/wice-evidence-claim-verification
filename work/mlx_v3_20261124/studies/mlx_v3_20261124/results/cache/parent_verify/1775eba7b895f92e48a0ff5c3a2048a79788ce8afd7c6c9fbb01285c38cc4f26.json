@@ -1,0 +1,171 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev01455"
+  },
+  "cache_key_hash": "1775eba7b895f92e48a0ff5c3a2048a79788ce8afd7c6c9fbb01285c38cc4f26",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        70
+      ],
+      "rationale": "The parent claim asserts that a specially created music score by Serge Besset is based on 'La Follia' by Arcangelo Corelli. The child assessments indicate: (1) the score is not by Serge Besset (dev01455-gen-0, evidence [70]), (2) the score is not established as being based on 'La Follia' (dev01455-gen-1, evidence [70]), and (3) while Corelli's authorship of 'La Follia' is supported (dev01455-gen-2, evidence [70]), this alone does not address the core claim about the specially created score by Besset. The evidence fails to support the parent claim in its entirety, as it does not establish the existence of a specially created score by Besset or its basis on 'La Follia'.",
+      "audit": [
+        {
+          "component": "The specially created music score is by Serge Besset.",
+          "status": "not_supported",
+          "evidence_ids": [
+            70
+          ]
+        },
+        {
+          "component": "The specially created music score is based on 'La Follia'.",
+          "status": "not_supported",
+          "evidence_ids": [
+            70
+          ]
+        },
+        {
+          "component": "'La Follia' is by Arcangelo Corelli.",
+          "status": "supported",
+          "evidence_ids": [
+            70
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [70], \"rationale\": \"The parent claim asserts that a specially created music score by Serge Besset is based on 'La Follia' by Arcangelo Corelli. The child assessments indicate: (1) the score is not by Serge Besset (dev01455-gen-0, evidence [70]), (2) the score is not established as being based on 'La Follia' (dev01455-gen-1, evidence [70]), and (3) while Corelli's authorship of 'La Follia' is supported (dev01455-gen-2, evidence [70]), this alone does not address the core claim about the specially created score by Besset. The evidence fails to support the parent claim in its entirety, as it does not establish the existence of a specially created score by Besset or its basis on 'La Follia'.\", \"audit\": [{\"component\": \"The specially created music score is by Serge Besset.\", \"status\": \"not_supported\", \"evidence_ids\": [70]}, {\"component\": \"The specially created music score is based on 'La Follia'.\", \"status\": \"not_supported\", \"evidence_ids\": [70]}, {\"component\": \"'La Follia' is by Arcangelo Corelli.\", \"status\": \"supported\", \"evidence_ids\": [70]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 461,
+      "completion_tokens": 313,
+      "total_tokens": 774,
+      "cost": 0.00025695,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00025695,
+        "upstream_inference_prompt_cost": 6.915e-05,
+        "upstream_inference_completions_cost": 0.0001878
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738098-WL9lg3qkeqT8E3aUvtXR",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.256,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            70
+          ],
+          "rationale": "The parent claim asserts that a specially created music score by Serge Besset is based on 'La Follia' by Arcangelo Corelli. The child assessments indicate: (1) the score is not by Serge Besset (dev01455-gen-0, evidence [70]), (2) the score is not established as being based on 'La Follia' (dev01455-gen-1, evidence [70]), and (3) while Corelli's authorship of 'La Follia' is supported (dev01455-gen-2, evidence [70]), this alone does not address the core claim about the specially created score by Besset. The evidence fails to support the parent claim in its entirety, as it does not establish the existence of a specially created score by Besset or its basis on 'La Follia'.",
+          "audit": [
+            {
+              "component": "The specially created music score is by Serge Besset.",
+              "status": "not_supported",
+              "evidence_ids": [
+                70
+              ]
+            },
+            {
+              "component": "The specially created music score is based on 'La Follia'.",
+              "status": "not_supported",
+              "evidence_ids": [
+                70
+              ]
+            },
+            {
+              "component": "'La Follia' is by Arcangelo Corelli.",
+              "status": "supported",
+              "evidence_ids": [
+                70
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [70], \"rationale\": \"The parent claim asserts that a specially created music score by Serge Besset is based on 'La Follia' by Arcangelo Corelli. The child assessments indicate: (1) the score is not by Serge Besset (dev01455-gen-0, evidence [70]), (2) the score is not established as being based on 'La Follia' (dev01455-gen-1, evidence [70]), and (3) while Corelli's authorship of 'La Follia' is supported (dev01455-gen-2, evidence [70]), this alone does not address the core claim about the specially created score by Besset. The evidence fails to support the parent claim in its entirety, as it does not establish the existence of a specially created score by Besset or its basis on 'La Follia'.\", \"audit\": [{\"component\": \"The specially created music score is by Serge Besset.\", \"status\": \"not_supported\", \"evidence_ids\": [70]}, {\"component\": \"The specially created music score is based on 'La Follia'.\", \"status\": \"not_supported\", \"evidence_ids\": [70]}, {\"component\": \"'La Follia' is by Arcangelo Corelli.\", \"status\": \"supported\", \"evidence_ids\": [70]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 461,
+          "completion_tokens": 313,
+          "total_tokens": 774,
+          "cost": 0.00025695,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00025695,
+            "upstream_inference_prompt_cost": 6.915e-05,
+            "upstream_inference_completions_cost": 0.0001878
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738098-WL9lg3qkeqT8E3aUvtXR",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.256,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    70
+  ]
+}

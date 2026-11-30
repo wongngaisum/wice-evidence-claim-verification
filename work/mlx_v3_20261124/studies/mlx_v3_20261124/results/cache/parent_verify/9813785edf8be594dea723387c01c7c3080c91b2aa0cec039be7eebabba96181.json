@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_openrouter_dev349",
+    "condition": "J3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02178"
+  },
+  "cache_key_hash": "9813785edf8be594dea723387c01c7c3080c91b2aa0cec039be7eebabba96181",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        145,
+        146
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [145] and [146] establish that 'we' were towed all the way back to England, supporting the towing-to-England component and the first-person account. However, the cited evidence does not identify the AA as the organization that towed them, so the 'by the AA' component is not established."
+    },
+    "raw": "{\n  \"evidence_ids\": [145, 146],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [145] and [146] establish that 'we' were towed all the way back to England, supporting the towing-to-England component and the first-person account. However, the cited evidence does not identify the AA as the organization that towed them, so the 'by the AA' component is not established.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 487,
+      "completion_tokens": 681,
+      "total_tokens": 1168,
+      "cost": 0.000466828,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 384,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000466828,
+        "upstream_inference_prompt_cost": 2.4178e-05,
+        "upstream_inference_completions_cost": 0.00044265
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 584,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795707700-TWqPPFnTpEpyziZTEVlJ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.677,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            145,
+            146
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [145] and [146] establish that 'we' were towed all the way back to England, supporting the towing-to-England component and the first-person account. However, the cited evidence does not identify the AA as the organization that towed them, so the 'by the AA' component is not established."
+        },
+        "raw": "{\n  \"evidence_ids\": [145, 146],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [145] and [146] establish that 'we' were towed all the way back to England, supporting the towing-to-England component and the first-person account. However, the cited evidence does not identify the AA as the organization that towed them, so the 'by the AA' component is not established.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 487,
+          "completion_tokens": 681,
+          "total_tokens": 1168,
+          "cost": 0.000466828,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 384,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000466828,
+            "upstream_inference_prompt_cost": 2.4178e-05,
+            "upstream_inference_completions_cost": 0.00044265
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 584,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795707700-TWqPPFnTpEpyziZTEVlJ",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.677,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    55,
+    77,
+    81,
+    145,
+    146
+  ]
+}

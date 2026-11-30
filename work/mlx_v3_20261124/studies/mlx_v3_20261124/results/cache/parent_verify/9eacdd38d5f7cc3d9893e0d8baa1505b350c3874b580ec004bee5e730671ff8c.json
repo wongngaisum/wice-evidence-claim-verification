@@ -1,0 +1,77 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01654"
+  },
+  "cache_key_hash": "9eacdd38d5f7cc3d9893e0d8baa1505b350c3874b580ec004bee5e730671ff8c",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        7,
+        12,
+        40,
+        50,
+        61
+      ],
+      "rationale": "The evidence supports that Borker threatened customers, served prison time, had a 2012 sentencing before Judge Sullivan, and had a theory about complaints increasing Google search prominence. It does not establish rape threats, a four-year sentence, or specifically Google PageRank."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[7,12,40,50,61]  \n  ,\"rationale\":\"The evidence supports that Borker threatened customers, served prison time, had a 2012 sentencing before Judge Sullivan, and had a theory about complaints increasing Google search prominence. It does not establish rape threats, a four-year sentence, or specifically Google PageRank.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 607,
+      "completion_tokens": 1041,
+      "total_tokens": 1648,
+      "cost": 0.000854603,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 227,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000854603,
+        "upstream_inference_prompt_cost": 2.1803e-05,
+        "upstream_inference_completions_cost": 0.0008328
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 958,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "OpenInference",
+    "endpoint_id": "gen-1795537384-cmaGAhnbRNnoWdBJvrix",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.08,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    7,
+    40,
+    50,
+    12,
+    61
+  ]
+}

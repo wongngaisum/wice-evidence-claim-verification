@@ -1,0 +1,137 @@
+{
+  "cache_key": {
+    "experiment_id": "J8_union_child_citations_openrouter_dev349",
+    "condition": "J8_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02208"
+  },
+  "cache_key_hash": "b55f5b2f843c246fa4497a929868e762b445c4d0c57b78ef7749ada57c862d43",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        31,
+        35,
+        37,
+        40,
+        41
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence establishes that Donald Runnicles is Music Director and values new works ([31], [37], [41]) and shows individual premieres/commissions ([31], [35], [40]). However, it does not establish an increase in premieres and commissions in recent years, nor that any such increase is due to Runnicles's emphasis on new works. Thus some factual components are supported, but the central increase/causal claim is not."
+    },
+    "raw": "{\"evidence_ids\": [31, 35, 37, 40, 41], \"label\": \"partially_supported\", \"rationale\": \"The evidence establishes that Donald Runnicles is Music Director and values new works ([31], [37], [41]) and shows individual premieres/commissions ([31], [35], [40]). However, it does not establish an increase in premieres and commissions in recent years, nor that any such increase is due to Runnicles's emphasis on new works. Thus some factual components are supported, but the central increase/causal claim is not.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 929,
+      "completion_tokens": 2215,
+      "total_tokens": 3144,
+      "cost": 0.001570692,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001570692,
+        "upstream_inference_prompt_cost": 0.000130942,
+        "upstream_inference_completions_cost": 0.00143975
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2088,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733842-m4zJ1kUh2UjS2GDWZnTW",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.991,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            31,
+            35,
+            37,
+            40,
+            41
+          ],
+          "label": "partially_supported",
+          "rationale": "The evidence establishes that Donald Runnicles is Music Director and values new works ([31], [37], [41]) and shows individual premieres/commissions ([31], [35], [40]). However, it does not establish an increase in premieres and commissions in recent years, nor that any such increase is due to Runnicles's emphasis on new works. Thus some factual components are supported, but the central increase/causal claim is not."
+        },
+        "raw": "{\"evidence_ids\": [31, 35, 37, 40, 41], \"label\": \"partially_supported\", \"rationale\": \"The evidence establishes that Donald Runnicles is Music Director and values new works ([31], [37], [41]) and shows individual premieres/commissions ([31], [35], [40]). However, it does not establish an increase in premieres and commissions in recent years, nor that any such increase is due to Runnicles's emphasis on new works. Thus some factual components are supported, but the central increase/causal claim is not.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 929,
+          "completion_tokens": 2215,
+          "total_tokens": 3144,
+          "cost": 0.001570692,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001570692,
+            "upstream_inference_prompt_cost": 0.000130942,
+            "upstream_inference_completions_cost": 0.00143975
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2088,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795733842-m4zJ1kUh2UjS2GDWZnTW",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 7.991,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    31,
+    35,
+    37,
+    40,
+    41
+  ]
+}

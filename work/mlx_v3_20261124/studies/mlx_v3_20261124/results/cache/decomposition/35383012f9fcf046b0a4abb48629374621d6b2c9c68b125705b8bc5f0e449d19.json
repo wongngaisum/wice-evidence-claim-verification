@@ -1,0 +1,120 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02060"
+  },
+  "cache_key_hash": "35383012f9fcf046b0a4abb48629374621d6b2c9c68b125705b8bc5f0e449d19",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "S1",
+        "text": "Abz Love was announced as the runner-up of Celebrity Big Brother 12.",
+        "source_span": "Love was announced as the CBB12 runner-up",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "S2",
+        "text": "The announcement that Abz Love was the runner-up of Celebrity Big Brother 12 occurred on 13 September 2013.",
+        "source_span": "On 13 September, Love was announced as the CBB12 runner-up",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "S3",
+        "text": "Charlotte Crosby placed ahead of Abz Love in Celebrity Big Brother 12.",
+        "source_span": "behind Charlotte Crosby",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "S4",
+        "text": "Charlotte Crosby was the winner of Celebrity Big Brother 12.",
+        "source_span": "runner-up, behind Charlotte Crosby",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "context_anchor": "Entailed by S1 and S3 if 'runner-up' means second place."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "S1",
+          "text": "Abz Love was announced as the runner-up of Celebrity Big Brother 12.",
+          "source_span": "Love was announced as the CBB12 runner-up",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "S2",
+          "text": "The announcement that Abz Love was the runner-up of Celebrity Big Brother 12 occurred on 13 September 2013.",
+          "source_span": "On 13 September, Love was announced as the CBB12 runner-up",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "S3",
+          "text": "Charlotte Crosby placed ahead of Abz Love in Celebrity Big Brother 12.",
+          "source_span": "behind Charlotte Crosby",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "S4",
+          "text": "Charlotte Crosby was the winner of Celebrity Big Brother 12.",
+          "source_span": "runner-up, behind Charlotte Crosby",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "context_anchor": "Entailed by S1 and S3 if 'runner-up' means second place."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"S1\",\n      \"text\": \"Abz Love was announced as the runner-up of Celebrity Big Brother 12.\",\n      \"source_span\": \"Love was announced as the CBB12 runner-up\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"S2\",\n      \"text\": \"The announcement that Abz Love was the runner-up of Celebrity Big Brother 12 occurred on 13 September 2013.\",\n      \"source_span\": \"On 13 September, Love was announced as the CBB12 runner-up\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"S3\",\n      \"text\": \"Charlotte Crosby placed ahead of Abz Love in Celebrity Big Brother 12.\",\n      \"source_span\": \"behind Charlotte Crosby\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"S4\",\n      \"text\": \"Charlotte Crosby was the winner of Celebrity Big Brother 12.\",\n      \"source_span\": \"runner-up, behind Charlotte Crosby\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\",\n      \"context_anchor\": \"Entailed by S1 and S3 if 'runner-up' means second place.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 406,
+      "completion_tokens": 7451,
+      "total_tokens": 7857,
+      "cost": 0.0036252,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0036252,
+        "upstream_inference_prompt_cost": 4.872e-05,
+        "upstream_inference_completions_cost": 0.00357648
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7123,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795535490-AvI6kW5JlGVsXCoCiOFS",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 48.193,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

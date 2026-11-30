@@ -1,0 +1,137 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_off_openrouter_confirmation200",
+    "condition": "L2_off",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train18857"
+  },
+  "cache_key_hash": "22e9935385a62b173b4fa7e2ad07a1b0800eb657b1350d2db975bd550ef73e48",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        18,
+        21,
+        22,
+        19
+      ],
+      "rationale": "Evidence [18] establishes agriculture and manufacturing as primary industries; [21] confirms manufacturing's major role; [22] lists healthcare among top employers; and [19] supports agriculture (poultry, cattle, timber). However, the claim says 'lumber' as a separate large sector, while the evidence mentions 'timber' within agriculture/agricultural production, not as a distinct large sector. Thus, most but not all factual content is established."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\"\n  \n  , \"evidence_ids\": [18, 21, 22, 19]\n  \n  , \"rationale\": \"Evidence [18] establishes agriculture and manufacturing as primary industries; [21] confirms manufacturing's major role; [22] lists healthcare among top employers; and [19] supports agriculture (poultry, cattle, timber). However, the claim says 'lumber' as a separate large sector, while the evidence mentions 'timber' within agriculture/agricultural production, not as a distinct large sector. Thus, most but not all factual content is established.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 376,
+      "completion_tokens": 132,
+      "total_tokens": 508,
+      "cost": 0.000117928,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000117928,
+        "upstream_inference_prompt_cost": 3.8728e-05,
+        "upstream_inference_completions_cost": 7.92e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795864095-Hd9pPRbioiiKR38LtEXs",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 1.273,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": "none",
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "reasoning",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            18,
+            21,
+            22,
+            19
+          ],
+          "rationale": "Evidence [18] establishes agriculture and manufacturing as primary industries; [21] confirms manufacturing's major role; [22] lists healthcare among top employers; and [19] supports agriculture (poultry, cattle, timber). However, the claim says 'lumber' as a separate large sector, while the evidence mentions 'timber' within agriculture/agricultural production, not as a distinct large sector. Thus, most but not all factual content is established."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\"\n  \n  , \"evidence_ids\": [18, 21, 22, 19]\n  \n  , \"rationale\": \"Evidence [18] establishes agriculture and manufacturing as primary industries; [21] confirms manufacturing's major role; [22] lists healthcare among top employers; and [19] supports agriculture (poultry, cattle, timber). However, the claim says 'lumber' as a separate large sector, while the evidence mentions 'timber' within agriculture/agricultural production, not as a distinct large sector. Thus, most but not all factual content is established.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 376,
+          "completion_tokens": 132,
+          "total_tokens": 508,
+          "cost": 0.000117928,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000117928,
+            "upstream_inference_prompt_cost": 3.8728e-05,
+            "upstream_inference_completions_cost": 7.92e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795864095-Hd9pPRbioiiKR38LtEXs",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 1.273,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": "none",
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "reasoning",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    18,
+    21,
+    22,
+    19,
+    17
+  ]
+}

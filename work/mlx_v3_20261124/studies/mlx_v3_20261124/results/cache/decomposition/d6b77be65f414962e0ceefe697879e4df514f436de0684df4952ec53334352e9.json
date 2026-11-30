@@ -1,0 +1,98 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02563"
+  },
+  "cache_key_hash": "d6b77be65f414962e0ceefe697879e4df514f436de0684df4952ec53334352e9",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "sc1",
+        "text": "The Tozzer Library holds over 260,000 volumes.",
+        "source_span": "The Tozzer library itself holds over 260,000 volumes",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false,
+        "context_anchor": "Tozzer Library is the renamed Peabody Museum Library (renamed in 1974)."
+      },
+      {
+        "id": "sc2",
+        "text": "The first book acquired by the Peabody Museum Library is among the over 260,000 volumes held by the Tozzer Library.",
+        "source_span": "including the first book acquired by the Peabody Museum Library",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": true,
+        "context_anchor": "Peabody Museum Library was renamed the Tozzer Library in 1974."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "sc1",
+          "text": "The Tozzer Library holds over 260,000 volumes.",
+          "source_span": "The Tozzer library itself holds over 260,000 volumes",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false,
+          "context_anchor": "Tozzer Library is the renamed Peabody Museum Library (renamed in 1974)."
+        },
+        {
+          "id": "sc2",
+          "text": "The first book acquired by the Peabody Museum Library is among the over 260,000 volumes held by the Tozzer Library.",
+          "source_span": "including the first book acquired by the Peabody Museum Library",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": true,
+          "context_anchor": "Peabody Museum Library was renamed the Tozzer Library in 1974."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"sc1\",\n      \"text\": \"The Tozzer Library holds over 260,000 volumes.\",\n      \"source_span\": \"The Tozzer library itself holds over 260,000 volumes\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"unresolved_reference\": false,\n      \"context_anchor\": \"Tozzer Library is the renamed Peabody Museum Library (renamed in 1974).\"\n    },\n    {\n      \"id\": \"sc2\",\n      \"text\": \"The first book acquired by the Peabody Museum Library is among the over 260,000 volumes held by the Tozzer Library.\",\n      \"source_span\": \"including the first book acquired by the Peabody Museum Library\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"Peabody Museum Library was renamed the Tozzer Library in 1974.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 637,
+      "completion_tokens": 8297,
+      "total_tokens": 8934,
+      "cost": 0.0101475,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0101475,
+        "upstream_inference_prompt_cost": 0.0001911,
+        "upstream_inference_completions_cost": 0.0099564
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8057,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795590910-5otjRgekI2QmUuizt5Lo",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 29.664,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

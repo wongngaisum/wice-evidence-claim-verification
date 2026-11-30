@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02908"
+  },
+  "cache_key_hash": "71511c32c87b65bde186f72b197823208d29b29019c2518f0a4365730ddd326a",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        65,
+        69
+      ],
+      "rationale": "[65] and [69] support Neanderthals' larger but less encephalized brains; no shown evidence covers Homo habilis, Homo erectus, or Neanderthal size range."
+    },
+    "raw": "{ \"label\": \"partially_supported\" , \"evidence_ids\": [65, 69], \"rationale\": \"[65] and [69] support Neanderthals' larger but less encephalized brains; no shown evidence covers Homo habilis, Homo erectus, or Neanderthal size range.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 842,
+      "completion_tokens": 1219,
+      "total_tokens": 2061,
+      "cost": 0.000769486,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000769486,
+        "upstream_inference_prompt_cost": 3.8086e-05,
+        "upstream_inference_completions_cost": 0.0007314
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1151,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795538229-CPEwvJ0VZE6h9UM6K085",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.454,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    65,
+    69,
+    0,
+    1,
+    71
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "cache_key_hash": "994aaf6943a4c9ecdda881ca1237150f4174c70f73ee39949265c67666dfc5bd",
+  "cache_key": {
+    "experiment_id": "J5_openrouter_dev349",
+    "condition": "J5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03632"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        13,
+        10
+      ],
+      "rationale": "The decomposition covers the parent claim's components: the 2009 appointment as PECOS deputy director, the expansion of PECOS, and the PECOS center's location at the University of Texas. Evidence [13] supports only the expansion that PECOS stands for Center for Predictive Engineering and Computational Sciences. The child rationales indicate no evidence establishes the 2009 deputy-director appointment, and [10] only places Moser at UT Austin, not the PECOS center. Therefore, some but not all factual content is supported.",
+      "audit": [
+        {
+          "component": "2009 appointment as deputy director of the PECOS center",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "PECOS center is the Center for Predictive Engineering and Computational Sciences",
+          "status": "supported",
+          "evidence_ids": [
+            13
+          ]
+        },
+        {
+          "component": "PECOS center is at the University of Texas",
+          "status": "not_supported",
+          "evidence_ids": [
+            10
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[13,10],\"rationale\":\"The decomposition covers the parent claim's components: the 2009 appointment as PECOS deputy director, the expansion of PECOS, and the PECOS center's location at the University of Texas. Evidence [13] supports only the expansion that PECOS stands for Center for Predictive Engineering and Computational Sciences. The child rationales indicate no evidence establishes the 2009 deputy-director appointment, and [10] only places Moser at UT Austin, not the PECOS center. Therefore, some but not all factual content is supported.\",\"audit\":[{\"component\":\"2009 appointment as deputy director of the PECOS center\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"PECOS center is the Center for Predictive Engineering and Computational Sciences\",\"status\":\"supported\",\"evidence_ids\":[13]},{\"component\":\"PECOS center is at the University of Texas\",\"status\":\"not_supported\",\"evidence_ids\":[10]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 670,
+      "completion_tokens": 2288,
+      "total_tokens": 2958,
+      "cost": 0.001434198,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001434198,
+        "upstream_inference_prompt_cost": 6.1398e-05,
+        "upstream_inference_completions_cost": 0.0013728
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2074,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795706732-EAveaxgG3CezfNtpxIKs",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.214,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    10,
+    13
+  ]
+}

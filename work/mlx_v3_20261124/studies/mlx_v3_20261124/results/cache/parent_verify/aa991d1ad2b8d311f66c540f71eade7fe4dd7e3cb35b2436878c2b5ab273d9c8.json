@@ -1,0 +1,134 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J6_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04076"
+  },
+  "cache_key_hash": "aa991d1ad2b8d311f66c540f71eade7fe4dd7e3cb35b2436878c2b5ab273d9c8",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        120,
+        135
+      ],
+      "rationale": "The supplied evidence does not establish the 2015 timeframe. [120] says Kate Moss was second with $9.2 million, not $9 million, and [135] refers to 'last year' and $20 million, not 2015 or $9 million. Therefore the full claim is not supported."
+    },
+    "raw": "{\n  \"label\": \"not_supported\",\n  \"evidence_ids\": [120, 135],\n  \"rationale\": \"The supplied evidence does not establish the 2015 timeframe. [120] says Kate Moss was second with $9.2 million, not $9 million, and [135] refers to 'last year' and $20 million, not 2015 or $9 million. Therefore the full claim is not supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 663,
+      "completion_tokens": 1352,
+      "total_tokens": 2015,
+      "cost": 0.000947877,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 384,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000947877,
+        "upstream_inference_prompt_cost": 5.5557e-05,
+        "upstream_inference_completions_cost": 0.00089232
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1258,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795741119-POqrdiNcosAuQS0Sc2yU",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.705,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            120,
+            135
+          ],
+          "rationale": "The supplied evidence does not establish the 2015 timeframe. [120] says Kate Moss was second with $9.2 million, not $9 million, and [135] refers to 'last year' and $20 million, not 2015 or $9 million. Therefore the full claim is not supported."
+        },
+        "raw": "{\n  \"label\": \"not_supported\",\n  \"evidence_ids\": [120, 135],\n  \"rationale\": \"The supplied evidence does not establish the 2015 timeframe. [120] says Kate Moss was second with $9.2 million, not $9 million, and [135] refers to 'last year' and $20 million, not 2015 or $9 million. Therefore the full claim is not supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 663,
+          "completion_tokens": 1352,
+          "total_tokens": 2015,
+          "cost": 0.000947877,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 384,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000947877,
+            "upstream_inference_prompt_cost": 5.5557e-05,
+            "upstream_inference_completions_cost": 0.00089232
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1258,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795741119-POqrdiNcosAuQS0Sc2yU",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.705,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    135,
+    129,
+    120,
+    108,
+    134,
+    110,
+    128,
+    142
+  ]
+}

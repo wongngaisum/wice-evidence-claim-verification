@@ -1,0 +1,147 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_L3_openrouter_dev349",
+    "condition": "J3_L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03292"
+  },
+  "cache_key_hash": "9394e55626da78bdfaafb27a307a828f9545e6d2034a527ee297881927a7c7e5",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        103,
+        105,
+        108,
+        109,
+        40,
+        42
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence supports that Winslet received another/fifth Oscar nomination and was the youngest actress to earn five Oscar nominations. However, it does not establish that she was 31 at the time, nor that she was the youngest performer rather than the youngest actress. Therefore, only part of the parent claim is supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [103, 105, 108, 109, 40, 42],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The evidence supports that Winslet received another/fifth Oscar nomination and was the youngest actress to earn five Oscar nominations. However, it does not establish that she was 31 at the time, nor that she was the youngest performer rather than the youngest actress. Therefore, only part of the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 730,
+      "completion_tokens": 1834,
+      "total_tokens": 2564,
+      "cost": 0.001308016,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001308016,
+        "upstream_inference_prompt_cost": 0.000115916,
+        "upstream_inference_completions_cost": 0.0011921
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1730,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795735147-UwFL4WtpEVt3JKwX8Iy8",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.614,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            103,
+            105,
+            108,
+            109,
+            40,
+            42
+          ],
+          "label": "partially_supported",
+          "rationale": "The evidence supports that Winslet received another/fifth Oscar nomination and was the youngest actress to earn five Oscar nominations. However, it does not establish that she was 31 at the time, nor that she was the youngest performer rather than the youngest actress. Therefore, only part of the parent claim is supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [103, 105, 108, 109, 40, 42],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The evidence supports that Winslet received another/fifth Oscar nomination and was the youngest actress to earn five Oscar nominations. However, it does not establish that she was 31 at the time, nor that she was the youngest performer rather than the youngest actress. Therefore, only part of the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 730,
+          "completion_tokens": 1834,
+          "total_tokens": 2564,
+          "cost": 0.001308016,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001308016,
+            "upstream_inference_prompt_cost": 0.000115916,
+            "upstream_inference_completions_cost": 0.0011921
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1730,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795735147-UwFL4WtpEVt3JKwX8Iy8",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.614,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    102,
+    103,
+    104,
+    108,
+    109,
+    110,
+    105,
+    106,
+    41,
+    42,
+    43,
+    39,
+    40
+  ]
+}

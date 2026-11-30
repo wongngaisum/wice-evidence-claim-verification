@@ -1,0 +1,83 @@
+{
+  "cache_key": {
+    "experiment_id": "L3_openrouter_dev349",
+    "condition": "L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03748"
+  },
+  "cache_key_hash": "bc7e80177d217d2f4fae259a322aafd42e79163d50405485153b2ead6edad25d",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        63,
+        27
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence establishes that she is a third cousin of Prince William and Prince Harry, but it does not establish the additional titles “Duke of Cambridge” and “Duke of Sussex.”"
+    },
+    "raw": "{ \"evidence_ids\": [63, 27], \"label\": \"partially_supported\", \"rationale\": \"The evidence establishes that she is a third cousin of Prince William and Prince Harry, but it does not establish the additional titles “Duke of Cambridge” and “Duke of Sussex.”\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 505,
+      "completion_tokens": 1611,
+      "total_tokens": 2116,
+      "cost": 0.000934968,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000934968,
+        "upstream_inference_prompt_cost": 2.1531e-05,
+        "upstream_inference_completions_cost": 0.000913437
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1546,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795535488-m0mv4tpmz32wCzjUu6OF",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.617,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    62,
+    63,
+    64,
+    26,
+    27,
+    28,
+    54,
+    55,
+    56,
+    60,
+    61,
+    42,
+    43,
+    44
+  ]
+}

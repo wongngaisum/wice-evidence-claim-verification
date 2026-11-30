@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "B0_openrouter_confirmation200",
+    "condition": "B0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train27773"
+  },
+  "cache_key_hash": "c030bdd3a3b8ca05ed88f1fd4f00310a2a412a4ef4cdf2a35aa14df6fe0dbee4",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [],
+      "rationale": "No source was supplied, so this prediction is based only on the claim text and prior knowledge. The claim's specific statement about her and her crew doing original animation casting and voice direction for multiple Indian productions likely corresponds to a cited source that would establish all factual components."
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [], \"rationale\": \"No source was supplied, so this prediction is based only on the claim text and prior knowledge. The claim's specific statement about her and her crew doing original animation casting and voice direction for multiple Indian productions likely corresponds to a cited source that would establish all factual components.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 210,
+      "completion_tokens": 3835,
+      "total_tokens": 4045,
+      "cost": 0.00232263,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00232263,
+        "upstream_inference_prompt_cost": 2.163e-05,
+        "upstream_inference_completions_cost": 0.002301
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3763,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795885698-efpWnCRIJnoVwheZrAo8",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 26.375,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [],
+          "rationale": "No source was supplied, so this prediction is based only on the claim text and prior knowledge. The claim's specific statement about her and her crew doing original animation casting and voice direction for multiple Indian productions likely corresponds to a cited source that would establish all factual components."
+        },
+        "raw": "{\"label\": \"supported\", \"evidence_ids\": [], \"rationale\": \"No source was supplied, so this prediction is based only on the claim text and prior knowledge. The claim's specific statement about her and her crew doing original animation casting and voice direction for multiple Indian productions likely corresponds to a cited source that would establish all factual components.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 210,
+          "completion_tokens": 3835,
+          "total_tokens": 4045,
+          "cost": 0.00232263,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00232263,
+            "upstream_inference_prompt_cost": 2.163e-05,
+            "upstream_inference_completions_cost": 0.002301
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3763,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795885698-efpWnCRIJnoVwheZrAo8",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 26.375,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

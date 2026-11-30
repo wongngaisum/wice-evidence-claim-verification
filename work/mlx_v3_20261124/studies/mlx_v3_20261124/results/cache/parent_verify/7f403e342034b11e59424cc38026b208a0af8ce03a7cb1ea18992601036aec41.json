@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_coverage_openrouter_dev349",
+    "condition": "J5_prompt_coverage",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01753"
+  },
+  "cache_key_hash": "7f403e342034b11e59424cc38026b208a0af8ce03a7cb1ea18992601036aec41",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        10,
+        36,
+        46
+      ],
+      "label": "partially_supported",
+      "rationale": "All parent components are mapped: worldwide team competition is supported by [10]; the Scheveningen-system component is not supported because no cited evidence mentions Scheveningen; the lower-rated weekly upset chance is only partially supported by [36] and is not tied to Scheveningen; the \"revolutionize chess\" component is supported by [46]. Thus some but not all factual content is established."
+    },
+    "raw": "{\"evidence_ids\":[10,36,46],\"label\":\"partially_supported\",\"rationale\":\"All parent components are mapped: worldwide team competition is supported by [10]; the Scheveningen-system component is not supported because no cited evidence mentions Scheveningen; the lower-rated weekly upset chance is only partially supported by [36] and is not tied to Scheveningen; the \\\"revolutionize chess\\\" component is supported by [46]. Thus some but not all factual content is established.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 557,
+      "completion_tokens": 1533,
+      "total_tokens": 2090,
+      "cost": 0.000893394,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000893394,
+        "upstream_inference_prompt_cost": 2.4183e-05,
+        "upstream_inference_completions_cost": 0.000869211
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1431,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795738217-xaDAF9gMtnMl4AUVsFnF",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.895,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            10,
+            36,
+            46
+          ],
+          "label": "partially_supported",
+          "rationale": "All parent components are mapped: worldwide team competition is supported by [10]; the Scheveningen-system component is not supported because no cited evidence mentions Scheveningen; the lower-rated weekly upset chance is only partially supported by [36] and is not tied to Scheveningen; the \"revolutionize chess\" component is supported by [46]. Thus some but not all factual content is established."
+        },
+        "raw": "{\"evidence_ids\":[10,36,46],\"label\":\"partially_supported\",\"rationale\":\"All parent components are mapped: worldwide team competition is supported by [10]; the Scheveningen-system component is not supported because no cited evidence mentions Scheveningen; the lower-rated weekly upset chance is only partially supported by [36] and is not tied to Scheveningen; the \\\"revolutionize chess\\\" component is supported by [46]. Thus some but not all factual content is established.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 557,
+          "completion_tokens": 1533,
+          "total_tokens": 2090,
+          "cost": 0.000893394,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000893394,
+            "upstream_inference_prompt_cost": 2.4183e-05,
+            "upstream_inference_completions_cost": 0.000869211
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1431,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795738217-xaDAF9gMtnMl4AUVsFnF",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.895,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    10,
+    36,
+    46
+  ]
+}

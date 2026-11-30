@@ -1,0 +1,96 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00520"
+  },
+  "cache_key_hash": "bb3529f01e514a94f2d3e76c135d306c9f91e0a2f56cb5a0006a9f074ab52c22",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "Lagacé was reassigned to the Chicago Wolves",
+          "evidence_ids": [
+            16
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "On December 10",
+          "evidence_ids": [],
+          "status": "not_supported"
+        },
+        {
+          "component": "Following Marc-André Fleury's return from injured reserve",
+          "evidence_ids": [
+            7,
+            16
+          ],
+          "status": "supported"
+        }
+      ],
+      "evidence_ids": [
+        7,
+        16
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence shows Lagacé was assigned to Chicago to make room for Fleury after Fleury’s activation from IR, but it does not establish the December 10 date."
+    },
+    "raw": "{\n  \"audit\": [\n    {\n      \"component\": \"Lagacé was reassigned to the Chicago Wolves\",\n      \"evidence_ids\": [16],\n      \"status\": \"supported\"\n    },\n    {\n      \"component\": \"On December 10\",\n      \"evidence_ids\": [],\n      \"status\": \"not_supported\"\n    },\n    {\n      \"component\": \"Following Marc-André Fleury's return from injured reserve\",\n      \"evidence_ids\": [7, 16],\n      \"status\": \"supported\"\n    }\n  ],\n  \"evidence_ids\": [7, 16],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence shows Lagacé was assigned to Chicago to make room for Fleury after Fleury’s activation from IR, but it does not establish the December 10 date.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 361,
+      "completion_tokens": 1829,
+      "total_tokens": 2190,
+      "cost": 0.00105123,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00105123,
+        "upstream_inference_prompt_cost": 1.4187e-05,
+        "upstream_inference_completions_cost": 0.001037043
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1649,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795531767-Z2zXyhzuK5VxKUWiW9ji",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.233,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    7,
+    16,
+    4,
+    3,
+    8
+  ]
+}

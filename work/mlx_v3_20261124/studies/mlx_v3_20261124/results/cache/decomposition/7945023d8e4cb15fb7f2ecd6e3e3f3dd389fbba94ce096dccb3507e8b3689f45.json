@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01425"
+  },
+  "cache_key_hash": "7945023d8e4cb15fb7f2ecd6e3e3f3dd389fbba94ce096dccb3507e8b3689f45",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "A broken shackle and chain lay at her feet as she walks forward.",
+        "source_span": "A broken shackle and chain lay at her feet as she walks forward",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "A broken shackle and chain commemorated the recent national abolition of slavery.",
+        "source_span": "commemorating the recent national abolition of slavery",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "A broken shackle and chain lay at her feet as she walks forward.",
+          "source_span": "A broken shackle and chain lay at her feet as she walks forward",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "A broken shackle and chain commemorated the recent national abolition of slavery.",
+          "source_span": "commemorating the recent national abolition of slavery",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"A broken shackle and chain lay at her feet as she walks forward.\",\n      \"source_span\": \"A broken shackle and chain lay at her feet as she walks forward\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"A broken shackle and chain commemorated the recent national abolition of slavery.\",\n      \"source_span\": \"commemorating the recent national abolition of slavery\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 112,
+      "completion_tokens": 15198,
+      "total_tokens": 15310,
+      "cost": 0.009130336,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.009130336,
+        "upstream_inference_prompt_cost": 1.1536e-05,
+        "upstream_inference_completions_cost": 0.0091188
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 15039,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795670836-FY7OsF88JmLnTpALBZqi",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 83.566,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

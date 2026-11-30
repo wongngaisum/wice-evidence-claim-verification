@@ -1,0 +1,91 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02041"
+  },
+  "cache_key_hash": "56444a4428cdb534d3fd35a850bfdc18949a6eceba4a3e976f37edb0b5c4b2e8",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "For the draw now only 3 players will be allowed into the midfield area.",
+        "source_span": "For the draw now only 3 players will be allowed into the midfield area",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "The allowance in subclaim 1 is until possession has been established.",
+        "source_span": "until possession has been established",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "For the draw now only 3 players will be allowed into the midfield area.",
+          "source_span": "For the draw now only 3 players will be allowed into the midfield area",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "The allowance in subclaim 1 is until possession has been established.",
+          "source_span": "until possession has been established",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"For the draw now only 3 players will be allowed into the midfield area.\",\n      \"source_span\": \"For the draw now only 3 players will be allowed into the midfield area\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"The allowance in subclaim 1 is until possession has been established.\",\n      \"source_span\": \"until possession has been established\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 109,
+      "completion_tokens": 8592,
+      "total_tokens": 8701,
+      "cost": 0.00551196,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00551196,
+        "upstream_inference_prompt_cost": 1.308e-05,
+        "upstream_inference_completions_cost": 0.00549888
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8431,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795587636-EeQjdrxShJISqRfPxyCx",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 60.926,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

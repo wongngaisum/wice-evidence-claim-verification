@@ -1,0 +1,117 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02502"
+  },
+  "cache_key_hash": "5e3161cc438e5f310610c16b745d314fa2f7d91d5784992940d754dbc757a5db",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "The action-RPG \"Bob's Game\" was successfully funded via its Kickstarter campaign.",
+        "source_span": "the game was successfully funded",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false,
+        "context_anchor": "On April 23, 2014, Pelloni launched the first and only Kickstarter for the previously-announced action-RPG \"Bob's Game\""
+      },
+      {
+        "id": "c2",
+        "text": "The successful funding of the action-RPG \"Bob's Game\" occurred on May 22, 2014.",
+        "source_span": "On May 22, 2014 ... the game was successfully funded",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false,
+        "context_anchor": "On April 23, 2014, Pelloni launched the first and only Kickstarter for the previously-announced action-RPG \"Bob's Game\""
+      },
+      {
+        "id": "c3",
+        "text": "At the time the action-RPG \"Bob's Game\" was successfully funded, 17 hours remained in its Kickstarter campaign.",
+        "source_span": "with 17 hours left, the game was successfully funded",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false,
+        "context_anchor": "On April 23, 2014, Pelloni launched the first and only Kickstarter for the previously-announced action-RPG \"Bob's Game\""
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "The action-RPG \"Bob's Game\" was successfully funded via its Kickstarter campaign.",
+          "source_span": "the game was successfully funded",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false,
+          "context_anchor": "On April 23, 2014, Pelloni launched the first and only Kickstarter for the previously-announced action-RPG \"Bob's Game\""
+        },
+        {
+          "id": "c2",
+          "text": "The successful funding of the action-RPG \"Bob's Game\" occurred on May 22, 2014.",
+          "source_span": "On May 22, 2014 ... the game was successfully funded",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false,
+          "context_anchor": "On April 23, 2014, Pelloni launched the first and only Kickstarter for the previously-announced action-RPG \"Bob's Game\""
+        },
+        {
+          "id": "c3",
+          "text": "At the time the action-RPG \"Bob's Game\" was successfully funded, 17 hours remained in its Kickstarter campaign.",
+          "source_span": "with 17 hours left, the game was successfully funded",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false,
+          "context_anchor": "On April 23, 2014, Pelloni launched the first and only Kickstarter for the previously-announced action-RPG \"Bob's Game\""
+        }
+      ]
+    },
+    "raw": "{\"subclaims\":[\n  {\n    \"id\":  \"c1\",\n    \"text\": \"The action-RPG \\\"Bob's Game\\\" was successfully funded via its Kickstarter campaign.\",\n    \"source_span\": \"the game was successfully funded\"\n  ,\"entities_resolved\":  true\n  ,\"logical_relation\":  \"CONJUNCTION\"\n  ,\"unresolved_reference\":  false\n  ,\"context_anchor\":  \"On April 23, 2014, Pelloni launched the first and only Kickstarter for the previously-announced action-RPG \\\"Bob's Game\\\"\"\n  },\n  {\n    \"id\":  \"c2\",\n    \"text\": \"The successful funding of the action-RPG \\\"Bob's Game\\\" occurred on May 22, 2014.\",\n    \"source_span\": \"On May 22, 2014 ... the game was successfully funded\"\n  ,\"entities_resolved\":  true\n  ,\"logical_relation\":  \"CONJUNCTION\"\n  ,\"unresolved_reference\":  false\n  ,\"context_anchor\":  \"On April 23, 2014, Pelloni launched the first and only Kickstarter for the previously-announced action-RPG \\\"Bob's Game\\\"\"\n  },\n  {\n    \"id\":  \"c3\",\n    \"text\": \"At the time the action-RPG \\\"Bob's Game\\\" was successfully funded, 17 hours remained in its Kickstarter campaign.\",\n    \"source_span\": \"with 17 hours left, the game was successfully funded\"\n  ,\"entities_resolved\":  true\n  ,\"logical_relation\":  \"CONJUNCTION\"\n  ,\"unresolved_reference\":  false\n  ,\"context_anchor\":  \"On April 23, 2014, Pelloni launched the first and only Kickstarter for the previously-announced action-RPG \\\"Bob's Game\\\"\"\n  }\n]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 320,
+      "completion_tokens": 7590,
+      "total_tokens": 7910,
+      "cost": 0.00458696,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00458696,
+        "upstream_inference_prompt_cost": 3.296e-05,
+        "upstream_inference_completions_cost": 0.004554
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7171,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795536959-MJeVQrMWix6FK5TKMocE",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 44.952,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

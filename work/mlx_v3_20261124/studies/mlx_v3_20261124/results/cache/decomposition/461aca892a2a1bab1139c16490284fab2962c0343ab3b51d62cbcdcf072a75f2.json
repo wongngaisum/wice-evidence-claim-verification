@@ -1,0 +1,118 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04117"
+  },
+  "cache_key_hash": "461aca892a2a1bab1139c16490284fab2962c0343ab3b51d62cbcdcf072a75f2",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "s1",
+        "text": "Ronnie Allen stepped down in December [year unresolved] from [position/role unresolved; context suggests Walsall manager, but the claim does not explicitly state the role].",
+        "source_span": "He stepped down in December",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "s2",
+        "text": "Ronnie Allen took up the post of advisor to the Saudi Arabia national football team.",
+        "source_span": "to take up the financially lucrative post as advisor to the Saudi Arabia national football team",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "s3",
+        "text": "The post of advisor to the Saudi Arabia national football team was financially lucrative.",
+        "source_span": "the financially lucrative post as advisor to the Saudi Arabia national football team",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "s4",
+        "text": "Ronnie Allen's stepping down in December [year unresolved] was for the purpose of taking up the post of advisor to the Saudi Arabia national football team.",
+        "source_span": "He stepped down in December, to take up the financially lucrative post as advisor to the Saudi Arabia national football team.",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "s1",
+          "text": "Ronnie Allen stepped down in December [year unresolved] from [position/role unresolved; context suggests Walsall manager, but the claim does not explicitly state the role].",
+          "source_span": "He stepped down in December",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "s2",
+          "text": "Ronnie Allen took up the post of advisor to the Saudi Arabia national football team.",
+          "source_span": "to take up the financially lucrative post as advisor to the Saudi Arabia national football team",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "s3",
+          "text": "The post of advisor to the Saudi Arabia national football team was financially lucrative.",
+          "source_span": "the financially lucrative post as advisor to the Saudi Arabia national football team",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "s4",
+          "text": "Ronnie Allen's stepping down in December [year unresolved] was for the purpose of taking up the post of advisor to the Saudi Arabia national football team.",
+          "source_span": "He stepped down in December, to take up the financially lucrative post as advisor to the Saudi Arabia national football team.",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"s1\",\n      \"text\": \"Ronnie Allen stepped down in December [year unresolved] from [position/role unresolved; context suggests Walsall manager, but the claim does not explicitly state the role].\"\n    ,\n      \"source_span\": \"He stepped down in December\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"s2\",\n      \"text\": \"Ronnie Allen took up the post of advisor to the Saudi Arabia national football team.\"\n    ,\n      \"source_span\": \"to take up the financially lucrative post as advisor to the Saudi Arabia national football team\"\n    ,\n      \"entities_resolved\": true\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"s3\",\n      \"text\": \"The post of advisor to the Saudi Arabia national football team was financially lucrative.\"\n    ,\n      \"source_span\": \"the financially lucrative post as advisor to the Saudi Arabia national football team\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"s4\",\n      \"text\": \"Ronnie Allen's stepping down in December [year unresolved] was for the purpose of taking up the post of advisor to the Saudi Arabia national football team.\"\n    ,\n      \"source_span\": \"He stepped down in December, to take up the financially lucrative post as advisor to the Saudi Arabia national football team.\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 386,
+      "completion_tokens": 3805,
+      "total_tokens": 4191,
+      "cost": 0.00585225,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00585225,
+        "upstream_inference_prompt_cost": 0.00014475,
+        "upstream_inference_completions_cost": 0.0057075
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3434,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Together",
+    "endpoint_id": "gen-1795662717-TzUQ8q1TQTfJiaws9fdV",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.015,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

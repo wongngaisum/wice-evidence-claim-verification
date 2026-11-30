@@ -1,0 +1,75 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01275"
+  },
+  "cache_key_hash": "518fc5c8a4125fa97de0e4518658dc4e3ee88c2bc9f62e582aa3c4bb6b8c0e5f",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        8,
+        9,
+        15
+      ],
+      "rationale": "The evidence establishes that Bender welcomed her second baby daughter in October 2013 ([15], [9]) and that this occurred one month before the election ([8]). However, the claim states the birth was three weeks before election day, which is not established by the shown evidence; the cited source says one month before the election."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [8, 9, 15], \"rationale\": \"The evidence establishes that Bender welcomed her second baby daughter in October 2013 ([15], [9]) and that this occurred one month before the election ([8]). However, the claim states the birth was three weeks before election day, which is not established by the shown evidence; the cited source says one month before the election.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 492,
+      "completion_tokens": 1184,
+      "total_tokens": 1676,
+      "cost": 0.000750096,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 232,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000750096,
+        "upstream_inference_prompt_cost": 3.9696e-05,
+        "upstream_inference_completions_cost": 0.0007104
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1087,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795537173-Js9re3HfjCyQuXQORE1z",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.803,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    8,
+    9,
+    15,
+    26,
+    0
+  ]
+}

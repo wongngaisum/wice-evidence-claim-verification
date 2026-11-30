@@ -1,0 +1,92 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04007"
+  },
+  "cache_key_hash": "1db03aec446ec6e469881279c37b2d176faf1595de1d07d9c3c59f67bf11c49e",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "Eric Ly received a B.S. in symbolic systems",
+          "evidence_ids": [
+            61
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "graduated with distinction in 1991",
+          "evidence_ids": [],
+          "status": "not_supported"
+        },
+        {
+          "component": "member of Phi Beta Kappa Society",
+          "evidence_ids": [],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        61
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [61] confirms only Eric Ly's B.S. in symbolic systems; distinction, 1991, and Phi Beta Kappa membership remain unsupported."
+    },
+    "raw": "{\n  \"audit\": [\n    {\n      \"component\": \"Eric Ly received a B.S. in symbolic systems\",\n      \"evidence_ids\": [61],\n      \"status\": \"supported\"\n    },\n    {\n      \"component\": \"graduated with distinction in 1991\",\n      \"evidence_ids\": [],\n      \"status\": \"not_supported\"\n    },\n    {\n      \"component\": \"member of Phi Beta Kappa Society\",\n      \"evidence_ids\": [],\n      \"status\": \"not_supported\"\n    }\n  ],\n  \"evidence_ids\": [61],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [61] confirms only Eric Ly's B.S. in symbolic systems; distinction, 1991, and Phi Beta Kappa membership remain unsupported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 749,
+      "completion_tokens": 857,
+      "total_tokens": 1606,
+      "cost": 0.000507222,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000507222,
+        "upstream_inference_prompt_cost": 2.1303e-05,
+        "upstream_inference_completions_cost": 0.000485919
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 688,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795539098-fLIJU4y0SiSSWBm0hr2z",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.172,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    61,
+    75,
+    58,
+    56,
+    69
+  ]
+}

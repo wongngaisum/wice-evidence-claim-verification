@@ -1,0 +1,99 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04471"
+  },
+  "cache_key_hash": "2c7c1ff3b3d400b481f86aa918a52fbed7912121e549bb739f39f34d57eaedd7",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "S1",
+        "text": "Wellington was chosen for Wellington's central location.",
+        "source_span": "Wellington was chosen for its central location",
+        "entities_resolved": true,
+        "logical_relation": "CONDITIONAL",
+        "unresolved_reference": false,
+        "context_anchor": "Wellington"
+      },
+      {
+        "id": "S2",
+        "text": "The New Zealand Parliament officially sat in Wellington for the first time in 1865.",
+        "source_span": "with Parliament officially sitting there for the first time in 1865",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": false,
+        "context_anchor": "New Zealand Parliament"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "S1",
+          "text": "Wellington was chosen for Wellington's central location.",
+          "source_span": "Wellington was chosen for its central location",
+          "entities_resolved": true,
+          "logical_relation": "CONDITIONAL",
+          "unresolved_reference": false,
+          "context_anchor": "Wellington"
+        },
+        {
+          "id": "S2",
+          "text": "The New Zealand Parliament officially sat in Wellington for the first time in 1865.",
+          "source_span": "with Parliament officially sitting there for the first time in 1865",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": false,
+          "context_anchor": "New Zealand Parliament"
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"S1\", \"text\": \"Wellington was chosen for Wellington's central location.\", \"source_span\": \"Wellington was chosen for its central location\", \"entities_resolved\": true, \"logical_relation\": \"CONDITIONAL\", \"unresolved_reference\": false, \"context_anchor\": \"Wellington\" }, { \"id\": \"S2\", \"text\": \"The New Zealand Parliament officially sat in Wellington for the first time in 1865.\", \"source_span\": \"with Parliament officially sitting there for the first time in 1865\", \"entities_resolved\": true, \"logical_relation\": \"TEMPORAL\", \"unresolved_reference\": false, \"context_anchor\": \"New Zealand Parliament\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 577,
+      "completion_tokens": 6357,
+      "total_tokens": 6934,
+      "cost": 0.004787821,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 231,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004787821,
+        "upstream_inference_prompt_cost": 2.0071e-05,
+        "upstream_inference_completions_cost": 0.00476775
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6189,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "OpenInference",
+    "endpoint_id": "gen-1795663706-AoC4WqGDlYJjg5nTiZDm",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 33.742,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

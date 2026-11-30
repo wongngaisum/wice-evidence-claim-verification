@@ -1,0 +1,223 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01152"
+  },
+  "cache_key_hash": "232613dc95089098164f7d7da7861ae9fa435b5af6cd0ceef06966a347369971",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "In the 1940s and 1950s, in Québec, Canada, children were diagnosed as mentally incompetent.",
+        "entities_resolved": true,
+        "id": "S1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "In the 1940s and 50s, the Québec government was responsible for a significant number of healthy older children being diagnosed as mentally incompetent and sent to psychiatric hospitals, based on superficial diagnoses made for fiscal reasons.",
+        "text": "In the 1940s and 1950s, in Québec, Canada, children were diagnosed as mentally incompetent."
+      },
+      {
+        "context_anchor": "In the 1940s and 1950s, in Québec, Canada, children were sent to psychiatric hospitals.",
+        "entities_resolved": true,
+        "id": "S2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "In the 1940s and 50s, the Québec government was responsible for a significant number of healthy older children being diagnosed as mentally incompetent and sent to psychiatric hospitals, based on superficial diagnoses made for fiscal reasons.",
+        "text": "In the 1940s and 1950s, in Québec, Canada, children were sent to psychiatric hospitals."
+      },
+      {
+        "context_anchor": "The children in question were healthy.",
+        "entities_resolved": true,
+        "id": "S3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "healthy older children",
+        "text": "The children who were diagnosed as mentally incompetent and sent to psychiatric hospitals in Québec in the 1940s and 1950s were healthy."
+      },
+      {
+        "context_anchor": "The children in question were older children.",
+        "entities_resolved": false,
+        "id": "S4",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "older children",
+        "text": "The children who were diagnosed as mentally incompetent and sent to psychiatric hospitals in Québec in the 1940s and 1950s were older children. (Age threshold unresolved.)"
+      },
+      {
+        "context_anchor": "The number of such children was significant.",
+        "entities_resolved": false,
+        "id": "S5",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "significant number",
+        "text": "The number of children who were diagnosed as mentally incompetent and sent to psychiatric hospitals in Québec in the 1940s and 1950s was significant. (Threshold unresolved.)"
+      },
+      {
+        "context_anchor": "The Québec government was responsible for the diagnosis of mental incompetence of these children.",
+        "entities_resolved": true,
+        "id": "S6",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "the Québec government was responsible for ... being diagnosed as mentally incompetent",
+        "text": "The Québec government was responsible for the diagnosis of mental incompetence of the children who were diagnosed as mentally incompetent and sent to psychiatric hospitals in Québec in the 1940s and 1950s."
+      },
+      {
+        "context_anchor": "The Québec government was responsible for the sending of these children to psychiatric hospitals.",
+        "entities_resolved": true,
+        "id": "S7",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "the Québec government was responsible for ... sent to psychiatric hospitals",
+        "text": "The Québec government was responsible for the sending of the children who were diagnosed as mentally incompetent and sent to psychiatric hospitals in Québec in the 1940s and 1950s to psychiatric hospitals."
+      },
+      {
+        "context_anchor": "The diagnoses of mental incompetence were superficial.",
+        "entities_resolved": false,
+        "id": "S8",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "based on superficial diagnoses",
+        "text": "The diagnoses of mental incompetence of the children who were diagnosed as mentally incompetent and sent to psychiatric hospitals in Québec in the 1940s and 1950s were superficial. (Criteria for 'superficial' unresolved.)"
+      },
+      {
+        "context_anchor": "The superficial diagnoses were made for fiscal reasons.",
+        "entities_resolved": false,
+        "id": "S9",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "made for fiscal reasons",
+        "text": "The superficial diagnoses of the children who were diagnosed as mentally incompetent and sent to psychiatric hospitals in Québec in the 1940s and 1950s were made for fiscal reasons. (Specific fiscal reasons unresolved unless context is used.)"
+      },
+      {
+        "context_anchor": "The fiscal reasons were financial incentives from government subsidies: $1.25 per day for orphans and $2.75 per day for psychiatric patients.",
+        "entities_resolved": true,
+        "id": "S10",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "fiscal reasons; context: Government contributions were only $1.25 a day for orphans, but $2.75 a day for psychiatric patients, providing a strong financial incentive for reclassification.",
+        "text": "The fiscal reasons were financial incentives from government subsidies: $1.25 per day for orphans and $2.75 per day for psychiatric patients. (Context-supplied; if not using context, this remains unresolved.)"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "In the 1940s and 1950s, in Québec, Canada, children were diagnosed as mentally incompetent.",
+          "entities_resolved": true,
+          "id": "S1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "In the 1940s and 50s, the Québec government was responsible for a significant number of healthy older children being diagnosed as mentally incompetent and sent to psychiatric hospitals, based on superficial diagnoses made for fiscal reasons.",
+          "text": "In the 1940s and 1950s, in Québec, Canada, children were diagnosed as mentally incompetent."
+        },
+        {
+          "context_anchor": "In the 1940s and 1950s, in Québec, Canada, children were sent to psychiatric hospitals.",
+          "entities_resolved": true,
+          "id": "S2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "In the 1940s and 50s, the Québec government was responsible for a significant number of healthy older children being diagnosed as mentally incompetent and sent to psychiatric hospitals, based on superficial diagnoses made for fiscal reasons.",
+          "text": "In the 1940s and 1950s, in Québec, Canada, children were sent to psychiatric hospitals."
+        },
+        {
+          "context_anchor": "The children in question were healthy.",
+          "entities_resolved": true,
+          "id": "S3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "healthy older children",
+          "text": "The children who were diagnosed as mentally incompetent and sent to psychiatric hospitals in Québec in the 1940s and 1950s were healthy."
+        },
+        {
+          "context_anchor": "The children in question were older children.",
+          "entities_resolved": false,
+          "id": "S4",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "older children",
+          "text": "The children who were diagnosed as mentally incompetent and sent to psychiatric hospitals in Québec in the 1940s and 1950s were older children. (Age threshold unresolved.)"
+        },
+        {
+          "context_anchor": "The number of such children was significant.",
+          "entities_resolved": false,
+          "id": "S5",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "significant number",
+          "text": "The number of children who were diagnosed as mentally incompetent and sent to psychiatric hospitals in Québec in the 1940s and 1950s was significant. (Threshold unresolved.)"
+        },
+        {
+          "context_anchor": "The Québec government was responsible for the diagnosis of mental incompetence of these children.",
+          "entities_resolved": true,
+          "id": "S6",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "the Québec government was responsible for ... being diagnosed as mentally incompetent",
+          "text": "The Québec government was responsible for the diagnosis of mental incompetence of the children who were diagnosed as mentally incompetent and sent to psychiatric hospitals in Québec in the 1940s and 1950s."
+        },
+        {
+          "context_anchor": "The Québec government was responsible for the sending of these children to psychiatric hospitals.",
+          "entities_resolved": true,
+          "id": "S7",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "the Québec government was responsible for ... sent to psychiatric hospitals",
+          "text": "The Québec government was responsible for the sending of the children who were diagnosed as mentally incompetent and sent to psychiatric hospitals in Québec in the 1940s and 1950s to psychiatric hospitals."
+        },
+        {
+          "context_anchor": "The diagnoses of mental incompetence were superficial.",
+          "entities_resolved": false,
+          "id": "S8",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "based on superficial diagnoses",
+          "text": "The diagnoses of mental incompetence of the children who were diagnosed as mentally incompetent and sent to psychiatric hospitals in Québec in the 1940s and 1950s were superficial. (Criteria for 'superficial' unresolved.)"
+        },
+        {
+          "context_anchor": "The superficial diagnoses were made for fiscal reasons.",
+          "entities_resolved": false,
+          "id": "S9",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "made for fiscal reasons",
+          "text": "The superficial diagnoses of the children who were diagnosed as mentally incompetent and sent to psychiatric hospitals in Québec in the 1940s and 1950s were made for fiscal reasons. (Specific fiscal reasons unresolved unless context is used.)"
+        },
+        {
+          "context_anchor": "The fiscal reasons were financial incentives from government subsidies: $1.25 per day for orphans and $2.75 per day for psychiatric patients.",
+          "entities_resolved": true,
+          "id": "S10",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "fiscal reasons; context: Government contributions were only $1.25 a day for orphans, but $2.75 a day for psychiatric patients, providing a strong financial incentive for reclassification.",
+          "text": "The fiscal reasons were financial incentives from government subsidies: $1.25 per day for orphans and $2.75 per day for psychiatric patients. (Context-supplied; if not using context, this remains unresolved.)"
+        }
+      ]
+    },
+    "raw": "{\t\"subclaims\": [\n\t\t{\n\t\t\t\"context_anchor\": \"In the 1940s and 1950s, in Québec, Canada, children were diagnosed as mentally incompetent.\",\n\t\t\t\"entities_resolved\": true,\n\t\t\t\"id\": \"S1\",\n\t\t\t\"logical_relation\": \"CONJUNCTION\",\n\t\t\t\"source_span\": \"In the 1940s and 50s, the Québec government was responsible for a significant number of healthy older children being diagnosed as mentally incompetent and sent to psychiatric hospitals, based on superficial diagnoses made for fiscal reasons.\",\n\t\t\t\"text\": \"In the 1940s and 1950s, in Québec, Canada, children were diagnosed as mentally incompetent.\"\n\t\t},\n\t\t{\n\t\t\t\"context_anchor\": \"In the 1940s and 1950s, in Québec, Canada, children were sent to psychiatric hospitals.\",\n\t\t\t\"entities_resolved\": true,\n\t\t\t\"id\": \"S2\",\n\t\t\t\"logical_relation\": \"CONJUNCTION\",\n\t\t\t\"source_span\": \"In the 1940s and 50s, the Québec government was responsible for a significant number of healthy older children being diagnosed as mentally incompetent and sent to psychiatric hospitals, based on superficial diagnoses made for fiscal reasons.\",\n\t\t\t\"text\": \"In the 1940s and 1950s, in Québec, Canada, children were sent to psychiatric hospitals.\"\n\t\t},\n\t\t{\n\t\t\t\"context_anchor\": \"The children in question were healthy.\",\n\t\t\t\"entities_resolved\": true,\n\t\t\t\"id\": \"S3\",\n\t\t\t\"logical_relation\": \"CONJUNCTION\",\n\t\t\t\"source_span\": \"healthy older children\",\n\t\t\t\"text\": \"The children who were diagnosed as mentally incompetent and sent to psychiatric hospitals in Québec in the 1940s and 1950s were healthy.\"\n\t\t},\n\t\t{\n\t\t\t\"context_anchor\": \"The children in question were older children.\",\n\t\t\t\"entities_resolved\": false,\n\t\t\t\"id\": \"S4\",\n\t\t\t\"logical_relation\": \"CONJUNCTION\",\n\t\t\t\"source_span\": \"older children\",\n\t\t\t\"text\": \"The children who were diagnosed as mentally incompetent and sent to psychiatric hospitals in Québec in the 1940s and 1950s were older children. (Age threshold unresolved.)\"\n\t\t},\n\t\t{\n\t\t\t\"context_anchor\": \"The number of such children was significant.\",\n\t\t\t\"entities_resolved\": false,\n\t\t\t\"id\": \"S5\",\n\t\t\t\"logical_relation\": \"CONJUNCTION\",\n\t\t\t\"source_span\": \"significant number\",\n\t\t\t\"text\": \"The number of children who were diagnosed as mentally incompetent and sent to psychiatric hospitals in Québec in the 1940s and 1950s was significant. (Threshold unresolved.)\"\n\t\t},\n\t\t{\n\t\t\t\"context_anchor\": \"The Québec government was responsible for the diagnosis of mental incompetence of these children.\",\n\t\t\t\"entities_resolved\": true,\n\t\t\t\"id\": \"S6\",\n\t\t\t\"logical_relation\": \"CONJUNCTION\",\n\t\t\t\"source_span\": \"the Québec government was responsible for ... being diagnosed as mentally incompetent\",\n\t\t\t\"text\": \"The Québec government was responsible for the diagnosis of mental incompetence of the children who were diagnosed as mentally incompetent and sent to psychiatric hospitals in Québec in the 1940s and 1950s.\"\n\t\t},\n\t\t{\n\t\t\t\"context_anchor\": \"The Québec government was responsible for the sending of these children to psychiatric hospitals.\",\n\t\t\t\"entities_resolved\": true,\n\t\t\t\"id\": \"S7\",\n\t\t\t\"logical_relation\": \"CONJUNCTION\",\n\t\t\t\"source_span\": \"the Québec government was responsible for ... sent to psychiatric hospitals\",\n\t\t\t\"text\": \"The Québec government was responsible for the sending of the children who were diagnosed as mentally incompetent and sent to psychiatric hospitals in Québec in the 1940s and 1950s to psychiatric hospitals.\"\n\t\t},\n\t\t{\n\t\t\t\"context_anchor\": \"The diagnoses of mental incompetence were superficial.\",\n\t\t\t\"entities_resolved\": false,\n\t\t\t\"id\": \"S8\",\n\t\t\t\"logical_relation\": \"CONJUNCTION\",\n\t\t\t\"source_span\": \"based on superficial diagnoses\",\n\t\t\t\"text\": \"The diagnoses of mental incompetence of the children who were diagnosed as mentally incompetent and sent to psychiatric hospitals in Québec in the 1940s and 1950s were superficial. (Criteria for 'superficial' unresolved.)\"\n\t\t},\n\t\t{\n\t\t\t\"context_anchor\": \"The superficial diagnoses were made for fiscal reasons.\",\n\t\t\t\"entities_resolved\": false,\n\t\t\t\"id\": \"S9\",\n\t\t\t\"logical_relation\": \"CONJUNCTION\",\n\t\t\t\"source_span\": \"made for fiscal reasons\",\n\t\t\t\"text\": \"The superficial diagnoses of the children who were diagnosed as mentally incompetent and sent to psychiatric hospitals in Québec in the 1940s and 1950s were made for fiscal reasons. (Specific fiscal reasons unresolved unless context is used.)\"\n\t\t},\n\t\t{\n\t\t\t\"context_anchor\": \"The fiscal reasons were financial incentives from government subsidies: $1.25 per day for orphans and $2.75 per day for psychiatric patients.\",\n\t\t\t\"entities_resolved\": true,\n\t\t\t\"id\": \"S10\",\n\t\t\t\"logical_relation\": \"CONJUNCTION\",\n\t\t\t\"source_span\": \"fiscal reasons; context: Government contributions were only $1.25 a day for orphans, but $2.75 a day for psychiatric patients, providing a strong financial incentive for reclassification.\",\n\t\t\t\"text\": \"The fiscal reasons were financial incentives from government subsidies: $1.25 per day for orphans and $2.75 per day for psychiatric patients. (Context-supplied; if not using context, this remains unresolved.)\"\n\t\t}\n\t]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 410,
+      "completion_tokens": 10993,
+      "total_tokens": 11403,
+      "cost": 0.006253941,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.006253941,
+        "upstream_inference_prompt_cost": 2.091e-05,
+        "upstream_inference_completions_cost": 0.006233031
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9677,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795533397-yoVw7o14J0nDvzoXsf3g",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 49.654,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

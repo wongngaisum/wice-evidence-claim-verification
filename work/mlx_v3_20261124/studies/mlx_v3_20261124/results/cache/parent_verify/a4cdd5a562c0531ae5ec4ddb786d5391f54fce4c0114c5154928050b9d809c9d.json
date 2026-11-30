@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_mistral_openrouter_dev349",
+    "condition": "J5_child_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01524"
+  },
+  "cache_key_hash": "a4cdd5a562c0531ae5ec4ddb786d5391f54fce4c0114c5154928050b9d809c9d",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [],
+      "label": "partially_supported",
+      "rationale": "The child assessments do not consistently refer to the same person. Child 2 supports Mosqueda's election to Position 8, but does not establish the 2017 year. Child 1's 2017 support refers to M. Lorena González (re-elected), not Mosqueda. Thus the parent claim's full conjunction (same person, 2017, Position 8) is not established by the supplied evidence. Some components are supported, so partially_supported."
+    },
+    "raw": "{\"evidence_ids\": [], \"label\": \"partially_supported\", \"rationale\": \"The child assessments do not consistently refer to the same person. Child 2 supports Mosqueda's election to Position 8, but does not establish the 2017 year. Child 1's 2017 support refers to M. Lorena González (re-elected), not Mosqueda. Thus the parent claim's full conjunction (same person, 2017, Position 8) is not established by the supplied evidence. Some components are supported, so partially_supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 417,
+      "completion_tokens": 3918,
+      "total_tokens": 4335,
+      "cost": 0.002238549,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002238549,
+        "upstream_inference_prompt_cost": 1.7043e-05,
+        "upstream_inference_completions_cost": 0.002221506
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3802,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795739971-gmrTl1qMwAjMEGenOQD2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 17.3,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [],
+          "label": "partially_supported",
+          "rationale": "The child assessments do not consistently refer to the same person. Child 2 supports Mosqueda's election to Position 8, but does not establish the 2017 year. Child 1's 2017 support refers to M. Lorena González (re-elected), not Mosqueda. Thus the parent claim's full conjunction (same person, 2017, Position 8) is not established by the supplied evidence. Some components are supported, so partially_supported."
+        },
+        "raw": "{\"evidence_ids\": [], \"label\": \"partially_supported\", \"rationale\": \"The child assessments do not consistently refer to the same person. Child 2 supports Mosqueda's election to Position 8, but does not establish the 2017 year. Child 1's 2017 support refers to M. Lorena González (re-elected), not Mosqueda. Thus the parent claim's full conjunction (same person, 2017, Position 8) is not established by the supplied evidence. Some components are supported, so partially_supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 417,
+          "completion_tokens": 3918,
+          "total_tokens": 4335,
+          "cost": 0.002238549,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002238549,
+            "upstream_inference_prompt_cost": 1.7043e-05,
+            "upstream_inference_completions_cost": 0.002221506
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3802,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795739971-gmrTl1qMwAjMEGenOQD2",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 17.3,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

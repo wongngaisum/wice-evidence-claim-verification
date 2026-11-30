@@ -1,0 +1,77 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_dev349",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04121"
+  },
+  "cache_key_hash": "362670cf1e9d0744fbfb4836281c41fd26bbf552b4395e103c4be4f64c8b2505",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        11,
+        82,
+        12,
+        0,
+        80
+      ],
+      "rationale": "The evidence identifies the 2016 Chief Public Health Officer report and states that at 88%, Canada and the United States had the highest proportion among G7 countries in 2014 who reported good or very good health, matching the claim's core factual content."
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [11, 82, 12, 0, 80] \t, \"rationale\": \"The evidence identifies the 2016 Chief Public Health Officer report and states that at 88%, Canada and the United States had the highest proportion among G7 countries in 2014 who reported good or very good health, matching the claim's core factual content.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 388,
+      "completion_tokens": 3364,
+      "total_tokens": 3752,
+      "cost": 0.00240936,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00240936,
+        "upstream_inference_prompt_cost": 5.456e-05,
+        "upstream_inference_completions_cost": 0.0023548
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3276,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795531034-8TpkFJU3CDRgU87f4JGY",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 23.765,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    11,
+    82,
+    12,
+    0,
+    80
+  ]
+}

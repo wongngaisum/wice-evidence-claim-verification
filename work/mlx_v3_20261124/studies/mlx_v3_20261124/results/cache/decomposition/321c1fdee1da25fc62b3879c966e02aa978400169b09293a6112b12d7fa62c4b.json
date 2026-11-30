@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02246"
+  },
+  "cache_key_hash": "321c1fdee1da25fc62b3879c966e02aa978400169b09293a6112b12d7fa62c4b",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Williams then pulled away once again",
+        "entities_resolved": false,
+        "id": "subclaim_1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Williams then pulled away once again",
+        "text": "Williams then pulled away once again."
+      },
+      {
+        "context_anchor": "winning the final three frames to take a 10–7 lead overnight",
+        "entities_resolved": true,
+        "id": "subclaim_2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "winning the final three frames to take a 10–7 lead overnight",
+        "text": "Williams won the final three frames to take a 10–7 lead overnight."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Williams then pulled away once again",
+          "entities_resolved": false,
+          "id": "subclaim_1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Williams then pulled away once again",
+          "text": "Williams then pulled away once again."
+        },
+        {
+          "context_anchor": "winning the final three frames to take a 10–7 lead overnight",
+          "entities_resolved": true,
+          "id": "subclaim_2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "winning the final three frames to take a 10–7 lead overnight",
+          "text": "Williams won the final three frames to take a 10–7 lead overnight."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Williams then pulled away once again\",\n      \"entities_resolved\": false,\n      \"id\":  \"subclaim_1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"Williams then pulled away once again\",\n      \"text\": \"Williams then pulled away once again.\"\n    },\n    {\n      \"context_anchor\": \"winning the final three frames to take a 10–7 lead overnight\",\n      \"entities_resolved\": true,\n      \"id\":  \"subclaim_2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"winning the final three frames to take a 10–7 lead overnight\",\n      \"text\": \"Williams won the final three frames to take a 10–7 lead overnight.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 110,
+      "completion_tokens": 14041,
+      "total_tokens": 14151,
+      "cost": 0.00914755,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00914755,
+        "upstream_inference_prompt_cost": 2.09e-05,
+        "upstream_inference_completions_cost": 0.00912665
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 13844,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795580449-VlkPXYrcmm3Yty2yUitQ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 58.83,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

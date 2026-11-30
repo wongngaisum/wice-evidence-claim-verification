@@ -1,0 +1,100 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00964"
+  },
+  "cache_key_hash": "3831b0c2e3111cff1de0516e83f8cb1113852ef867e175dc79119b82a071e52c",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "Quoted comparison content",
+          "evidence_ids": [
+            62
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "Attribution to Alex Massie",
+          "evidence_ids": [
+            52,
+            53
+          ],
+          "status": "not_supported"
+        },
+        {
+          "component": "January 2019 timing shortly after Windsor Davies died",
+          "evidence_ids": [
+            52,
+            53
+          ],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        62,
+        52,
+        53
+      ],
+      "label": "partially_supported",
+      "rationale": "[62] contains the quoted comparison, but no evidence names Alex Massie or dates the writing to January 2019 after Windsor Davies's death."
+    },
+    "raw": "{\n  \"audit\": [\n    {\n      \"component\": \"Quoted comparison content\",\n      \"evidence_ids\": [62],\n      \"status\": \"supported\"\n    },\n    {\n      \"component\": \"Attribution to Alex Massie\",\n      \"evidence_ids\": [52, 53],\n      \"status\": \"not_supported\"\n    },\n    {\n      \"component\": \"January 2019 timing shortly after Windsor Davies died\",\n      \"evidence_ids\": [52, 53],\n      \"status\": \"not_supported\"\n    }\n  ],\n  \"evidence_ids\": [62, 52, 53],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"[62] contains the quoted comparison, but no evidence names Alex Massie or dates the writing to January 2019 after Windsor Davies's death.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 806,
+      "completion_tokens": 1106,
+      "total_tokens": 1912,
+      "cost": 0.000651312,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000651312,
+        "upstream_inference_prompt_cost": 2.421e-05,
+        "upstream_inference_completions_cost": 0.000627102
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 926,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795536787-IbICcDP7jrrhS4d1IUsf",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.368,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    8,
+    62,
+    10,
+    53,
+    52
+  ]
+}

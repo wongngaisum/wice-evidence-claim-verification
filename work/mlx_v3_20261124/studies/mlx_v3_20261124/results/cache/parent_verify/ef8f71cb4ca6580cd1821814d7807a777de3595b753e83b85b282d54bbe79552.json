@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J2_openrouter_dev349",
+    "condition": "J2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03075"
+  },
+  "cache_key_hash": "ef8f71cb4ca6580cd1821814d7807a777de3595b753e83b85b282d54bbe79552",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [],
+      "label": "partially_supported",
+      "rationale": "The parent claim combines Harris leaving the band and Dennis Whitted taking over from Davidson on drums. The child decomposition covers both components, but the available evidence only supports that Dennis Whitted was a drummer; it does not establish Harris's departure, the timing, or that Whitted took over from Davidson. Thus some but not all factual content is supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The parent claim combines Harris leaving the band and Dennis Whitted taking over from Davidson on drums. The child decomposition covers both components, but the available evidence only supports that Dennis Whitted was a drummer; it does not establish Harris's departure, the timing, or that Whitted took over from Davidson. Thus some but not all factual content is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 361,
+      "completion_tokens": 1413,
+      "total_tokens": 1774,
+      "cost": 0.000811134,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000811134,
+        "upstream_inference_prompt_cost": 9.963e-06,
+        "upstream_inference_completions_cost": 0.000801171
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1318,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795707350-O1tDr3DzwwiZTy1gmsiO",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.945,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [],
+          "label": "partially_supported",
+          "rationale": "The parent claim combines Harris leaving the band and Dennis Whitted taking over from Davidson on drums. The child decomposition covers both components, but the available evidence only supports that Dennis Whitted was a drummer; it does not establish Harris's departure, the timing, or that Whitted took over from Davidson. Thus some but not all factual content is supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The parent claim combines Harris leaving the band and Dennis Whitted taking over from Davidson on drums. The child decomposition covers both components, but the available evidence only supports that Dennis Whitted was a drummer; it does not establish Harris's departure, the timing, or that Whitted took over from Davidson. Thus some but not all factual content is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 361,
+          "completion_tokens": 1413,
+          "total_tokens": 1774,
+          "cost": 0.000811134,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000811134,
+            "upstream_inference_prompt_cost": 9.963e-06,
+            "upstream_inference_completions_cost": 0.000801171
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1318,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795707350-O1tDr3DzwwiZTy1gmsiO",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.945,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

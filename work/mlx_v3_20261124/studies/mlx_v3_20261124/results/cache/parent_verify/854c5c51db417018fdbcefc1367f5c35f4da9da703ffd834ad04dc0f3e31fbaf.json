@@ -1,0 +1,75 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02455"
+  },
+  "cache_key_hash": "854c5c51db417018fdbcefc1367f5c35f4da9da703ffd834ad04dc0f3e31fbaf",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        25,
+        22,
+        20
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence shows Lecque at Scanlan and Teaneck as local public school, but does not establish he chose Scanlan over Teaneck because of a superior basketball program."
+    },
+    "raw": "{ \"evidence_ids\": [25, 22, 20], \"label\": \"partially_supported\", \"rationale\": \"Evidence shows Lecque at Scanlan and Teaneck as local public school, but does not establish he chose Scanlan over Teaneck because of a superior basketball program.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 377,
+      "completion_tokens": 2567,
+      "total_tokens": 2944,
+      "cost": 0.0031935,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0031935,
+        "upstream_inference_prompt_cost": 0.0001131,
+        "upstream_inference_completions_cost": 0.0030804
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2715,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Modal",
+    "endpoint_id": "gen-1795533532-ukXDRYwh0hSJmk3MR3Fy",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.671,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    25,
+    20,
+    42,
+    22,
+    45
+  ]
+}

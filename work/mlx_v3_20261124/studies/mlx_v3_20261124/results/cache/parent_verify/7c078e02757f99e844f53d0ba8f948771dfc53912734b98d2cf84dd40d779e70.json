@@ -1,0 +1,165 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_scope_openrouter_dev349",
+    "condition": "J5_prompt_scope",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03832"
+  },
+  "cache_key_hash": "7c078e02757f99e844f53d0ba8f948771dfc53912734b98d2cf84dd40d779e70",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        9,
+        54,
+        8
+      ],
+      "rationale": "Both decomposed components are established: [9] supports the 2014 return to the Freer|Sackler, and [54]/[8] support the current Melvin R. Seiden Curator of Chinese Art title at the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C. The decomposition preserves the parent's temporal and institutional linkage, so the parent claim is supported. The title/location child is the more decisive component because it supplies the specific curatorship and location.",
+      "audit": [
+        {
+          "component": "2014 return to the Freer and Sackler Galleries",
+          "status": "supported",
+          "evidence_ids": [
+            9
+          ]
+        },
+        {
+          "component": "current Melvin R. Seiden Curator of Chinese Art at the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C.",
+          "status": "supported",
+          "evidence_ids": [
+            54,
+            8
+          ]
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [9, 54, 8],\n  \"rationale\": \"Both decomposed components are established: [9] supports the 2014 return to the Freer|Sackler, and [54]/[8] support the current Melvin R. Seiden Curator of Chinese Art title at the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C. The decomposition preserves the parent's temporal and institutional linkage, so the parent claim is supported. The title/location child is the more decisive component because it supplies the specific curatorship and location.\",\n  \"audit\": [\n    {\n      \"component\": \"2014 return to the Freer and Sackler Galleries\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [9]\n    },\n    {\n      \"component\": \"current Melvin R. Seiden Curator of Chinese Art at the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C.\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [54, 8]\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 661,
+      "completion_tokens": 1219,
+      "total_tokens": 1880,
+      "cost": 0.001586092,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001586092,
+        "upstream_inference_prompt_cost": 0.000123292,
+        "upstream_inference_completions_cost": 0.0014628
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 979,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795738660-6BXGbH19C9IdtC45s3tQ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.672,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            9,
+            54,
+            8
+          ],
+          "rationale": "Both decomposed components are established: [9] supports the 2014 return to the Freer|Sackler, and [54]/[8] support the current Melvin R. Seiden Curator of Chinese Art title at the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C. The decomposition preserves the parent's temporal and institutional linkage, so the parent claim is supported. The title/location child is the more decisive component because it supplies the specific curatorship and location.",
+          "audit": [
+            {
+              "component": "2014 return to the Freer and Sackler Galleries",
+              "status": "supported",
+              "evidence_ids": [
+                9
+              ]
+            },
+            {
+              "component": "current Melvin R. Seiden Curator of Chinese Art at the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C.",
+              "status": "supported",
+              "evidence_ids": [
+                54,
+                8
+              ]
+            }
+          ]
+        },
+        "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [9, 54, 8],\n  \"rationale\": \"Both decomposed components are established: [9] supports the 2014 return to the Freer|Sackler, and [54]/[8] support the current Melvin R. Seiden Curator of Chinese Art title at the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C. The decomposition preserves the parent's temporal and institutional linkage, so the parent claim is supported. The title/location child is the more decisive component because it supplies the specific curatorship and location.\",\n  \"audit\": [\n    {\n      \"component\": \"2014 return to the Freer and Sackler Galleries\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [9]\n    },\n    {\n      \"component\": \"current Melvin R. Seiden Curator of Chinese Art at the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C.\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [54, 8]\n    }\n  ]\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 661,
+          "completion_tokens": 1219,
+          "total_tokens": 1880,
+          "cost": 0.001586092,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001586092,
+            "upstream_inference_prompt_cost": 0.000123292,
+            "upstream_inference_completions_cost": 0.0014628
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 979,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "BaseTen",
+        "endpoint_id": "gen-1795738660-6BXGbH19C9IdtC45s3tQ",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 4.672,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    8,
+    9,
+    54
+  ]
+}

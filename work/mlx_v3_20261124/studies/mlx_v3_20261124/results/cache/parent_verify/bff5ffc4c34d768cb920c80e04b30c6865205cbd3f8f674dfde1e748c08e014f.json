@@ -1,0 +1,100 @@
+{
+  "cache_key_hash": "bff5ffc4c34d768cb920c80e04b30c6865205cbd3f8f674dfde1e748c08e014f",
+  "cache_key": {
+    "experiment_id": "J5_openrouter_dev349",
+    "condition": "J5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03649"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        34
+      ],
+      "rationale": "The decomposition covers the parent claim's main components: an interactive/educational website, the story of African-Americans, their past role, and their present role in the horse industry. Evidence [34] supports an online interactive archive about African Americans in equine industries, and title evidence supports the topic, but the shown evidence does not establish that the site is educational or that it covers the present-day role. Thus some but not all factual content is established.",
+      "audit": [
+        {
+          "component": "interactive educational website",
+          "status": "partially_supported",
+          "evidence_ids": [
+            34
+          ]
+        },
+        {
+          "component": "tells story of African-Americans",
+          "status": "partially_supported",
+          "evidence_ids": [
+            34
+          ]
+        },
+        {
+          "component": "role they played in the horse industry",
+          "status": "partially_supported",
+          "evidence_ids": [
+            34
+          ]
+        },
+        {
+          "component": "role they still play in the horse industry",
+          "status": "partially_supported",
+          "evidence_ids": [
+            34
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [34], \"rationale\": \"The decomposition covers the parent claim's main components: an interactive/educational website, the story of African-Americans, their past role, and their present role in the horse industry. Evidence [34] supports an online interactive archive about African Americans in equine industries, and title evidence supports the topic, but the shown evidence does not establish that the site is educational or that it covers the present-day role. Thus some but not all factual content is established.\", \"audit\": [{\"component\": \"interactive educational website\", \"status\": \"partially_supported\", \"evidence_ids\": [34]}, {\"component\": \"tells story of African-Americans\", \"status\": \"partially_supported\", \"evidence_ids\": [34]}, {\"component\": \"role they played in the horse industry\", \"status\": \"partially_supported\", \"evidence_ids\": [34]}, {\"component\": \"role they still play in the horse industry\", \"status\": \"partially_supported\", \"evidence_ids\": [34]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 716,
+      "completion_tokens": 1453,
+      "total_tokens": 2169,
+      "cost": 0.001845504,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 384,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001845504,
+        "upstream_inference_prompt_cost": 0.000101904,
+        "upstream_inference_completions_cost": 0.0017436
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1221,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795706737-jDRq6xBCLigOz3Evx283",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.558,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    34
+  ]
+}

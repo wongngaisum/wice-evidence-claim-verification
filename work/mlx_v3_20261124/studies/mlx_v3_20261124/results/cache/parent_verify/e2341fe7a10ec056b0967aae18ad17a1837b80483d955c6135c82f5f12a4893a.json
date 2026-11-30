@@ -1,0 +1,134 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_vote_qwen_mistral_openrouter_dev349",
+    "condition": "J5_child_vote_qwen_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01451"
+  },
+  "cache_key_hash": "e2341fe7a10ec056b0967aae18ad17a1837b80483d955c6135c82f5f12a4893a",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        41,
+        1,
+        40,
+        158
+      ],
+      "rationale": "The decomposition covers the original claim's components: child 0 covers the August 22, 2017 selection/team/tournament claim, and child 1 covers the Argentina location. Evidence [41], [1], [40] supports the August 22, 2017 Canadian Senior Men's National Team roster announcement for FIBA AmeriCup 2017, and evidence [41], [158] supports that the tournament was in Argentina. However, the evidence-grounded rationales for child 0 do not establish that Richard Amardi himself was selected; two rationales state the evidence does not name Amardi. Therefore, some but not all factual content of the parent claim is supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [41, 1, 40, 158],\n  \"rationale\": \"The decomposition covers the original claim's components: child 0 covers the August 22, 2017 selection/team/tournament claim, and child 1 covers the Argentina location. Evidence [41], [1], [40] supports the August 22, 2017 Canadian Senior Men's National Team roster announcement for FIBA AmeriCup 2017, and evidence [41], [158] supports that the tournament was in Argentina. However, the evidence-grounded rationales for child 0 do not establish that Richard Amardi himself was selected; two rationales state the evidence does not name Amardi. Therefore, some but not all factual content of the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 578,
+      "completion_tokens": 1556,
+      "total_tokens": 2134,
+      "cost": 0.00118176,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00118176,
+        "upstream_inference_prompt_cost": 9.256e-05,
+        "upstream_inference_completions_cost": 0.0010892
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1377,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795740271-QSCwm2HN89SjSngaUGFf",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.803,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            41,
+            1,
+            40,
+            158
+          ],
+          "rationale": "The decomposition covers the original claim's components: child 0 covers the August 22, 2017 selection/team/tournament claim, and child 1 covers the Argentina location. Evidence [41], [1], [40] supports the August 22, 2017 Canadian Senior Men's National Team roster announcement for FIBA AmeriCup 2017, and evidence [41], [158] supports that the tournament was in Argentina. However, the evidence-grounded rationales for child 0 do not establish that Richard Amardi himself was selected; two rationales state the evidence does not name Amardi. Therefore, some but not all factual content of the parent claim is supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [41, 1, 40, 158],\n  \"rationale\": \"The decomposition covers the original claim's components: child 0 covers the August 22, 2017 selection/team/tournament claim, and child 1 covers the Argentina location. Evidence [41], [1], [40] supports the August 22, 2017 Canadian Senior Men's National Team roster announcement for FIBA AmeriCup 2017, and evidence [41], [158] supports that the tournament was in Argentina. However, the evidence-grounded rationales for child 0 do not establish that Richard Amardi himself was selected; two rationales state the evidence does not name Amardi. Therefore, some but not all factual content of the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 578,
+          "completion_tokens": 1556,
+          "total_tokens": 2134,
+          "cost": 0.00118176,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00118176,
+            "upstream_inference_prompt_cost": 9.256e-05,
+            "upstream_inference_completions_cost": 0.0010892
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1377,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Ionstream",
+        "endpoint_id": "gen-1795740271-QSCwm2HN89SjSngaUGFf",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 9.803,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    1,
+    40,
+    41,
+    158
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_parent_top5_openrouter_dev349",
+    "condition": "J3_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01209"
+  },
+  "cache_key_hash": "72fb1ef22d956a030598ca26e8fe1652d74bb404d53b6e3b2beb3b63f70bb155",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        38,
+        33,
+        77
+      ],
+      "rationale": "Evidence [38] establishes that John leased the brewery to Robert and Edwin, and [33] establishes that Robert and Edwin were John Tooth's nephews and brothers. [77] names the Kent Brewery but does not establish the lease. No cited evidence establishes that John Tooth was declared bankrupt. Thus only part of the parent claim is supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[38,33,77],\"rationale\":\"Evidence [38] establishes that John leased the brewery to Robert and Edwin, and [33] establishes that Robert and Edwin were John Tooth's nephews and brothers. [77] names the Kent Brewery but does not establish the lease. No cited evidence establishes that John Tooth was declared bankrupt. Thus only part of the parent claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 852,
+      "completion_tokens": 778,
+      "total_tokens": 1630,
+      "cost": 0.0011892,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0011892,
+        "upstream_inference_prompt_cost": 0.0002556,
+        "upstream_inference_completions_cost": 0.0009336
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 687,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Together",
+    "endpoint_id": "gen-1795734004-cvJGbhts23gesi5Gff8q",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.183,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            38,
+            33,
+            77
+          ],
+          "rationale": "Evidence [38] establishes that John leased the brewery to Robert and Edwin, and [33] establishes that Robert and Edwin were John Tooth's nephews and brothers. [77] names the Kent Brewery but does not establish the lease. No cited evidence establishes that John Tooth was declared bankrupt. Thus only part of the parent claim is supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[38,33,77],\"rationale\":\"Evidence [38] establishes that John leased the brewery to Robert and Edwin, and [33] establishes that Robert and Edwin were John Tooth's nephews and brothers. [77] names the Kent Brewery but does not establish the lease. No cited evidence establishes that John Tooth was declared bankrupt. Thus only part of the parent claim is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 852,
+          "completion_tokens": 778,
+          "total_tokens": 1630,
+          "cost": 0.0011892,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0011892,
+            "upstream_inference_prompt_cost": 0.0002556,
+            "upstream_inference_completions_cost": 0.0009336
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 687,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Together",
+        "endpoint_id": "gen-1795734004-cvJGbhts23gesi5Gff8q",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.183,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    38,
+    153,
+    33,
+    148,
+    77
+  ]
+}

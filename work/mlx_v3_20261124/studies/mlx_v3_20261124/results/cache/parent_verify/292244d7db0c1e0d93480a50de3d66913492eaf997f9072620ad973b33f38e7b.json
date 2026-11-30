@@ -1,0 +1,91 @@
+{
+  "cache_key_hash": "292244d7db0c1e0d93480a50de3d66913492eaf997f9072620ad973b33f38e7b",
+  "cache_key": {
+    "experiment_id": "J5_openrouter_dev349",
+    "condition": "J5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02300"
+  },
+  "prediction": "not_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        115
+      ],
+      "rationale": "The parent claim requires a J.D. degree from Boston College Law School in 1994. The child decomposition covers these components, but the evidence does not establish the core J.D. degree or the 1994 date. The only cited evidence [115] mentions an Ivy League degree, not a J.D. from BC Law. The child-2 partially_supported label is not justified because BC Law tuition/attendance does not establish that a J.D. degree was awarded from BC Law. Therefore, the full claim is not supported by the shown evidence.",
+      "audit": [
+        {
+          "component": "She received a J.D. degree",
+          "status": "not_supported",
+          "evidence_ids": [
+            115
+          ]
+        },
+        {
+          "component": "The J.D. degree was from Boston College Law School",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "She received the J.D. degree in 1994",
+          "status": "not_supported",
+          "evidence_ids": [
+            115
+          ]
+        }
+      ]
+    },
+    "raw": "{\n\"label\": \"not_supported\",\n\"evidence_ids\": [115],\n\"rationale\": \"The parent claim requires a J.D. degree from Boston College Law School in 1994. The child decomposition covers these components, but the evidence does not establish the core J.D. degree or the 1994 date. The only cited evidence [115] mentions an Ivy League degree, not a J.D. from BC Law. The child-2 partially_supported label is not justified because BC Law tuition/attendance does not establish that a J.D. degree was awarded from BC Law. Therefore, the full claim is not supported by the shown evidence.\",\n\"audit\": [\n{\n\"component\": \"She received a J.D. degree\",\n\"status\": \"not_supported\",\n\"evidence_ids\": [115]\n},\n{\n\"component\": \"The J.D. degree was from Boston College Law School\",\n\"status\": \"not_supported\",\n\"evidence_ids\": []\n},\n{\n\"component\": \"She received the J.D. degree in 1994\",\n\"status\": \"not_supported\",\n\"evidence_ids\": [115]\n}\n]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 640,
+      "completion_tokens": 3255,
+      "total_tokens": 3895,
+      "cost": 0.002009898,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002009898,
+        "upstream_inference_prompt_cost": 5.6898e-05,
+        "upstream_inference_completions_cost": 0.001953
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3019,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795706656-u7Ra9YZiArGszj4RYAXc",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 21.335,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    115
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "cache_key": {
+    "experiment_id": "B0_openrouter_confirmation200",
+    "condition": "B0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train20322"
+  },
+  "cache_key_hash": "f2f3814a304cf1c61ceceb444b8f71192d5e6e7e6771ea6540746e8f429d25f3",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [],
+      "label": "partially_supported",
+      "rationale": "No source was supplied. Based on prior knowledge, the claim contains several specific details (marriage year, husband's name and occupation, daughter's name). A typical cited source for such a claim, such as a parliamentary biography, may confirm only some of these details (e.g., marital status and daughter's name) while omitting others (e.g., the 1991 marriage year or the husband's occupation as a financier). Therefore, the cited source would likely establish only part of the claim."
+    },
+    "raw": "{\n  \"evidence_ids\": [],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"No source was supplied. Based on prior knowledge, the claim contains several specific details (marriage year, husband's name and occupation, daughter's name). A typical cited source for such a claim, such as a parliamentary biography, may confirm only some of these details (e.g., marital status and daughter's name) while omitting others (e.g., the 1991 marriage year or the husband's occupation as a financier). Therefore, the cited source would likely establish only part of the claim.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 212,
+      "completion_tokens": 10185,
+      "total_tokens": 10397,
+      "cost": 0.006637746,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.006637746,
+        "upstream_inference_prompt_cost": 1.7496e-05,
+        "upstream_inference_completions_cost": 0.00662025
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 10058,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795885686-sqmbseM4Z7KJ9iGZkvcc",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 319.303,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 2
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 146.9,
+        "validation_error": "empty message content (finish_reason=length, reasoning_tokens=16384)",
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "truncation_retry",
+      "response": {
+        "parsed": {
+          "evidence_ids": [],
+          "label": "partially_supported",
+          "rationale": "No source was supplied. Based on prior knowledge, the claim contains several specific details (marriage year, husband's name and occupation, daughter's name). A typical cited source for such a claim, such as a parliamentary biography, may confirm only some of these details (e.g., marital status and daughter's name) while omitting others (e.g., the 1991 marriage year or the husband's occupation as a financier). Therefore, the cited source would likely establish only part of the claim."
+        },
+        "raw": "{\n  \"evidence_ids\": [],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"No source was supplied. Based on prior knowledge, the claim contains several specific details (marriage year, husband's name and occupation, daughter's name). A typical cited source for such a claim, such as a parliamentary biography, may confirm only some of these details (e.g., marital status and daughter's name) while omitting others (e.g., the 1991 marriage year or the husband's occupation as a financier). Therefore, the cited source would likely establish only part of the claim.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 212,
+          "completion_tokens": 10185,
+          "total_tokens": 10397,
+          "cost": 0.006637746,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.006637746,
+            "upstream_inference_prompt_cost": 1.7496e-05,
+            "upstream_inference_completions_cost": 0.00662025
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 10058,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795885686-sqmbseM4Z7KJ9iGZkvcc",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 319.303,
+        "validation_error": null,
+        "request_max_tokens": 32768,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 2,
+  "evidence_ids_presented": []
+}

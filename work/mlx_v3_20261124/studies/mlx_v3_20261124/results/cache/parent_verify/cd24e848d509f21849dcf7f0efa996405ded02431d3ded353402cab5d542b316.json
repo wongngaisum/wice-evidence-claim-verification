@@ -1,0 +1,73 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01234"
+  },
+  "cache_key_hash": "cd24e848d509f21849dcf7f0efa996405ded02431d3ded353402cab5d542b316",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        26
+      ],
+      "rationale": "[26] only confirms Hill announced leaving F1 after British GP; no evidence supports Canadian crash, year-end retirement, French GP/Frentzen, or immediate quit."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [26], \"rationale\": \"[26] only confirms Hill announced leaving F1 after British GP; no evidence supports Canadian crash, year-end retirement, French GP/Frentzen, or immediate quit.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 668,
+      "completion_tokens": 1011,
+      "total_tokens": 1679,
+      "cost": 0.000555708,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000555708,
+        "upstream_inference_prompt_cost": 5.0208e-05,
+        "upstream_inference_completions_cost": 0.0005055
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1074,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795536896-hkgtPbpmCNr03u42M6xw",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.979,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    26,
+    38,
+    49,
+    9,
+    39
+  ]
+}

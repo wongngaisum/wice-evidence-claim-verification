@@ -1,0 +1,76 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02780"
+  },
+  "cache_key_hash": "e0e212ccecb8804ce70e8daf6dd45b31e113b35d8aa53d180364a7ad87932eac",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        2,
+        5,
+        9,
+        17
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence establishes that the match was at Arsenal on 1 February 1958, that Duncan Edwards opened the scoring, that United won 5-4, and that the article title calls it the Busby Babes' last game before Munich. However, the shown evidence does not explicitly establish that this was his final match in England or fully identify the final-match characterization."
+    },
+    "raw": "{\"evidence_ids\":[2,5,9,17],\"label\":\"partially_supported\",\"rationale\":\"The evidence establishes that the match was at Arsenal on 1 February 1958, that Duncan Edwards opened the scoring, that United won 5-4, and that the article title calls it the Busby Babes' last game before Munich. However, the shown evidence does not explicitly establish that this was his final match in England or fully identify the final-match characterization.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 641,
+      "completion_tokens": 2177,
+      "total_tokens": 2818,
+      "cost": 0.000461274684,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000461274684,
+        "upstream_inference_prompt_cost": 1.9779084e-05,
+        "upstream_inference_completions_cost": 0.0004414956
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2078,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Baidu",
+    "endpoint_id": "gen-1795538456-431ntRE4YRSnT6Y5URaP",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 16.048,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    2,
+    5,
+    9,
+    17,
+    12
+  ]
+}

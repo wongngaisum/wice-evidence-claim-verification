@@ -1,0 +1,96 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04446"
+  },
+  "cache_key_hash": "1e935cf4ef6d3a9965404c6a23bdaa22ca9417bf6aeeb289fc61ddc5d5c9b94a",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        0,
+        3,
+        6
+      ],
+      "rationale": "Evidence confirms MyHeritage announced/launched a DNA service, but does not mention 2016 or cheek swabs.",
+      "audit": [
+        {
+          "component": "MyHeritage launched its genetic testing service",
+          "status": "supported",
+          "evidence_ids": [
+            0,
+            3,
+            6
+          ]
+        },
+        {
+          "component": "The launch occurred in 2016",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Users use cheek swabs to collect samples",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [0, 3, 6],\n  \"rationale\": \"Evidence confirms MyHeritage announced/launched a DNA service, but does not mention 2016 or cheek swabs.\",\n  \"audit\": [\n    {\n      \"component\": \"MyHeritage launched its genetic testing service\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [0, 3, 6]\n    },\n    {\n      \"component\": \"The launch occurred in 2016\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"Users use cheek swabs to collect samples\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 437,
+      "completion_tokens": 805,
+      "total_tokens": 1242,
+      "cost": 0.00043884,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00043884,
+        "upstream_inference_prompt_cost": 5.244e-05,
+        "upstream_inference_completions_cost": 0.0003864
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 634,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795535831-4cseiATNV9ItFZLWzoDS",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.064,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    0,
+    3,
+    6,
+    20,
+    23
+  ]
+}

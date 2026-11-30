@@ -1,0 +1,87 @@
+{
+  "cache_key": {
+    "experiment_id": "L3_openrouter_dev349",
+    "condition": "L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03969"
+  },
+  "cache_key_hash": "a23b3713ce890a0fa87a2ae5df6b6723aa9d8efc1d63733e4264937b080af5cb",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        8,
+        9,
+        31,
+        24,
+        25
+      ],
+      "rationale": "Evidence supports that CBSN is CBS News' 24/7 live streaming service and shows CBS Evening News at 10:30 p.m. in a schedule, but it does not establish that CBS Evening News streams every evening on CBSN."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [8, 9, 31, 24, 25], \"rationale\": \"Evidence supports that CBSN is CBS News' 24/7 live streaming service and shows CBS Evening News at 10:30 p.m. in a schedule, but it does not establish that CBS Evening News streams every evening on CBSN.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 410,
+      "completion_tokens": 1448,
+      "total_tokens": 1858,
+      "cost": 0.0018606,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0018606,
+        "upstream_inference_prompt_cost": 0.000123,
+        "upstream_inference_completions_cost": 0.0017376
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1362,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Together",
+    "endpoint_id": "gen-1795535710-cB1AxQeI8r5obN71bRXA",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.24,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    7,
+    8,
+    9,
+    30,
+    31,
+    32,
+    23,
+    24,
+    25,
+    65,
+    66,
+    67,
+    4,
+    5,
+    6
+  ]
+}

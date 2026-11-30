@@ -1,0 +1,153 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_confirmation200",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train35721"
+  },
+  "cache_key_hash": "23f1aa870a6018fe8af641a03d7331918deab6808902bc10b6d23251798c8a8b",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        9
+      ],
+      "label": "supported",
+      "rationale": "Evidence [9] directly states the story is told through cinematics and bar room conversations, with each of the 35 levels serving as a flashback."
+    },
+    "raw": "{ \"evidence_ids\": [9], \"label\": \"supported\" , \"rationale\": \"Evidence [9] directly states the story is told through cinematics and bar room conversations, with each of the 35 levels serving as a flashback.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 415,
+      "completion_tokens": 262,
+      "total_tokens": 677,
+      "cost": 0.000226366,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000226366,
+        "upstream_inference_prompt_cost": 5.6066e-05,
+        "upstream_inference_completions_cost": 0.0001703
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 209,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795858123-NYZs4BtzZq2WmBSue46w",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 1.298,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 2
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 122.327,
+        "validation_error": "Expecting ',' delimiter: line 1 column 43 (char 42)",
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "parse_retry_1",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            9
+          ],
+          "label": "supported",
+          "rationale": "Evidence [9] directly states the story is told through cinematics and bar room conversations, with each of the 35 levels serving as a flashback."
+        },
+        "raw": "{ \"evidence_ids\": [9], \"label\": \"supported\" , \"rationale\": \"Evidence [9] directly states the story is told through cinematics and bar room conversations, with each of the 35 levels serving as a flashback.\" }",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 415,
+          "completion_tokens": 262,
+          "total_tokens": 677,
+          "cost": 0.000226366,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000226366,
+            "upstream_inference_prompt_cost": 5.6066e-05,
+            "upstream_inference_completions_cost": 0.0001703
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 209,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795858123-NYZs4BtzZq2WmBSue46w",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 1.298,
+        "validation_error": null,
+        "request_max_tokens": 32768,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 2,
+  "evidence_ids_presented": [
+    9,
+    12,
+    29,
+    27,
+    26
+  ]
+}

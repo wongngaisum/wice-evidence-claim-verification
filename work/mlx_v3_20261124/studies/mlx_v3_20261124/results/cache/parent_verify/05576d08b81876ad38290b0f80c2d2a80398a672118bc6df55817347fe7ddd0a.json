@@ -1,0 +1,99 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02273"
+  },
+  "cache_key_hash": "05576d08b81876ad38290b0f80c2d2a80398a672118bc6df55817347fe7ddd0a",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        6,
+        31,
+        8
+      ],
+      "rationale": "Evidence confirms Swift won five AMAs and Artist of the Year, but lists Favorite Female Country Artist, not Favorite Country Album. Thus the album category is unsupported.",
+      "audit": [
+        {
+          "component": "won five American Music Awards",
+          "status": "supported",
+          "evidence_ids": [
+            6
+          ]
+        },
+        {
+          "component": "including Artist of the Year",
+          "status": "supported",
+          "evidence_ids": [
+            6,
+            8
+          ]
+        },
+        {
+          "component": "including Favorite Country Album",
+          "status": "not_supported",
+          "evidence_ids": [
+            31
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[6,31,8],\"rationale\":\"Evidence confirms Swift won five AMAs and Artist of the Year, but lists Favorite Female Country Artist, not Favorite Country Album. Thus the album category is unsupported.\",\"audit\":[{\"component\":\"won five American Music Awards\",\"status\":\"supported\",\"evidence_ids\":[6]},{\"component\":\"including Artist of the Year\",\"status\":\"supported\",\"evidence_ids\":[6,8]},{\"component\":\"including Favorite Country Album\",\"status\":\"not_supported\",\"evidence_ids\":[31]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 988,
+      "completion_tokens": 441,
+      "total_tokens": 1429,
+      "cost": 0.000324012,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 604,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000324012,
+        "upstream_inference_prompt_cost": 5.9412e-05,
+        "upstream_inference_completions_cost": 0.0002646
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 323,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795537743-IY954JsrpPnFTLghjUkb",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.239,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    6,
+    31,
+    3,
+    10,
+    8
+  ]
+}

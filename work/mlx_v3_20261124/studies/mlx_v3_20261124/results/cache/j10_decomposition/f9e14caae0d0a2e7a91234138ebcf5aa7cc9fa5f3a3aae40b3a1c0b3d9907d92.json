@@ -1,0 +1,189 @@
+{
+  "parent_id": "dev00733",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "prompt": "Decompose the original claim into a minimal set of independently verifiable statements that together preserve its entire meaning. Work from the claim alone. Never add facts. In each subclaim's text, keep the original relation explicit, including its arguments, direction, polarity, modality, attribution and scope. A relation tag alone is insufficient.\nFor a causal statement, retain the asserted link from cause to effect in one statement. Separate statements that its endpoints occurred do not cover the causal assertion. For temporal statements, keep the events and their ordering, duration, or date anchor together. Do not infer a date that the claim leaves unspecified. For conditionals, retain the antecedent and consequent together and preserve distinctions such as \"if\", \"only if\", and \"unless\". Do not assert either side as an unconditional fact. Preserve disjunctions and negation as written. Do not invent any causal, temporal or conditional link in a claim that lacks it.\nSplit independent facts where useful. If splitting would weaken or change a relation, keep the linked clause intact, even if the result is one unit. Give each unit a logical_relation tag and a verbatim, contiguous source_span from the parent. Recheck that the units jointly cover the original claim before returning JSON.\n\nCLAIM: The cover of the DVD is a replica of the one featured in part 2 of the specials, with a few cosmetic changes, such as replacing \"Coming Soon\" with \"Director's Cut\" and the addition of the plot synopsis read by Lister, which was absent on the prop.",
+  "response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The cover of the DVD is a replica of the one featured in part 2 of the specials, with a few cosmetic changes.",
+          "source_span": "The cover of the DVD is a replica of the one featured in part 2 of the specials, with a few cosmetic changes",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "The cover of the DVD is a replica of the one featured in part 2 of the specials.",
+          "source_span": "The cover of the DVD is a replica of the one featured in part 2 of the specials",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "The cover of the DVD has a few cosmetic changes.",
+          "source_span": "with a few cosmetic changes",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "4",
+          "text": "The cosmetic changes include replacing \"Coming Soon\" with \"Director's Cut\".",
+          "source_span": "such as replacing \"Coming Soon\" with \"Director's Cut\"",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "5",
+          "text": "The cosmetic changes include the addition of the plot synopsis read by Lister.",
+          "source_span": "and the addition of the plot synopsis read by Lister",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "6",
+          "text": "The plot synopsis read by Lister was absent on the prop.",
+          "source_span": "which was absent on the prop",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"The cover of the DVD is a replica of the one featured in part 2 of the specials, with a few cosmetic changes.\",\n      \"source_span\": \"The cover of the DVD is a replica of the one featured in part 2 of the specials, with a few cosmetic changes\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"The cover of the DVD is a replica of the one featured in part 2 of the specials.\",\n      \"source_span\": \"The cover of the DVD is a replica of the one featured in part 2 of the specials\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"The cover of the DVD has a few cosmetic changes.\",\n      \"source_span\": \"with a few cosmetic changes\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"4\",\n      \"text\": \"The cosmetic changes include replacing \\\"Coming Soon\\\" with \\\"Director's Cut\\\".\",\n      \"source_span\": \"such as replacing \\\"Coming Soon\\\" with \\\"Director's Cut\\\"\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"5\",\n      \"text\": \"The cosmetic changes include the addition of the plot synopsis read by Lister.\",\n      \"source_span\": \"and the addition of the plot synopsis read by Lister\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"6\",\n      \"text\": \"The plot synopsis read by Lister was absent on the prop.\",\n      \"source_span\": \"which was absent on the prop\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 344,
+      "completion_tokens": 6885,
+      "total_tokens": 7229,
+      "cost": 0.0083652,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0083652,
+        "upstream_inference_prompt_cost": 0.0001032,
+        "upstream_inference_completions_cost": 0.008262
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6409,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Together",
+    "endpoint_id": "gen-1795762778-OdlNpREAIUqWurE091pV",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 12.008,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "hierarchical_call_log": [
+      {
+        "phase": "initial",
+        "response": {
+          "parsed": {
+            "subclaims": [
+              {
+                "id": "1",
+                "text": "The cover of the DVD is a replica of the one featured in part 2 of the specials, with a few cosmetic changes.",
+                "source_span": "The cover of the DVD is a replica of the one featured in part 2 of the specials, with a few cosmetic changes",
+                "entities_resolved": false,
+                "logical_relation": "CONJUNCTION"
+              },
+              {
+                "id": "2",
+                "text": "The cover of the DVD is a replica of the one featured in part 2 of the specials.",
+                "source_span": "The cover of the DVD is a replica of the one featured in part 2 of the specials",
+                "entities_resolved": false,
+                "logical_relation": "CONJUNCTION"
+              },
+              {
+                "id": "3",
+                "text": "The cover of the DVD has a few cosmetic changes.",
+                "source_span": "with a few cosmetic changes",
+                "entities_resolved": false,
+                "logical_relation": "CONJUNCTION"
+              },
+              {
+                "id": "4",
+                "text": "The cosmetic changes include replacing \"Coming Soon\" with \"Director's Cut\".",
+                "source_span": "such as replacing \"Coming Soon\" with \"Director's Cut\"",
+                "entities_resolved": false,
+                "logical_relation": "CONJUNCTION"
+              },
+              {
+                "id": "5",
+                "text": "The cosmetic changes include the addition of the plot synopsis read by Lister.",
+                "source_span": "and the addition of the plot synopsis read by Lister",
+                "entities_resolved": false,
+                "logical_relation": "CONJUNCTION"
+              },
+              {
+                "id": "6",
+                "text": "The plot synopsis read by Lister was absent on the prop.",
+                "source_span": "which was absent on the prop",
+                "entities_resolved": false,
+                "logical_relation": "CONJUNCTION"
+              }
+            ]
+          },
+          "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"The cover of the DVD is a replica of the one featured in part 2 of the specials, with a few cosmetic changes.\",\n      \"source_span\": \"The cover of the DVD is a replica of the one featured in part 2 of the specials, with a few cosmetic changes\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"The cover of the DVD is a replica of the one featured in part 2 of the specials.\",\n      \"source_span\": \"The cover of the DVD is a replica of the one featured in part 2 of the specials\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"The cover of the DVD has a few cosmetic changes.\",\n      \"source_span\": \"with a few cosmetic changes\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"4\",\n      \"text\": \"The cosmetic changes include replacing \\\"Coming Soon\\\" with \\\"Director's Cut\\\".\",\n      \"source_span\": \"such as replacing \\\"Coming Soon\\\" with \\\"Director's Cut\\\"\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"5\",\n      \"text\": \"The cosmetic changes include the addition of the plot synopsis read by Lister.\",\n      \"source_span\": \"and the addition of the plot synopsis read by Lister\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"6\",\n      \"text\": \"The plot synopsis read by Lister was absent on the prop.\",\n      \"source_span\": \"which was absent on the prop\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 344,
+            "completion_tokens": 6885,
+            "total_tokens": 7229,
+            "cost": 0.0083652,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": 0.0083652,
+              "upstream_inference_prompt_cost": 0.0001032,
+              "upstream_inference_completions_cost": 0.008262
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 6409,
+              "image_tokens": 0,
+              "audio_tokens": 0
+            }
+          },
+          "provider": "Together",
+          "endpoint_id": "gen-1795762778-OdlNpREAIUqWurE091pV",
+          "model": "deepseek/deepseek-v4.1-flash",
+          "latency_s": 12.008,
+          "validation_error": null,
+          "request_max_tokens": 16384,
+          "reasoning_effort": null,
+          "request_body_keys": [
+            "max_tokens",
+            "messages",
+            "model",
+            "provider",
+            "response_format",
+            "temperature"
+          ]
+        }
+      }
+    ],
+    "attempt_count": 1
+  },
+  "errors": [],
+  "success": true
+}

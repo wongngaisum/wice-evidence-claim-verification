@@ -1,0 +1,173 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_citations_openrouter_dev349",
+    "condition": "J6_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04085"
+  },
+  "cache_key_hash": "5caa0fc74adf481a407646973d67b44093e3ec9683b1d900a8d744aff226bd4d",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        2,
+        58,
+        59,
+        60,
+        61,
+        64,
+        129,
+        130,
+        131,
+        133,
+        167,
+        172,
+        234,
+        235,
+        236,
+        247
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence establishes Warshaw as Class of 1978 ([234][235]) and places him in the Mira Costa alumni/Hall of Fame context ([2][236]). It also establishes Dewey Weber as a surfing icon/Class of 1956 ([58][59][60][61][64]) and Jim Lindberg as a punk musician/Class of 1983 ([129][130][131][133]). Other alumni achievements are shown in science, sports, entertainment, and business/tech ([167][172][247]). However, the claim's broader assertion that alumni are recognized for national and international politics is not established by the supplied evidence, so the parent claim is only partially supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [2, 58, 59, 60, 61, 64, 129, 130, 131, 133, 167, 172, 234, 235, 236, 247],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The evidence establishes Warshaw as Class of 1978 ([234][235]) and places him in the Mira Costa alumni/Hall of Fame context ([2][236]). It also establishes Dewey Weber as a surfing icon/Class of 1956 ([58][59][60][61][64]) and Jim Lindberg as a punk musician/Class of 1983 ([129][130][131][133]). Other alumni achievements are shown in science, sports, entertainment, and business/tech ([167][172][247]). However, the claim's broader assertion that alumni are recognized for national and international politics is not established by the supplied evidence, so the parent claim is only partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1294,
+      "completion_tokens": 4104,
+      "total_tokens": 5398,
+      "cost": 0.002388738,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002388738,
+        "upstream_inference_prompt_cost": 6.177e-05,
+        "upstream_inference_completions_cost": 0.002326968
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3892,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733740-td6jG14nduqRGY81lhBg",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.211,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            2,
+            58,
+            59,
+            60,
+            61,
+            64,
+            129,
+            130,
+            131,
+            133,
+            167,
+            172,
+            234,
+            235,
+            236,
+            247
+          ],
+          "label": "partially_supported",
+          "rationale": "The evidence establishes Warshaw as Class of 1978 ([234][235]) and places him in the Mira Costa alumni/Hall of Fame context ([2][236]). It also establishes Dewey Weber as a surfing icon/Class of 1956 ([58][59][60][61][64]) and Jim Lindberg as a punk musician/Class of 1983 ([129][130][131][133]). Other alumni achievements are shown in science, sports, entertainment, and business/tech ([167][172][247]). However, the claim's broader assertion that alumni are recognized for national and international politics is not established by the supplied evidence, so the parent claim is only partially supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [2, 58, 59, 60, 61, 64, 129, 130, 131, 133, 167, 172, 234, 235, 236, 247],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The evidence establishes Warshaw as Class of 1978 ([234][235]) and places him in the Mira Costa alumni/Hall of Fame context ([2][236]). It also establishes Dewey Weber as a surfing icon/Class of 1956 ([58][59][60][61][64]) and Jim Lindberg as a punk musician/Class of 1983 ([129][130][131][133]). Other alumni achievements are shown in science, sports, entertainment, and business/tech ([167][172][247]). However, the claim's broader assertion that alumni are recognized for national and international politics is not established by the supplied evidence, so the parent claim is only partially supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 1294,
+          "completion_tokens": 4104,
+          "total_tokens": 5398,
+          "cost": 0.002388738,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002388738,
+            "upstream_inference_prompt_cost": 6.177e-05,
+            "upstream_inference_completions_cost": 0.002326968
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3892,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795733740-td6jG14nduqRGY81lhBg",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 15.211,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    2,
+    4,
+    58,
+    59,
+    60,
+    61,
+    64,
+    71,
+    129,
+    130,
+    131,
+    133,
+    164,
+    167,
+    172,
+    234,
+    235,
+    236,
+    247
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train05238"
+  },
+  "cache_key_hash": "997e5057f0c5069b1c49acfa14663a71fdbe71a18f5315028d4c64dfc9e9e8b3",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "MD-only programs had 40,174 positions.",
+        "entities_resolved": false,
+        "id": "subclaim_1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "MD-only programs had 40,174 positions",
+        "text": "MD-only programs had 40,174 positions."
+      },
+      {
+        "context_anchor": "MD-only programs had a total of 95,797 applicants.",
+        "entities_resolved": false,
+        "id": "subclaim_2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "a total of 95,797 applicants",
+        "text": "MD-only programs had a total of 95,797 applicants."
+      },
+      {
+        "context_anchor": "MD-only programs had a 41.9% matriculation rate.",
+        "entities_resolved": false,
+        "id": "subclaim_3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "a 41.9% matriculation rate",
+        "text": "MD-only programs had a 41.9% matriculation rate."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "MD-only programs had 40,174 positions.",
+          "entities_resolved": false,
+          "id": "subclaim_1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "MD-only programs had 40,174 positions",
+          "text": "MD-only programs had 40,174 positions."
+        },
+        {
+          "context_anchor": "MD-only programs had a total of 95,797 applicants.",
+          "entities_resolved": false,
+          "id": "subclaim_2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "a total of 95,797 applicants",
+          "text": "MD-only programs had a total of 95,797 applicants."
+        },
+        {
+          "context_anchor": "MD-only programs had a 41.9% matriculation rate.",
+          "entities_resolved": false,
+          "id": "subclaim_3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "a 41.9% matriculation rate",
+          "text": "MD-only programs had a 41.9% matriculation rate."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"MD-only programs had 40,174 positions.\",\n      \"entities_resolved\": false,\n      \"id\":  \"subclaim_1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"MD-only programs had 40,174 positions\"\n    , \"text\": \"MD-only programs had 40,174 positions.\"},\n    {\n      \"context_anchor\": \"MD-only programs had a total of 95,797 applicants.\",\n      \"entities_resolved\": false,\n      \"id\":  \"subclaim_2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"a total of 95,797 applicants\"\n    , \"text\": \"MD-only programs had a total of 95,797 applicants.\"},\n    {\n      \"context_anchor\": \"MD-only programs had a 41.9% matriculation rate.\",\n      \"entities_resolved\": false,\n      \"id\":  \"subclaim_3\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"a 41.9% matriculation rate\"\n    , \"text\": \"MD-only programs had a 41.9% matriculation rate.\"}\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 120,
+      "completion_tokens": 5500,
+      "total_tokens": 5620,
+      "cost": 0.0035978,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0035978,
+        "upstream_inference_prompt_cost": 2.28e-05,
+        "upstream_inference_completions_cost": 0.003575
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5211,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795858277-p2WkuZ3fR8GWN6qQjflo",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 16.481,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

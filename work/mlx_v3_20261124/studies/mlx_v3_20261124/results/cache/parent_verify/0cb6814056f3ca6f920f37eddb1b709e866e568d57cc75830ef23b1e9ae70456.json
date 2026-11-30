@@ -1,0 +1,87 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03793"
+  },
+  "cache_key_hash": "0cb6814056f3ca6f920f37eddb1b709e866e568d57cc75830ef23b1e9ae70456",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [],
+      "rationale": "No evidence states Washington's last tooth was given as a gift or keepsake, nor that John Greenwood received it. Evidence only notes one tooth remained and mentions other dentists.",
+      "audit": [
+        {
+          "component": "last tooth given as a gift/keepsake",
+          "status": "not_supported",
+          "evidence_ids": [
+            17
+          ]
+        },
+        {
+          "component": "to dentist John Greenwood",
+          "status": "not_supported",
+          "evidence_ids": [
+            31
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [], \"rationale\": \"No evidence states Washington's last tooth was given as a gift or keepsake, nor that John Greenwood received it. Evidence only notes one tooth remained and mentions other dentists.\", \"audit\": [{\"component\": \"last tooth given as a gift/keepsake\", \"status\": \"not_supported\", \"evidence_ids\": [17]}, {\"component\": \"to dentist John Greenwood\", \"status\": \"not_supported\", \"evidence_ids\": [31]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 941,
+      "completion_tokens": 1013,
+      "total_tokens": 1954,
+      "cost": 0.00130974,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 640,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00130974,
+        "upstream_inference_prompt_cost": 9.414e-05,
+        "upstream_inference_completions_cost": 0.0012156
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 897,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795538875-MujRj3tZd3Fk5cnP9ghA",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.207,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    17,
+    32,
+    16,
+    31,
+    8
+  ]
+}

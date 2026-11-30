@@ -1,0 +1,136 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J6_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00940"
+  },
+  "cache_key_hash": "655069afba76c3177b777856428071968ceb3168c2a2677bf94cae111f97229a",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        30,
+        28,
+        29
+      ],
+      "rationale": "Evidence [30] establishes that Starbucks was scheduled to open in Baku by late 2014, and [29] dates the report to April 21, 2014. Evidence [28] establishes the location as Baku, Azerbaijan. However, none of the supplied evidence mentions the Port Baku Mall, so that part of the parent claim is unsupported. Therefore, the parent claim is partially supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [30, 28, 29],\n  \"rationale\": \"Evidence [30] establishes that Starbucks was scheduled to open in Baku by late 2014, and [29] dates the report to April 21, 2014. Evidence [28] establishes the location as Baku, Azerbaijan. However, none of the supplied evidence mentions the Port Baku Mall, so that part of the parent claim is unsupported. Therefore, the parent claim is partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 619,
+      "completion_tokens": 612,
+      "total_tokens": 1231,
+      "cost": 0.000430957,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000430957,
+        "upstream_inference_prompt_cost": 6.3757e-05,
+        "upstream_inference_completions_cost": 0.0003672
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 495,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795740935-rTzAz4owcSIVBQWEbOWU",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.735,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            30,
+            28,
+            29
+          ],
+          "rationale": "Evidence [30] establishes that Starbucks was scheduled to open in Baku by late 2014, and [29] dates the report to April 21, 2014. Evidence [28] establishes the location as Baku, Azerbaijan. However, none of the supplied evidence mentions the Port Baku Mall, so that part of the parent claim is unsupported. Therefore, the parent claim is partially supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [30, 28, 29],\n  \"rationale\": \"Evidence [30] establishes that Starbucks was scheduled to open in Baku by late 2014, and [29] dates the report to April 21, 2014. Evidence [28] establishes the location as Baku, Azerbaijan. However, none of the supplied evidence mentions the Port Baku Mall, so that part of the parent claim is unsupported. Therefore, the parent claim is partially supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 619,
+          "completion_tokens": 612,
+          "total_tokens": 1231,
+          "cost": 0.000430957,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000430957,
+            "upstream_inference_prompt_cost": 6.3757e-05,
+            "upstream_inference_completions_cost": 0.0003672
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 495,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795740935-rTzAz4owcSIVBQWEbOWU",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.735,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    30,
+    35,
+    28,
+    29,
+    0,
+    3,
+    18,
+    93
+  ]
+}

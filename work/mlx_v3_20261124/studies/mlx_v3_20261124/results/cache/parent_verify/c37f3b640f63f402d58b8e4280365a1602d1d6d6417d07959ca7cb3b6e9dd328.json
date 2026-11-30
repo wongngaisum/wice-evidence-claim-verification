@@ -1,0 +1,135 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J6_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00030"
+  },
+  "cache_key_hash": "c37f3b640f63f402d58b8e4280365a1602d1d6d6417d07959ca7cb3b6e9dd328",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        53,
+        8,
+        10
+      ],
+      "rationale": "Evidence [53] contains the quoted criticism that Paddy's songwriting was done a great disservice by ill-fitting arrangements, but [8] and [10] identify the Creem author as Kurt B. Reighley, not Kurt B. Riley. Thus the quoted criticism is supported, while the specific attribution to Kurt B. Riley is not."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[53,8,10],\"rationale\":\"Evidence [53] contains the quoted criticism that Paddy's songwriting was done a great disservice by ill-fitting arrangements, but [8] and [10] identify the Creem author as Kurt B. Reighley, not Kurt B. Riley. Thus the quoted criticism is supported, while the specific attribution to Kurt B. Riley is not.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 663,
+      "completion_tokens": 2568,
+      "total_tokens": 3231,
+      "cost": 0.001609089,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001609089,
+        "upstream_inference_prompt_cost": 6.8289e-05,
+        "upstream_inference_completions_cost": 0.0015408
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2474,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795740886-HxujYneEzOjZfFtJYfJ2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 16.261,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            53,
+            8,
+            10
+          ],
+          "rationale": "Evidence [53] contains the quoted criticism that Paddy's songwriting was done a great disservice by ill-fitting arrangements, but [8] and [10] identify the Creem author as Kurt B. Reighley, not Kurt B. Riley. Thus the quoted criticism is supported, while the specific attribution to Kurt B. Riley is not."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[53,8,10],\"rationale\":\"Evidence [53] contains the quoted criticism that Paddy's songwriting was done a great disservice by ill-fitting arrangements, but [8] and [10] identify the Creem author as Kurt B. Reighley, not Kurt B. Riley. Thus the quoted criticism is supported, while the specific attribution to Kurt B. Riley is not.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 663,
+          "completion_tokens": 2568,
+          "total_tokens": 3231,
+          "cost": 0.001609089,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001609089,
+            "upstream_inference_prompt_cost": 6.8289e-05,
+            "upstream_inference_completions_cost": 0.0015408
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2474,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795740886-HxujYneEzOjZfFtJYfJ2",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 16.261,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    8,
+    0,
+    10,
+    33,
+    56,
+    53,
+    23
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04032"
+  },
+  "cache_key_hash": "9f42b1f18edc4eab06e2bbfeb1f4ddd17d60b598b91a5fe12c1750345932f14d",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        6,
+        24,
+        26,
+        31
+      ],
+      "rationale": "Evidence [6] announces Cavalry FC signings on Jan 23, 2019 but does not name Giantsopoulos; [24] only says he impressed staff, and [26] says he signed in Australia. No signing is established.",
+      "audit": [
+        {
+          "component": "Giantsopoulos returned to Canada",
+          "status": "not_supported",
+          "evidence_ids": [
+            24,
+            26
+          ]
+        },
+        {
+          "component": "Signed with Cavalry FC",
+          "status": "not_supported",
+          "evidence_ids": [
+            6,
+            24
+          ]
+        },
+        {
+          "component": "Cavalry FC of the Canadian Premier League",
+          "status": "not_supported",
+          "evidence_ids": [
+            6,
+            31
+          ]
+        },
+        {
+          "component": "On January 23, 2019",
+          "status": "not_supported",
+          "evidence_ids": [
+            6
+          ]
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"not_supported\",\n  \"evidence_ids\": [6, 24, 26, 31],\n  \"rationale\": \"Evidence [6] announces Cavalry FC signings on Jan 23, 2019 but does not name Giantsopoulos; [24] only says he impressed staff, and [26] says he signed in Australia. No signing is established.\",\n  \"audit\": [\n    {\n      \"component\": \"Giantsopoulos returned to Canada\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": [24, 26]\n    },\n    {\n      \"component\": \"Signed with Cavalry FC\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": [6, 24]\n    },\n    {\n      \"component\": \"Cavalry FC of the Canadian Premier League\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": [6, 31]\n    },\n    {\n      \"component\": \"On January 23, 2019\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": [6]\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 339,
+      "completion_tokens": 2682,
+      "total_tokens": 3021,
+      "cost": 0.0019452,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0019452,
+        "upstream_inference_prompt_cost": 6.78e-05,
+        "upstream_inference_completions_cost": 0.0018774
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2446,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795535367-VWiVAPOm8bGuk8d7ppgw",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.315,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    6,
+    24,
+    26,
+    31,
+    30
+  ]
+}

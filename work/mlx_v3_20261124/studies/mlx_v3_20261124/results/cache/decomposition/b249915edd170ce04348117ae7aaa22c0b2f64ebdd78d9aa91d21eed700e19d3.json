@@ -1,0 +1,81 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01654"
+  },
+  "cache_key_hash": "b249915edd170ce04348117ae7aaa22c0b2f64ebdd78d9aa91d21eed700e19d3",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "subclaim_1",
+        "text": "In 2012, Sullivan sentenced Vitaly Borker to four years in prison.",
+        "source_span": "In 2012, Sullivan sentenced Vitaly Borker, who threatened to rape and murder customers under the belief that negative reviews of his online eyeglass store would increase its Google PageRank, to four years in prison.",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "N/A"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "subclaim_1",
+          "text": "In 2012, Sullivan sentenced Vitaly Borker to four years in prison.",
+          "source_span": "In 2012, Sullivan sentenced Vitaly Borker, who threatened to rape and murder customers under the belief that negative reviews of his online eyeglass store would increase its Google PageRank, to four years in prison.",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "N/A"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"subclaim_1\",\n      \"text\": \"In 2012, Sullivan sentenced Vitaly Borker to four years in prison.\",\n      \"source_span\": \"In 2012, Sullivan sentenced Vitaly Borker, who threatened to rape and murder customers under the belief that negative reviews of his online eyeglass store would increase its Google PageRank, to four years in prison.\"\n    , \"entities_resolved\":  false\n    , \"logical_relation\":  \"SINGLE\"\n    , \"unresolved_reference\":  false\n    , \"context_anchor\":  \"N/A\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 134,
+      "completion_tokens": 17738,
+      "total_tokens": 17872,
+      "cost": 0.010656602,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.010656602,
+        "upstream_inference_prompt_cost": 1.3802e-05,
+        "upstream_inference_completions_cost": 0.0106428
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 17576,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795672026-7coXcuIIEk9ULdN1LlGx",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 70.072,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

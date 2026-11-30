@@ -1,0 +1,117 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00156"
+  },
+  "cache_key_hash": "088ba36cb836ec0484347d82890f9c1fd44ae8a92c9443cdf6f0f9e08e64a46b",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "s1",
+        "text": "Matt Blanchard signed to the Indianapolis Colts practice squad on October 20, 2015.",
+        "source_span": "On October 20, 2015, Blanchard signed to the Indianapolis Colts practice squad",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "CLAIM_TITLE: Matt Blanchard resolves 'Blanchard'; date 'October 20, 2015' is explicit."
+      },
+      {
+        "id": "s2",
+        "text": "Anthony Castonzo was a former teammate of Matt Blanchard.",
+        "source_span": "former teammate Anthony Castonzo",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "CLAIM: 'reuniting him with former teammate Anthony Castonzo' resolves 'him' to Matt Blanchard and 'former teammate' as Castonzo's relation to Blanchard."
+      },
+      {
+        "id": "s3",
+        "text": "On October 20, 2015, Matt Blanchard's signing to the Indianapolis Colts practice squad reunited Matt Blanchard with Anthony Castonzo.",
+        "source_span": "reuniting him with former teammate Anthony Castonzo",
+        "entities_resolved": true,
+        "logical_relation": "CAUSAL",
+        "unresolved_reference": false,
+        "context_anchor": "CLAIM: 'reuniting him with former teammate Anthony Castonzo' implies Castonzo was with the Colts at the time; 'him' resolved to Matt Blanchard."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "s1",
+          "text": "Matt Blanchard signed to the Indianapolis Colts practice squad on October 20, 2015.",
+          "source_span": "On October 20, 2015, Blanchard signed to the Indianapolis Colts practice squad",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "CLAIM_TITLE: Matt Blanchard resolves 'Blanchard'; date 'October 20, 2015' is explicit."
+        },
+        {
+          "id": "s2",
+          "text": "Anthony Castonzo was a former teammate of Matt Blanchard.",
+          "source_span": "former teammate Anthony Castonzo",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "CLAIM: 'reuniting him with former teammate Anthony Castonzo' resolves 'him' to Matt Blanchard and 'former teammate' as Castonzo's relation to Blanchard."
+        },
+        {
+          "id": "s3",
+          "text": "On October 20, 2015, Matt Blanchard's signing to the Indianapolis Colts practice squad reunited Matt Blanchard with Anthony Castonzo.",
+          "source_span": "reuniting him with former teammate Anthony Castonzo",
+          "entities_resolved": true,
+          "logical_relation": "CAUSAL",
+          "unresolved_reference": false,
+          "context_anchor": "CLAIM: 'reuniting him with former teammate Anthony Castonzo' implies Castonzo was with the Colts at the time; 'him' resolved to Matt Blanchard."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"s1\",\n      \"text\": \"Matt Blanchard signed to the Indianapolis Colts practice squad on October 20, 2015.\",\n      \"source_span\": \"On October 20, 2015, Blanchard signed to the Indianapolis Colts practice squad\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": false,\n      \"context_anchor\": \"CLAIM_TITLE: Matt Blanchard resolves 'Blanchard'; date 'October 20, 2015' is explicit.\"\n    },\n    {\n      \"id\": \"s2\",\n      \"text\": \"Anthony Castonzo was a former teammate of Matt Blanchard.\",\n      \"source_span\": \"former teammate Anthony Castonzo\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": false,\n      \"context_anchor\": \"CLAIM: 'reuniting him with former teammate Anthony Castonzo' resolves 'him' to Matt Blanchard and 'former teammate' as Castonzo's relation to Blanchard.\"\n    },\n    {\n      \"id\": \"s3\",\n      \"text\": \"On October 20, 2015, Matt Blanchard's signing to the Indianapolis Colts practice squad reunited Matt Blanchard with Anthony Castonzo.\",\n      \"source_span\": \"reuniting him with former teammate Anthony Castonzo\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CAUSAL\",\n      \"unresolved_reference\": false,\n      \"context_anchor\": \"CLAIM: 'reuniting him with former teammate Anthony Castonzo' implies Castonzo was with the Colts at the time; 'him' resolved to Matt Blanchard.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 348,
+      "completion_tokens": 8096,
+      "total_tokens": 8444,
+      "cost": 0.009744592,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.009744592,
+        "upstream_inference_prompt_cost": 2.9392e-05,
+        "upstream_inference_completions_cost": 0.0097152
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7694,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795613820-UCFil7zbcWGelhmaoSPm",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 35.355,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

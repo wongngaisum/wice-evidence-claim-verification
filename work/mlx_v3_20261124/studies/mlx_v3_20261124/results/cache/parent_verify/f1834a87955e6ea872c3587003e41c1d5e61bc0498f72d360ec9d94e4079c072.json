@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J7_openrouter_dev349",
+    "condition": "J7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00771"
+  },
+  "cache_key_hash": "f1834a87955e6ea872c3587003e41c1d5e61bc0498f72d360ec9d94e4079c072",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        70
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence 70 supports that Powell had a libel action against The Sunday Times and dropped it because he kept the writer's identity secret. However, it does not establish that The Sunday Times branded his speeches \"racialist\", that he was required to provide the letters he had quoted from, that he had promised anonymity for the writer, or that the writer refused to waive it. Thus some but not all factual content in the parent claim is supported."
+    },
+    "raw": "{\"evidence_ids\": [70], \"label\": \"partially_supported\", \"rationale\": \"Evidence 70 supports that Powell had a libel action against The Sunday Times and dropped it because he kept the writer's identity secret. However, it does not establish that The Sunday Times branded his speeches \\\"racialist\\\", that he was required to provide the letters he had quoted from, that he had promised anonymity for the writer, or that the writer refused to waive it. Thus some but not all factual content in the parent claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 677,
+      "completion_tokens": 912,
+      "total_tokens": 1589,
+      "cost": 0.000547407,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000547407,
+        "upstream_inference_prompt_cost": 3.0303e-05,
+        "upstream_inference_completions_cost": 0.000517104
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 799,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795732887-e4P55jqCHiHRm4FqyBzX",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.772,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            70
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence 70 supports that Powell had a libel action against The Sunday Times and dropped it because he kept the writer's identity secret. However, it does not establish that The Sunday Times branded his speeches \"racialist\", that he was required to provide the letters he had quoted from, that he had promised anonymity for the writer, or that the writer refused to waive it. Thus some but not all factual content in the parent claim is supported."
+        },
+        "raw": "{\"evidence_ids\": [70], \"label\": \"partially_supported\", \"rationale\": \"Evidence 70 supports that Powell had a libel action against The Sunday Times and dropped it because he kept the writer's identity secret. However, it does not establish that The Sunday Times branded his speeches \\\"racialist\\\", that he was required to provide the letters he had quoted from, that he had promised anonymity for the writer, or that the writer refused to waive it. Thus some but not all factual content in the parent claim is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 677,
+          "completion_tokens": 912,
+          "total_tokens": 1589,
+          "cost": 0.000547407,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000547407,
+            "upstream_inference_prompt_cost": 3.0303e-05,
+            "upstream_inference_completions_cost": 0.000517104
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 799,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795732887-e4P55jqCHiHRm4FqyBzX",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.772,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    70
+  ]
+}

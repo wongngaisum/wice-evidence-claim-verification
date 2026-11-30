@@ -1,0 +1,94 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02300"
+  },
+  "cache_key_hash": "992cb5a7fc254171cdba2bd79ad051e728abda1f7e11bb5a92f45fdfb64a7911",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "She received a J.D. degree from Boston College Law School.",
+        "entities_resolved": false,
+        "id": "،",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "from Boston College Law School",
+        "text": "She received a J.D. degree from Boston College Law School."
+      },
+      {
+        "context_anchor": "She received a J.D. degree in 1994.",
+        "entities_resolved": false,
+        "id": "2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "in 1994",
+        "text": "She received a J.D. degree in 1994."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "She received a J.D. degree from Boston College Law School.",
+          "entities_resolved": false,
+          "id": "،",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "from Boston College Law School",
+          "text": "She received a J.D. degree from Boston College Law School."
+        },
+        {
+          "context_anchor": "She received a J.D. degree in 1994.",
+          "entities_resolved": false,
+          "id": "2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "in 1994",
+          "text": "She received a J.D. degree in 1994."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"She received a J.D. degree from Boston College Law School.\",\n      \"entities_resolved\": false,\n      \"id\":  \"،\"\n    ,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"from Boston College Law School\",\n      \"text\": \"She received a J.D. degree from Boston College Law School.\"\n    },\n    {\n      \"context_anchor\": \"She received a J.D. degree in 1994.\",\n      \"entities_resolved\": false,\n      \"id\":  \"2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"in 1994\",\n      \"text\": \"She received a J.D. degree in 1994.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 105,
+      "completion_tokens": 14891,
+      "total_tokens": 14996,
+      "cost": 0.0096991,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0096991,
+        "upstream_inference_prompt_cost": 1.995e-05,
+        "upstream_inference_completions_cost": 0.00967915
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 14710,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795676550-KxEx0acxpu4hIHutMZxQ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 69.41,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

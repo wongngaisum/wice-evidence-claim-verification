@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02061"
+  },
+  "cache_key_hash": "a811e7314b52d9101850bf494c27ea66d2b9b2222b9f2730a70bc8fcacaafd58",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        278
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [278] establishes that India Women named a squad for the 2018 ICC Women's World T20 in the Caribbean, i.e. the West Indies. However, it does not identify 'she' as being named in that squad, nor does it establish October 2018. Thus only part of the parent claim is supported by the supplied evidence."
+    },
+    "raw": "{\"evidence_ids\": [278], \"label\": \"partially_supported\", \"rationale\": \"Evidence [278] establishes that India Women named a squad for the 2018 ICC Women's World T20 in the Caribbean, i.e. the West Indies. However, it does not identify 'she' as being named in that squad, nor does it establish October 2018. Thus only part of the parent claim is supported by the supplied evidence.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 450,
+      "completion_tokens": 1425,
+      "total_tokens": 1875,
+      "cost": 0.000988966,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000988966,
+        "upstream_inference_prompt_cost": 6.2716e-05,
+        "upstream_inference_completions_cost": 0.00092625
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1330,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733340-5Nh5UdddKmUfq72VESU9",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.958,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            278
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [278] establishes that India Women named a squad for the 2018 ICC Women's World T20 in the Caribbean, i.e. the West Indies. However, it does not identify 'she' as being named in that squad, nor does it establish October 2018. Thus only part of the parent claim is supported by the supplied evidence."
+        },
+        "raw": "{\"evidence_ids\": [278], \"label\": \"partially_supported\", \"rationale\": \"Evidence [278] establishes that India Women named a squad for the 2018 ICC Women's World T20 in the Caribbean, i.e. the West Indies. However, it does not identify 'she' as being named in that squad, nor does it establish October 2018. Thus only part of the parent claim is supported by the supplied evidence.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 450,
+          "completion_tokens": 1425,
+          "total_tokens": 1875,
+          "cost": 0.000988966,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000988966,
+            "upstream_inference_prompt_cost": 6.2716e-05,
+            "upstream_inference_completions_cost": 0.00092625
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1330,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795733340-5Nh5UdddKmUfq72VESU9",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 4.958,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    278
+  ]
+}

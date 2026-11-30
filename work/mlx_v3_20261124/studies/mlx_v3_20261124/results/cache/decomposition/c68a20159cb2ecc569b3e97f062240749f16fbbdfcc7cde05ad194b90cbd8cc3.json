@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train11264"
+  },
+  "cache_key_hash": "c68a20159cb2ecc569b3e97f062240749f16fbbdfcc7cde05ad194b90cbd8cc3",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "APL proposed Dragonfly mission",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "DISJUNCTION",
+        "source_span": "APL proposed Dragonfly mission",
+        "text": "APL proposed the Dragonfly mission."
+      },
+      {
+        "context_anchor": "In 2019, the APL proposed Dragonfly mission was selected as the fourth NASA New Frontiers mission",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "DISJUNCTION",
+        "source_span": "In 2019, the APL proposed Dragonfly mission was selected as the fourth NASA New Frontiers mission",
+        "text": "In 2019, the Dragonfly mission was selected as the fourth NASA New Frontiers mission."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "APL proposed Dragonfly mission",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "DISJUNCTION",
+          "source_span": "APL proposed Dragonfly mission",
+          "text": "APL proposed the Dragonfly mission."
+        },
+        {
+          "context_anchor": "In 2019, the APL proposed Dragonfly mission was selected as the fourth NASA New Frontiers mission",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "DISJUNCTION",
+          "source_span": "In 2019, the APL proposed Dragonfly mission was selected as the fourth NASA New Frontiers mission",
+          "text": "In 2019, the Dragonfly mission was selected as the fourth NASA New Frontiers mission."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"APL proposed Dragonfly mission\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc1\",\n      \"logical_relation\": \"DISJUNCTION\",\n      \"source_span\": \"APL proposed Dragonfly mission\",\n      \"text\": \"APL proposed the Dragonfly mission.\"\n    },\n    {\n      \"context_anchor\": \"In 2019, the APL proposed Dragonfly mission was selected as the fourth NASA New Frontiers mission\",\n      \"entities_resolved\": false,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"DISJUNCTION\",\n      \"source_span\": \"In 2019, the APL proposed Dragonfly mission was selected as the fourth NASA New Frontiers mission\",\n      \"text\": \"In 2019, the Dragonfly mission was selected as the fourth NASA New Frontiers mission.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 110,
+      "completion_tokens": 5654,
+      "total_tokens": 5764,
+      "cost": 0.003696,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003696,
+        "upstream_inference_prompt_cost": 2.09e-05,
+        "upstream_inference_completions_cost": 0.0036751
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5439,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795858486-mjhzuex1BiQGzFj92ao0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 18.4,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

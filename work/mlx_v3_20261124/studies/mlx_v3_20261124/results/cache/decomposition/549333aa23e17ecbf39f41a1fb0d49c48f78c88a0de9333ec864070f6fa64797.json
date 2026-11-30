@@ -1,0 +1,91 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04077"
+  },
+  "cache_key_hash": "549333aa23e17ecbf39f41a1fb0d49c48f78c88a0de9333ec864070f6fa64797",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "In 2013, Bakir was awarded the Gold Coast Young Entrepreneur of the Year.",
+        "source_span": "In 2013, Bakir was awarded the Gold Coast Young Entrepreneur of the Year",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "The award was due to Bakir's success with HomeCorp.",
+        "source_span": "due to his success with HomeCorp",
+        "entities_resolved": true,
+        "logical_relation": "CAUSAL"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "In 2013, Bakir was awarded the Gold Coast Young Entrepreneur of the Year.",
+          "source_span": "In 2013, Bakir was awarded the Gold Coast Young Entrepreneur of the Year",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "The award was due to Bakir's success with HomeCorp.",
+          "source_span": "due to his success with HomeCorp",
+          "entities_resolved": true,
+          "logical_relation": "CAUSAL"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"In 2013, Bakir was awarded the Gold Coast Young Entrepreneur of the Year.\",\n      \"source_span\": \"In 2013, Bakir was awarded the Gold Coast Young Entrepreneur of the Year\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"The award was due to Bakir's success with HomeCorp.\",\n      \"source_span\": \"due to his success with HomeCorp\"\n    ,\n    \"entities_resolved\": true\n    ,\n    \"logical_relation\": \"CAUSAL\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 114,
+      "completion_tokens": 9588,
+      "total_tokens": 9702,
+      "cost": 0.0067344,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0067344,
+        "upstream_inference_prompt_cost": 2.28e-05,
+        "upstream_inference_completions_cost": 0.0067116
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9418,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795600007-la7qsaurBDBOqqb6nHl0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 49.641,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

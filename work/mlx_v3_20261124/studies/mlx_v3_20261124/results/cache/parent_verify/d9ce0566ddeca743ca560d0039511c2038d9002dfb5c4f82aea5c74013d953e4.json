@@ -1,0 +1,157 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev00327"
+  },
+  "cache_key_hash": "d9ce0566ddeca743ca560d0039511c2038d9002dfb5c4f82aea5c74013d953e4",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        47
+      ],
+      "rationale": "The parent claim states three relationships: (1) Lady Amelia is the younger sister of Edward Windsor, Lord Downpatrick, (2) Lady Amelia is the younger sister of Lady Marina Windsor, and (3) Lady Marina Windsor is also a sister of Edward Windsor, Lord Downpatrick. The child assessments confirm that Edward and Lady Marina are siblings of Lady Amelia (evidence [47]), but neither child assessment provides evidence that Lady Amelia is the *younger* sister in either relationship. Thus, the factual components regarding the sibling relationships are supported, but the temporal ordering (younger sister) lacks evidence. The decomposition preserves the original factual components, and the evidence-grounded rationales justify the child labels.",
+      "audit": [
+        {
+          "component": "Lady Amelia is the younger sister of Edward Windsor, Lord Downpatrick",
+          "status": "partially_supported",
+          "evidence_ids": [
+            47
+          ]
+        },
+        {
+          "component": "Lady Amelia is the younger sister of Lady Marina Windsor",
+          "status": "partially_supported",
+          "evidence_ids": [
+            47
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [47], \"rationale\": \"The parent claim states three relationships: (1) Lady Amelia is the younger sister of Edward Windsor, Lord Downpatrick, (2) Lady Amelia is the younger sister of Lady Marina Windsor, and (3) Lady Marina Windsor is also a sister of Edward Windsor, Lord Downpatrick. The child assessments confirm that Edward and Lady Marina are siblings of Lady Amelia (evidence [47]), but neither child assessment provides evidence that Lady Amelia is the *younger* sister in either relationship. Thus, the factual components regarding the sibling relationships are supported, but the temporal ordering (younger sister) lacks evidence. The decomposition preserves the original factual components, and the evidence-grounded rationales justify the child labels.\", \"audit\": [{\"component\": \"Lady Amelia is the younger sister of Edward Windsor, Lord Downpatrick\", \"status\": \"partially_supported\", \"evidence_ids\": [47]}, {\"component\": \"Lady Amelia is the younger sister of Lady Marina Windsor\", \"status\": \"partially_supported\", \"evidence_ids\": [47]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 365,
+      "completion_tokens": 243,
+      "total_tokens": 608,
+      "cost": 0.000220605,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000220605,
+        "upstream_inference_prompt_cost": 6.0225e-05,
+        "upstream_inference_completions_cost": 0.00016038
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738087-f7Le3hzz8jt1iDGcjaxD",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.498,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            47
+          ],
+          "rationale": "The parent claim states three relationships: (1) Lady Amelia is the younger sister of Edward Windsor, Lord Downpatrick, (2) Lady Amelia is the younger sister of Lady Marina Windsor, and (3) Lady Marina Windsor is also a sister of Edward Windsor, Lord Downpatrick. The child assessments confirm that Edward and Lady Marina are siblings of Lady Amelia (evidence [47]), but neither child assessment provides evidence that Lady Amelia is the *younger* sister in either relationship. Thus, the factual components regarding the sibling relationships are supported, but the temporal ordering (younger sister) lacks evidence. The decomposition preserves the original factual components, and the evidence-grounded rationales justify the child labels.",
+          "audit": [
+            {
+              "component": "Lady Amelia is the younger sister of Edward Windsor, Lord Downpatrick",
+              "status": "partially_supported",
+              "evidence_ids": [
+                47
+              ]
+            },
+            {
+              "component": "Lady Amelia is the younger sister of Lady Marina Windsor",
+              "status": "partially_supported",
+              "evidence_ids": [
+                47
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [47], \"rationale\": \"The parent claim states three relationships: (1) Lady Amelia is the younger sister of Edward Windsor, Lord Downpatrick, (2) Lady Amelia is the younger sister of Lady Marina Windsor, and (3) Lady Marina Windsor is also a sister of Edward Windsor, Lord Downpatrick. The child assessments confirm that Edward and Lady Marina are siblings of Lady Amelia (evidence [47]), but neither child assessment provides evidence that Lady Amelia is the *younger* sister in either relationship. Thus, the factual components regarding the sibling relationships are supported, but the temporal ordering (younger sister) lacks evidence. The decomposition preserves the original factual components, and the evidence-grounded rationales justify the child labels.\", \"audit\": [{\"component\": \"Lady Amelia is the younger sister of Edward Windsor, Lord Downpatrick\", \"status\": \"partially_supported\", \"evidence_ids\": [47]}, {\"component\": \"Lady Amelia is the younger sister of Lady Marina Windsor\", \"status\": \"partially_supported\", \"evidence_ids\": [47]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 365,
+          "completion_tokens": 243,
+          "total_tokens": 608,
+          "cost": 0.000220605,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000220605,
+            "upstream_inference_prompt_cost": 6.0225e-05,
+            "upstream_inference_completions_cost": 0.00016038
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738087-f7Le3hzz8jt1iDGcjaxD",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.498,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    47
+  ]
+}

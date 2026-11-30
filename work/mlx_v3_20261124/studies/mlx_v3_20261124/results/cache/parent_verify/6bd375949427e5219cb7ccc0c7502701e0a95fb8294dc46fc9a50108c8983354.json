@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_parent_top5_openrouter_dev349",
+    "condition": "J3_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00280"
+  },
+  "cache_key_hash": "6bd375949427e5219cb7ccc0c7502701e0a95fb8294dc46fc9a50108c8983354",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        151,
+        19
+      ],
+      "rationale": "Evidence [151] shows Crunchyroll screened the film in the United States and Canada in May, and [19] concerns a U.S./Canada theatrical release, but neither establishes that the film was streamed in May 2018. No evidence establishes that Crunchyroll later streamed the film starting in November of the same year. Thus only part of the parent claim is supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [151, 19],\n  \"rationale\": \"Evidence [151] shows Crunchyroll screened the film in the United States and Canada in May, and [19] concerns a U.S./Canada theatrical release, but neither establishes that the film was streamed in May 2018. No evidence establishes that Crunchyroll later streamed the film starting in November of the same year. Thus only part of the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 598,
+      "completion_tokens": 4891,
+      "total_tokens": 5489,
+      "cost": 0.00334467,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00334467,
+        "upstream_inference_prompt_cost": 0.00011661,
+        "upstream_inference_completions_cost": 0.00322806
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4780,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795733947-2koNsn3hYwAJ0wFLqkdS",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 19.561,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            151,
+            19
+          ],
+          "rationale": "Evidence [151] shows Crunchyroll screened the film in the United States and Canada in May, and [19] concerns a U.S./Canada theatrical release, but neither establishes that the film was streamed in May 2018. No evidence establishes that Crunchyroll later streamed the film starting in November of the same year. Thus only part of the parent claim is supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [151, 19],\n  \"rationale\": \"Evidence [151] shows Crunchyroll screened the film in the United States and Canada in May, and [19] concerns a U.S./Canada theatrical release, but neither establishes that the film was streamed in May 2018. No evidence establishes that Crunchyroll later streamed the film starting in November of the same year. Thus only part of the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 598,
+          "completion_tokens": 4891,
+          "total_tokens": 5489,
+          "cost": 0.00334467,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00334467,
+            "upstream_inference_prompt_cost": 0.00011661,
+            "upstream_inference_completions_cost": 0.00322806
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 4780,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795733947-2koNsn3hYwAJ0wFLqkdS",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 19.561,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    151,
+    19,
+    35,
+    34,
+    163
+  ]
+}

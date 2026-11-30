@@ -1,0 +1,97 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03549"
+  },
+  "cache_key_hash": "420bb127457cbb8e500fad6c7f731e1a35f15de235f10a059241d25acce1a8ba",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        8,
+        11,
+        14
+      ],
+      "rationale": "[8] supports the curatorial title; [11]/[14] link Stuart to Freer|Sackler. Shown evidence does not explicitly state the current combined appointment or Washington, D.C.",
+      "audit": [
+        {
+          "component": "She is currently the Melvin R. Seiden Curator of Chinese Art",
+          "status": "supported",
+          "evidence_ids": [
+            8
+          ]
+        },
+        {
+          "component": "at the Freer Gallery of Art and Arthur M. Sackler Gallery",
+          "status": "partially_supported",
+          "evidence_ids": [
+            11,
+            14
+          ]
+        },
+        {
+          "component": "in Washington, D.C.",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[8,11,14],\"rationale\":\"[8] supports the curatorial title; [11]/[14] link Stuart to Freer|Sackler. Shown evidence does not explicitly state the current combined appointment or Washington, D.C.\",\"audit\":[{\"component\":\"She is currently the Melvin R. Seiden Curator of Chinese Art\",\"status\":\"supported\",\"evidence_ids\":[8]},{\"component\":\"at the Freer Gallery of Art and Arthur M. Sackler Gallery\",\"status\":\"partially_supported\",\"evidence_ids\":[11,14]},{\"component\":\"in Washington, D.C.\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 439,
+      "completion_tokens": 6165,
+      "total_tokens": 6604,
+      "cost": 0.003744217,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003744217,
+        "upstream_inference_prompt_cost": 4.5217e-05,
+        "upstream_inference_completions_cost": 0.003699
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6015,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795534674-Dnvcoo66iGqneAmapTqY",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 35.434,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    6,
+    8,
+    11,
+    16,
+    14
+  ]
+}

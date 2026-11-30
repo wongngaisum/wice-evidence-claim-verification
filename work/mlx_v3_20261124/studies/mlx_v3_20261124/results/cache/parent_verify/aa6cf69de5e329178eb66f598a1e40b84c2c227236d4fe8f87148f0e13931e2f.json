@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_qwen_openrouter_dev349",
+    "condition": "J5_judge_qwen",
+    "model": "qwen/qwen3.8-flash",
+    "parent_id": "dev01455"
+  },
+  "cache_key_hash": "aa6cf69de5e329178eb66f598a1e40b84c2c227236d4fe8f87148f0e13931e2f",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        70
+      ],
+      "rationale": "The decomposition preserves the parent claim's factual components: the score being specially created by Serge Besset, the score being based on 'La Follia', and 'La Follia' being by/associated with Arcangelo Corelli. The shown evidence [70] supports at most the Corelli connection to La Follia, but it does not establish that a specially created score is by Serge Besset or that the score is based on La Follia. Therefore, only part of the parent claim is established by the supplied evidence."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [70],\n  \"rationale\": \"The decomposition preserves the parent claim's factual components: the score being specially created by Serge Besset, the score being based on 'La Follia', and 'La Follia' being by/associated with Arcangelo Corelli. The shown evidence [70] supports at most the Corelli connection to La Follia, but it does not establish that a specially created score is by Serge Besset or that the score is based on La Follia. Therefore, only part of the parent claim is established by the supplied evidence.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 500,
+      "completion_tokens": 2882,
+      "total_tokens": 3382,
+      "cost": 0.00142954,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00142954,
+        "upstream_inference_prompt_cost": 7.5e-05,
+        "upstream_inference_completions_cost": 0.00135454
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2736,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Alibaba",
+    "endpoint_id": "gen-1795737570-hGbbAQwrwSHzJvzqwPfA",
+    "model": "qwen/qwen3.8-flash",
+    "latency_s": 30.609,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            70
+          ],
+          "rationale": "The decomposition preserves the parent claim's factual components: the score being specially created by Serge Besset, the score being based on 'La Follia', and 'La Follia' being by/associated with Arcangelo Corelli. The shown evidence [70] supports at most the Corelli connection to La Follia, but it does not establish that a specially created score is by Serge Besset or that the score is based on La Follia. Therefore, only part of the parent claim is established by the supplied evidence."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [70],\n  \"rationale\": \"The decomposition preserves the parent claim's factual components: the score being specially created by Serge Besset, the score being based on 'La Follia', and 'La Follia' being by/associated with Arcangelo Corelli. The shown evidence [70] supports at most the Corelli connection to La Follia, but it does not establish that a specially created score is by Serge Besset or that the score is based on La Follia. Therefore, only part of the parent claim is established by the supplied evidence.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 500,
+          "completion_tokens": 2882,
+          "total_tokens": 3382,
+          "cost": 0.00142954,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00142954,
+            "upstream_inference_prompt_cost": 7.5e-05,
+            "upstream_inference_completions_cost": 0.00135454
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2736,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Alibaba",
+        "endpoint_id": "gen-1795737570-hGbbAQwrwSHzJvzqwPfA",
+        "model": "qwen/qwen3.8-flash",
+        "latency_s": 30.609,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    70
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01323"
+  },
+  "cache_key_hash": "eafe6b453e9fc3028c71e9de82ca2fc3b84fcd3054ab8b97066b74d185525664",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        20,
+        38,
+        6
+      ],
+      "rationale": "Evidence [20] supports that Chen was born and raised in New York (the Empire State). However, the evidence does not establish that Chen is of Chinese descent; [38] only mentions a Chinese Students Association play, and [6] only gives the name James Chen."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [20, 38, 6], \"rationale\": \"Evidence [20] supports that Chen was born and raised in New York (the Empire State). However, the evidence does not establish that Chen is of Chinese descent; [38] only mentions a Chinese Students Association play, and [6] only gives the name James Chen.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 324,
+      "completion_tokens": 795,
+      "total_tokens": 1119,
+      "cost": 0.00059826,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00059826,
+        "upstream_inference_prompt_cost": 4.176e-05,
+        "upstream_inference_completions_cost": 0.0005565
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 710,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795537187-L5WivkWBJ1a5zFpC5hnZ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.059,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    20,
+    38,
+    6,
+    92,
+    4
+  ]
+}

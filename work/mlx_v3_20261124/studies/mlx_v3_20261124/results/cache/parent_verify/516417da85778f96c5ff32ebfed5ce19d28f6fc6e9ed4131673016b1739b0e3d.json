@@ -1,0 +1,209 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_openrouter_dev349",
+    "condition": "J3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02628"
+  },
+  "cache_key_hash": "516417da85778f96c5ff32ebfed5ce19d28f6fc6e9ed4131673016b1739b0e3d",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        328,
+        68
+      ],
+      "rationale": "The evidence establishes some components: [328] says Howard lives with his doctor girlfriend Cerys and their Jack Russell, Archie, supporting that Cerys is a doctor and that Archie is a Jack Russell. [68] says he moved from Leamington Spa to London and that a Camden pub is his local, which only partially supports living in Camden, London. However, the claim's 'wife' component is not supported: [328] and [68] call Cerys his girlfriend, not wife. Thus some but not all factual content is established.",
+      "audit": [
+        {
+          "component": "Howard lives in Camden, London",
+          "status": "partially_supported",
+          "evidence_ids": [
+            68
+          ]
+        },
+        {
+          "component": "Howard lives with his wife Cerys",
+          "status": "not_supported",
+          "evidence_ids": [
+            328,
+            68
+          ]
+        },
+        {
+          "component": "Cerys is a doctor",
+          "status": "supported",
+          "evidence_ids": [
+            328,
+            68
+          ]
+        },
+        {
+          "component": "Howard and Cerys have a dog named Archie",
+          "status": "supported",
+          "evidence_ids": [
+            328
+          ]
+        },
+        {
+          "component": "Archie is a Jack Russell Terrier",
+          "status": "supported",
+          "evidence_ids": [
+            328
+          ]
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [328, 68],\n  \"rationale\": \"The evidence establishes some components: [328] says Howard lives with his doctor girlfriend Cerys and their Jack Russell, Archie, supporting that Cerys is a doctor and that Archie is a Jack Russell. [68] says he moved from Leamington Spa to London and that a Camden pub is his local, which only partially supports living in Camden, London. However, the claim's 'wife' component is not supported: [328] and [68] call Cerys his girlfriend, not wife. Thus some but not all factual content is established.\",\n  \"audit\": [\n    {\n      \"component\": \"Howard lives in Camden, London\",\n      \"status\": \"partially_supported\",\n      \"evidence_ids\": [68]\n    },\n    {\n      \"component\": \"Howard lives with his wife Cerys\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": [328, 68]\n    },\n    {\n      \"component\": \"Cerys is a doctor\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [328, 68]\n    },\n    {\n      \"component\": \"Howard and Cerys have a dog named Archie\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [328]\n    },\n    {\n      \"component\": \"Archie is a Jack Russell Terrier\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [328]\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1562,
+      "completion_tokens": 2174,
+      "total_tokens": 3736,
+      "cost": 0.0030774,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0030774,
+        "upstream_inference_prompt_cost": 0.0004686,
+        "upstream_inference_completions_cost": 0.0026088
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1853,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Venice",
+    "endpoint_id": "gen-1795707754-4ywM1NLrotGdWU5rHeMr",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.059,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            328,
+            68
+          ],
+          "rationale": "The evidence establishes some components: [328] says Howard lives with his doctor girlfriend Cerys and their Jack Russell, Archie, supporting that Cerys is a doctor and that Archie is a Jack Russell. [68] says he moved from Leamington Spa to London and that a Camden pub is his local, which only partially supports living in Camden, London. However, the claim's 'wife' component is not supported: [328] and [68] call Cerys his girlfriend, not wife. Thus some but not all factual content is established.",
+          "audit": [
+            {
+              "component": "Howard lives in Camden, London",
+              "status": "partially_supported",
+              "evidence_ids": [
+                68
+              ]
+            },
+            {
+              "component": "Howard lives with his wife Cerys",
+              "status": "not_supported",
+              "evidence_ids": [
+                328,
+                68
+              ]
+            },
+            {
+              "component": "Cerys is a doctor",
+              "status": "supported",
+              "evidence_ids": [
+                328,
+                68
+              ]
+            },
+            {
+              "component": "Howard and Cerys have a dog named Archie",
+              "status": "supported",
+              "evidence_ids": [
+                328
+              ]
+            },
+            {
+              "component": "Archie is a Jack Russell Terrier",
+              "status": "supported",
+              "evidence_ids": [
+                328
+              ]
+            }
+          ]
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [328, 68],\n  \"rationale\": \"The evidence establishes some components: [328] says Howard lives with his doctor girlfriend Cerys and their Jack Russell, Archie, supporting that Cerys is a doctor and that Archie is a Jack Russell. [68] says he moved from Leamington Spa to London and that a Camden pub is his local, which only partially supports living in Camden, London. However, the claim's 'wife' component is not supported: [328] and [68] call Cerys his girlfriend, not wife. Thus some but not all factual content is established.\",\n  \"audit\": [\n    {\n      \"component\": \"Howard lives in Camden, London\",\n      \"status\": \"partially_supported\",\n      \"evidence_ids\": [68]\n    },\n    {\n      \"component\": \"Howard lives with his wife Cerys\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": [328, 68]\n    },\n    {\n      \"component\": \"Cerys is a doctor\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [328, 68]\n    },\n    {\n      \"component\": \"Howard and Cerys have a dog named Archie\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [328]\n    },\n    {\n      \"component\": \"Archie is a Jack Russell Terrier\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [328]\n    }\n  ]\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 1562,
+          "completion_tokens": 2174,
+          "total_tokens": 3736,
+          "cost": 0.0030774,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0030774,
+            "upstream_inference_prompt_cost": 0.0004686,
+            "upstream_inference_completions_cost": 0.0026088
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1853,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Venice",
+        "endpoint_id": "gen-1795707754-4ywM1NLrotGdWU5rHeMr",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 10.059,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    56,
+    68,
+    73,
+    254,
+    328
+  ]
+}

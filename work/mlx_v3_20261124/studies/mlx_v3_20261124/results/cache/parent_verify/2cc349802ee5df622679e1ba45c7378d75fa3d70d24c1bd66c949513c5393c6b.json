@@ -1,0 +1,110 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00556"
+  },
+  "cache_key_hash": "2cc349802ee5df622679e1ba45c7378d75fa3d70d24c1bd66c949513c5393c6b",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        56,
+        141,
+        144,
+        145
+      ],
+      "rationale": "Evidence [145] establishes that James enlisted at Woodstock, and [144] establishes that he lived at Wallis, Treffgarne. [141] identifies James Hartley Jones, and [56] gives the Ambleston War Memorial heading, which supports the memorial association. However, no shown evidence states that the enlistment was early in World War I, and no evidence states that Wallis was nearby Woodstock. Thus some but not all factual content is supported.",
+      "audit": [
+        {
+          "component": "James Hartley Jones is associated with the Ambleston War Memorial",
+          "status": "supported",
+          "evidence_ids": [
+            56,
+            141
+          ]
+        },
+        {
+          "component": "James enlisted at Woodstock",
+          "status": "supported",
+          "evidence_ids": [
+            145
+          ]
+        },
+        {
+          "component": "He lived at Wallis",
+          "status": "supported",
+          "evidence_ids": [
+            144
+          ]
+        },
+        {
+          "component": "Wallis was nearby Woodstock",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The enlistment was early in World War I",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[56,141,144,145],\"rationale\":\"Evidence [145] establishes that James enlisted at Woodstock, and [144] establishes that he lived at Wallis, Treffgarne. [141] identifies James Hartley Jones, and [56] gives the Ambleston War Memorial heading, which supports the memorial association. However, no shown evidence states that the enlistment was early in World War I, and no evidence states that Wallis was nearby Woodstock. Thus some but not all factual content is supported.\",\"audit\":[{\"component\":\"James Hartley Jones is associated with the Ambleston War Memorial\",\"status\":\"supported\",\"evidence_ids\":[56,141]},{\"component\":\"James enlisted at Woodstock\",\"status\":\"supported\",\"evidence_ids\":[145]},{\"component\":\"He lived at Wallis\",\"status\":\"supported\",\"evidence_ids\":[144]},{\"component\":\"Wallis was nearby Woodstock\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"The enlistment was early in World War I\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 511,
+      "completion_tokens": 2158,
+      "total_tokens": 2669,
+      "cost": 0.001337346,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 232,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001337346,
+        "upstream_inference_prompt_cost": 4.2546e-05,
+        "upstream_inference_completions_cost": 0.0012948
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1925,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795536807-V1BvF9sZUtP1fkIapnx2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.221,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    141,
+    144,
+    145,
+    148,
+    56
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_dev349",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03713"
+  },
+  "cache_key_hash": "5622ab8a33abe5328125812d99f6a55132f80377411a80c4a13241cacf350451",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        5,
+        8,
+        23
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence supports a Young vs. Kedzie five-round title bout at Jackson's MMA Series 4 on April 9th in Albuquerque, New Mexico, but it does not establish the year 2011 or that it was a rematch/again."
+    },
+    "raw": "{\"evidence_ids\": [5, 8, 23], \"label\": \"partially_supported\"  \n  , \"rationale\": \"The evidence supports a Young vs. Kedzie five-round title bout at Jackson's MMA Series 4 on April 9th in Albuquerque, New Mexico, but it does not establish the year 2011 or that it was a rematch/again.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 343,
+      "completion_tokens": 743,
+      "total_tokens": 1086,
+      "cost": 0.00043455,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00043455,
+        "upstream_inference_prompt_cost": 1.3269e-05,
+        "upstream_inference_completions_cost": 0.000421281
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 659,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795530416-APwQggCgWMtGHcay8syn",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.515,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    3,
+    5,
+    0,
+    23,
+    8
+  ]
+}

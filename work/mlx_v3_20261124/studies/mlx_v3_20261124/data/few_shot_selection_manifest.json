@@ -1,0 +1,108 @@
+{
+  "parent_examples": [
+    {
+      "claim": "Long based Mr. Peabody on a car mechanic who lived in his hometown of Joplin, Missouri while Billy Little was based on his own son Griffith.",
+      "label": "not_supported",
+      "role": "parent",
+      "meta_id": "train06929"
+    },
+    {
+      "claim": "The film was premiered on 19 December 2017 in Karachi.",
+      "label": "supported",
+      "role": "parent",
+      "meta_id": "train20236"
+    },
+    {
+      "claim": "In response to the use of social media in these protests, the Tunisian government began a hack of Tunisian citizens' Facebook accounts, and reports arose of accounts being deleted.",
+      "label": "supported",
+      "role": "parent",
+      "meta_id": "train37058"
+    },
+    {
+      "claim": "In December 2016, Howell and Lester voiced two gorilla princes named Majinuni and Hafifu respectively, in the episode \"The Lost Gorillas\" in Disney Junior's \"The Lion Guard\".",
+      "label": "partially_supported",
+      "role": "parent",
+      "meta_id": "train42081"
+    },
+    {
+      "claim": "Four of the five justices in the majority voted to do so by way of the Due Process Clause of the Fourteenth Amendment, while the fifth justice, Clarence Thomas, voted to do so through the amendment's Privileges or Immunities Clause.",
+      "label": "not_supported",
+      "role": "parent",
+      "meta_id": "train45496"
+    },
+    {
+      "claim": " An increase in the use of muscadine grapes in the wine industry and production is expected, making this pathogen very economically important.",
+      "label": "partially_supported",
+      "role": "parent",
+      "meta_id": "train49530"
+    }
+  ],
+  "child_examples": [
+    {
+      "subclaim": "Ridley was named the Offensive Rookie of the Month for the month of September.",
+      "label": "supported",
+      "role": "child",
+      "meta_id": "train15474-0",
+      "parent_id": "train15474",
+      "ps_qualifier_example": false
+    },
+    {
+      "subclaim": "He earned the degree in 1985.",
+      "label": "not_supported",
+      "role": "child",
+      "meta_id": "train24711-2",
+      "parent_id": "train24711",
+      "ps_qualifier_example": false
+    },
+    {
+      "subclaim": "18-year-old Miami student, Chad Meredith, passed away on the evening of November 4, 2001.",
+      "label": "partially_supported",
+      "role": "child",
+      "meta_id": "train26275-0",
+      "parent_id": "train26275",
+      "ps_qualifier_example": true
+    },
+    {
+      "subclaim": "According to \"TechCrunch\", as of March 2017, Whisper has a total of 17 billion monthly pageviews.",
+      "label": "partially_supported",
+      "role": "child",
+      "meta_id": "train37872-0",
+      "parent_id": "train37872",
+      "ps_qualifier_example": true
+    },
+    {
+      "subclaim": "Savidge would have an opportunity to \"step out from behind the desk\".",
+      "label": "not_supported",
+      "role": "child",
+      "meta_id": "train41579-2",
+      "parent_id": "train41579",
+      "ps_qualifier_example": false
+    },
+    {
+      "subclaim": "The subpoena is for questioning about coordination with Russia.",
+      "label": "supported",
+      "role": "child",
+      "meta_id": "train48263-1",
+      "parent_id": "train48263",
+      "ps_qualifier_example": false
+    }
+  ],
+  "class_distribution": {
+    "parent": {
+      "supported": 2,
+      "partially_supported": 2,
+      "not_supported": 2
+    },
+    "child": {
+      "supported": 2,
+      "partially_supported": 2,
+      "not_supported": 2
+    }
+  },
+  "ps_qualifier_child_n": 2,
+  "excluded_confirmation_parents_n": 200,
+  "aggregation_rules_text": "[S,S]->S; [NS,NS]->NS; [S,NS]->PS; [S,PS]->PS; [PS,PS]->PS; any other mix->PS",
+  "source_split": "train",
+  "policy": "Train only; separate parent vs child pools; no Dev/confirmation",
+  "documentation": "docs/few_shot_selection.md"
+}

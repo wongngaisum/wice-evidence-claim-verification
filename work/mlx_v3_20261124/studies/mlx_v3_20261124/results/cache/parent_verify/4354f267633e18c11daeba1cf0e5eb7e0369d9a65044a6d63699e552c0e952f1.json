@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J1_openrouter_dev349",
+    "condition": "J1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02273"
+  },
+  "cache_key_hash": "4354f267633e18c11daeba1cf0e5eb7e0369d9a65044a6d63699e552c0e952f1",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [],
+      "label": "partially_supported",
+      "rationale": "The parent claim combines three factual components: winning five American Music Awards that year, winning Artist of the Year, and winning Favorite Country Album. The first two components are supported by the child assessments, but the third is not supported by the shown evidence. Therefore, only part of the parent claim is established."
+    },
+    "raw": "{\n  \"evidence_ids\": [],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The parent claim combines three factual components: winning five American Music Awards that year, winning Artist of the Year, and winning Favorite Country Album. The first two components are supported by the child assessments, but the third is not supported by the shown evidence. Therefore, only part of the parent claim is established.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 337,
+      "completion_tokens": 877,
+      "total_tokens": 1214,
+      "cost": 0.000611296,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000611296,
+        "upstream_inference_prompt_cost": 4.1246e-05,
+        "upstream_inference_completions_cost": 0.00057005
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 791,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795706917-II06imuvYnjIio7Yp9Yc",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.532,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [],
+          "label": "partially_supported",
+          "rationale": "The parent claim combines three factual components: winning five American Music Awards that year, winning Artist of the Year, and winning Favorite Country Album. The first two components are supported by the child assessments, but the third is not supported by the shown evidence. Therefore, only part of the parent claim is established."
+        },
+        "raw": "{\n  \"evidence_ids\": [],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The parent claim combines three factual components: winning five American Music Awards that year, winning Artist of the Year, and winning Favorite Country Album. The first two components are supported by the child assessments, but the third is not supported by the shown evidence. Therefore, only part of the parent claim is established.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 337,
+          "completion_tokens": 877,
+          "total_tokens": 1214,
+          "cost": 0.000611296,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000611296,
+            "upstream_inference_prompt_cost": 4.1246e-05,
+            "upstream_inference_completions_cost": 0.00057005
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 791,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795706917-II06imuvYnjIio7Yp9Yc",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.532,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

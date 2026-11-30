@@ -1,0 +1,187 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev01753"
+  },
+  "cache_key_hash": "bdb546cd6369f13d4119c558bdbdd2c392a2beaa45c3861d4d4d729d16c2d43f",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        10,
+        36,
+        46
+      ],
+      "rationale": "The parent claim contains four factual components: (1) Shahade talked about the league featuring worldwide team competition — supported by [10], (2) Shahade talked about the league using the Scheveningen system — not supported (no evidence mentions this), (3) the Scheveningen system gives lower rated players the chance to pull upset each week — partially supported by [36] (which supports the general idea of lower-ranked players getting upset chances but does not tie it to the Scheveningen system), and (4) Shahade talked about the league having the chance to 'revolutionize chess' — supported by [46]. Since two components are fully supported, one is not supported, and one is partially supported, the overall claim is only partially supported by the evidence.",
+      "audit": [
+        {
+          "component": "Shahade talked about the league featuring worldwide team competition",
+          "status": "supported",
+          "evidence_ids": [
+            10
+          ]
+        },
+        {
+          "component": "Shahade talked about the league using the scheveningen system",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The scheveningen system gives lower rated players the chance to pull upset each week",
+          "status": "partially_supported",
+          "evidence_ids": [
+            36
+          ]
+        },
+        {
+          "component": "Shahade talked about the league having the chance to 'revolutionize chess'",
+          "status": "supported",
+          "evidence_ids": [
+            46
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [10, 36, 46], \"rationale\": \"The parent claim contains four factual components: (1) Shahade talked about the league featuring worldwide team competition — supported by [10], (2) Shahade talked about the league using the Scheveningen system — not supported (no evidence mentions this), (3) the Scheveningen system gives lower rated players the chance to pull upset each week — partially supported by [36] (which supports the general idea of lower-ranked players getting upset chances but does not tie it to the Scheveningen system), and (4) Shahade talked about the league having the chance to 'revolutionize chess' — supported by [46]. Since two components are fully supported, one is not supported, and one is partially supported, the overall claim is only partially supported by the evidence.\", \"audit\": [{\"component\": \"Shahade talked about the league featuring worldwide team competition\", \"status\": \"supported\", \"evidence_ids\": [10]}, {\"component\": \"Shahade talked about the league using the scheveningen system\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The scheveningen system gives lower rated players the chance to pull upset each week\", \"status\": \"partially_supported\", \"evidence_ids\": [36]}, {\"component\": \"Shahade talked about the league having the chance to 'revolutionize chess'\", \"status\": \"supported\", \"evidence_ids\": [46]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 531,
+      "completion_tokens": 337,
+      "total_tokens": 868,
+      "cost": 0.000285681,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000285681,
+        "upstream_inference_prompt_cost": 6.3261e-05,
+        "upstream_inference_completions_cost": 0.00022242
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738101-x4anWNWuap8IWi397dO0",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.723,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            10,
+            36,
+            46
+          ],
+          "rationale": "The parent claim contains four factual components: (1) Shahade talked about the league featuring worldwide team competition — supported by [10], (2) Shahade talked about the league using the Scheveningen system — not supported (no evidence mentions this), (3) the Scheveningen system gives lower rated players the chance to pull upset each week — partially supported by [36] (which supports the general idea of lower-ranked players getting upset chances but does not tie it to the Scheveningen system), and (4) Shahade talked about the league having the chance to 'revolutionize chess' — supported by [46]. Since two components are fully supported, one is not supported, and one is partially supported, the overall claim is only partially supported by the evidence.",
+          "audit": [
+            {
+              "component": "Shahade talked about the league featuring worldwide team competition",
+              "status": "supported",
+              "evidence_ids": [
+                10
+              ]
+            },
+            {
+              "component": "Shahade talked about the league using the scheveningen system",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "The scheveningen system gives lower rated players the chance to pull upset each week",
+              "status": "partially_supported",
+              "evidence_ids": [
+                36
+              ]
+            },
+            {
+              "component": "Shahade talked about the league having the chance to 'revolutionize chess'",
+              "status": "supported",
+              "evidence_ids": [
+                46
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [10, 36, 46], \"rationale\": \"The parent claim contains four factual components: (1) Shahade talked about the league featuring worldwide team competition — supported by [10], (2) Shahade talked about the league using the Scheveningen system — not supported (no evidence mentions this), (3) the Scheveningen system gives lower rated players the chance to pull upset each week — partially supported by [36] (which supports the general idea of lower-ranked players getting upset chances but does not tie it to the Scheveningen system), and (4) Shahade talked about the league having the chance to 'revolutionize chess' — supported by [46]. Since two components are fully supported, one is not supported, and one is partially supported, the overall claim is only partially supported by the evidence.\", \"audit\": [{\"component\": \"Shahade talked about the league featuring worldwide team competition\", \"status\": \"supported\", \"evidence_ids\": [10]}, {\"component\": \"Shahade talked about the league using the scheveningen system\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The scheveningen system gives lower rated players the chance to pull upset each week\", \"status\": \"partially_supported\", \"evidence_ids\": [36]}, {\"component\": \"Shahade talked about the league having the chance to 'revolutionize chess'\", \"status\": \"supported\", \"evidence_ids\": [46]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 531,
+          "completion_tokens": 337,
+          "total_tokens": 868,
+          "cost": 0.000285681,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000285681,
+            "upstream_inference_prompt_cost": 6.3261e-05,
+            "upstream_inference_completions_cost": 0.00022242
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738101-x4anWNWuap8IWi397dO0",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.723,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    10,
+    36,
+    46
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_mistral_openrouter_dev349",
+    "condition": "J5_child_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04456"
+  },
+  "cache_key_hash": "813b669431319ef3e6a3f6cefa22dbdb8e9dbfe81a7af2ae5f3981cf866daf7f",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The parent claim is a conjunction of four people. The only child subclaim covers Erik Hersman and is labeled supported, but no evidence IDs are provided in the input to verify it. The other three components (Juliana Rotich, Ory Okolloh, David Kobia) are not decomposed or assessed. Therefore, at most one of the four components is supported, so the full claim is not established; it is partially supported."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [], \"rationale\": \"The parent claim is a conjunction of four people. The only child subclaim covers Erik Hersman and is labeled supported, but no evidence IDs are provided in the input to verify it. The other three components (Juliana Rotich, Ory Okolloh, David Kobia) are not decomposed or assessed. Therefore, at most one of the four components is supported, so the full claim is not established; it is partially supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 497,
+      "completion_tokens": 4095,
+      "total_tokens": 4592,
+      "cost": 0.002492448,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002492448,
+        "upstream_inference_prompt_cost": 3.5448e-05,
+        "upstream_inference_completions_cost": 0.002457
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3985,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795740169-gi3s7xHkKaLAaeILJbbw",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 23.812,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The parent claim is a conjunction of four people. The only child subclaim covers Erik Hersman and is labeled supported, but no evidence IDs are provided in the input to verify it. The other three components (Juliana Rotich, Ory Okolloh, David Kobia) are not decomposed or assessed. Therefore, at most one of the four components is supported, so the full claim is not established; it is partially supported."
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [], \"rationale\": \"The parent claim is a conjunction of four people. The only child subclaim covers Erik Hersman and is labeled supported, but no evidence IDs are provided in the input to verify it. The other three components (Juliana Rotich, Ory Okolloh, David Kobia) are not decomposed or assessed. Therefore, at most one of the four components is supported, so the full claim is not established; it is partially supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 497,
+          "completion_tokens": 4095,
+          "total_tokens": 4592,
+          "cost": 0.002492448,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 266,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002492448,
+            "upstream_inference_prompt_cost": 3.5448e-05,
+            "upstream_inference_completions_cost": 0.002457
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3985,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795740169-gi3s7xHkKaLAaeILJbbw",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 23.812,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

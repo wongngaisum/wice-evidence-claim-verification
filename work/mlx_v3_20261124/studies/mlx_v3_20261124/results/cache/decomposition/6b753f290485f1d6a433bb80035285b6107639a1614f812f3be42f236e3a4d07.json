@@ -1,0 +1,117 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01746"
+  },
+  "cache_key_hash": "6b753f290485f1d6a433bb80035285b6107639a1614f812f3be42f236e3a4d07",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "subclaim_1",
+        "text": "Joep Lange was en route to Melbourne.",
+        "source_span": "He was en route to Melbourne",
+        "entities_resolved": true,
+        "logical_relation": "CONDITIONAL",
+        "unresolved_reference": false,
+        "context_anchor": "CLAIM_TITLE: Joep Lange"
+      },
+      {
+        "id": "subclaim_2",
+        "text": "Joep Lange was en route for the purpose of attending the 20th International AIDS Conference.",
+        "source_span": "to attend the 20th International AIDS Conference",
+        "entities_resolved": true,
+        "logical_relation": "CONDITIONAL",
+        "unresolved_reference": false,
+        "context_anchor": "CLAIM_TITLE: Joep Lange"
+      },
+      {
+        "id": "subclaim_3",
+        "text": "The 20th International AIDS Conference was starting on 20 July.",
+        "source_span": "the 20th International AIDS Conference, starting on 20 July",
+        "entities_resolved": true,
+        "logical_relation": "CONDITIONAL",
+        "unresolved_reference": true,
+        "context_anchor": "20 July has no explicit year. CLAIM_CONTEXT gives 17 July 2014 for the Flight 17 crash, but does not explicitly link that year to the conference start date."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "subclaim_1",
+          "text": "Joep Lange was en route to Melbourne.",
+          "source_span": "He was en route to Melbourne",
+          "entities_resolved": true,
+          "logical_relation": "CONDITIONAL",
+          "unresolved_reference": false,
+          "context_anchor": "CLAIM_TITLE: Joep Lange"
+        },
+        {
+          "id": "subclaim_2",
+          "text": "Joep Lange was en route for the purpose of attending the 20th International AIDS Conference.",
+          "source_span": "to attend the 20th International AIDS Conference",
+          "entities_resolved": true,
+          "logical_relation": "CONDITIONAL",
+          "unresolved_reference": false,
+          "context_anchor": "CLAIM_TITLE: Joep Lange"
+        },
+        {
+          "id": "subclaim_3",
+          "text": "The 20th International AIDS Conference was starting on 20 July.",
+          "source_span": "the 20th International AIDS Conference, starting on 20 July",
+          "entities_resolved": true,
+          "logical_relation": "CONDITIONAL",
+          "unresolved_reference": true,
+          "context_anchor": "20 July has no explicit year. CLAIM_CONTEXT gives 17 July 2014 for the Flight 17 crash, but does not explicitly link that year to the conference start date."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"subclaim_1\",\n      \"text\": \"Joep Lange was en route to Melbourne.\",\n      \"source_span\": \"He was en route to Melbourne\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONDITIONAL\",\n      \"unresolved_reference\": false,\n      \"context_anchor\": \"CLAIM_TITLE: Joep Lange\"\n    },\n    {\n      \"id\": \"subclaim_2\",\n      \"text\": \"Joep Lange was en route for the purpose of attending the 20th International AIDS Conference.\",\n      \"source_span\": \"to attend the 20th International AIDS Conference\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONDITIONAL\",\n      \"unresolved_reference\": false,\n      \"context_anchor\": \"CLAIM_TITLE: Joep Lange\"\n    },\n    {\n      \"id\": \"subclaim_3\",\n      \"text\": \"The 20th International AIDS Conference was starting on 20 July.\",\n      \"source_span\": \"the 20th International AIDS Conference, starting on 20 July\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONDITIONAL\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"20 July has no explicit year. CLAIM_CONTEXT gives 17 July 2014 for the Flight 17 crash, but does not explicitly link that year to the conference start date.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 178,
+      "completion_tokens": 6101,
+      "total_tokens": 6279,
+      "cost": 0.003678934,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003678934,
+        "upstream_inference_prompt_cost": 1.8334e-05,
+        "upstream_inference_completions_cost": 0.0036606
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5768,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795618828-yolUJ8D4QrTMDDhqaeDY",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 56.015,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

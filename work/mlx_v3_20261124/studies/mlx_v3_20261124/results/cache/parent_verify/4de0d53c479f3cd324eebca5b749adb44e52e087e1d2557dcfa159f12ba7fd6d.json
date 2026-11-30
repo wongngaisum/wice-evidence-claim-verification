@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_openrouter_dev349",
+    "condition": "J5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01861"
+  },
+  "cache_key_hash": "4de0d53c479f3cd324eebca5b749adb44e52e087e1d2557dcfa159f12ba7fd6d",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The decomposition preserves the key components: an exhibition of these works, titled \"The Hoppers,\" opening in August 2017. The evidence supports an August 2017 opening date (starting August 25), but it does not establish that the exhibition is of 'these works' and gives a different title, so the \"The Hoppers\" title is not supported. Thus the parent claim is only partially supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The decomposition preserves the key components: an exhibition of these works, titled \\\"The Hoppers,\\\" opening in August 2017. The evidence supports an August 2017 opening date (starting August 25), but it does not establish that the exhibition is of 'these works' and gives a different title, so the \\\"The Hoppers\\\" title is not supported. Thus the parent claim is only partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 388,
+      "completion_tokens": 8630,
+      "total_tokens": 9018,
+      "cost": 0.005217964,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005217964,
+        "upstream_inference_prompt_cost": 3.9964e-05,
+        "upstream_inference_completions_cost": 0.005178
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8518,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795706599-horC2sBhPNNqWzYD3Fvn",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 57.612,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The decomposition preserves the key components: an exhibition of these works, titled \"The Hoppers,\" opening in August 2017. The evidence supports an August 2017 opening date (starting August 25), but it does not establish that the exhibition is of 'these works' and gives a different title, so the \"The Hoppers\" title is not supported. Thus the parent claim is only partially supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The decomposition preserves the key components: an exhibition of these works, titled \\\"The Hoppers,\\\" opening in August 2017. The evidence supports an August 2017 opening date (starting August 25), but it does not establish that the exhibition is of 'these works' and gives a different title, so the \\\"The Hoppers\\\" title is not supported. Thus the parent claim is only partially supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 388,
+          "completion_tokens": 8630,
+          "total_tokens": 9018,
+          "cost": 0.005217964,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.005217964,
+            "upstream_inference_prompt_cost": 3.9964e-05,
+            "upstream_inference_completions_cost": 0.005178
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 8518,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795706599-horC2sBhPNNqWzYD3Fvn",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 57.612,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

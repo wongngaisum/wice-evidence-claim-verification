@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train32924"
+  },
+  "cache_key_hash": "538537453bce24ecf053d5d2f1f5bf538c2e89e60b3a6080454f9e9367d65ca8",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "86% of the global palladium production was used in the manufacturing of automotive catalytic converters.",
+        "source_span": "86% of the global palladium production was used in the manufacturing of automotive catalytic converters",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "2",
+        "text": "The manufacturing of automotive catalytic converters was followed by industrial, jewelry, and investment usages.",
+        "source_span": "manufacturing of automotive catalytic converters, followed by industrial, jewelry, and investment usages",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "86% of the global palladium production was used in the manufacturing of automotive catalytic converters.",
+          "source_span": "86% of the global palladium production was used in the manufacturing of automotive catalytic converters",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "2",
+          "text": "The manufacturing of automotive catalytic converters was followed by industrial, jewelry, and investment usages.",
+          "source_span": "manufacturing of automotive catalytic converters, followed by industrial, jewelry, and investment usages",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"86% of the global palladium production was used in the manufacturing of automotive catalytic converters.\",\n      \"source_span\": \"86% of the global palladium production was used in the manufacturing of automotive catalytic converters\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"The manufacturing of automotive catalytic converters was followed by industrial, jewelry, and investment usages.\",\n      \"source_span\": \"manufacturing of automotive catalytic converters, followed by industrial, jewelry, and investment usages\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"SINGLE\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 118,
+      "completion_tokens": 5845,
+      "total_tokens": 5963,
+      "cost": 0.00388071,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00388071,
+        "upstream_inference_prompt_cost": 2.301e-05,
+        "upstream_inference_completions_cost": 0.0038577
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5664,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795859361-4nzYithVeQb8h5g3z4oL",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 24.401,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

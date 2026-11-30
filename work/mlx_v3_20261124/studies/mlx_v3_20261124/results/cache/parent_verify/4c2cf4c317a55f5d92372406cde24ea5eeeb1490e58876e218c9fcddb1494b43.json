@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_openrouter_dev349",
+    "condition": "J3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03604"
+  },
+  "cache_key_hash": "4c2cf4c317a55f5d92372406cde24ea5eeeb1490e58876e218c9fcddb1494b43",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        29,
+        37,
+        34
+      ],
+      "label": "partially_supported",
+      "rationale": "The parent claim has some support: [37] shows the sale of half the Artists' Rep building is still in progress, matching the 'while still maintaining the sale' component, and [29] shows a $7 million gift enabled paying off a $4 million mortgage plus $560,000 in overdue vendor bills, a line of credit, and credit card bills. However, no evidence establishes that Rodriguez was interim Managing Director or that Rodriguez decided to use the funds for those payments; [34] indicates remaining funds require board approval. Thus some but not all factual components are supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [29, 37, 34],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The parent claim has some support: [37] shows the sale of half the Artists' Rep building is still in progress, matching the 'while still maintaining the sale' component, and [29] shows a $7 million gift enabled paying off a $4 million mortgage plus $560,000 in overdue vendor bills, a line of credit, and credit card bills. However, no evidence establishes that Rodriguez was interim Managing Director or that Rodriguez decided to use the funds for those payments; [34] indicates remaining funds require board approval. Thus some but not all factual components are supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1645,
+      "completion_tokens": 2498,
+      "total_tokens": 4143,
+      "cost": 0.002618325,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002618325,
+        "upstream_inference_prompt_cost": 0.000370125,
+        "upstream_inference_completions_cost": 0.0022482
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2347,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "DigitalOcean",
+    "endpoint_id": "gen-1795707841-7AuGiTVOiwtPERXVxjFh",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 12.917,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            29,
+            37,
+            34
+          ],
+          "label": "partially_supported",
+          "rationale": "The parent claim has some support: [37] shows the sale of half the Artists' Rep building is still in progress, matching the 'while still maintaining the sale' component, and [29] shows a $7 million gift enabled paying off a $4 million mortgage plus $560,000 in overdue vendor bills, a line of credit, and credit card bills. However, no evidence establishes that Rodriguez was interim Managing Director or that Rodriguez decided to use the funds for those payments; [34] indicates remaining funds require board approval. Thus some but not all factual components are supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [29, 37, 34],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The parent claim has some support: [37] shows the sale of half the Artists' Rep building is still in progress, matching the 'while still maintaining the sale' component, and [29] shows a $7 million gift enabled paying off a $4 million mortgage plus $560,000 in overdue vendor bills, a line of credit, and credit card bills. However, no evidence establishes that Rodriguez was interim Managing Director or that Rodriguez decided to use the funds for those payments; [34] indicates remaining funds require board approval. Thus some but not all factual components are supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 1645,
+          "completion_tokens": 2498,
+          "total_tokens": 4143,
+          "cost": 0.002618325,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002618325,
+            "upstream_inference_prompt_cost": 0.000370125,
+            "upstream_inference_completions_cost": 0.0022482
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2347,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "DigitalOcean",
+        "endpoint_id": "gen-1795707841-7AuGiTVOiwtPERXVxjFh",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 12.917,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    29,
+    34,
+    37,
+    40,
+    69
+  ]
+}

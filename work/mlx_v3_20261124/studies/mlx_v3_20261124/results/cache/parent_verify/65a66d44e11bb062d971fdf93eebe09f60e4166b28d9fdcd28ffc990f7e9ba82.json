@@ -1,0 +1,173 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev02879"
+  },
+  "cache_key_hash": "65a66d44e11bb062d971fdf93eebe09f60e4166b28d9fdcd28ffc990f7e9ba82",
+  "prediction": null,
+  "success": false,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": false,
+    "errors": [
+      "cited evidence {1, 2} not in presented set set()"
+    ]
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "rationale": "The parent claim consists of two factual components: (1) the temperature refers to a specific type of motion (nuclear spin), and (2) it is not the overall average thermodynamic temperature for all degrees of freedom. The first component is partially supported: evidence (ID 2) confirms nuclear spin as a quantum property with temperature-like behavior (spin flips/resonance), but does not explicitly frame it as a 'type of motion.' The second component is not supported: evidence (ID 1) only mentions the temperature of a nuclear spin system without addressing whether it excludes other degrees of freedom. Thus, the claim is partially supported because one component (nuclear spin as a quantum property) aligns with evidence, while the other (exclusion of all degrees of freedom) lacks support.",
+      "audit": [
+        {
+          "component": "This was the temperature of one particular type of motion.",
+          "status": "not_supported",
+          "evidence_ids": [
+            1
+          ]
+        },
+        {
+          "component": "The one particular type of motion is a quantum property called nuclear spin.",
+          "status": "partially_supported",
+          "evidence_ids": [
+            2
+          ]
+        },
+        {
+          "component": "This was not the overall average thermodynamic temperature for all possible degrees of freedom.",
+          "status": "not_supported",
+          "evidence_ids": [
+            1
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [1, 2], \"rationale\": \"The parent claim consists of two factual components: (1) the temperature refers to a specific type of motion (nuclear spin), and (2) it is not the overall average thermodynamic temperature for all degrees of freedom. The first component is partially supported: evidence (ID 2) confirms nuclear spin as a quantum property with temperature-like behavior (spin flips/resonance), but does not explicitly frame it as a 'type of motion.' The second component is not supported: evidence (ID 1) only mentions the temperature of a nuclear spin system without addressing whether it excludes other degrees of freedom. Thus, the claim is partially supported because one component (nuclear spin as a quantum property) aligns with evidence, while the other (exclusion of all degrees of freedom) lacks support.\", \"audit\": [{\"component\": \"This was the temperature of one particular type of motion.\", \"status\": \"not_supported\", \"evidence_ids\": [1]}, {\"component\": \"The one particular type of motion is a quantum property called nuclear spin.\", \"status\": \"partially_supported\", \"evidence_ids\": [2]}, {\"component\": \"This was not the overall average thermodynamic temperature for all possible degrees of freedom.\", \"status\": \"not_supported\", \"evidence_ids\": [1]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 450,
+      "completion_tokens": 292,
+      "total_tokens": 742,
+      "cost": 0.00022056,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00022056,
+        "upstream_inference_prompt_cost": 4.536e-05,
+        "upstream_inference_completions_cost": 0.0001752
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795741322-7i8RKnFvGXk8L0yQgyIS",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.248,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            1,
+            2
+          ],
+          "rationale": "The parent claim consists of two factual components: (1) the temperature refers to a specific type of motion (nuclear spin), and (2) it is not the overall average thermodynamic temperature for all degrees of freedom. The first component is partially supported: evidence (ID 2) confirms nuclear spin as a quantum property with temperature-like behavior (spin flips/resonance), but does not explicitly frame it as a 'type of motion.' The second component is not supported: evidence (ID 1) only mentions the temperature of a nuclear spin system without addressing whether it excludes other degrees of freedom. Thus, the claim is partially supported because one component (nuclear spin as a quantum property) aligns with evidence, while the other (exclusion of all degrees of freedom) lacks support.",
+          "audit": [
+            {
+              "component": "This was the temperature of one particular type of motion.",
+              "status": "not_supported",
+              "evidence_ids": [
+                1
+              ]
+            },
+            {
+              "component": "The one particular type of motion is a quantum property called nuclear spin.",
+              "status": "partially_supported",
+              "evidence_ids": [
+                2
+              ]
+            },
+            {
+              "component": "This was not the overall average thermodynamic temperature for all possible degrees of freedom.",
+              "status": "not_supported",
+              "evidence_ids": [
+                1
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [1, 2], \"rationale\": \"The parent claim consists of two factual components: (1) the temperature refers to a specific type of motion (nuclear spin), and (2) it is not the overall average thermodynamic temperature for all degrees of freedom. The first component is partially supported: evidence (ID 2) confirms nuclear spin as a quantum property with temperature-like behavior (spin flips/resonance), but does not explicitly frame it as a 'type of motion.' The second component is not supported: evidence (ID 1) only mentions the temperature of a nuclear spin system without addressing whether it excludes other degrees of freedom. Thus, the claim is partially supported because one component (nuclear spin as a quantum property) aligns with evidence, while the other (exclusion of all degrees of freedom) lacks support.\", \"audit\": [{\"component\": \"This was the temperature of one particular type of motion.\", \"status\": \"not_supported\", \"evidence_ids\": [1]}, {\"component\": \"The one particular type of motion is a quantum property called nuclear spin.\", \"status\": \"partially_supported\", \"evidence_ids\": [2]}, {\"component\": \"This was not the overall average thermodynamic temperature for all possible degrees of freedom.\", \"status\": \"not_supported\", \"evidence_ids\": [1]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 450,
+          "completion_tokens": 292,
+          "total_tokens": 742,
+          "cost": 0.00022056,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00022056,
+            "upstream_inference_prompt_cost": 4.536e-05,
+            "upstream_inference_completions_cost": 0.0001752
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795741322-7i8RKnFvGXk8L0yQgyIS",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.248,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

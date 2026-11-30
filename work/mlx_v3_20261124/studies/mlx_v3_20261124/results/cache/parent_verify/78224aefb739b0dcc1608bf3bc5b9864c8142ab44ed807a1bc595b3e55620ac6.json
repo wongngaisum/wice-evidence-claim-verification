@@ -1,0 +1,105 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03536"
+  },
+  "cache_key_hash": "78224aefb739b0dcc1608bf3bc5b9864c8142ab44ed807a1bc595b3e55620ac6",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        16,
+        10,
+        23,
+        13,
+        11
+      ],
+      "rationale": "Lionsgate stated most of Hoffman's scenes were done with seven days left on Mockingjay — Part 2; reports call it his last Hunger Games and note his sudden death.",
+      "audit": [
+        {
+          "component": "Hoffman was filming Mockingjay – Part 2 at his death",
+          "status": "supported",
+          "evidence_ids": [
+            16,
+            11,
+            10
+          ]
+        },
+        {
+          "component": "Mockingjay – Part 2 was the final film in the series",
+          "status": "supported",
+          "evidence_ids": [
+            23,
+            13,
+            11
+          ]
+        },
+        {
+          "component": "Hoffman had completed the majority of his scenes",
+          "status": "supported",
+          "evidence_ids": [
+            16,
+            10
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"supported\",\"evidence_ids\":[16,10,23,13,11],\"rationale\":\"Lionsgate stated most of Hoffman's scenes were done with seven days left on Mockingjay — Part 2; reports call it his last Hunger Games and note his sudden death.\",\"audit\":[{\"component\":\"Hoffman was filming Mockingjay – Part 2 at his death\",\"status\":\"supported\",\"evidence_ids\":[16,11,10]},{\"component\":\"Mockingjay – Part 2 was the final film in the series\",\"status\":\"supported\",\"evidence_ids\":[23,13,11]},{\"component\":\"Hoffman had completed the majority of his scenes\",\"status\":\"supported\",\"evidence_ids\":[16,10]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 905,
+      "completion_tokens": 1490,
+      "total_tokens": 2395,
+      "cost": 0.00187134,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 640,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00187134,
+        "upstream_inference_prompt_cost": 8.334e-05,
+        "upstream_inference_completions_cost": 0.001788
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1336,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795538654-9F43qvxCn92pdCYK10WY",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.72,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    23,
+    16,
+    10,
+    13,
+    11
+  ]
+}

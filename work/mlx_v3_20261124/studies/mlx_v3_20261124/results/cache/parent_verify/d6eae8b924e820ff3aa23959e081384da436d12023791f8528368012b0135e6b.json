@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J2_openrouter_dev349",
+    "condition": "J2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04175"
+  },
+  "cache_key_hash": "d6eae8b924e820ff3aa23959e081384da436d12023791f8528368012b0135e6b",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        16,
+        12,
+        13
+      ],
+      "rationale": "The Australian airing on March 4, 2019 is supported by [16] and [12]. The Netflix release on March 6 is supported by [13], but [13] indicates it was around the world excluding Australia, so the claim's 'worldwide' component is not fully established. Thus some but not all factual content in the parent claim is supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[16,12,13],\"rationale\":\"The Australian airing on March 4, 2019 is supported by [16] and [12]. The Netflix release on March 6 is supported by [13], but [13] indicates it was around the world excluding Australia, so the claim's 'worldwide' component is not fully established. Thus some but not all factual content in the parent claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 396,
+      "completion_tokens": 650,
+      "total_tokens": 1046,
+      "cost": 0.00035952,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00035952,
+        "upstream_inference_prompt_cost": 4.752e-05,
+        "upstream_inference_completions_cost": 0.000312
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 551,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795707463-LvdINWh2XNlMtMo6SZPm",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.136,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            16,
+            12,
+            13
+          ],
+          "rationale": "The Australian airing on March 4, 2019 is supported by [16] and [12]. The Netflix release on March 6 is supported by [13], but [13] indicates it was around the world excluding Australia, so the claim's 'worldwide' component is not fully established. Thus some but not all factual content in the parent claim is supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[16,12,13],\"rationale\":\"The Australian airing on March 4, 2019 is supported by [16] and [12]. The Netflix release on March 6 is supported by [13], but [13] indicates it was around the world excluding Australia, so the claim's 'worldwide' component is not fully established. Thus some but not all factual content in the parent claim is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 396,
+          "completion_tokens": 650,
+          "total_tokens": 1046,
+          "cost": 0.00035952,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00035952,
+            "upstream_inference_prompt_cost": 4.752e-05,
+            "upstream_inference_completions_cost": 0.000312
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 551,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "River",
+        "endpoint_id": "gen-1795707463-LvdINWh2XNlMtMo6SZPm",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 4.136,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    12,
+    13,
+    16
+  ]
+}

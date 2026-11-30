@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00224"
+  },
+  "cache_key_hash": "751ec75afea1bb7d4cac3a5bde3ea730811f164393d5f81a8578e549818fe346",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The busy centre works exclusively with young 10-24 year old Jordanians.",
+        "source_span": "The busy centre works exclusively with young 10-24 year old Jordanians",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "The busy centre works exclusively with Jordanians from a range of backgrounds.",
+        "source_span": "Jordanians from a range of backgrounds",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The busy centre works exclusively with young 10-24 year old Jordanians.",
+          "source_span": "The busy centre works exclusively with young 10-24 year old Jordanians",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "The busy centre works exclusively with Jordanians from a range of backgrounds.",
+          "source_span": "Jordanians from a range of backgrounds",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"The busy centre works exclusively with young 10-24 year old Jordanians.\",\n      \"source_span\": \"The busy centre works exclusively with young 10-24 year old Jordanians\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"The busy centre works exclusively with Jordanians from a range of backgrounds.\",\n      \"source_span\": \"Jordanians from a range of backgrounds\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 109,
+      "completion_tokens": 12682,
+      "total_tokens": 12791,
+      "cost": 0.00635408,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00635408,
+        "upstream_inference_prompt_cost": 1.308e-05,
+        "upstream_inference_completions_cost": 0.006341
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 13628,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795666412-iPxIoISVMCRpAGY6vaB5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 50.232,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

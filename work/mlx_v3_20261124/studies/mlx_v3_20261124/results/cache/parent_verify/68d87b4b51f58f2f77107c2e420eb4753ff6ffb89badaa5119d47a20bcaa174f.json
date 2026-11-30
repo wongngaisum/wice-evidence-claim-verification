@@ -1,0 +1,84 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03027"
+  },
+  "cache_key_hash": "68d87b4b51f58f2f77107c2e420eb4753ff6ffb89badaa5119d47a20bcaa174f",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        48,
+        56
+      ],
+      "rationale": "Evidence 48 and 56 directly state the executions were scheduled for December 2019 and January 2020.",
+      "audit": [
+        {
+          "component": "Executions scheduled for December 2019 and January 2020",
+          "status": "supported",
+          "evidence_ids": [
+            48,
+            56
+          ]
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [48, 56],\n  \"rationale\": \"Evidence 48 and 56 directly state the executions were scheduled for December 2019 and January 2020.\",\n  \"audit\": [\n    {\n      \"component\": \"Executions scheduled for December 2019 and January 2020\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [48, 56]\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 314,
+      "completion_tokens": 464,
+      "total_tokens": 778,
+      "cost": 0.0002604,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002604,
+        "upstream_inference_prompt_cost": 3.768e-05,
+        "upstream_inference_completions_cost": 0.00022272
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 364,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795534128-dXRYLqDcgn9gjzCiqcGR",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.564,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    48,
+    56,
+    68,
+    76,
+    77
+  ]
+}

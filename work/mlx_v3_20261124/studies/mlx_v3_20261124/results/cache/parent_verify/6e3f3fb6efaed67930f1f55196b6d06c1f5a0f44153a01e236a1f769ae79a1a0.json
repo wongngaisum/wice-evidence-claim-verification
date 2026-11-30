@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_off_openrouter_confirmation200",
+    "condition": "L2_off",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train29464"
+  },
+  "cache_key_hash": "6e3f3fb6efaed67930f1f55196b6d06c1f5a0f44153a01e236a1f769ae79a1a0",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        27,
+        0
+      ],
+      "rationale": "Evidence 27 establishes C-SPAN mentions/appearances (three videos in the C-SPAN Video Library), and evidence 0 is C-SPAN metadata. However, the shown evidence does not establish mentions by the Associated Press, Wall Street Journal, Bloomberg, The Economist, or NPR. Thus only part of the claim is supported by the supplied evidence."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [27, 0]\n  \n  , \"rationale\": \"Evidence 27 establishes C-SPAN mentions/appearances (three videos in the C-SPAN Video Library), and evidence 0 is C-SPAN metadata. However, the shown evidence does not establish mentions by the Associated Press, Wall Street Journal, Bloomberg, The Economist, or NPR. Thus only part of the claim is supported by the supplied evidence.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 269,
+      "completion_tokens": 103,
+      "total_tokens": 372,
+      "cost": 8.9507e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.9507e-05,
+        "upstream_inference_prompt_cost": 2.7707e-05,
+        "upstream_inference_completions_cost": 6.18e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795864103-SQq34h2XcjxdFyXMhqQG",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 1.094,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": "none",
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "reasoning",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            27,
+            0
+          ],
+          "rationale": "Evidence 27 establishes C-SPAN mentions/appearances (three videos in the C-SPAN Video Library), and evidence 0 is C-SPAN metadata. However, the shown evidence does not establish mentions by the Associated Press, Wall Street Journal, Bloomberg, The Economist, or NPR. Thus only part of the claim is supported by the supplied evidence."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [27, 0]\n  \n  , \"rationale\": \"Evidence 27 establishes C-SPAN mentions/appearances (three videos in the C-SPAN Video Library), and evidence 0 is C-SPAN metadata. However, the shown evidence does not establish mentions by the Associated Press, Wall Street Journal, Bloomberg, The Economist, or NPR. Thus only part of the claim is supported by the supplied evidence.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 269,
+          "completion_tokens": 103,
+          "total_tokens": 372,
+          "cost": 8.9507e-05,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 8.9507e-05,
+            "upstream_inference_prompt_cost": 2.7707e-05,
+            "upstream_inference_completions_cost": 6.18e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795864103-SQq34h2XcjxdFyXMhqQG",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 1.094,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": "none",
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "reasoning",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    27,
+    0,
+    38,
+    21,
+    26
+  ]
+}

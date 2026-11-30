@@ -1,0 +1,177 @@
+{
+  "parent_id": "dev02276",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "prompt": "Decompose the original claim into a minimal set of independently verifiable statements that together preserve its entire meaning. Work from the claim alone. Never add facts. In each subclaim's text, keep the original relation explicit, including its arguments, direction, polarity, modality, attribution and scope. A relation tag alone is insufficient.\nFor a causal statement, retain the asserted link from cause to effect in one statement. Separate statements that its endpoints occurred do not cover the causal assertion. For temporal statements, keep the events and their ordering, duration, or date anchor together. Do not infer a date that the claim leaves unspecified. For conditionals, retain the antecedent and consequent together and preserve distinctions such as \"if\", \"only if\", and \"unless\". Do not assert either side as an unconditional fact. Preserve disjunctions and negation as written. Do not invent any causal, temporal or conditional link in a claim that lacks it.\nSplit independent facts where useful. If splitting would weaken or change a relation, keep the linked clause intact, even if the result is one unit. Give each unit a logical_relation tag and a verbatim, contiguous source_span from the parent. Recheck that the units jointly cover the original claim before returning JSON.\n\nCLAIM: He appeared in the 2016 Grammy-nominated documentary film about American DJ and producer Steve Aoki, titled \"I'll Sleep When I'm Dead\".",
+  "response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "He appeared in the documentary film titled \"I'll Sleep When I'm Dead\".",
+          "source_span": "He appeared in the 2016 Grammy-nominated documentary film about American DJ and producer Steve Aoki, titled \"I'll Sleep When I'm Dead\".",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "context_anchor": "He appeared in the 2016 Grammy-nominated documentary film about American DJ and producer Steve Aoki, titled \"I'll Sleep When I'm Dead\"."
+        },
+        {
+          "id": "2",
+          "text": "The documentary film titled \"I'll Sleep When I'm Dead\" is a 2016 Grammy-nominated documentary film.",
+          "source_span": "2016 Grammy-nominated documentary film about American DJ and producer Steve Aoki, titled \"I'll Sleep When I'm Dead\"",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "context_anchor": "He appeared in the 2016 Grammy-nominated documentary film about American DJ and producer Steve Aoki, titled \"I'll Sleep When I'm Dead\"."
+        },
+        {
+          "id": "3",
+          "text": "The documentary film titled \"I'll Sleep When I'm Dead\" is about American DJ and producer Steve Aoki.",
+          "source_span": "about American DJ and producer Steve Aoki, titled \"I'll Sleep When I'm Dead\"",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "context_anchor": "He appeared in the 2016 Grammy-nominated documentary film about American DJ and producer Steve Aoki, titled \"I'll Sleep When I'm Dead\"."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"He appeared in the documentary film titled \\\"I'll Sleep When I'm Dead\\\".\",\n      \"source_span\": \"He appeared in the 2016 Grammy-nominated documentary film about American DJ and producer Steve Aoki, titled \\\"I'll Sleep When I'm Dead\\\".\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"context_anchor\": \"He appeared in the 2016 Grammy-nominated documentary film about American DJ and producer Steve Aoki, titled \\\"I'll Sleep When I'm Dead\\\".\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"The documentary film titled \\\"I'll Sleep When I'm Dead\\\" is a 2016 Grammy-nominated documentary film.\",\n      \"source_span\": \"2016 Grammy-nominated documentary film about American DJ and producer Steve Aoki, titled \\\"I'll Sleep When I'm Dead\\\"\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"context_anchor\": \"He appeared in the 2016 Grammy-nominated documentary film about American DJ and producer Steve Aoki, titled \\\"I'll Sleep When I'm Dead\\\".\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"The documentary film titled \\\"I'll Sleep When I'm Dead\\\" is about American DJ and producer Steve Aoki.\",\n      \"source_span\": \"about American DJ and producer Steve Aoki, titled \\\"I'll Sleep When I'm Dead\\\"\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"context_anchor\": \"He appeared in the 2016 Grammy-nominated documentary film about American DJ and producer Steve Aoki, titled \\\"I'll Sleep When I'm Dead\\\".\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 316,
+      "completion_tokens": 11964,
+      "total_tokens": 12280,
+      "cost": 0.00839192,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00839192,
+        "upstream_inference_prompt_cost": 1.712e-05,
+        "upstream_inference_completions_cost": 0.0083748
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 11543,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795763244-pwUDmDnVr7AZBz0g6gmt",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 52.18,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "hierarchical_call_log": [
+      {
+        "phase": "initial",
+        "response": {
+          "parsed": null,
+          "raw": null,
+          "finish_reason": "error",
+          "usage": {},
+          "provider": null,
+          "endpoint_id": null,
+          "model": "deepseek/deepseek-v4.1-flash",
+          "latency_s": 58.854,
+          "validation_error": "empty message content (finish_reason=length, reasoning_tokens=16384)",
+          "request_max_tokens": 16384,
+          "reasoning_effort": null,
+          "request_body_keys": [
+            "max_tokens",
+            "messages",
+            "model",
+            "provider",
+            "response_format",
+            "temperature"
+          ]
+        }
+      },
+      {
+        "phase": "truncation_retry",
+        "response": {
+          "parsed": {
+            "subclaims": [
+              {
+                "id": "1",
+                "text": "He appeared in the documentary film titled \"I'll Sleep When I'm Dead\".",
+                "source_span": "He appeared in the 2016 Grammy-nominated documentary film about American DJ and producer Steve Aoki, titled \"I'll Sleep When I'm Dead\".",
+                "entities_resolved": false,
+                "logical_relation": "CONJUNCTION",
+                "context_anchor": "He appeared in the 2016 Grammy-nominated documentary film about American DJ and producer Steve Aoki, titled \"I'll Sleep When I'm Dead\"."
+              },
+              {
+                "id": "2",
+                "text": "The documentary film titled \"I'll Sleep When I'm Dead\" is a 2016 Grammy-nominated documentary film.",
+                "source_span": "2016 Grammy-nominated documentary film about American DJ and producer Steve Aoki, titled \"I'll Sleep When I'm Dead\"",
+                "entities_resolved": false,
+                "logical_relation": "CONJUNCTION",
+                "context_anchor": "He appeared in the 2016 Grammy-nominated documentary film about American DJ and producer Steve Aoki, titled \"I'll Sleep When I'm Dead\"."
+              },
+              {
+                "id": "3",
+                "text": "The documentary film titled \"I'll Sleep When I'm Dead\" is about American DJ and producer Steve Aoki.",
+                "source_span": "about American DJ and producer Steve Aoki, titled \"I'll Sleep When I'm Dead\"",
+                "entities_resolved": false,
+                "logical_relation": "CONJUNCTION",
+                "context_anchor": "He appeared in the 2016 Grammy-nominated documentary film about American DJ and producer Steve Aoki, titled \"I'll Sleep When I'm Dead\"."
+              }
+            ]
+          },
+          "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"He appeared in the documentary film titled \\\"I'll Sleep When I'm Dead\\\".\",\n      \"source_span\": \"He appeared in the 2016 Grammy-nominated documentary film about American DJ and producer Steve Aoki, titled \\\"I'll Sleep When I'm Dead\\\".\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"context_anchor\": \"He appeared in the 2016 Grammy-nominated documentary film about American DJ and producer Steve Aoki, titled \\\"I'll Sleep When I'm Dead\\\".\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"The documentary film titled \\\"I'll Sleep When I'm Dead\\\" is a 2016 Grammy-nominated documentary film.\",\n      \"source_span\": \"2016 Grammy-nominated documentary film about American DJ and producer Steve Aoki, titled \\\"I'll Sleep When I'm Dead\\\"\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"context_anchor\": \"He appeared in the 2016 Grammy-nominated documentary film about American DJ and producer Steve Aoki, titled \\\"I'll Sleep When I'm Dead\\\".\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"The documentary film titled \\\"I'll Sleep When I'm Dead\\\" is about American DJ and producer Steve Aoki.\",\n      \"source_span\": \"about American DJ and producer Steve Aoki, titled \\\"I'll Sleep When I'm Dead\\\"\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"context_anchor\": \"He appeared in the 2016 Grammy-nominated documentary film about American DJ and producer Steve Aoki, titled \\\"I'll Sleep When I'm Dead\\\".\"\n    }\n  ]\n}",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 316,
+            "completion_tokens": 11964,
+            "total_tokens": 12280,
+            "cost": 0.00839192,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 256,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": 0.00839192,
+              "upstream_inference_prompt_cost": 1.712e-05,
+              "upstream_inference_completions_cost": 0.0083748
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 11543,
+              "image_tokens": 0,
+              "audio_tokens": 0
+            }
+          },
+          "provider": "Ionstream",
+          "endpoint_id": "gen-1795763244-pwUDmDnVr7AZBz0g6gmt",
+          "model": "deepseek/deepseek-v4.1-flash",
+          "latency_s": 52.18,
+          "validation_error": null,
+          "request_max_tokens": 32768,
+          "reasoning_effort": null,
+          "request_body_keys": [
+            "max_tokens",
+            "messages",
+            "model",
+            "provider",
+            "response_format",
+            "temperature"
+          ]
+        }
+      }
+    ],
+    "attempt_count": 2
+  },
+  "errors": [],
+  "success": true
+}

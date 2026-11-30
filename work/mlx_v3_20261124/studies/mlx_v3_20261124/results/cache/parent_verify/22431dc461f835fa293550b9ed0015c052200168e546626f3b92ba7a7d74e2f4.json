@@ -1,0 +1,103 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04519"
+  },
+  "cache_key_hash": "22431dc461f835fa293550b9ed0015c052200168e546626f3b92ba7a7d74e2f4",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        11,
+        12
+      ],
+      "rationale": "Evidence shows Genealogy members were granted Armenian citizenship and President Sargsyan handed them passports, but it does not establish the specific person, foreign-member status, date 28 April 2015, or sequence.",
+      "audit": [
+        {
+          "component": "He became an Armenian citizen",
+          "status": "partially_supported",
+          "evidence_ids": [
+            11
+          ]
+        },
+        {
+          "component": "Along with other foreign members of Genealogy",
+          "status": "partially_supported",
+          "evidence_ids": [
+            11,
+            12
+          ]
+        },
+        {
+          "component": "On 28 April 2015",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "After being given Armenian passports by President Serzh Sargsyan",
+          "status": "partially_supported",
+          "evidence_ids": [
+            12
+          ]
+        }
+      ]
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [11, 12], \"rationale\": \"Evidence shows Genealogy members were granted Armenian citizenship and President Sargsyan handed them passports, but it does not establish the specific person, foreign-member status, date 28 April 2015, or sequence.\", \"audit\": [ {\"component\": \"He became an Armenian citizen\", \"status\": \"partially_supported\", \"evidence_ids\": [11]}, {\"component\": \"Along with other foreign members of Genealogy\", \"status\": \"partially_supported\", \"evidence_ids\": [11, 12]}, {\"component\": \"On 28 April 2015\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"After being given Armenian passports by President Serzh Sargsyan\", \"status\": \"partially_supported\", \"evidence_ids\": [12]} ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 370,
+      "completion_tokens": 2446,
+      "total_tokens": 2816,
+      "cost": 0.00160984,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00160984,
+        "upstream_inference_prompt_cost": 4.44e-05,
+        "upstream_inference_completions_cost": 0.00156544
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2251,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795535905-QUFGCdZMjpt969cyAGoZ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 22.498,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    12,
+    11,
+    4,
+    5,
+    13
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "cache_key": {
+    "experiment_id": "J8_openrouter_dev349",
+    "condition": "J8",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02060"
+  },
+  "cache_key_hash": "77b670bb17d71879c37f8c975976c0155c420f1788c139f82b78823f9afe4e36",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        6,
+        7,
+        3,
+        4,
+        0
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [6] and [7] establish that Charlotte Crosby won Celebrity Big Brother 2013 and was announced as finishing ahead of Abz Love, which supports that Love was behind Charlotte and likely the runner-up. However, the supplied evidence does not state the date 13 September or explicitly identify the series as CBB12. Therefore, the parent claim is only partially supported."
+    },
+    "raw": "{\"evidence_ids\":[6,7,3,4,0],\"label\":\"partially_supported\",\"rationale\":\"Evidence [6] and [7] establish that Charlotte Crosby won Celebrity Big Brother 2013 and was announced as finishing ahead of Abz Love, which supports that Love was behind Charlotte and likely the runner-up. However, the supplied evidence does not state the date 13 September or explicitly identify the series as CBB12. Therefore, the parent claim is only partially supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 726,
+      "completion_tokens": 1707,
+      "total_tokens": 2433,
+      "cost": 0.001224706,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001224706,
+        "upstream_inference_prompt_cost": 0.000115156,
+        "upstream_inference_completions_cost": 0.00110955
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1604,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733090-rKR185IvYUNpBNDIT4U9",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.715,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            6,
+            7,
+            3,
+            4,
+            0
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [6] and [7] establish that Charlotte Crosby won Celebrity Big Brother 2013 and was announced as finishing ahead of Abz Love, which supports that Love was behind Charlotte and likely the runner-up. However, the supplied evidence does not state the date 13 September or explicitly identify the series as CBB12. Therefore, the parent claim is only partially supported."
+        },
+        "raw": "{\"evidence_ids\":[6,7,3,4,0],\"label\":\"partially_supported\",\"rationale\":\"Evidence [6] and [7] establish that Charlotte Crosby won Celebrity Big Brother 2013 and was announced as finishing ahead of Abz Love, which supports that Love was behind Charlotte and likely the runner-up. However, the supplied evidence does not state the date 13 September or explicitly identify the series as CBB12. Therefore, the parent claim is only partially supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 726,
+          "completion_tokens": 1707,
+          "total_tokens": 2433,
+          "cost": 0.001224706,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001224706,
+            "upstream_inference_prompt_cost": 0.000115156,
+            "upstream_inference_completions_cost": 0.00110955
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1604,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795733090-rKR185IvYUNpBNDIT4U9",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.715,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    0,
+    3,
+    4,
+    6,
+    7
+  ]
+}

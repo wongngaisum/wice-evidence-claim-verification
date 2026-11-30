@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train12757"
+  },
+  "cache_key_hash": "c62d20683e3a4434f051a2596c6d7a3dc06a2321115bb0f427d35d0f36539450",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "In March 2019, the trust announced a planned project.",
+        "source_span": "In March 2019, the trust announced a planned project",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "The planned project is to conserve the \"baoli\" (stepwell) of the serai.",
+        "source_span": "a planned project to conserve the \"baoli\" (stepwell) of the serai",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "The planned project is with the help of funds from the embassy of Germany.",
+        "source_span": "with the help of funds from the embassy of Germany",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "In March 2019, the trust announced a planned project.",
+          "source_span": "In March 2019, the trust announced a planned project",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "The planned project is to conserve the \"baoli\" (stepwell) of the serai.",
+          "source_span": "a planned project to conserve the \"baoli\" (stepwell) of the serai",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "The planned project is with the help of funds from the embassy of Germany.",
+          "source_span": "with the help of funds from the embassy of Germany",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\"subclaims\":[{\"id\": \"1\", \"text\": \"In March 2019, the trust announced a planned project.\", \"source_span\": \"In March 2019, the trust announced a planned project\" , \"entities_resolved\": false, \"logical_relation\": \"CONJUNCTION\"}, {\"id\": \"2\", \"text\": \"The planned project is to conserve the \\\"baoli\\\" (stepwell) of the serai.\", \"source_span\": \"a planned project to conserve the \\\"baoli\\\" (stepwell) of the serai\" , \"entities_resolved\": false, \"logical_relation\": \"CONJUNCTION\"}, {\"id\": \"3\", \"text\": \"The planned project is with the help of funds from the embassy of Germany.\", \"source_span\": \"with the help of funds from the embassy of Germany\" , \"entities_resolved\": false, \"logical_relation\": \"CONJUNCTION\"}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 126,
+      "completion_tokens": 8808,
+      "total_tokens": 8934,
+      "cost": 0.00583785,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00583785,
+        "upstream_inference_prompt_cost": 2.457e-05,
+        "upstream_inference_completions_cost": 0.00581328
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8595,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795858566-lIcmqO2tY8MwsEd12Cgh",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 34.705,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

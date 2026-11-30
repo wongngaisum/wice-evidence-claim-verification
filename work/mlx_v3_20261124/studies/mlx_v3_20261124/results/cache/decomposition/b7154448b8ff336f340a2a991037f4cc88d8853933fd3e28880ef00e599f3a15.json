@@ -1,0 +1,94 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train30184"
+  },
+  "cache_key_hash": "b7154448b8ff336f340a2a991037f4cc88d8853933fd3e28880ef00e599f3a15",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Protesters in the gilets jaunes protests looted Apple Stores in Paris.",
+        "entities_resolved": false,
+        "id": "،",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Protesters in the gilets jaunes protests in December 2018 looted Apple Stores in Paris.",
+        "text": "Protesters in the gilets jaunes protests looted Apple Stores in Paris."
+      },
+      {
+        "context_anchor": "The gilets jaunes protests were in December 2018.",
+        "entities_resolved": false,
+        "id": "،",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "the gilets jaunes protests in December 2018",
+        "text": "The gilets jaunes protests were in December 2018."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Protesters in the gilets jaunes protests looted Apple Stores in Paris.",
+          "entities_resolved": false,
+          "id": "،",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Protesters in the gilets jaunes protests in December 2018 looted Apple Stores in Paris.",
+          "text": "Protesters in the gilets jaunes protests looted Apple Stores in Paris."
+        },
+        {
+          "context_anchor": "The gilets jaunes protests were in December 2018.",
+          "entities_resolved": false,
+          "id": "،",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "the gilets jaunes protests in December 2018",
+          "text": "The gilets jaunes protests were in December 2018."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Protesters in the gilets jaunes protests looted Apple Stores in Paris.\",\n      \"entities_resolved\": false,\n      \"id\":  \"،\"\n    ,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"Protesters in the gilets jaunes protests in December 2018 looted Apple Stores in Paris.\"\n    ,\n      \"text\": \"Protesters in the gilets jaunes protests looted Apple Stores in Paris.\"\n    },\n    {\n      \"context_anchor\": \"The gilets jaunes protests were in December 2018.\",\n      \"entities_resolved\": false,\n      \"id\":  \"،\"\n    ,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"the gilets jaunes protests in December 2018\"\n    ,\n      \"text\": \"The gilets jaunes protests were in December 2018.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 110,
+      "completion_tokens": 14074,
+      "total_tokens": 14184,
+      "cost": 0.009169,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.009169,
+        "upstream_inference_prompt_cost": 2.09e-05,
+        "upstream_inference_completions_cost": 0.0091481
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 13844,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795859282-PPvJVhnNAbgpyvMMBZg4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 42.767,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

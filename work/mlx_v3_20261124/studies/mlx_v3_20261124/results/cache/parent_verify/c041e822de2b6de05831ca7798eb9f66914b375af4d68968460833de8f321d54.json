@@ -1,0 +1,158 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev00825"
+  },
+  "cache_key_hash": "c041e822de2b6de05831ca7798eb9f66914b375af4d68968460833de8f321d54",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        183,
+        184
+      ],
+      "rationale": "The child assessment for the first subclaim ('A second Industry Summit was held in 2018') is correct: evidence [183] confirms a 2018 Industry Summit, but [184] shows a 2017 event, leaving ambiguity about whether 2018 was the *second* summit. The second subclaim ('Plans are to continue this again in November 2019') is not supported by the evidence, as no evidence indicates plans to continue or repeat the event in November 2019. Thus, the parent claim is partially supported because one factual component (the 2018 summit) is partially established, while the other (plans for November 2019) lacks support entirely.",
+      "audit": [
+        {
+          "component": "A second Industry Summit was held in 2018",
+          "status": "partially_supported",
+          "evidence_ids": [
+            183,
+            184
+          ]
+        },
+        {
+          "component": "Plans are to continue this again in November 2019",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [183, 184], \"rationale\": \"The child assessment for the first subclaim ('A second Industry Summit was held in 2018') is correct: evidence [183] confirms a 2018 Industry Summit, but [184] shows a 2017 event, leaving ambiguity about whether 2018 was the *second* summit. The second subclaim ('Plans are to continue this again in November 2019') is not supported by the evidence, as no evidence indicates plans to continue or repeat the event in November 2019. Thus, the parent claim is partially supported because one factual component (the 2018 summit) is partially established, while the other (plans for November 2019) lacks support entirely.\", \"audit\": [{\"component\": \"A second Industry Summit was held in 2018\", \"status\": \"partially_supported\", \"evidence_ids\": [183, 184]}, {\"component\": \"Plans are to continue this again in November 2019\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 399,
+      "completion_tokens": 272,
+      "total_tokens": 671,
+      "cost": 0.000218625,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 180,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000218625,
+        "upstream_inference_prompt_cost": 3.9105e-05,
+        "upstream_inference_completions_cost": 0.00017952
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738091-jyO8NHGOJfeechUNhPlL",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.04,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            183,
+            184
+          ],
+          "rationale": "The child assessment for the first subclaim ('A second Industry Summit was held in 2018') is correct: evidence [183] confirms a 2018 Industry Summit, but [184] shows a 2017 event, leaving ambiguity about whether 2018 was the *second* summit. The second subclaim ('Plans are to continue this again in November 2019') is not supported by the evidence, as no evidence indicates plans to continue or repeat the event in November 2019. Thus, the parent claim is partially supported because one factual component (the 2018 summit) is partially established, while the other (plans for November 2019) lacks support entirely.",
+          "audit": [
+            {
+              "component": "A second Industry Summit was held in 2018",
+              "status": "partially_supported",
+              "evidence_ids": [
+                183,
+                184
+              ]
+            },
+            {
+              "component": "Plans are to continue this again in November 2019",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [183, 184], \"rationale\": \"The child assessment for the first subclaim ('A second Industry Summit was held in 2018') is correct: evidence [183] confirms a 2018 Industry Summit, but [184] shows a 2017 event, leaving ambiguity about whether 2018 was the *second* summit. The second subclaim ('Plans are to continue this again in November 2019') is not supported by the evidence, as no evidence indicates plans to continue or repeat the event in November 2019. Thus, the parent claim is partially supported because one factual component (the 2018 summit) is partially established, while the other (plans for November 2019) lacks support entirely.\", \"audit\": [{\"component\": \"A second Industry Summit was held in 2018\", \"status\": \"partially_supported\", \"evidence_ids\": [183, 184]}, {\"component\": \"Plans are to continue this again in November 2019\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 399,
+          "completion_tokens": 272,
+          "total_tokens": 671,
+          "cost": 0.000218625,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 180,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000218625,
+            "upstream_inference_prompt_cost": 3.9105e-05,
+            "upstream_inference_completions_cost": 0.00017952
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738091-jyO8NHGOJfeechUNhPlL",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.04,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    183,
+    184
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00398"
+  },
+  "cache_key_hash": "faa6802fd157c0b5732660fd5bef07d21b36f1c9952fad527939df2a531d4611",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "s1",
+        "text": "He was waived on November 5, 2018.",
+        "source_span": "He was waived on November 5, 2018",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "s1",
+          "text": "He was waived on November 5, 2018.",
+          "source_span": "He was waived on November 5, 2018",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"s1\",\n      \"text\": \"He was waived on November 5, 2018.\",\n      \"source_span\": \"He was waived on November 5, 2018\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 109,
+      "completion_tokens": 3691,
+      "total_tokens": 3800,
+      "cost": 0.002225827,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002225827,
+        "upstream_inference_prompt_cost": 1.1227e-05,
+        "upstream_inference_completions_cost": 0.0022146
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3604,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795667138-gTal3C9RzLmSXcUObWn7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 22.372,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00418"
+  },
+  "cache_key_hash": "6e6599a96f046a8676aaa0600d8af62bf3e670847fe3bc5472e7d72bb3bfb3ab",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        20
+      ],
+      "rationale": "Evidence [20] supports Bondurant as Graduate School dean, but the retrieved subset lacks any mention of 1890, rallying students, or forming an athletic department for football, baseball, and tennis.",
+      "audit": [
+        {
+          "component": "In 1890, Dr. Alexander Bondurant rallied Ole Miss students",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "later the dean of the Ole Miss Graduate School",
+          "status": "partially_supported",
+          "evidence_ids": [
+            20
+          ]
+        },
+        {
+          "component": "helped form an athletic department",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "encompass football, baseball, and tennis",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [20],\n  \"rationale\": \"Evidence [20] supports Bondurant as Graduate School dean, but the retrieved subset lacks any mention of 1890, rallying students, or forming an athletic department for football, baseball, and tennis.\",\n  \"audit\": [\n    {\n      \"component\": \"In 1890, Dr. Alexander Bondurant rallied Ole Miss students\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"later the dean of the Ole Miss Graduate School\",\n      \"status\": \"partially_supported\",\n      \"evidence_ids\": [20]\n    },\n    {\n      \"component\": \"helped form an athletic department\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"encompass football, baseball, and tennis\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 427,
+      "completion_tokens": 4536,
+      "total_tokens": 4963,
+      "cost": 0.0055713,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0055713,
+        "upstream_inference_prompt_cost": 0.0001281,
+        "upstream_inference_completions_cost": 0.0054432
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4315,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Together",
+    "endpoint_id": "gen-1795531727-xefCXmYRsS9minDGmGUs",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 17.495,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    27,
+    6,
+    20,
+    0,
+    29
+  ]
+}

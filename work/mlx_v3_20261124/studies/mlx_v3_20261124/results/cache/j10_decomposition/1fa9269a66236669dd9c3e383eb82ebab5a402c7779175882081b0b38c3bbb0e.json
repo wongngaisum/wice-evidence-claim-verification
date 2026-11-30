@@ -1,0 +1,153 @@
+{
+  "parent_id": "dev02629",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "prompt": "Decompose the original claim into a minimal set of independently verifiable statements that together preserve its entire meaning. Work from the claim alone. Never add facts. In each subclaim's text, keep the original relation explicit, including its arguments, direction, polarity, modality, attribution and scope. A relation tag alone is insufficient.\nFor a causal statement, retain the asserted link from cause to effect in one statement. Separate statements that its endpoints occurred do not cover the causal assertion. For temporal statements, keep the events and their ordering, duration, or date anchor together. Do not infer a date that the claim leaves unspecified. For conditionals, retain the antecedent and consequent together and preserve distinctions such as \"if\", \"only if\", and \"unless\". Do not assert either side as an unconditional fact. Preserve disjunctions and negation as written. Do not invent any causal, temporal or conditional link in a claim that lacks it.\nSplit independent facts where useful. If splitting would weaken or change a relation, keep the linked clause intact, even if the result is one unit. Give each unit a logical_relation tag and a verbatim, contiguous source_span from the parent. Recheck that the units jointly cover the original claim before returning JSON.\n\nCLAIM: In 2018, Australian former series' champions Will Power won the race after a decade of participation as the first Australian to win the 500, whereas his Penske teammate Simon Pagenaud repeated that feat, becoming the first French winner of the race in 2019 after a last-lap duel with 2016 winner Rossi.",
+  "response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Will Power",
+          "entities_resolved": true,
+          "id": "s1",
+          "logical_relation": "TEMPORAL",
+          "source_span": "In 2018, Australian former series' champions Will Power won the race after a decade of participation as the first Australian to win the 500",
+          "text": "In 2018, Will Power won the race after a decade of participation as the first Australian to win the 500."
+        },
+        {
+          "context_anchor": "Will Power",
+          "entities_resolved": true,
+          "id": "s2",
+          "logical_relation": "TEMPORAL",
+          "source_span": "In 2018, Australian former series' champions Will Power won the race after a decade of participation as the first Australian to win the 500",
+          "text": "In 2018, Will Power won the race after a decade of participation as the first Australian to win the 500."
+        },
+        {
+          "context_anchor": "Will Power",
+          "entities_resolved": true,
+          "id": "s3",
+          "logical_relation": "TEMPORAL",
+          "source_span": "In 2018, Australian former series' champions Will Power won the race after a decade of participation as the first Australian to win the 500",
+          "text": "In 2018, Will Power won the race after a decade of participation as the first Australian to win the 500."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Will Power\",\n      \"entities_resolved\": true,\n      \"id\": \"s1\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"In 2018, Australian former series' champions Will Power won the race after a decade of participation as the first Australian to win the 500\",\n      \"text\": \"In 2018, Will Power won the race after a decade of participation as the first Australian to win the 500.\"\n    },\n    {\n      \"context_anchor\": \"Will Power\",\n      \"entities_resolved\": true,\n      \"id\": \"s2\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"In 2018, Australian former series' champions Will Power won the race after a decade of participation as the first Australian to win the 500\",\n      \"text\": \"In 2018, Will Power won the race after a decade of participation as the first Australian to win the 500.\"\n    },\n    {\n      \"context_anchor\": \"Will Power\",\n      \"entities_resolved\": true,\n      \"id\": \"s3\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"In 2018, Australian former series' champions Will Power won the race after a decade of participation as the first Australian to win the 500\",\n      \"text\": \"In 2018, Will Power won the race after a decade of participation as the first Australian to win the 500.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 353,
+      "completion_tokens": 15852,
+      "total_tokens": 16205,
+      "cost": 0.014289777,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.014289777,
+        "upstream_inference_prompt_cost": 2.2977e-05,
+        "upstream_inference_completions_cost": 0.0142668
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 15495,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "DigitalOcean",
+    "endpoint_id": "gen-1795763263-kXVt535BIHb5BiH0yuMx",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 47.68,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "hierarchical_call_log": [
+      {
+        "phase": "initial",
+        "response": {
+          "parsed": {
+            "subclaims": [
+              {
+                "context_anchor": "Will Power",
+                "entities_resolved": true,
+                "id": "s1",
+                "logical_relation": "TEMPORAL",
+                "source_span": "In 2018, Australian former series' champions Will Power won the race after a decade of participation as the first Australian to win the 500",
+                "text": "In 2018, Will Power won the race after a decade of participation as the first Australian to win the 500."
+              },
+              {
+                "context_anchor": "Will Power",
+                "entities_resolved": true,
+                "id": "s2",
+                "logical_relation": "TEMPORAL",
+                "source_span": "In 2018, Australian former series' champions Will Power won the race after a decade of participation as the first Australian to win the 500",
+                "text": "In 2018, Will Power won the race after a decade of participation as the first Australian to win the 500."
+              },
+              {
+                "context_anchor": "Will Power",
+                "entities_resolved": true,
+                "id": "s3",
+                "logical_relation": "TEMPORAL",
+                "source_span": "In 2018, Australian former series' champions Will Power won the race after a decade of participation as the first Australian to win the 500",
+                "text": "In 2018, Will Power won the race after a decade of participation as the first Australian to win the 500."
+              }
+            ]
+          },
+          "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Will Power\",\n      \"entities_resolved\": true,\n      \"id\": \"s1\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"In 2018, Australian former series' champions Will Power won the race after a decade of participation as the first Australian to win the 500\",\n      \"text\": \"In 2018, Will Power won the race after a decade of participation as the first Australian to win the 500.\"\n    },\n    {\n      \"context_anchor\": \"Will Power\",\n      \"entities_resolved\": true,\n      \"id\": \"s2\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"In 2018, Australian former series' champions Will Power won the race after a decade of participation as the first Australian to win the 500\",\n      \"text\": \"In 2018, Will Power won the race after a decade of participation as the first Australian to win the 500.\"\n    },\n    {\n      \"context_anchor\": \"Will Power\",\n      \"entities_resolved\": true,\n      \"id\": \"s3\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"In 2018, Australian former series' champions Will Power won the race after a decade of participation as the first Australian to win the 500\",\n      \"text\": \"In 2018, Will Power won the race after a decade of participation as the first Australian to win the 500.\"\n    }\n  ]\n}",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 353,
+            "completion_tokens": 15852,
+            "total_tokens": 16205,
+            "cost": 0.014289777,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 256,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": 0.014289777,
+              "upstream_inference_prompt_cost": 2.2977e-05,
+              "upstream_inference_completions_cost": 0.0142668
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 15495,
+              "image_tokens": 0,
+              "audio_tokens": 0
+            }
+          },
+          "provider": "DigitalOcean",
+          "endpoint_id": "gen-1795763263-kXVt535BIHb5BiH0yuMx",
+          "model": "deepseek/deepseek-v4.1-flash",
+          "latency_s": 47.68,
+          "validation_error": null,
+          "request_max_tokens": 16384,
+          "reasoning_effort": null,
+          "request_body_keys": [
+            "max_tokens",
+            "messages",
+            "model",
+            "provider",
+            "response_format",
+            "temperature"
+          ]
+        }
+      }
+    ],
+    "attempt_count": 1
+  },
+  "errors": [],
+  "success": true
+}

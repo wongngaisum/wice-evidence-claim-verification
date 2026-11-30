@@ -1,0 +1,93 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04331"
+  },
+  "cache_key_hash": "9a31fca037c7170cec767b0a0d988d83754c601c8a35f136c5958cda9dbd3cc6",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "He continued the downsizing his predecessor had initiated",
+          "evidence_ids": [],
+          "status": "not_supported"
+        },
+        {
+          "component": "cut unprofitable product lines",
+          "evidence_ids": [
+            36
+          ],
+          "status": "partially_supported"
+        },
+        {
+          "component": "initiated the development of two more models of Commodore's flagship Amiga 1000 computer",
+          "evidence_ids": [],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        36,
+        62
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [36] shows Commodore cut the PET line, but not that 'he' did it, that lines were unprofitable, or that two Amiga 1000 models were developed. [62] only mentions software rework."
+    },
+    "raw": "{\n  \"audit\": [\n    {\n      \"component\": \"He continued the downsizing his predecessor had initiated\",\n      \"evidence_ids\": [],\n      \"status\": \"not_supported\"\n    },\n    {\n      \"component\": \"cut unprofitable product lines\",\n      \"evidence_ids\": [\n        36\n      ],\n      \"status\": \"partially_supported\"\n    },\n    {\n      \"component\": \"initiated the development of two more models of Commodore's flagship Amiga 1000 computer\",\n      \"evidence_ids\": [],\n      \"status\": \"not_supported\"\n    }\n  ],\n  \"evidence_ids\": [\n    36,\n    62\n  ],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [36] shows Commodore cut the PET line, but not that 'he' did it, that lines were unprofitable, or that two Amiga 1000 models were developed. [62] only mentions software rework.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 697,
+      "completion_tokens": 4672,
+      "total_tokens": 5369,
+      "cost": 0.002667675,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002667675,
+        "upstream_inference_prompt_cost": 1.8651e-05,
+        "upstream_inference_completions_cost": 0.002649024
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4465,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795539406-XtZp7hDvljNPD6BEurHp",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 41.472,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    62,
+    21,
+    36,
+    13,
+    17
+  ]
+}

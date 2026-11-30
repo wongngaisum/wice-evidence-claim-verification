@@ -1,0 +1,175 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev01120"
+  },
+  "cache_key_hash": "be6e25c9cb104fd896c95a27341b91c92885554c5a9436a95555f439dfb9dc65",
+  "prediction": null,
+  "success": false,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": false,
+    "errors": [
+      "cited evidence {1, 2, 3} not in presented set set()"
+    ]
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "rationale": "The child assessments indicate that the claim's components are variably supported by the evidence. The subclaim about the panel being in the best condition is only partially supported, as the evidence confirms it is in very good condition but does not establish it as the absolute best. The subclaims about the panel's exceptional quality and its dating to c. 1491–1510 are fully supported by the evidence. Since one of the three factual components (best condition) lacks full support, the parent claim is only partially supported by the cited evidence.",
+      "audit": [
+        {
+          "component": "The panel in Bruges is in the best condition.",
+          "status": "partially_supported",
+          "evidence_ids": [
+            1
+          ]
+        },
+        {
+          "component": "The panel in Bruges is of exceptional quality.",
+          "status": "supported",
+          "evidence_ids": [
+            2
+          ]
+        },
+        {
+          "component": "The panel in Bruges dates from c. 1491–1510.",
+          "status": "supported",
+          "evidence_ids": [
+            3
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [1, 2, 3], \"rationale\": \"The child assessments indicate that the claim's components are variably supported by the evidence. The subclaim about the panel being in the best condition is only partially supported, as the evidence confirms it is in very good condition but does not establish it as the absolute best. The subclaims about the panel's exceptional quality and its dating to c. 1491–1510 are fully supported by the evidence. Since one of the three factual components (best condition) lacks full support, the parent claim is only partially supported by the cited evidence.\", \"audit\": [{\"component\": \"The panel in Bruges is in the best condition.\", \"status\": \"partially_supported\", \"evidence_ids\": [1]}, {\"component\": \"The panel in Bruges is of exceptional quality.\", \"status\": \"supported\", \"evidence_ids\": [2]}, {\"component\": \"The panel in Bruges dates from c. 1491–1510.\", \"status\": \"supported\", \"evidence_ids\": [3]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 459,
+      "completion_tokens": 246,
+      "total_tokens": 705,
+      "cost": 0.000211365,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 180,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000211365,
+        "upstream_inference_prompt_cost": 4.9005e-05,
+        "upstream_inference_completions_cost": 0.00016236
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795741316-P7gBeI8OA8SL5fLBmL0J",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.156,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            1,
+            2,
+            3
+          ],
+          "rationale": "The child assessments indicate that the claim's components are variably supported by the evidence. The subclaim about the panel being in the best condition is only partially supported, as the evidence confirms it is in very good condition but does not establish it as the absolute best. The subclaims about the panel's exceptional quality and its dating to c. 1491–1510 are fully supported by the evidence. Since one of the three factual components (best condition) lacks full support, the parent claim is only partially supported by the cited evidence.",
+          "audit": [
+            {
+              "component": "The panel in Bruges is in the best condition.",
+              "status": "partially_supported",
+              "evidence_ids": [
+                1
+              ]
+            },
+            {
+              "component": "The panel in Bruges is of exceptional quality.",
+              "status": "supported",
+              "evidence_ids": [
+                2
+              ]
+            },
+            {
+              "component": "The panel in Bruges dates from c. 1491–1510.",
+              "status": "supported",
+              "evidence_ids": [
+                3
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [1, 2, 3], \"rationale\": \"The child assessments indicate that the claim's components are variably supported by the evidence. The subclaim about the panel being in the best condition is only partially supported, as the evidence confirms it is in very good condition but does not establish it as the absolute best. The subclaims about the panel's exceptional quality and its dating to c. 1491–1510 are fully supported by the evidence. Since one of the three factual components (best condition) lacks full support, the parent claim is only partially supported by the cited evidence.\", \"audit\": [{\"component\": \"The panel in Bruges is in the best condition.\", \"status\": \"partially_supported\", \"evidence_ids\": [1]}, {\"component\": \"The panel in Bruges is of exceptional quality.\", \"status\": \"supported\", \"evidence_ids\": [2]}, {\"component\": \"The panel in Bruges dates from c. 1491–1510.\", \"status\": \"supported\", \"evidence_ids\": [3]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 459,
+          "completion_tokens": 246,
+          "total_tokens": 705,
+          "cost": 0.000211365,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 180,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000211365,
+            "upstream_inference_prompt_cost": 4.9005e-05,
+            "upstream_inference_completions_cost": 0.00016236
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795741316-P7gBeI8OA8SL5fLBmL0J",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.156,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

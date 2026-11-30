@@ -1,0 +1,157 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_parent_top5_openrouter_dev349",
+    "condition": "J3_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03856"
+  },
+  "cache_key_hash": "e0eb7451bcf9a988bfb635db52b84cd69fa9ef6a4577a6c07ff6c68680802c62",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        116
+      ],
+      "rationale": "Evidence 116 establishes that Sheldon McClellan was recalled by the Wizards, but it does not establish the temporal component that this happened \"a week later.\" Therefore, only part of the parent claim is supported by the supplied evidence.",
+      "audit": [
+        {
+          "component": "He was recalled by the Wizards",
+          "status": "supported",
+          "evidence_ids": [
+            116
+          ]
+        },
+        {
+          "component": "a week later",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[116],\"rationale\":\"Evidence 116 establishes that Sheldon McClellan was recalled by the Wizards, but it does not establish the temporal component that this happened \\\"a week later.\\\" Therefore, only part of the parent claim is supported by the supplied evidence.\",\"audit\":[{\"component\":\"He was recalled by the Wizards\",\"status\":\"supported\",\"evidence_ids\":[116]},{\"component\":\"a week later\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 638,
+      "completion_tokens": 405,
+      "total_tokens": 1043,
+      "cost": 0.000299598,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000299598,
+        "upstream_inference_prompt_cost": 5.6598e-05,
+        "upstream_inference_completions_cost": 0.000243
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 297,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795734245-iWt2gaSBkO8q4XGsK2oI",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.661,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            116
+          ],
+          "rationale": "Evidence 116 establishes that Sheldon McClellan was recalled by the Wizards, but it does not establish the temporal component that this happened \"a week later.\" Therefore, only part of the parent claim is supported by the supplied evidence.",
+          "audit": [
+            {
+              "component": "He was recalled by the Wizards",
+              "status": "supported",
+              "evidence_ids": [
+                116
+              ]
+            },
+            {
+              "component": "a week later",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[116],\"rationale\":\"Evidence 116 establishes that Sheldon McClellan was recalled by the Wizards, but it does not establish the temporal component that this happened \\\"a week later.\\\" Therefore, only part of the parent claim is supported by the supplied evidence.\",\"audit\":[{\"component\":\"He was recalled by the Wizards\",\"status\":\"supported\",\"evidence_ids\":[116]},{\"component\":\"a week later\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 638,
+          "completion_tokens": 405,
+          "total_tokens": 1043,
+          "cost": 0.000299598,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 266,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000299598,
+            "upstream_inference_prompt_cost": 5.6598e-05,
+            "upstream_inference_completions_cost": 0.000243
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 297,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795734245-iWt2gaSBkO8q4XGsK2oI",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.661,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    116,
+    122,
+    48,
+    63,
+    123
+  ]
+}

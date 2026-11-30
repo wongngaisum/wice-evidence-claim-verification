@@ -1,0 +1,102 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02252"
+  },
+  "cache_key_hash": "054c74bd989f8607ccb73d5674ddbd1a5331998c4a6fded11200f5c51afa9d02",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        22,
+        14
+      ],
+      "rationale": "Evidence [22] supports that a microbe gathered from beneath the ice of Lake Untersee eats hydrogen and is a chemolithotroph, and [14] supports an expedition to Lake Untersee. However, the evidence does not establish that the expedition found several new strains of extremophile microorganisms or that they were found in the lake's waters.",
+      "audit": [
+        {
+          "component": "expedition to Lake Untersee",
+          "status": "supported",
+          "evidence_ids": [
+            14
+          ]
+        },
+        {
+          "component": "chemolithotroph that metabolises hydrogen",
+          "status": "supported",
+          "evidence_ids": [
+            22
+          ]
+        },
+        {
+          "component": "several new strains of extremophile microorganisms",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "found in the lake's waters",
+          "status": "not_supported",
+          "evidence_ids": [
+            22
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[22,14],\"rationale\":\"Evidence [22] supports that a microbe gathered from beneath the ice of Lake Untersee eats hydrogen and is a chemolithotroph, and [14] supports an expedition to Lake Untersee. However, the evidence does not establish that the expedition found several new strains of extremophile microorganisms or that they were found in the lake's waters.\",\"audit\":[{\"component\":\"expedition to Lake Untersee\",\"status\":\"supported\",\"evidence_ids\":[14]},{\"component\":\"chemolithotroph that metabolises hydrogen\",\"status\":\"supported\",\"evidence_ids\":[22]},{\"component\":\"several new strains of extremophile microorganisms\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"found in the lake's waters\",\"status\":\"not_supported\",\"evidence_ids\":[22]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 543,
+      "completion_tokens": 1809,
+      "total_tokens": 2352,
+      "cost": 0.0023337,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0023337,
+        "upstream_inference_prompt_cost": 0.0001629,
+        "upstream_inference_completions_cost": 0.0021708
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1630,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795525350-gpJHiSUq66kw66xiPf86",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.006,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    22,
+    58,
+    14,
+    5,
+    30
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J8_union_child_citations_openrouter_dev349",
+    "condition": "J8_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02746"
+  },
+  "cache_key_hash": "09b41fb21af1d293e3ab5dcb7107dbd1492885dfd5160378b1475246262c2199",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        16,
+        12
+      ],
+      "rationale": "Evidence [16] establishes that Caruana won the Candidates Tournament and thereby earned the challenge bid, and [12] establishes that he would face Magnus Carlsen in London in November. However, the supplied evidence does not establish the March timing, the 9/14 score, or explicitly identify the match as the 2018 World Chess Championship in November 2018. Thus some but not all factual content in the parent claim is supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[16,12],\"rationale\":\"Evidence [16] establishes that Caruana won the Candidates Tournament and thereby earned the challenge bid, and [12] establishes that he would face Magnus Carlsen in London in November. However, the supplied evidence does not establish the March timing, the 9/14 score, or explicitly identify the match as the 2018 World Chess Championship in November 2018. Thus some but not all factual content in the parent claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 983,
+      "completion_tokens": 646,
+      "total_tokens": 1629,
+      "cost": 0.000525855,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 227,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000525855,
+        "upstream_inference_prompt_cost": 4.1355e-05,
+        "upstream_inference_completions_cost": 0.0004845
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 537,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "OpenInference",
+    "endpoint_id": "gen-1795733852-YKoADxML6ytQLFPgvFvt",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.802,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            16,
+            12
+          ],
+          "rationale": "Evidence [16] establishes that Caruana won the Candidates Tournament and thereby earned the challenge bid, and [12] establishes that he would face Magnus Carlsen in London in November. However, the supplied evidence does not establish the March timing, the 9/14 score, or explicitly identify the match as the 2018 World Chess Championship in November 2018. Thus some but not all factual content in the parent claim is supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[16,12],\"rationale\":\"Evidence [16] establishes that Caruana won the Candidates Tournament and thereby earned the challenge bid, and [12] establishes that he would face Magnus Carlsen in London in November. However, the supplied evidence does not establish the March timing, the 9/14 score, or explicitly identify the match as the 2018 World Chess Championship in November 2018. Thus some but not all factual content in the parent claim is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 983,
+          "completion_tokens": 646,
+          "total_tokens": 1629,
+          "cost": 0.000525855,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 227,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000525855,
+            "upstream_inference_prompt_cost": 4.1355e-05,
+            "upstream_inference_completions_cost": 0.0004845
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 537,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "OpenInference",
+        "endpoint_id": "gen-1795733852-YKoADxML6ytQLFPgvFvt",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.802,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    12,
+    16
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03033"
+  },
+  "cache_key_hash": "14ba1e45885d455f2ed7a38aaf2691fc8048c31dab646d548d955f0e04aed519",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [],
+      "rationale": "The evidence only lists sub-battalion designations such as 1/2nd, 2/2nd, 2/1st, 1/1st, and 2/3rd (City of London) Battalion (Royal Fusiliers). It does not establish that the unit became '2nd (City of London) Battalion, London Regiment (Royal Fusiliers)' nor that it retained that identity until disbandment in 1937.",
+      "audit": [
+        {
+          "component": "became 2nd (City of London) Battalion, London Regiment (Royal Fusiliers)",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "retained that identity until disbanded in 1937",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [], \"rationale\": \"The evidence only lists sub-battalion designations such as 1/2nd, 2/2nd, 2/1st, 1/1st, and 2/3rd (City of London) Battalion (Royal Fusiliers). It does not establish that the unit became '2nd (City of London) Battalion, London Regiment (Royal Fusiliers)' nor that it retained that identity until disbandment in 1937.\", \"audit\": [{\"component\": \"became 2nd (City of London) Battalion, London Regiment (Royal Fusiliers)\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"retained that identity until disbanded in 1937\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 864,
+      "completion_tokens": 1236,
+      "total_tokens": 2100,
+      "cost": 0.001567764,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 594,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001567764,
+        "upstream_inference_prompt_cost": 8.4564e-05,
+        "upstream_inference_completions_cost": 0.0014832
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1048,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795529665-TiEpRqOK2z1Va0HAb2vG",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.508,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    15,
+    206,
+    198,
+    6,
+    214
+  ]
+}

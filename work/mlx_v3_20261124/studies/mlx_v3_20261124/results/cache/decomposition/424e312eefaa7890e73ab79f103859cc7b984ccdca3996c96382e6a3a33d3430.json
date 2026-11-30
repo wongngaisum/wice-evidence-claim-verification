@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train26461"
+  },
+  "cache_key_hash": "424e312eefaa7890e73ab79f103859cc7b984ccdca3996c96382e6a3a33d3430",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Together with partner Nao Sakuma [ja], he represented the company, inter alia, at the NATO gala in 2000 in Birmingham.",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Together with partner Nao Sakuma [ja], he represented the company, inter alia, at the NATO gala in 2000 in Birmingham",
+        "text": "Together with partner Nao Sakuma [ja], he represented the company, inter alia, at the NATO gala in 2000 in Birmingham."
+      },
+      {
+        "context_anchor": "Together with partner Nao Sakuma [ja], he represented the company, inter alia, at the Golden Jubilee of Elizabeth II in 2002.",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Together with partner Nao Sakuma [ja], he represented the company, inter alia, at the NATO gala in 2000 in Birmingham and the Golden Jubilee of Elizabeth II in 2002.",
+        "text": "Together with partner Nao Sakuma [ja], he represented the company, inter alia, at the Golden Jubilee of Elizabeth II in 2002."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Together with partner Nao Sakuma [ja], he represented the company, inter alia, at the NATO gala in 2000 in Birmingham.",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Together with partner Nao Sakuma [ja], he represented the company, inter alia, at the NATO gala in 2000 in Birmingham",
+          "text": "Together with partner Nao Sakuma [ja], he represented the company, inter alia, at the NATO gala in 2000 in Birmingham."
+        },
+        {
+          "context_anchor": "Together with partner Nao Sakuma [ja], he represented the company, inter alia, at the Golden Jubilee of Elizabeth II in 2002.",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Together with partner Nao Sakuma [ja], he represented the company, inter alia, at the NATO gala in 2000 in Birmingham and the Golden Jubilee of Elizabeth II in 2002.",
+          "text": "Together with partner Nao Sakuma [ja], he represented the company, inter alia, at the Golden Jubilee of Elizabeth II in 2002."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Together with partner Nao Sakuma [ja], he represented the company, inter alia, at the NATO gala in 2000 in Birmingham.\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"Together with partner Nao Sakuma [ja], he represented the company, inter alia, at the NATO gala in 2000 in Birmingham\"\n    ,\n      \"text\": \"Together with partner Nao Sakuma [ja], he represented the company, inter alia, at the NATO gala in 2000 in Birmingham.\"\n    },\n    {\n      \"context_anchor\": \"Together with partner Nao Sakuma [ja], he represented the company, inter alia, at the Golden Jubilee of Elizabeth II in 2002.\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"Together with partner Nao Sakuma [ja], he represented the company, inter alia, at the NATO gala in 2000 in Birmingham and the Golden Jubilee of Elizabeth II in 2002.\"\n    ,\n      \"text\": \"Together with partner Nao Sakuma [ja], he represented the company, inter alia, at the Golden Jubilee of Elizabeth II in 2002.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 131,
+      "completion_tokens": 11856,
+      "total_tokens": 11987,
+      "cost": 0.006729033,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.006729033,
+        "upstream_inference_prompt_cost": 6.681e-06,
+        "upstream_inference_completions_cost": 0.006722352
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 11533,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795859124-nGhH9vwPGXRTKapWEyom",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 38.084,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

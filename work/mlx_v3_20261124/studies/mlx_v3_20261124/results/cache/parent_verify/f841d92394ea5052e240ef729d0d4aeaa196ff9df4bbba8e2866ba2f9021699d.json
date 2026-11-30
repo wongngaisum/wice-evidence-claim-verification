@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00956"
+  },
+  "cache_key_hash": "f841d92394ea5052e240ef729d0d4aeaa196ff9df4bbba8e2866ba2f9021699d",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "died on May 7, 2018 in Calgary, Alberta",
+          "evidence_ids": [
+            10
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "cause was complications after surgery",
+          "evidence_ids": [
+            12
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "died at a hospital",
+          "evidence_ids": [],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        10,
+        12
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [10] establishes that Charlie Russell died on May 7 in Calgary, Alberta, and evidence [12] establishes the cause as complications after surgery. However, no cited evidence states that he died at a hospital, so the claim is only partially supported."
+    },
+    "raw": "{\"audit\":[{\"component\":\"died on May 7, 2018 in Calgary, Alberta\",\"evidence_ids\":[10],\"status\":\"supported\"},{\"component\":\"cause was complications after surgery\",\"evidence_ids\":[12],\"status\":\"supported\"},{\"component\":\"died at a hospital\",\"evidence_ids\":[],\"status\":\"not_supported\"}],\"evidence_ids\":[10,12],\"label\":\"partially_supported\",\"rationale\":\"Evidence [10] establishes that Charlie Russell died on May 7 in Calgary, Alberta, and evidence [12] establishes the cause as complications after surgery. However, no cited evidence states that he died at a hospital, so the claim is only partially supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 893,
+      "completion_tokens": 665,
+      "total_tokens": 1558,
+      "cost": 0.00053295,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00053295,
+        "upstream_inference_prompt_cost": 0.00013395,
+        "upstream_inference_completions_cost": 0.000399
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 526,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Novita",
+    "endpoint_id": "gen-1795528289-aXEhMkjge5vsHPQUSGNl",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.8,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    10,
+    12,
+    9,
+    30,
+    73
+  ]
+}

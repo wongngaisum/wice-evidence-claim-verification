@@ -1,0 +1,76 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train05804"
+  },
+  "cache_key_hash": "50eaf46e406e4ca6969ac0d5190ff1f10eee187e3d3b16f90e4123bc04ac1494",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "Bhagalpur Junction is among the selected railway stations of India.",
+        "text": "Bhagalpur Junction is among the selected railway stations of India.",
+        "source_span": "Bhagalpur Junction is among the selected railway stations of India",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "Bhagalpur Junction is among the selected railway stations of India.",
+          "text": "Bhagalpur Junction is among the selected railway stations of India.",
+          "source_span": "Bhagalpur Junction is among the selected railway stations of India",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"Bhagalpur Junction is among the selected railway stations of India.\",\n      \"text\": \"Bhagalpur Junction is among the selected railway stations of India.\",\n      \"source_span\": \"Bhagalpur Junction is among the selected railway stations of India\"\n    ,\n    \"entities_resolved\": false\n  ,\n    \"logical_relation\": \"CONJUNCTION\"\n  }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 107,
+      "completion_tokens": 13512,
+      "total_tokens": 13619,
+      "cost": 0.008118221,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.008118221,
+        "upstream_inference_prompt_cost": 1.1021e-05,
+        "upstream_inference_completions_cost": 0.0081072
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 13409,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795858308-s1XKxTghrQrGp8DQSjsn",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 68.834,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

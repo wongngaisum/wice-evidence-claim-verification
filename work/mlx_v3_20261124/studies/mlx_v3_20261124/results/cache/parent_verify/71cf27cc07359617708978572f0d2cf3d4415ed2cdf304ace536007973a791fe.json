@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_qwen_openrouter_dev349",
+    "condition": "J5_child_qwen",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04052"
+  },
+  "cache_key_hash": "71cf27cc07359617708978572f0d2cf3d4415ed2cdf304ace536007973a791fe",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        86
+      ],
+      "label": "partially_supported",
+      "rationale": "The child subclaims cover both first-class and List A retirement in September 2018. Evidence [86] supports only that Collingwood announced retirement (with child 0 indicating around September 2018), but it does not establish the first-class or List A formats. Therefore some but not all factual components of the parent claim are supported."
+    },
+    "raw": "{\"evidence_ids\": [86], \"label\": \"partially_supported\", \"rationale\": \"The child subclaims cover both first-class and List A retirement in September 2018. Evidence [86] supports only that Collingwood announced retirement (with child 0 indicating around September 2018), but it does not establish the first-class or List A formats. Therefore some but not all factual components of the parent claim are supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 380,
+      "completion_tokens": 2996,
+      "total_tokens": 3376,
+      "cost": 0.001709664,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001709664,
+        "upstream_inference_prompt_cost": 1.0932e-05,
+        "upstream_inference_completions_cost": 0.001698732
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2904,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795739848-F593HLjJLTcFAPC0y4rM",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.977,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            86
+          ],
+          "label": "partially_supported",
+          "rationale": "The child subclaims cover both first-class and List A retirement in September 2018. Evidence [86] supports only that Collingwood announced retirement (with child 0 indicating around September 2018), but it does not establish the first-class or List A formats. Therefore some but not all factual components of the parent claim are supported."
+        },
+        "raw": "{\"evidence_ids\": [86], \"label\": \"partially_supported\", \"rationale\": \"The child subclaims cover both first-class and List A retirement in September 2018. Evidence [86] supports only that Collingwood announced retirement (with child 0 indicating around September 2018), but it does not establish the first-class or List A formats. Therefore some but not all factual components of the parent claim are supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 380,
+          "completion_tokens": 2996,
+          "total_tokens": 3376,
+          "cost": 0.001709664,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001709664,
+            "upstream_inference_prompt_cost": 1.0932e-05,
+            "upstream_inference_completions_cost": 0.001698732
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2904,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795739848-F593HLjJLTcFAPC0y4rM",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 10.977,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    86
+  ]
+}

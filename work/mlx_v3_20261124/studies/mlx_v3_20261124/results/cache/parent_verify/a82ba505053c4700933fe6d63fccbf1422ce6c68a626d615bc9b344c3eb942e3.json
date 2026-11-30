@@ -1,0 +1,167 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_parent_top5_openrouter_dev349",
+    "condition": "J6_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00219"
+  },
+  "cache_key_hash": "a82ba505053c4700933fe6d63fccbf1422ce6c68a626d615bc9b344c3eb942e3",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        126
+      ],
+      "rationale": "The supplied evidence supports only the attribution that David Denby is a film critic at The New Yorker, via evidence 126. It does not establish that Contagion was a commercial success; the child rationale cites a Box Office Mojo headline that has no evidence ID in the supplied parent evidence. It also does not establish that Denby praised Winslet for capturing an exasperated woman; evidence 120 is a general review excerpt with no mention of Winslet or that characterization. Therefore only part of the parent claim is supported, and the child decomposition omitted the Winslet-praise component.",
+      "audit": [
+        {
+          "component": "Contagion was a commercial success",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "David Denby of The New Yorker",
+          "status": "supported",
+          "evidence_ids": [
+            126
+          ]
+        },
+        {
+          "component": "praised Winslet for capturing the essence of an exasperated woman",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[126],\"rationale\":\"The supplied evidence supports only the attribution that David Denby is a film critic at The New Yorker, via evidence 126. It does not establish that Contagion was a commercial success; the child rationale cites a Box Office Mojo headline that has no evidence ID in the supplied parent evidence. It also does not establish that Denby praised Winslet for capturing an exasperated woman; evidence 120 is a general review excerpt with no mention of Winslet or that characterization. Therefore only part of the parent claim is supported, and the child decomposition omitted the Winslet-praise component.\",\"audit\":[{\"component\":\"Contagion was a commercial success\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"David Denby of The New Yorker\",\"status\":\"supported\",\"evidence_ids\":[126]},{\"component\":\"praised Winslet for capturing the essence of an exasperated woman\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 731,
+      "completion_tokens": 5039,
+      "total_tokens": 5770,
+      "cost": 0.001046251284,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001046251284,
+        "upstream_inference_prompt_cost": 2.4342084e-05,
+        "upstream_inference_completions_cost": 0.0010219092
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4831,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Baidu",
+    "endpoint_id": "gen-1795734374-WGowr6I2xTCW3Wq45Imj",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 31.444,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            126
+          ],
+          "rationale": "The supplied evidence supports only the attribution that David Denby is a film critic at The New Yorker, via evidence 126. It does not establish that Contagion was a commercial success; the child rationale cites a Box Office Mojo headline that has no evidence ID in the supplied parent evidence. It also does not establish that Denby praised Winslet for capturing an exasperated woman; evidence 120 is a general review excerpt with no mention of Winslet or that characterization. Therefore only part of the parent claim is supported, and the child decomposition omitted the Winslet-praise component.",
+          "audit": [
+            {
+              "component": "Contagion was a commercial success",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "David Denby of The New Yorker",
+              "status": "supported",
+              "evidence_ids": [
+                126
+              ]
+            },
+            {
+              "component": "praised Winslet for capturing the essence of an exasperated woman",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[126],\"rationale\":\"The supplied evidence supports only the attribution that David Denby is a film critic at The New Yorker, via evidence 126. It does not establish that Contagion was a commercial success; the child rationale cites a Box Office Mojo headline that has no evidence ID in the supplied parent evidence. It also does not establish that Denby praised Winslet for capturing an exasperated woman; evidence 120 is a general review excerpt with no mention of Winslet or that characterization. Therefore only part of the parent claim is supported, and the child decomposition omitted the Winslet-praise component.\",\"audit\":[{\"component\":\"Contagion was a commercial success\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"David Denby of The New Yorker\",\"status\":\"supported\",\"evidence_ids\":[126]},{\"component\":\"praised Winslet for capturing the essence of an exasperated woman\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 731,
+          "completion_tokens": 5039,
+          "total_tokens": 5770,
+          "cost": 0.001046251284,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001046251284,
+            "upstream_inference_prompt_cost": 2.4342084e-05,
+            "upstream_inference_completions_cost": 0.0010219092
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 4831,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Baidu",
+        "endpoint_id": "gen-1795734374-WGowr6I2xTCW3Wq45Imj",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 31.444,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    126,
+    113,
+    109,
+    128,
+    120
+  ]
+}

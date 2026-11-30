@@ -1,0 +1,94 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03250"
+  },
+  "cache_key_hash": "d1899a355a337c80f0f23ff5395236ec9c85c0a7adf6211a2ba3cc28b7668c84",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Emilee Lindner of MTV",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Emilee Lindner of MTV",
+        "text": "Emilee Lindner is of MTV."
+      },
+      {
+        "context_anchor": "Emilee Lindner of MTV called the video \"mature, tasteful, and [...] sexy\".",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Emilee Lindner of MTV called the video \"mature, tasteful, and [...] sexy\".",
+        "text": "Emilee Lindner called the video \"mature, tasteful, and [...] sexy\"."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Emilee Lindner of MTV",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Emilee Lindner of MTV",
+          "text": "Emilee Lindner is of MTV."
+        },
+        {
+          "context_anchor": "Emilee Lindner of MTV called the video \"mature, tasteful, and [...] sexy\".",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Emilee Lindner of MTV called the video \"mature, tasteful, and [...] sexy\".",
+          "text": "Emilee Lindner called the video \"mature, tasteful, and [...] sexy\"."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Emilee Lindner of MTV\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"Emilee Lindner of MTV\",\n      \"text\": \"Emilee Lindner is of MTV.\"\n    },\n    {\n      \"context_anchor\": \"Emilee Lindner of MTV called the video \\\"mature, tasteful, and [...] sexy\\\".\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"Emilee Lindner of MTV called the video \\\"mature, tasteful, and [...] sexy\\\".\",\n      \"text\": \"Emilee Lindner called the video \\\"mature, tasteful, and [...] sexy\\\".\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 108,
+      "completion_tokens": 7185,
+      "total_tokens": 7293,
+      "cost": 0.004079403,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004079403,
+        "upstream_inference_prompt_cost": 5.508e-06,
+        "upstream_inference_completions_cost": 0.004073895
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6976,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795594774-iEnKURb6P0l3kmmbu9mN",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 26.126,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

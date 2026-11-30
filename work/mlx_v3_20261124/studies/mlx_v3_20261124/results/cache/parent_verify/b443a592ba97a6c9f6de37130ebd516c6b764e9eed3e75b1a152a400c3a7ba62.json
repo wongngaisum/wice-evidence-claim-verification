@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00617"
+  },
+  "cache_key_hash": "b443a592ba97a6c9f6de37130ebd516c6b764e9eed3e75b1a152a400c3a7ba62",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        11
+      ],
+      "rationale": "Evidence [11] establishes that \"Bo$$\" is a hip-hop banger, supporting the hip hop component of the claim. However, it does not establish that the song is dance-pop or R&B, so only part of the parent claim is supported."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [11], \"rationale\": \"Evidence [11] establishes that \\\"Bo$$\\\" is a hip-hop banger, supporting the hip hop component of the claim. However, it does not establish that the song is dance-pop or R&B, so only part of the parent claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 488,
+      "completion_tokens": 338,
+      "total_tokens": 826,
+      "cost": 0.0002208,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002208,
+        "upstream_inference_prompt_cost": 5.856e-05,
+        "upstream_inference_completions_cost": 0.00016224
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 262,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795733256-JzaaZfcI3TYNkUNEmmvc",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.26,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            11
+          ],
+          "rationale": "Evidence [11] establishes that \"Bo$$\" is a hip-hop banger, supporting the hip hop component of the claim. However, it does not establish that the song is dance-pop or R&B, so only part of the parent claim is supported."
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [11], \"rationale\": \"Evidence [11] establishes that \\\"Bo$$\\\" is a hip-hop banger, supporting the hip hop component of the claim. However, it does not establish that the song is dance-pop or R&B, so only part of the parent claim is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 488,
+          "completion_tokens": 338,
+          "total_tokens": 826,
+          "cost": 0.0002208,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0002208,
+            "upstream_inference_prompt_cost": 5.856e-05,
+            "upstream_inference_completions_cost": 0.00016224
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 262,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "River",
+        "endpoint_id": "gen-1795733256-JzaaZfcI3TYNkUNEmmvc",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.26,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    11
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_confirmation200",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train42097"
+  },
+  "cache_key_hash": "994ae3171787c3be27082f263765d0b81406c801dfd97df426f2f1f2a3ae8c63",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        16
+      ],
+      "rationale": "The supplied evidence only lists an article title mentioning Yaquq; it does not establish the claimed earliest mention, the specific text, Rabbi Jacob, or the date."
+    },
+    "raw": "{\"label\":\"not_supported\",\"evidence_ids\":[16],\"rationale\":\"The supplied evidence only lists an article title mentioning Yaquq; it does not establish the claimed earliest mention, the specific text, Rabbi Jacob, or the date.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1153,
+      "completion_tokens": 541,
+      "total_tokens": 1694,
+      "cost": 0.000385835,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 227,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000385835,
+        "upstream_inference_prompt_cost": 6.1235e-05,
+        "upstream_inference_completions_cost": 0.0003246
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 491,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "OpenInference",
+    "endpoint_id": "gen-1795858048-nn0YRdwuHPBc50pYS6wn",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.539,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            16
+          ],
+          "rationale": "The supplied evidence only lists an article title mentioning Yaquq; it does not establish the claimed earliest mention, the specific text, Rabbi Jacob, or the date."
+        },
+        "raw": "{\"label\":\"not_supported\",\"evidence_ids\":[16],\"rationale\":\"The supplied evidence only lists an article title mentioning Yaquq; it does not establish the claimed earliest mention, the specific text, Rabbi Jacob, or the date.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 1153,
+          "completion_tokens": 541,
+          "total_tokens": 1694,
+          "cost": 0.000385835,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 227,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000385835,
+            "upstream_inference_prompt_cost": 6.1235e-05,
+            "upstream_inference_completions_cost": 0.0003246
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 491,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "OpenInference",
+        "endpoint_id": "gen-1795858048-nn0YRdwuHPBc50pYS6wn",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.539,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    16,
+    12,
+    13,
+    21,
+    14
+  ]
+}

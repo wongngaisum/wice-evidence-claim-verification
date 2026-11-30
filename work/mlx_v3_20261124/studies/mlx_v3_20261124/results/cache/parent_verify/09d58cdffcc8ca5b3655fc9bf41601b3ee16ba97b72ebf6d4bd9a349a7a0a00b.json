@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00287"
+  },
+  "cache_key_hash": "09d58cdffcc8ca5b3655fc9bf41601b3ee16ba97b72ebf6d4bd9a349a7a0a00b",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        12,
+        13
+      ],
+      "rationale": "Evidence [12] states New Order Amish are against the production and use of tobacco and alcohol, and [13] explicitly refers to the prohibition of alcohol and tobacco. Together they establish that both tobacco and alcohol are not allowed."
+    },
+    "raw": "{\"label\":\"supported\",\"evidence_ids\":[12,13],\"rationale\":\"Evidence [12] states New Order Amish are against the production and use of tobacco and alcohol, and [13] explicitly refers to the prohibition of alcohol and tobacco. Together they establish that both tobacco and alcohol are not allowed.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 381,
+      "completion_tokens": 234,
+      "total_tokens": 615,
+      "cost": 0.000179643,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000179643,
+        "upstream_inference_prompt_cost": 3.9243e-05,
+        "upstream_inference_completions_cost": 0.0001404
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 170,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795733230-Tk6N9x04tBj5rJibk36p",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.343,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            12,
+            13
+          ],
+          "rationale": "Evidence [12] states New Order Amish are against the production and use of tobacco and alcohol, and [13] explicitly refers to the prohibition of alcohol and tobacco. Together they establish that both tobacco and alcohol are not allowed."
+        },
+        "raw": "{\"label\":\"supported\",\"evidence_ids\":[12,13],\"rationale\":\"Evidence [12] states New Order Amish are against the production and use of tobacco and alcohol, and [13] explicitly refers to the prohibition of alcohol and tobacco. Together they establish that both tobacco and alcohol are not allowed.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 381,
+          "completion_tokens": 234,
+          "total_tokens": 615,
+          "cost": 0.000179643,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000179643,
+            "upstream_inference_prompt_cost": 3.9243e-05,
+            "upstream_inference_completions_cost": 0.0001404
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 170,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795733230-Tk6N9x04tBj5rJibk36p",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.343,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    12,
+    13
+  ]
+}

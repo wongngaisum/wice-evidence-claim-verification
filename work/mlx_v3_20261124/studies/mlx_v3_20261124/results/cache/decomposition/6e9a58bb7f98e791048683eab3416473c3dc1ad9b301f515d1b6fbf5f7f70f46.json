@@ -1,0 +1,105 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00781"
+  },
+  "cache_key_hash": "6e9a58bb7f98e791048683eab3416473c3dc1ad9b301f515d1b6fbf5f7f70f46",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Toby Fox was chosen to be part of the 2018 Games \"Forbes\" 30 Under 30 list.",
+        "source_span": "Fox was then chosen to be part of the 2018 Games \"Forbes\" 30 Under 30 list",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL"
+      },
+      {
+        "id": "2",
+        "text": "Toby Fox's selection to the 2018 Games \"Forbes\" 30 Under 30 list was for his role in creating \"Undertale\".",
+        "source_span": "for his role in creating \"Undertale\"",
+        "entities_resolved": true,
+        "logical_relation": "CAUSAL"
+      },
+      {
+        "id": "3",
+        "text": "Toby Fox had a role in creating \"Undertale\".",
+        "source_span": "for his role in creating \"Undertale\"",
+        "entities_resolved": true,
+        "logical_relation": "CAUSAL"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Toby Fox was chosen to be part of the 2018 Games \"Forbes\" 30 Under 30 list.",
+          "source_span": "Fox was then chosen to be part of the 2018 Games \"Forbes\" 30 Under 30 list",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL"
+        },
+        {
+          "id": "2",
+          "text": "Toby Fox's selection to the 2018 Games \"Forbes\" 30 Under 30 list was for his role in creating \"Undertale\".",
+          "source_span": "for his role in creating \"Undertale\"",
+          "entities_resolved": true,
+          "logical_relation": "CAUSAL"
+        },
+        {
+          "id": "3",
+          "text": "Toby Fox had a role in creating \"Undertale\".",
+          "source_span": "for his role in creating \"Undertale\"",
+          "entities_resolved": true,
+          "logical_relation": "CAUSAL"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"Toby Fox was chosen to be part of the 2018 Games \\\"Forbes\\\" 30 Under 30 list.\"\n    ,\n      \"source_span\": \"Fox was then chosen to be part of the 2018 Games \\\"Forbes\\\" 30 Under 30 list\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"TEMPORAL\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"Toby Fox's selection to the 2018 Games \\\"Forbes\\\" 30 Under 30 list was for his role in creating \\\"Undertale\\\".\"\n    ,\n      \"source_span\": \"for his role in creating \\\"Undertale\\\"\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"CAUSAL\"\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"Toby Fox had a role in creating \\\"Undertale\\\".\"\n    ,\n      \"source_span\": \"for his role in creating \\\"Undertale\\\"\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"CAUSAL\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 369,
+      "completion_tokens": 5517,
+      "total_tokens": 5886,
+      "cost": 0.0039357,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0039357,
+        "upstream_inference_prompt_cost": 7.38e-05,
+        "upstream_inference_completions_cost": 0.0038619
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5237,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795616181-Nk2sVBMA2YZbNyR3ejJb",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 32.884,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

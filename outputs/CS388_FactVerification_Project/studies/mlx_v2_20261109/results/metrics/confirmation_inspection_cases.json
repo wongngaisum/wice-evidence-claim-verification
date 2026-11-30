@@ -1,0 +1,398 @@
+{
+  "selection": "seed42, one unique case per eight predefined diagnostic strata; no tuning follows",
+  "cases": [
+    {
+      "parent_id": "train36214",
+      "claim": "Harding was born in Sunderland, which was then in County Durham.",
+      "gold": "partially_supported",
+      "votes": {
+        "qwen": "not_supported",
+        "llama": "partially_supported",
+        "mistral": "supported",
+        "deepseek": "partially_supported",
+        "gemma": "partially_supported"
+      },
+      "ensemble": "partially_supported",
+      "D2_prediction": "not_supported",
+      "evidence": {
+        "26": "Birthplace : Sunderland",
+        "39": "A skilful left-sided midfield player, Alan Harding was one of Graham",
+        "22": "Alan Harding",
+        "24": "Full Name: Harding, Alan",
+        "54": "and Peter Shilton in the League Cup and one in the Championship"
+      },
+      "D2_evidence": {
+        "26": "Birthplace : Sunderland",
+        "54": "and Peter Shilton in the League Cup and one in the Championship",
+        "0": "(meta data) TITLE: The Lincoln City FC Archive",
+        "39": "A skilful left-sided midfield player, Alan Harding was one of Graham",
+        "57": "Imps were relegated from Division Three in 1979, he moved on,"
+      },
+      "flags": {
+        "annotated_support_set_missing_at5": false,
+        "direct_error_with_missing_annotated_set": false,
+        "direct_error_without_support_annotation": false,
+        "direct_error_with_complete_annotated_set": true,
+        "valid_direct_error_with_complete_annotated_set": true,
+        "valid_direct_error_with_missing_annotated_set": false,
+        "direct_invalid_output": false,
+        "ensemble_invalid_output": false,
+        "direct_error_with_truncated_passage": false,
+        "closed_correct_direct_wrong": false,
+        "closed_wrong_direct_correct": false,
+        "single_correct_ensemble_wrong": false,
+        "single_wrong_ensemble_correct": true,
+        "direct_correct_decomposition_wrong": false,
+        "direct_wrong_decomposition_correct": false,
+        "decomposition_fallback": false,
+        "unique_correct_model_exists": false,
+        "unanimous_model_error": false
+      },
+      "agent_note": "E26 explicitly gives birthplace Sunderland, but County Durham is absent. Three partial-support votes correct Qwen total rejection. No full-source truth judgment about historical county boundaries is needed."
+    },
+    {
+      "parent_id": "train26461",
+      "claim": "Together with partner Nao Sakuma\u00a0[ja], he represented the company, inter alia, at the NATO gala in 2000 in Birmingham and the Golden Jubilee of Elizabeth II in 2002.",
+      "gold": "not_supported",
+      "votes": {
+        "qwen": "not_supported",
+        "llama": "not_supported",
+        "mistral": "supported",
+        "deepseek": null,
+        "gemma": "not_supported"
+      },
+      "ensemble": null,
+      "D2_prediction": "not_supported",
+      "evidence": {
+        "5": "Joined: 1995; Principal, 2002",
+        "0": "(meta data) TITLE: Chi Cao - Birmingham Royal Ballet",
+        "1": "# Birmingham Royal Ballet",
+        "13": "SpringGeorge Balanchine: Agon (pas de trois), The Four Temperaments (Melancholic Variation), Mozartiana (Solo boy), Serenade and TarantellaDavid Bintley: Arthur (Lancelot), Beauty and the Beast (Beast, Raven), Edward II (Gaveston, Warwick, Lancaster), Hobson's Choice (Fred Beenstock, Salvation Army), Allegri diversi (lead role), The Orpheus Suite (Orpheus), The Seasons ('Spring'), The Shakespeare Suite (Hamlet), The Sons of Horus (Qebhsnuf), 'Still Life' at the Penguin Caf\u00e9 (Southern Cape Zebra), Choros, Dance House, Sylvia (Aminta) and David Bintley and Galina Samsova's production of Giselle (Albrecht, 'Harvest pas de deux')Oliver Hindle: The Four Seasons ('Spring', 'Summer') and Bright Young ThingsKenneth MacMillan: Romeo and Juliet (Romeo, Benvolio, Mercutio, Mandolin Dance lead) and Elite Syncopations ('Friday",
+        "10": "Queen \u2013 having a perfect technique is great, but in a live performance, stage presence and energy are what really connect with the audience."
+      },
+      "D2_evidence": {
+        "5": "Joined: 1995; Principal, 2002",
+        "0": "(meta data) TITLE: Chi Cao - Birmingham Royal Ballet",
+        "1": "# Birmingham Royal Ballet",
+        "13": "SpringGeorge Balanchine: Agon (pas de trois), The Four Temperaments (Melancholic Variation), Mozartiana (Solo boy), Serenade and TarantellaDavid Bintley: Arthur (Lancelot), Beauty and the Beast (Beast, Raven), Edward II (Gaveston, Warwick, Lancaster), Hobson's Choice (Fred Beenstock, Salvation Army), Allegri diversi (lead role), The Orpheus Suite (Orpheus), The Seasons ('Spring'), The Shakespeare Suite (Hamlet), The Sons of Horus (Qebhsnuf), 'Still Life' at the Penguin Caf\u00e9 (Southern Cape Zebra), Choros, Dance House, Sylvia (Aminta) and David Bintley and Galina Samsova's production of Giselle (Albrecht, 'Harvest pas de deux')Oliver Hindle: The Four Seasons ('Spring', 'Summer') and Bright Young ThingsKenneth MacMillan: Romeo and Juliet (Romeo, Benvolio, Mercutio, Mandolin Dance lead) and Elite Syncopations ('Friday",
+        "10": "Queen \u2013 having a perfect technique is great, but in a live performance, stage presence and energy are what really connect with the audience."
+      },
+      "flags": {
+        "annotated_support_set_missing_at5": false,
+        "direct_error_with_missing_annotated_set": false,
+        "direct_error_without_support_annotation": false,
+        "direct_error_with_complete_annotated_set": false,
+        "valid_direct_error_with_complete_annotated_set": false,
+        "valid_direct_error_with_missing_annotated_set": false,
+        "direct_invalid_output": false,
+        "ensemble_invalid_output": true,
+        "direct_error_with_truncated_passage": false,
+        "closed_correct_direct_wrong": false,
+        "closed_wrong_direct_correct": false,
+        "single_correct_ensemble_wrong": true,
+        "single_wrong_ensemble_correct": false,
+        "direct_correct_decomposition_wrong": false,
+        "direct_wrong_decomposition_correct": false,
+        "decomposition_fallback": true,
+        "unique_correct_model_exists": false,
+        "unanimous_model_error": false
+      },
+      "agent_note": "The displayed ballet biography does not establish the NATO gala/Golden Jubilee appearances. Three correct not-supported votes cannot rescue the ensemble under the frozen all-five-valid rule because DeepSeek is invalid. This regression is output-contract failure, not ordinary plurality of valid labels."
+    },
+    {
+      "parent_id": "train21744",
+      "claim": "Jimmy Carter announced his candidacy for the 1976 presidential campaign to a skeptical media and proclaimed himself an \"eager student\" of Brzezinski.",
+      "gold": "partially_supported",
+      "votes": {
+        "qwen": "partially_supported",
+        "llama": "partially_supported",
+        "mistral": "supported",
+        "deepseek": "partially_supported",
+        "gemma": "supported"
+      },
+      "ensemble": "partially_supported",
+      "D2_prediction": "not_supported",
+      "evidence": {
+        "661": "Carter encouraged Brzezinski to",
+        "653": "an eager student, and took full advantage of what Brzezinski had to",
+        "659": "Although Carter, Vance, and Brzezinski began with hopes of successful",
+        "683": "A year into the Carter Administration, Vance and Brzezinski were sharply",
+        "651": "and then in the White House, Brzezinski served as Carter's tutor."
+      },
+      "D2_evidence": {
+        "669": "Carter years.",
+        "661": "Carter encouraged Brzezinski to",
+        "647": "There Carter",
+        "377": "Like Nixon, Carter sought to",
+        "654": "offer,\" Carter guilelessly wrote in his memoir."
+      },
+      "flags": {
+        "annotated_support_set_missing_at5": true,
+        "direct_error_with_missing_annotated_set": false,
+        "direct_error_without_support_annotation": false,
+        "direct_error_with_complete_annotated_set": false,
+        "valid_direct_error_with_complete_annotated_set": false,
+        "valid_direct_error_with_missing_annotated_set": false,
+        "direct_invalid_output": false,
+        "ensemble_invalid_output": false,
+        "direct_error_with_truncated_passage": false,
+        "closed_correct_direct_wrong": false,
+        "closed_wrong_direct_correct": true,
+        "single_correct_ensemble_wrong": false,
+        "single_wrong_ensemble_correct": false,
+        "direct_correct_decomposition_wrong": true,
+        "direct_wrong_decomposition_correct": false,
+        "decomposition_fallback": false,
+        "unique_correct_model_exists": false,
+        "unanimous_model_error": false
+      },
+      "agent_note": "D1 includes the eager-student fragment E653 and tutor relation E651; D2 drops both for generic Carter fragments. Qwen changes partial support to not supported, consistent with lost component-specific evidence. Fragmentary source segmentation remains a confound."
+    },
+    {
+      "parent_id": "train32993",
+      "claim": "On the day of the vote, it emerged that the owner of Northwich Victoria had been declared bankrupt and therefore failed the FA's Fit and Proper Persons test.",
+      "gold": "partially_supported",
+      "votes": {
+        "qwen": "not_supported",
+        "llama": "not_supported",
+        "mistral": "partially_supported",
+        "deepseek": "partially_supported",
+        "gemma": "supported"
+      },
+      "ensemble": "not_supported",
+      "D2_prediction": "partially_supported",
+      "evidence": {
+        "44": "Their convictions were given further credence when current club owner Jim Rushe fell foul of the Fit and Proper Persons' Test shortly after \u2013 Twohundredpercent rounds up the story.",
+        "42": "Northwich Victoria supporters vote to start new club \u2013 1874 Northwich FC",
+        "31": "In response the ongoing Localism agenda the FA have produced a \"Guide to Asset Transfers\" aimed at community football clubs that have opportunities to take control of assets that may currently be held by the public or private sector.",
+        "43": "At an open meeting earlier this month, supporters of Northwich Victoria voted overwhelmingly in favour of starting a new club under democratic supporter ownership \u2013 a hugely significant moment.",
+        "5": "Following last month's great news that the Pompey Supporters' Trust had been confirmed as preferred bidders for Portsmouth FC, PST officially launched their Community Share Issue on November 19th."
+      },
+      "D2_evidence": {
+        "42": "Northwich Victoria supporters vote to start new club \u2013 1874 Northwich FC",
+        "44": "Their convictions were given further credence when current club owner Jim Rushe fell foul of the Fit and Proper Persons' Test shortly after \u2013 Twohundredpercent rounds up the story.",
+        "43": "At an open meeting earlier this month, supporters of Northwich Victoria voted overwhelmingly in favour of starting a new club under democratic supporter ownership \u2013 a hugely significant moment.",
+        "76": "Richard's experience includes the recent bid made by fans' group '10000Hours' to purchase the majority shareholding of St Mirren FC.",
+        "6": "Described on the SD website as \"a landmark day for supporters of football everywhere\", the share issue underpins PST's ambition of creating the biggest community club in the UK."
+      },
+      "flags": {
+        "annotated_support_set_missing_at5": false,
+        "direct_error_with_missing_annotated_set": false,
+        "direct_error_without_support_annotation": false,
+        "direct_error_with_complete_annotated_set": true,
+        "valid_direct_error_with_complete_annotated_set": true,
+        "valid_direct_error_with_missing_annotated_set": false,
+        "direct_invalid_output": false,
+        "ensemble_invalid_output": false,
+        "direct_error_with_truncated_passage": false,
+        "closed_correct_direct_wrong": false,
+        "closed_wrong_direct_correct": false,
+        "single_correct_ensemble_wrong": false,
+        "single_wrong_ensemble_correct": false,
+        "direct_correct_decomposition_wrong": false,
+        "direct_wrong_decomposition_correct": true,
+        "decomposition_fallback": false,
+        "unique_correct_model_exists": false,
+        "unanimous_model_error": false
+      },
+      "agent_note": "E44 supports failing the Fit and Proper Persons test, but the bankruptcy cause and day-of-vote timing are absent. D2 corrects Qwen after retaining the core sentence. The full ensemble loses a 2-2-1 tie to the predeclared not-supported priority; tie geometry changes the outcome."
+    },
+    {
+      "parent_id": "train01234",
+      "claim": "After Kravitz's death, on February 24, 2014, the U.S. Senate confirmed Jeffrey A. Meyer to fill the seat.",
+      "gold": "partially_supported",
+      "votes": {
+        "qwen": "supported",
+        "llama": "supported",
+        "mistral": "supported",
+        "deepseek": "supported",
+        "gemma": "supported"
+      },
+      "ensemble": "supported",
+      "D2_prediction": "supported",
+      "evidence": {
+        "9": "On February 24, 2014, the Senate confirmed Jeffrey A. Meyer as the 37th U.S. District Judge appointed to serve the District of Connecticut.",
+        "2": "## Jeffrey A. Meyer Appointed U.S. District Judge for the District of Connecticut",
+        "16": "The Senate voted 91-2 in favor of Judge Meyer's confirmation, filling a vacancy that had existed in the understaffed district court since the tragic and untimely death of Hon. Mark R. Kravitz in late 2012.",
+        "7": "Jeffrey A. Meyer Appointed U.S. District Judge for the District of Connecticut",
+        "0": "(meta data) TITLE: Jeffrey A. Meyer Appointed U.S. District Judge for the District of Connecticut | FBC"
+      },
+      "D2_evidence": {
+        "9": "On February 24, 2014, the Senate confirmed Jeffrey A. Meyer as the 37th U.S. District Judge appointed to serve the District of Connecticut.",
+        "2": "## Jeffrey A. Meyer Appointed U.S. District Judge for the District of Connecticut",
+        "16": "The Senate voted 91-2 in favor of Judge Meyer's confirmation, filling a vacancy that had existed in the understaffed district court since the tragic and untimely death of Hon. Mark R. Kravitz in late 2012.",
+        "7": "Jeffrey A. Meyer Appointed U.S. District Judge for the District of Connecticut",
+        "0": "(meta data) TITLE: Jeffrey A. Meyer Appointed U.S. District Judge for the District of Connecticut | FBC"
+      },
+      "flags": {
+        "annotated_support_set_missing_at5": false,
+        "direct_error_with_missing_annotated_set": false,
+        "direct_error_without_support_annotation": false,
+        "direct_error_with_complete_annotated_set": true,
+        "valid_direct_error_with_complete_annotated_set": true,
+        "valid_direct_error_with_missing_annotated_set": false,
+        "direct_invalid_output": false,
+        "ensemble_invalid_output": false,
+        "direct_error_with_truncated_passage": false,
+        "closed_correct_direct_wrong": false,
+        "closed_wrong_direct_correct": false,
+        "single_correct_ensemble_wrong": false,
+        "single_wrong_ensemble_correct": false,
+        "direct_correct_decomposition_wrong": false,
+        "direct_wrong_decomposition_correct": false,
+        "decomposition_fallback": false,
+        "unique_correct_model_exists": false,
+        "unanimous_model_error": true
+      },
+      "agent_note": "All five supported predictions disagree with partial-support gold, yet E9 gives the exact confirmation/date and E16 explicitly connects the vacancy to Kravitz's death. This is an annotation/interpretation ambiguity candidate, not clear evidence of a reasoning failure. Gold remains unchanged; author adjudication is warranted before asserting a specific cause."
+    },
+    {
+      "parent_id": "train02239",
+      "claim": "He made a financially beneficial marriage to Elizabeth Martin, the daughter of Joseph Martin, a London merchant, on 5 July 1695.",
+      "gold": "supported",
+      "votes": {
+        "qwen": "partially_supported",
+        "llama": "supported",
+        "mistral": "supported",
+        "deepseek": null,
+        "gemma": "supported"
+      },
+      "ensemble": null,
+      "D2_prediction": "supported",
+      "evidence": {
+        "39": "Marriage offered opportunities, and after unsuccessful negotiations with a neighbouring family, the Rawdons of Moira, he made an advantageous match in 1695 with the daughter of a rising London merchant, Joseph Martin.",
+        "30": "educ. Trinity, Dublin 1679, BA 1682, LL.B. and LL.D. 1725; I. Temple 1684, called 1690, bencher 1713. m. (1) 5 July 1695, Elizabeth, da. of Joseph Martin*, 7s. 2da.; (2) July 1732, Elizabeth (d. 20 May 1736), da. of John Cropley of Rochester, Kent, wid. of William Gomeldon of Summerfield Hall, Kent, s.p.; (3) 31 Aug. 1737, Sarah, da. of William Sloane of Portsmouth, Hants, wid. of Sir Richard Fowler, 2nd Bt., of Harnage Grange, Salop, s.p. suc. fa. aft. 1689; cos. Hon. Arthur Annesley* in personal and unentailed estates 1737.1",
+        "56": "Moreover, his marriage to the daughter of one of the merchants associated with the establishment of the New East India Company, into which Annesley was brought as a founding director, drew him into the circle of Whiggish 'moneyed men'.",
+        "127": "He made the motion on 1 June 1713 for an address to the Queen to lay before the House the asiento contract, a proposal arising from a debate on the African trade, and was to the fore in proceedings on the French commercial treaty.",
+        "133": "On the basis of his voting record in this session he was classified in the Worsley list as a Tory who would often vote with the Whigs, while outside the House he solicited on behalf of the Irish privy council in the highly political dispute over the Dublin lord mayoralty, in which his cousin had taken a particular interest; he was even said to have negotiated the rapprochement in July 1714 between Anglesey and Lord Bolingbroke (Henry St. John II*); and was confidently predicted as the next lord chancellor of Ireland should Anglesey acquire the viceroyalty, which sadly for him never came to pass.12"
+      },
+      "D2_evidence": {
+        "30": "educ. Trinity, Dublin 1679, BA 1682, LL.B. and LL.D. 1725; I. Temple 1684, called 1690, bencher 1713. m. (1) 5 July 1695, Elizabeth, da. of Joseph Martin*, 7s. 2da.; (2) July 1732, Elizabeth (d. 20 May 1736), da. of John Cropley of Rochester, Kent, wid. of William Gomeldon of Summerfield Hall, Kent, s.p.; (3) 31 Aug. 1737, Sarah, da. of William Sloane of Portsmouth, Hants, wid. of Sir Richard Fowler, 2nd Bt., of Harnage Grange, Salop, s.p. suc. fa. aft. 1689; cos. Hon. Arthur Annesley* in personal and unentailed estates 1737.1",
+        "39": "Marriage offered opportunities, and after unsuccessful negotiations with a neighbouring family, the Rawdons of Moira, he made an advantageous match in 1695 with the daughter of a rising London merchant, Joseph Martin.",
+        "56": "Moreover, his marriage to the daughter of one of the merchants associated with the establishment of the New East India Company, into which Annesley was brought as a founding director, drew him into the circle of Whiggish 'moneyed men'.",
+        "85": "Overseas trade was another abiding concern, probably because of his father-in-law, and it is therefore likely that he rather than his cousin acted as a teller on 15 Apr. 1707 against an address to the Queen to act 'to recover' the Newfoundland trade.",
+        "133": "On the basis of his voting record in this session he was classified in the Worsley list as a Tory who would often vote with the Whigs, while outside the House he solicited on behalf of the Irish privy council in the highly political dispute over the Dublin lord mayoralty, in which his cousin had taken a particular interest; he was even said to have negotiated the rapprochement in July 1714 between Anglesey and Lord Bolingbroke (Henry St. John II*); and was confidently predicted as the next lord chancellor of Ireland should Anglesey acquire the viceroyalty, which sadly for him never came to pass.12"
+      },
+      "flags": {
+        "annotated_support_set_missing_at5": false,
+        "direct_error_with_missing_annotated_set": false,
+        "direct_error_without_support_annotation": false,
+        "direct_error_with_complete_annotated_set": true,
+        "valid_direct_error_with_complete_annotated_set": true,
+        "valid_direct_error_with_missing_annotated_set": false,
+        "direct_invalid_output": false,
+        "ensemble_invalid_output": true,
+        "direct_error_with_truncated_passage": false,
+        "closed_correct_direct_wrong": false,
+        "closed_wrong_direct_correct": false,
+        "single_correct_ensemble_wrong": false,
+        "single_wrong_ensemble_correct": false,
+        "direct_correct_decomposition_wrong": false,
+        "direct_wrong_decomposition_correct": true,
+        "decomposition_fallback": false,
+        "unique_correct_model_exists": false,
+        "unanimous_model_error": false
+      },
+      "agent_note": "E30 gives spouse/date, E39 the advantageous match and merchant father, and E56 a financial-network connection. Three models match supported gold; DeepSeek invalidates the ensemble. Qwen D2 becomes supported with the key evidence reordered and a different supplementary passage."
+    },
+    {
+      "parent_id": "train48865",
+      "claim": "Adblock Browser 1.0 was released on September 7, 2015, based on Firefox for mobile.",
+      "gold": "partially_supported",
+      "votes": {
+        "qwen": "not_supported",
+        "llama": "partially_supported",
+        "mistral": "supported",
+        "deepseek": "partially_supported",
+        "gemma": "partially_supported"
+      },
+      "ensemble": "partially_supported",
+      "D2_prediction": "not_supported",
+      "evidence": {
+        "0": "(meta data) TITLE: Adblock Browser for Android - Apps on Google Play",
+        "3": "# Adblock Browser for Android",
+        "5": "Adblock Browser is an easy to use, customizable web browser that gives you control over your mobile browsing experience.",
+        "9": "GizmodoFrom the team behind Adblock Plus, the most popular ad blocker for desktop browsers, Adblock Browser allows you to take back control of your mobile browsing experience.",
+        "10": "Focusing on privacy, security and user control, Adblock Browser offers the following benefits:A built-in ad blocker."
+      },
+      "D2_evidence": {
+        "3": "# Adblock Browser for Android",
+        "0": "(meta data) TITLE: Adblock Browser for Android - Apps on Google Play",
+        "52": "Adblock Browser is fast, secure and free.",
+        "10": "Focusing on privacy, security and user control, Adblock Browser offers the following benefits:A built-in ad blocker.",
+        "5": "Adblock Browser is an easy to use, customizable web browser that gives you control over your mobile browsing experience."
+      },
+      "flags": {
+        "annotated_support_set_missing_at5": false,
+        "direct_error_with_missing_annotated_set": false,
+        "direct_error_without_support_annotation": false,
+        "direct_error_with_complete_annotated_set": true,
+        "valid_direct_error_with_complete_annotated_set": true,
+        "valid_direct_error_with_missing_annotated_set": false,
+        "direct_invalid_output": false,
+        "ensemble_invalid_output": false,
+        "direct_error_with_truncated_passage": false,
+        "closed_correct_direct_wrong": false,
+        "closed_wrong_direct_correct": false,
+        "single_correct_ensemble_wrong": false,
+        "single_wrong_ensemble_correct": true,
+        "direct_correct_decomposition_wrong": false,
+        "direct_wrong_decomposition_correct": false,
+        "decomposition_fallback": false,
+        "unique_correct_model_exists": false,
+        "unanimous_model_error": false
+      },
+      "agent_note": "The top five establish the named mobile browser, but not version 1.0, release date or Firefox derivation. The partial-support gold may use component granularity differently from the prompt's relational reading. Three partial votes correct the benchmark label, without demonstrating evidence support for the absent version/date assertions."
+    },
+    {
+      "parent_id": "train46212",
+      "claim": "The comments were criticised on social media by figures on the left, while Conservative MP Jo Johnson voiced support for Cable's stance.",
+      "gold": "supported",
+      "votes": {
+        "qwen": "partially_supported",
+        "llama": "partially_supported",
+        "mistral": "partially_supported",
+        "deepseek": "partially_supported",
+        "gemma": "supported"
+      },
+      "ensemble": "partially_supported",
+      "D2_prediction": "partially_supported",
+      "evidence": {
+        "73": "Other's also took to social media to share their frustration about the MP's argument:",
+        "90": "\u2014 Jo Johnson (@JoJohnsonUK) July 1, 2017",
+        "88": "\u2014 Jo Johnson (@JoJohnsonUK) July 2, 2017",
+        "86": "But universities minister Jo Johnson tweeted to say he \"agreed\" with the Lib Dem:",
+        "35": "The politicians' comments follow a huge swell in youth support for Labour after the party promised to scrap tuition fees for undergraduates, with de-facto deputy prime minister Damian Green calling for a \"national debate\" on the issue."
+      },
+      "D2_evidence": {
+        "73": "Other's also took to social media to share their frustration about the MP's argument:",
+        "35": "The politicians' comments follow a huge swell in youth support for Labour after the party promised to scrap tuition fees for undergraduates, with de-facto deputy prime minister Damian Green calling for a \"national debate\" on the issue.",
+        "56": "#michaelgove only the 1% benefits from a Tory govt but for the last 7 years we've all paid for it. https://t.co/MIK9qGNSHp",
+        "28": "# Michael Gove And Vince Cable Spark Anger By Defending University Tuition Fees",
+        "14": "The Wayback Machine - https://web.archive.org/web/20170703133705/http://www.huffingtonpost.co.uk/entry/michael-gove-vince-cable-anger-university-tuition-fees_uk_595a0b8be4b02734df334f0e"
+      },
+      "flags": {
+        "annotated_support_set_missing_at5": true,
+        "direct_error_with_missing_annotated_set": true,
+        "direct_error_without_support_annotation": false,
+        "direct_error_with_complete_annotated_set": false,
+        "valid_direct_error_with_complete_annotated_set": false,
+        "valid_direct_error_with_missing_annotated_set": true,
+        "direct_invalid_output": false,
+        "ensemble_invalid_output": false,
+        "direct_error_with_truncated_passage": false,
+        "closed_correct_direct_wrong": false,
+        "closed_wrong_direct_correct": false,
+        "single_correct_ensemble_wrong": false,
+        "single_wrong_ensemble_correct": false,
+        "direct_correct_decomposition_wrong": false,
+        "direct_wrong_decomposition_correct": false,
+        "decomposition_fallback": false,
+        "unique_correct_model_exists": true,
+        "unanimous_model_error": false
+      },
+      "agent_note": "E86 explicitly gives Jo Johnson agreement; E73 mentions social-media criticism but not its left-wing identity. Gemma alone matches supported gold. D2 drops E86, which is a concrete coverage loss despite its retained partial prediction. This example combines source-label versus top-five mismatch with unique correctness that voting misses."
+    }
+  ],
+  "reviewer": "AI agent; not human-validated causal labels"
+}

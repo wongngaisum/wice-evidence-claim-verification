@@ -1,0 +1,157 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04156"
+  },
+  "cache_key_hash": "171499570455dd3c2727122872a8b3bac716c47fc8d0ed5b5f0bf732cdf2cacb",
+  "prediction": null,
+  "success": false,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": false,
+    "errors": [
+      "cited evidence {42} not in presented set set()"
+    ]
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        42
+      ],
+      "rationale": "The parent claim requires both that the Office identified eight priority countries and that the specific eight-country list is correct. The child decomposition preserves these components, and both child assessments are not_supported. The only cited evidence, [42], describes general criteria for focusing on countries with credible information; it does not mention eight priority countries or list the named countries. Thus the supplied evidence does not establish the parent claim.",
+      "audit": [
+        {
+          "component": "The Office identified eight priority countries",
+          "status": "not_supported",
+          "evidence_ids": [
+            42
+          ]
+        },
+        {
+          "component": "The eight priority countries are Bosnia and Herzegovina; Central African Republic (CAR); Colombia; Cote d’Ivoire; Democratic Republic of Congo (DRC); Liberia; South Sudan and Sudan",
+          "status": "not_supported",
+          "evidence_ids": [
+            42
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"not_supported\",\"evidence_ids\":[42],\"rationale\":\"The parent claim requires both that the Office identified eight priority countries and that the specific eight-country list is correct. The child decomposition preserves these components, and both child assessments are not_supported. The only cited evidence, [42], describes general criteria for focusing on countries with credible information; it does not mention eight priority countries or list the named countries. Thus the supplied evidence does not establish the parent claim.\",\"audit\":[{\"component\":\"The Office identified eight priority countries\",\"status\":\"not_supported\",\"evidence_ids\":[42]},{\"component\":\"The eight priority countries are Bosnia and Herzegovina; Central African Republic (CAR); Colombia; Cote d’Ivoire; Democratic Republic of Congo (DRC); Liberia; South Sudan and Sudan\",\"status\":\"not_supported\",\"evidence_ids\":[42]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 628,
+      "completion_tokens": 721,
+      "total_tokens": 1349,
+      "cost": 0.000487698,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000487698,
+        "upstream_inference_prompt_cost": 5.5098e-05,
+        "upstream_inference_completions_cost": 0.0004326
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 542,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795733513-3jtMgFxRY0uZ97pn0Nkd",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.215,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            42
+          ],
+          "rationale": "The parent claim requires both that the Office identified eight priority countries and that the specific eight-country list is correct. The child decomposition preserves these components, and both child assessments are not_supported. The only cited evidence, [42], describes general criteria for focusing on countries with credible information; it does not mention eight priority countries or list the named countries. Thus the supplied evidence does not establish the parent claim.",
+          "audit": [
+            {
+              "component": "The Office identified eight priority countries",
+              "status": "not_supported",
+              "evidence_ids": [
+                42
+              ]
+            },
+            {
+              "component": "The eight priority countries are Bosnia and Herzegovina; Central African Republic (CAR); Colombia; Cote d’Ivoire; Democratic Republic of Congo (DRC); Liberia; South Sudan and Sudan",
+              "status": "not_supported",
+              "evidence_ids": [
+                42
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\":\"not_supported\",\"evidence_ids\":[42],\"rationale\":\"The parent claim requires both that the Office identified eight priority countries and that the specific eight-country list is correct. The child decomposition preserves these components, and both child assessments are not_supported. The only cited evidence, [42], describes general criteria for focusing on countries with credible information; it does not mention eight priority countries or list the named countries. Thus the supplied evidence does not establish the parent claim.\",\"audit\":[{\"component\":\"The Office identified eight priority countries\",\"status\":\"not_supported\",\"evidence_ids\":[42]},{\"component\":\"The eight priority countries are Bosnia and Herzegovina; Central African Republic (CAR); Colombia; Cote d’Ivoire; Democratic Republic of Congo (DRC); Liberia; South Sudan and Sudan\",\"status\":\"not_supported\",\"evidence_ids\":[42]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 628,
+          "completion_tokens": 721,
+          "total_tokens": 1349,
+          "cost": 0.000487698,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 266,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000487698,
+            "upstream_inference_prompt_cost": 5.5098e-05,
+            "upstream_inference_completions_cost": 0.0004326
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 542,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795733513-3jtMgFxRY0uZ97pn0Nkd",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 4.215,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

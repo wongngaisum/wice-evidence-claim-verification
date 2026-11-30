@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J6_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02195"
+  },
+  "cache_key_hash": "a30fbed6bf875d8cf17bfdb76a180048f879f5e7e315082f346553e00745b828",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        121,
+        105
+      ],
+      "rationale": "Evidence [121] shows Hudgens landed on a list, and [105] indicates a Young Hollywood's Top Earners article/list. However, the evidence does not establish that this was a Forbes richest list in early 2007, nor does it fully confirm the exact title 'Young Hollywood's Top Earning-Stars' or the Forbes attribution. Thus only part of the parent claim is supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [121, 105],\n  \"rationale\": \"Evidence [121] shows Hudgens landed on a list, and [105] indicates a Young Hollywood's Top Earners article/list. However, the evidence does not establish that this was a Forbes richest list in early 2007, nor does it fully confirm the exact title 'Young Hollywood's Top Earning-Stars' or the Forbes attribution. Thus only part of the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 413,
+      "completion_tokens": 4898,
+      "total_tokens": 5311,
+      "cost": 0.00346512,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00346512,
+        "upstream_inference_prompt_cost": 3.652e-05,
+        "upstream_inference_completions_cost": 0.0034286
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4787,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795740999-pOmpfcCQmbDHKoMalxeQ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 26.427,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            121,
+            105
+          ],
+          "rationale": "Evidence [121] shows Hudgens landed on a list, and [105] indicates a Young Hollywood's Top Earners article/list. However, the evidence does not establish that this was a Forbes richest list in early 2007, nor does it fully confirm the exact title 'Young Hollywood's Top Earning-Stars' or the Forbes attribution. Thus only part of the parent claim is supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [121, 105],\n  \"rationale\": \"Evidence [121] shows Hudgens landed on a list, and [105] indicates a Young Hollywood's Top Earners article/list. However, the evidence does not establish that this was a Forbes richest list in early 2007, nor does it fully confirm the exact title 'Young Hollywood's Top Earning-Stars' or the Forbes attribution. Thus only part of the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 413,
+          "completion_tokens": 4898,
+          "total_tokens": 5311,
+          "cost": 0.00346512,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00346512,
+            "upstream_inference_prompt_cost": 3.652e-05,
+            "upstream_inference_completions_cost": 0.0034286
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 4787,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Ionstream",
+        "endpoint_id": "gen-1795740999-pOmpfcCQmbDHKoMalxeQ",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 26.427,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    88,
+    7,
+    121,
+    5,
+    105
+  ]
+}

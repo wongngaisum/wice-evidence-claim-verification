@@ -1,0 +1,134 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_mistral_openrouter_dev349",
+    "condition": "J5_child_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01120"
+  },
+  "cache_key_hash": "952a737baa86aba7e38f4e3c930050548f73efb70acf080ac2734d7a8bd137ad",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        58,
+        21,
+        13,
+        77
+      ],
+      "label": "partially_supported",
+      "rationale": "The date component is supported by evidence 13, 77, and 21. However, the condition and quality components are only partially supported: evidence 58 supports high quality and very good condition but not 'best condition,' and evidence 21/58 support high quality but do not explicitly establish 'exceptional quality.' Thus some but not all factual content in the parent claim is established."
+    },
+    "raw": "{\"evidence_ids\": [58, 21, 13, 77], \"label\": \"partially_supported\", \"rationale\": \"The date component is supported by evidence 13, 77, and 21. However, the condition and quality components are only partially supported: evidence 58 supports high quality and very good condition but not 'best condition,' and evidence 21/58 support high quality but do not explicitly establish 'exceptional quality.' Thus some but not all factual content in the parent claim is established.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 454,
+      "completion_tokens": 721,
+      "total_tokens": 1175,
+      "cost": 0.000509342,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000509342,
+        "upstream_inference_prompt_cost": 4.0692e-05,
+        "upstream_inference_completions_cost": 0.00046865
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 611,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795739959-pYcwdvekQZN4w20mHbYA",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.511,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            58,
+            21,
+            13,
+            77
+          ],
+          "label": "partially_supported",
+          "rationale": "The date component is supported by evidence 13, 77, and 21. However, the condition and quality components are only partially supported: evidence 58 supports high quality and very good condition but not 'best condition,' and evidence 21/58 support high quality but do not explicitly establish 'exceptional quality.' Thus some but not all factual content in the parent claim is established."
+        },
+        "raw": "{\"evidence_ids\": [58, 21, 13, 77], \"label\": \"partially_supported\", \"rationale\": \"The date component is supported by evidence 13, 77, and 21. However, the condition and quality components are only partially supported: evidence 58 supports high quality and very good condition but not 'best condition,' and evidence 21/58 support high quality but do not explicitly establish 'exceptional quality.' Thus some but not all factual content in the parent claim is established.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 454,
+          "completion_tokens": 721,
+          "total_tokens": 1175,
+          "cost": 0.000509342,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000509342,
+            "upstream_inference_prompt_cost": 4.0692e-05,
+            "upstream_inference_completions_cost": 0.00046865
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 611,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795739959-pYcwdvekQZN4w20mHbYA",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.511,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    13,
+    21,
+    58,
+    77
+  ]
+}

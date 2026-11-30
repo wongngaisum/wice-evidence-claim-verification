@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03864"
+  },
+  "cache_key_hash": "3727bf825c400720d2795b2fbda13a9fab0d2fdf3dab11625f0c7213f270f25f",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        44,
+        63
+      ],
+      "rationale": "Evidence [44] identifies the Distinguished Performance Award nominees, and [63] lists Anne Hathaway with Grounded, supporting a nomination connection. However, the evidence does not establish that the role was a fighter pilot or that Grounded was a 2015 play."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [44, 63], \"rationale\": \"Evidence [44] identifies the Distinguished Performance Award nominees, and [63] lists Anne Hathaway with Grounded, supporting a nomination connection. However, the evidence does not establish that the role was a fighter pilot or that Grounded was a 2015 play.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 306,
+      "completion_tokens": 971,
+      "total_tokens": 1277,
+      "cost": 0.000614118,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000614118,
+        "upstream_inference_prompt_cost": 3.1518e-05,
+        "upstream_inference_completions_cost": 0.0005826
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 891,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795526662-AliA4vYkcxh2UYxiGjc2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.675,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    96,
+    35,
+    44,
+    107,
+    63
+  ]
+}

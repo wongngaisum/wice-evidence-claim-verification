@@ -1,0 +1,135 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_confirmation200",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train24509"
+  },
+  "cache_key_hash": "4f9f86448064a0882abf8aaeb91c07d435f4e29450658c3c52799485cb478c7d",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        0,
+        15,
+        40,
+        362
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence establishes a Spotify Charts/Top 200 context and the date 2019-01-18 via [0], [15], and [40], and mentions the song in [362]. However, no cited evidence shows the number 8,554,577 or that this amount counted toward the chart."
+    },
+    "raw": "{\"evidence_ids\": [0, 15, 40, 362], \"label\": \"partially_supported\", \"rationale\": \"The evidence establishes a Spotify Charts/Top 200 context and the date 2019-01-18 via [0], [15], and [40], and mentions the song in [362]. However, no cited evidence shows the number 8,554,577 or that this amount counted toward the chart.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 283,
+      "completion_tokens": 1084,
+      "total_tokens": 1367,
+      "cost": 0.000624837,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000624837,
+        "upstream_inference_prompt_cost": 1.0209e-05,
+        "upstream_inference_completions_cost": 0.000614628
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 989,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795857938-Ft9oRyF9We1lznNETgAF",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.684,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            0,
+            15,
+            40,
+            362
+          ],
+          "label": "partially_supported",
+          "rationale": "The evidence establishes a Spotify Charts/Top 200 context and the date 2019-01-18 via [0], [15], and [40], and mentions the song in [362]. However, no cited evidence shows the number 8,554,577 or that this amount counted toward the chart."
+        },
+        "raw": "{\"evidence_ids\": [0, 15, 40, 362], \"label\": \"partially_supported\", \"rationale\": \"The evidence establishes a Spotify Charts/Top 200 context and the date 2019-01-18 via [0], [15], and [40], and mentions the song in [362]. However, no cited evidence shows the number 8,554,577 or that this amount counted toward the chart.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 283,
+          "completion_tokens": 1084,
+          "total_tokens": 1367,
+          "cost": 0.000624837,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000624837,
+            "upstream_inference_prompt_cost": 1.0209e-05,
+            "upstream_inference_completions_cost": 0.000614628
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 989,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795857938-Ft9oRyF9We1lznNETgAF",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.684,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    17,
+    40,
+    0,
+    15,
+    362
+  ]
+}

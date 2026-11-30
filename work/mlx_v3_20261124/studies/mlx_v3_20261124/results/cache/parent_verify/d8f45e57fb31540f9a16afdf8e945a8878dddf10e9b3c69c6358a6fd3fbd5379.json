@@ -1,0 +1,73 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00771"
+  },
+  "cache_key_hash": "d8f45e57fb31540f9a16afdf8e945a8878dddf10e9b3c69c6358a6fd3fbd5379",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        70
+      ],
+      "rationale": "Evidence 70 supports that Powell had a libel action against the Sunday Times and was forced to drop it because he kept the person's identity secret. However, it does not establish that the Sunday Times branded his speeches \"racialist,\" that he was required to provide quoted letters, or that the writer refused to waive anonymity. Thus only part of the claim is supported by the supplied evidence."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [70], \"rationale\": \"Evidence 70 supports that Powell had a libel action against the Sunday Times and was forced to drop it because he kept the person's identity secret. However, it does not establish that the Sunday Times branded his speeches \\\"racialist,\\\" that he was required to provide quoted letters, or that the writer refused to waive anonymity. Thus only part of the claim is supported by the supplied evidence.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 550,
+      "completion_tokens": 769,
+      "total_tokens": 1319,
+      "cost": 0.000509796,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 232,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000509796,
+        "upstream_inference_prompt_cost": 4.8396e-05,
+        "upstream_inference_completions_cost": 0.0004614
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 665,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795536901-QDVckSmlvozf9H2G0Qj4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.916,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    70,
+    20,
+    29,
+    54,
+    52
+  ]
+}

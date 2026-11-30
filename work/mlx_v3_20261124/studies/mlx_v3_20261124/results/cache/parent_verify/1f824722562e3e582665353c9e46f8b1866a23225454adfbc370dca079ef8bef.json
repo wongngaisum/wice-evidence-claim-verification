@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_confirmation200",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train29381"
+  },
+  "cache_key_hash": "1f824722562e3e582665353c9e46f8b1866a23225454adfbc370dca079ef8bef",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        0,
+        99,
+        105
+      ],
+      "label": "not_supported",
+      "rationale": "The evidence only shows a Rotten Tomatoes page title and individual ratings (3.5/5, B); it does not establish the claimed 89% approval rating, 9-critic sample, or 6.5/10 average."
+    },
+    "raw": "{ \"evidence_ids\": [0, 99, 105], \"label\": \"not_supported\"\t\t, \"rationale\": \"The evidence only shows a Rotten Tomatoes page title and individual ratings (3.5/5, B); it does not establish the claimed 89% approval rating, 9-critic sample, or 6.5/10 average.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 266,
+      "completion_tokens": 3344,
+      "total_tokens": 3610,
+      "cost": 0.00190539,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00190539,
+        "upstream_inference_prompt_cost": 9.342e-06,
+        "upstream_inference_completions_cost": 0.001896048
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3261,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795857960-RZ2Gw3y7kJ9AYEgmowUq",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.879,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            0,
+            99,
+            105
+          ],
+          "label": "not_supported",
+          "rationale": "The evidence only shows a Rotten Tomatoes page title and individual ratings (3.5/5, B); it does not establish the claimed 89% approval rating, 9-critic sample, or 6.5/10 average."
+        },
+        "raw": "{ \"evidence_ids\": [0, 99, 105], \"label\": \"not_supported\"\t\t, \"rationale\": \"The evidence only shows a Rotten Tomatoes page title and individual ratings (3.5/5, B); it does not establish the claimed 89% approval rating, 9-critic sample, or 6.5/10 average.\" }",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 266,
+          "completion_tokens": 3344,
+          "total_tokens": 3610,
+          "cost": 0.00190539,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00190539,
+            "upstream_inference_prompt_cost": 9.342e-06,
+            "upstream_inference_completions_cost": 0.001896048
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3261,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795857960-RZ2Gw3y7kJ9AYEgmowUq",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 11.879,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    99,
+    7,
+    43,
+    105,
+    0
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_qwen_openrouter_dev349",
+    "condition": "J5_judge_qwen",
+    "model": "qwen/qwen3.8-flash",
+    "parent_id": "dev02254"
+  },
+  "cache_key_hash": "5cc77a9747253576246271e82ba87b88bb60907ec18d596e038a31a891ecdc11",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        7,
+        8,
+        9,
+        11,
+        12,
+        15
+      ],
+      "rationale": "The decomposition preserves the parent claim's components. The cited rationales support several parts of the claim: [12] supports the 24-hour performance context, [7] and [15] link it to the Bush Theatre, and [8], [9], and [11] support the existence and characteristics of the 66 writers, including their specified categories, faiths, countries, continents, and response to ancient stories. However, no cited evidence establishes that Michaels contributed or that this occurred in 2011. Some child rationales are also inconsistent: child 1 and child 2 understate support because [12] supports the 24-hour performance and [9] supports the specified writer categories. Since substantial factual content is supported but key temporal and agent components are not, the parent claim is partially_supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [7, 8, 9, 11, 12, 15],\n  \"rationale\": \"The decomposition preserves the parent claim's components. The cited rationales support several parts of the claim: [12] supports the 24-hour performance context, [7] and [15] link it to the Bush Theatre, and [8], [9], and [11] support the existence and characteristics of the 66 writers, including their specified categories, faiths, countries, continents, and response to ancient stories. However, no cited evidence establishes that Michaels contributed or that this occurred in 2011. Some child rationales are also inconsistent: child 1 and child 2 understate support because [12] supports the 24-hour performance and [9] supports the specified writer categories. Since substantial factual content is supported but key temporal and agent components are not, the parent claim is partially_supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 905,
+      "completion_tokens": 3207,
+      "total_tokens": 4112,
+      "cost": 0.00164304,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00164304,
+        "upstream_inference_prompt_cost": 0.00013575,
+        "upstream_inference_completions_cost": 0.00150729
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2984,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Alibaba",
+    "endpoint_id": "gen-1795737665-geZYDeYpcL9wZdlnpTqG",
+    "model": "qwen/qwen3.8-flash",
+    "latency_s": 51.48,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            7,
+            8,
+            9,
+            11,
+            12,
+            15
+          ],
+          "rationale": "The decomposition preserves the parent claim's components. The cited rationales support several parts of the claim: [12] supports the 24-hour performance context, [7] and [15] link it to the Bush Theatre, and [8], [9], and [11] support the existence and characteristics of the 66 writers, including their specified categories, faiths, countries, continents, and response to ancient stories. However, no cited evidence establishes that Michaels contributed or that this occurred in 2011. Some child rationales are also inconsistent: child 1 and child 2 understate support because [12] supports the 24-hour performance and [9] supports the specified writer categories. Since substantial factual content is supported but key temporal and agent components are not, the parent claim is partially_supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [7, 8, 9, 11, 12, 15],\n  \"rationale\": \"The decomposition preserves the parent claim's components. The cited rationales support several parts of the claim: [12] supports the 24-hour performance context, [7] and [15] link it to the Bush Theatre, and [8], [9], and [11] support the existence and characteristics of the 66 writers, including their specified categories, faiths, countries, continents, and response to ancient stories. However, no cited evidence establishes that Michaels contributed or that this occurred in 2011. Some child rationales are also inconsistent: child 1 and child 2 understate support because [12] supports the 24-hour performance and [9] supports the specified writer categories. Since substantial factual content is supported but key temporal and agent components are not, the parent claim is partially_supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 905,
+          "completion_tokens": 3207,
+          "total_tokens": 4112,
+          "cost": 0.00164304,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00164304,
+            "upstream_inference_prompt_cost": 0.00013575,
+            "upstream_inference_completions_cost": 0.00150729
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2984,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Alibaba",
+        "endpoint_id": "gen-1795737665-geZYDeYpcL9wZdlnpTqG",
+        "model": "qwen/qwen3.8-flash",
+        "latency_s": 51.48,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    7,
+    8,
+    9,
+    11,
+    12,
+    15
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train21844"
+  },
+  "cache_key_hash": "0cfef516636d1ab9d729010973b64ccb468784a741e341162dfce4bf87a25d68",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "On June 13, 2014 he was nominated",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "TEMPORAL",
+        "source_span": "On June 13, 2014 he was nominated",
+        "text": "On June 13, 2014 he was nominated."
+      },
+      {
+        "context_anchor": "he was nominated by President Barack Obama",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "CAUSAL",
+        "source_span": "he was nominated by President Barack Obama",
+        "text": "He was nominated by President Barack Obama."
+      },
+      {
+        "context_anchor": "he was nominated by President Barack Obama as a member of the National Science Board of National Science Foundation",
+        "entities_resolved": false,
+        "id": "sc3",
+        "logical_relation": "CONDITIONAL",
+        "source_span": "he was nominated by President Barack Obama as a member of the National Science Board of National Science Foundation",
+        "text": "He was nominated as a member of the National Science Board of National Science Foundation."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "On June 13, 2014 he was nominated",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "TEMPORAL",
+          "source_span": "On June 13, 2014 he was nominated",
+          "text": "On June 13, 2014 he was nominated."
+        },
+        {
+          "context_anchor": "he was nominated by President Barack Obama",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "CAUSAL",
+          "source_span": "he was nominated by President Barack Obama",
+          "text": "He was nominated by President Barack Obama."
+        },
+        {
+          "context_anchor": "he was nominated by President Barack Obama as a member of the National Science Board of National Science Foundation",
+          "entities_resolved": false,
+          "id": "sc3",
+          "logical_relation": "CONDITIONAL",
+          "source_span": "he was nominated by President Barack Obama as a member of the National Science Board of National Science Foundation",
+          "text": "He was nominated as a member of the National Science Board of National Science Foundation."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"On June 13, 2014 he was nominated\",\n      \"entities_resolved\": false,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"On June 13, 2014 he was nominated\",\n      \"text\": \"On June 13, 2014 he was nominated.\"\n    },\n    {\n      \"context_anchor\": \"he was nominated by President Barack Obama\",\n      \"entities_resolved\": false,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"CAUSAL\",\n      \"source_span\": \"he was nominated by President Barack Obama\",\n      \"text\": \"He was nominated by President Barack Obama.\"\n    },\n    {\n      \"context_anchor\": \"he was nominated by President Barack Obama as a member of the National Science Board of National Science Foundation\",\n      \"entities_resolved\": false,\n      \"id\": \"sc3\",\n      \"logical_relation\": \"CONDITIONAL\",\n      \"source_span\": \"he was nominated by President Barack Obama as a member of the National Science Board of National Science Foundation\",\n      \"text\": \"He was nominated as a member of the National Science Board of National Science Foundation.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 116,
+      "completion_tokens": 6875,
+      "total_tokens": 6991,
+      "cost": 0.00449079,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00449079,
+        "upstream_inference_prompt_cost": 2.204e-05,
+        "upstream_inference_completions_cost": 0.00446875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6575,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795858946-aLejqQV5A5BUAaEEooHc",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 20.904,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

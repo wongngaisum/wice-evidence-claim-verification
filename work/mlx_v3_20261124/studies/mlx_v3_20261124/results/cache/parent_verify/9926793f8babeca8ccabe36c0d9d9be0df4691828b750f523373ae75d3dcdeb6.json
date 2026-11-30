@@ -1,0 +1,106 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01296"
+  },
+  "cache_key_hash": "9926793f8babeca8ccabe36c0d9d9be0df4691828b750f523373ae75d3dcdeb6",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        5,
+        10,
+        18,
+        25
+      ],
+      "rationale": "The evidence supports that Kate Winslet and Lancôme launched a UK literacy programme, and that Lancôme partnered with the National Literacy Trust on a programme to help disadvantaged young women in the UK develop literacy skills. However, no evidence states the launch occurred in 2018, and the evidence does not explicitly confirm that Winslet teamed with the National Literacy Trust, only that Lancôme and the Trust partnered. Therefore, some but not all factual content in the claim is established.",
+      "audit": [
+        {
+          "component": "Winslet teamed with Lancôme to launch a UK literacy programme",
+          "status": "supported",
+          "evidence_ids": [
+            5
+          ]
+        },
+        {
+          "component": "National Literacy Trust involvement",
+          "status": "partially_supported",
+          "evidence_ids": [
+            10
+          ]
+        },
+        {
+          "component": "Launch occurred in 2018",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Aims to educate underprivileged women in the UK",
+          "status": "supported",
+          "evidence_ids": [
+            10,
+            18,
+            25
+          ]
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [5, 10, 18, 25],\n  \"rationale\": \"The evidence supports that Kate Winslet and Lancôme launched a UK literacy programme, and that Lancôme partnered with the National Literacy Trust on a programme to help disadvantaged young women in the UK develop literacy skills. However, no evidence states the launch occurred in 2018, and the evidence does not explicitly confirm that Winslet teamed with the National Literacy Trust, only that Lancôme and the Trust partnered. Therefore, some but not all factual content in the claim is established.\",\n  \"audit\": [\n    {\n      \"component\": \"Winslet teamed with Lancôme to launch a UK literacy programme\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [5]\n    },\n    {\n      \"component\": \"National Literacy Trust involvement\",\n      \"status\": \"partially_supported\",\n      \"evidence_ids\": [10]\n    },\n    {\n      \"component\": \"Launch occurred in 2018\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"Aims to educate underprivileged women in the UK\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [10, 18, 25]\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 891,
+      "completion_tokens": 1713,
+      "total_tokens": 2604,
+      "cost": 0.002247892,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002247892,
+        "upstream_inference_prompt_cost": 0.000192292,
+        "upstream_inference_completions_cost": 0.0020556
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1431,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795528454-kJ1ZuzghWs6MhYJRXyxb",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.982,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    5,
+    10,
+    0,
+    25,
+    18
+  ]
+}

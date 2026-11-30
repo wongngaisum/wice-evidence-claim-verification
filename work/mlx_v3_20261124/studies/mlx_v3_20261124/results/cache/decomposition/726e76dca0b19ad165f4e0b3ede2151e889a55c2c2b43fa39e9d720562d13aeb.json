@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00388"
+  },
+  "cache_key_hash": "726e76dca0b19ad165f4e0b3ede2151e889a55c2c2b43fa39e9d720562d13aeb",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "s1",
+        "text": "Phil Willmott is chief theatre reviewer for the British satirical radio series \"Mind The Gap\".",
+        "source_span": "He is also chief theatre reviewer for the British satirical radio series \"Mind The Gap\"",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "s2",
+        "text": "Phil Willmott is chief critic for the online ticketing agency London Box Office.",
+        "source_span": "and chief critic for the online ticketing agency London Box Office",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "s1",
+          "text": "Phil Willmott is chief theatre reviewer for the British satirical radio series \"Mind The Gap\".",
+          "source_span": "He is also chief theatre reviewer for the British satirical radio series \"Mind The Gap\"",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "s2",
+          "text": "Phil Willmott is chief critic for the online ticketing agency London Box Office.",
+          "source_span": "and chief critic for the online ticketing agency London Box Office",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"s1\", \"text\": \"Phil Willmott is chief theatre reviewer for the British satirical radio series \\\"Mind The Gap\\\".\" , \"source_span\": \"He is also chief theatre reviewer for the British satirical radio series \\\"Mind The Gap\\\"\" , \"entities_resolved\": true , \"logical_relation\": \"CONJUNCTION\" }, { \"id\": \"s2\", \"text\": \"Phil Willmott is chief critic for the online ticketing agency London Box Office.\" , \"source_span\": \"and chief critic for the online ticketing agency London Box Office\" , \"entities_resolved\": true , \"logical_relation\": \"CONJUNCTION\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 217,
+      "completion_tokens": 3055,
+      "total_tokens": 3272,
+      "cost": 0.001855351,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001855351,
+        "upstream_inference_prompt_cost": 2.2351e-05,
+        "upstream_inference_completions_cost": 0.001833
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2894,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795531965-vRS8XkQJvqeC7rRZylyG",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 24.766,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

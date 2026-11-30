@@ -1,0 +1,143 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01967"
+  },
+  "cache_key_hash": "dd2b8beb76e06630f90cb5c3559e9cd5431fdda190d3c43f4cd9f46191f4d9c1",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "Luis Milán Fernández signed \"Manifiesto 2001\" in 2001.",
+        "source_span": "In 2001, he ... signed \"Manifiesto 2001\"",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false
+      },
+      {
+        "id": "c2",
+        "text": "Lisandra Lafitta Hernández signed \"Manifiesto 2001\" in 2001.",
+        "source_span": "In 2001, ... his wife ... signed \"Manifiesto 2001\"",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false
+      },
+      {
+        "id": "c3",
+        "text": "Lisandra Lafitta Hernández was Luis Milán Fernández's wife at the time of the 2001 signing.",
+        "source_span": "he and his wife",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false
+      },
+      {
+        "id": "c4",
+        "text": "Lisandra Lafitta Hernández is a dentist.",
+        "source_span": "his wife, a dentist named Lisandra Lafitta Hernández",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false
+      },
+      {
+        "id": "c5",
+        "text": "\"Manifiesto 2001\" called for basic freedoms to be respected in Cuba.",
+        "source_span": "\"Manifiesto 2001\", which called for basic freedoms to be respected in Cuba",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "Luis Milán Fernández signed \"Manifiesto 2001\" in 2001.",
+          "source_span": "In 2001, he ... signed \"Manifiesto 2001\"",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false
+        },
+        {
+          "id": "c2",
+          "text": "Lisandra Lafitta Hernández signed \"Manifiesto 2001\" in 2001.",
+          "source_span": "In 2001, ... his wife ... signed \"Manifiesto 2001\"",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false
+        },
+        {
+          "id": "c3",
+          "text": "Lisandra Lafitta Hernández was Luis Milán Fernández's wife at the time of the 2001 signing.",
+          "source_span": "he and his wife",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false
+        },
+        {
+          "id": "c4",
+          "text": "Lisandra Lafitta Hernández is a dentist.",
+          "source_span": "his wife, a dentist named Lisandra Lafitta Hernández",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false
+        },
+        {
+          "id": "c5",
+          "text": "\"Manifiesto 2001\" called for basic freedoms to be respected in Cuba.",
+          "source_span": "\"Manifiesto 2001\", which called for basic freedoms to be respected in Cuba",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [\n  {\"id\": \"c1\", \"text\": \"Luis Milán Fernández signed \\\"Manifiesto 2001\\\" in 2001.\" , \"source_span\": \"In 2001, he ... signed \\\"Manifiesto 2001\\\"\" , \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\", \"unresolved_reference\": false },\n  {\"id\": \"c2\", \"text\": \"Lisandra Lafitta Hernández signed \\\"Manifiesto 2001\\\" in 2001.\" , \"source_span\": \"In 2001, ... his wife ... signed \\\"Manifiesto 2001\\\"\" , \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\", \"unresolved_reference\": false },\n  {\"id\": \"c3\", \"text\": \"Lisandra Lafitta Hernández was Luis Milán Fernández's wife at the time of the 2001 signing.\" , \"source_span\": \"he and his wife\" , \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\", \"unresolved_reference\": false },\n  {\"id\": \"c4\", \"text\": \"Lisandra Lafitta Hernández is a dentist.\" , \"source_span\": \"his wife, a dentist named Lisandra Lafitta Hernández\" , \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\", \"unresolved_reference\": false },\n  {\"id\": \"c5\", \"text\": \"\\\"Manifiesto 2001\\\" called for basic freedoms to be respected in Cuba.\" , \"source_span\": \"\\\"Manifiesto 2001\\\", which called for basic freedoms to be respected in Cuba\" , \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\", \"unresolved_reference\": false }\n] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 183,
+      "completion_tokens": 4969,
+      "total_tokens": 5152,
+      "cost": 0.003000249,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003000249,
+        "upstream_inference_prompt_cost": 1.8849e-05,
+        "upstream_inference_completions_cost": 0.0029814
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4555,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795619585-e0ZmldKlpIoBkn67p27h",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 25.727,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

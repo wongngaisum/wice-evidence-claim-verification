@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J8_union_child_citations_openrouter_dev349",
+    "condition": "J8_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02455"
+  },
+  "cache_key_hash": "66822befd644a29c5ecd320011bc5151462407f7f44fad21b8baecc7eba857a9",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        20,
+        22,
+        25
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence supports that Lecque went to Monsignor Scanlan and that Teaneck High School was his local public school, so the claim that he enrolled at Scanlan instead of Teaneck is partially established. However, the evidence does not establish that Scanlan is in The Bronx or that Lecque chose it because of its superior basketball program; [22] only says Scanlan was a good school, and [20] describes Teaneck, not Scanlan, as having a strong basketball program."
+    },
+    "raw": "{\n  \"evidence_ids\": [20, 22, 25],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The evidence supports that Lecque went to Monsignor Scanlan and that Teaneck High School was his local public school, so the claim that he enrolled at Scanlan instead of Teaneck is partially established. However, the evidence does not establish that Scanlan is in The Bronx or that Lecque chose it because of its superior basketball program; [22] only says Scanlan was a good school, and [20] describes Teaneck, not Scanlan, as having a strong basketball program.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 455,
+      "completion_tokens": 659,
+      "total_tokens": 1114,
+      "cost": 0.000392634,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000392634,
+        "upstream_inference_prompt_cost": 1.8981e-05,
+        "upstream_inference_completions_cost": 0.000373653
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 523,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733846-s0eD1wwjUuQJYZxuixCo",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.638,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            20,
+            22,
+            25
+          ],
+          "label": "partially_supported",
+          "rationale": "The evidence supports that Lecque went to Monsignor Scanlan and that Teaneck High School was his local public school, so the claim that he enrolled at Scanlan instead of Teaneck is partially established. However, the evidence does not establish that Scanlan is in The Bronx or that Lecque chose it because of its superior basketball program; [22] only says Scanlan was a good school, and [20] describes Teaneck, not Scanlan, as having a strong basketball program."
+        },
+        "raw": "{\n  \"evidence_ids\": [20, 22, 25],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The evidence supports that Lecque went to Monsignor Scanlan and that Teaneck High School was his local public school, so the claim that he enrolled at Scanlan instead of Teaneck is partially established. However, the evidence does not establish that Scanlan is in The Bronx or that Lecque chose it because of its superior basketball program; [22] only says Scanlan was a good school, and [20] describes Teaneck, not Scanlan, as having a strong basketball program.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 455,
+          "completion_tokens": 659,
+          "total_tokens": 1114,
+          "cost": 0.000392634,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000392634,
+            "upstream_inference_prompt_cost": 1.8981e-05,
+            "upstream_inference_completions_cost": 0.000373653
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 523,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795733846-s0eD1wwjUuQJYZxuixCo",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.638,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    20,
+    22,
+    25
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00018"
+  },
+  "cache_key_hash": "09fd9c27c35de378a28b6f1d669dc8d23494b665fe213aee285aa1f1219b6479",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        34
+      ],
+      "rationale": "Evidence 34 states that specimens of the new species Antechinus arktos were previously known and falsely assumed to belong to A. swainsonii mimetes, a mainland subspecies of the Dusky Antechinus. This establishes the claim that it had previously been treated/described as that subspecies of the Dusky antechinus."
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [34], \"rationale\": \"Evidence 34 states that specimens of the new species Antechinus arktos were previously known and falsely assumed to belong to A. swainsonii mimetes, a mainland subspecies of the Dusky Antechinus. This establishes the claim that it had previously been treated/described as that subspecies of the Dusky antechinus.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 584,
+      "completion_tokens": 1178,
+      "total_tokens": 1762,
+      "cost": 0.000760296,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 232,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000760296,
+        "upstream_inference_prompt_cost": 5.3496e-05,
+        "upstream_inference_completions_cost": 0.0007068
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1088,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795536461-5X4yKnaZtaJN3z2WjS8v",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.714,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    34,
+    24,
+    36,
+    30,
+    37
+  ]
+}

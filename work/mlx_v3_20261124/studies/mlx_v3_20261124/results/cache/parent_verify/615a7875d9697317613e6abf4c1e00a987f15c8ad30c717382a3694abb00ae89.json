@@ -1,0 +1,109 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04331"
+  },
+  "cache_key_hash": "615a7875d9697317613e6abf4c1e00a987f15c8ad30c717382a3694abb00ae89",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        27,
+        28,
+        30
+      ],
+      "rationale": "The evidence shows that Rattigan began layoffs and that cancellations of internal projects occurred, which partially supports downsizing/cuts. However, it does not establish that he continued downsizing initiated by a predecessor, that the cuts were specifically unprofitable product lines, or that he initiated development of two more Amiga 1000 models.",
+      "audit": [
+        {
+          "component": "Rattigan began downsizing/layoffs",
+          "status": "supported",
+          "evidence_ids": [
+            27,
+            28,
+            30
+          ]
+        },
+        {
+          "component": "continued downsizing initiated by predecessor",
+          "status": "not_supported",
+          "evidence_ids": [
+            27,
+            28,
+            30
+          ]
+        },
+        {
+          "component": "cut unprofitable product lines",
+          "status": "not_supported",
+          "evidence_ids": [
+            30
+          ]
+        },
+        {
+          "component": "initiated development of two more Amiga 1000 models",
+          "status": "not_supported",
+          "evidence_ids": [
+            62
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[27,28,30],\"rationale\":\"The evidence shows that Rattigan began layoffs and that cancellations of internal projects occurred, which partially supports downsizing/cuts. However, it does not establish that he continued downsizing initiated by a predecessor, that the cuts were specifically unprofitable product lines, or that he initiated development of two more Amiga 1000 models.\",\"audit\":[{\"component\":\"Rattigan began downsizing/layoffs\",\"status\":\"supported\",\"evidence_ids\":[27,28,30]},{\"component\":\"continued downsizing initiated by predecessor\",\"status\":\"not_supported\",\"evidence_ids\":[27,28,30]},{\"component\":\"cut unprofitable product lines\",\"status\":\"not_supported\",\"evidence_ids\":[30]},{\"component\":\"initiated development of two more Amiga 1000 models\",\"status\":\"not_supported\",\"evidence_ids\":[62]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 497,
+      "completion_tokens": 2226,
+      "total_tokens": 2723,
+      "cost": 0.001376046,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 232,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001376046,
+        "upstream_inference_prompt_cost": 4.0446e-05,
+        "upstream_inference_completions_cost": 0.0013356
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2031,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795540172-JgDymRJFrC438K56tgrs",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 17.382,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    27,
+    28,
+    30,
+    62,
+    21
+  ]
+}

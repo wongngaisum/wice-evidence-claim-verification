@@ -1,0 +1,91 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00781"
+  },
+  "cache_key_hash": "6685ba95953f46034bf60baec7a70acd4ddd265b70e0e83c55bbc5f34fa390f9",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "Fox was then chosen to be part of the 2018 Games \"Forbes\" 30 Under 30 list.",
+        "text": "Fox was then chosen to be part of the 2018 Games \"Forbes\" 30 Under 30 list.",
+        "source_span": "Fox was then chosen to be part of the 2018 Games \"Forbes\" 30 Under 30 list",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "Fox was then chosen for his role in creating \"Undertale\".",
+        "text": "Fox was then chosen for his role in creating \"Undertale\".",
+        "source_span": "Fox was then chosen to be part of the 2018 Games \"Forbes\" 30 Under 30 list for his role in creating \"Undertale\".",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "Fox was then chosen to be part of the 2018 Games \"Forbes\" 30 Under 30 list.",
+          "text": "Fox was then chosen to be part of the 2018 Games \"Forbes\" 30 Under 30 list.",
+          "source_span": "Fox was then chosen to be part of the 2018 Games \"Forbes\" 30 Under 30 list",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "Fox was then chosen for his role in creating \"Undertale\".",
+          "text": "Fox was then chosen for his role in creating \"Undertale\".",
+          "source_span": "Fox was then chosen to be part of the 2018 Games \"Forbes\" 30 Under 30 list for his role in creating \"Undertale\".",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"Fox was then chosen to be part of the 2018 Games \\\"Forbes\\\" 30 Under 30 list.\",\n      \"text\": \"Fox was then chosen to be part of the 2018 Games \\\"Forbes\\\" 30 Under 30 list.\",\n      \"source_span\": \"Fox was then chosen to be part of the 2018 Games \\\"Forbes\\\" 30 Under 30 list\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"Fox was then chosen for his role in creating \\\"Undertale\\\".\",\n      \"text\": \"Fox was then chosen for his role in creating \\\"Undertale\\\".\",\n      \"source_span\": \"Fox was then chosen to be part of the 2018 Games \\\"Forbes\\\" 30 Under 30 list for his role in creating \\\"Undertale\\\".\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 121,
+      "completion_tokens": 9624,
+      "total_tokens": 9745,
+      "cost": 0.006375435,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.006375435,
+        "upstream_inference_prompt_cost": 2.3595e-05,
+        "upstream_inference_completions_cost": 0.00635184
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9382,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795527312-Wk4f3U3ZQbxfs9wRabjB",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 46.3,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

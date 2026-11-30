@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J7_openrouter_dev349",
+    "condition": "J7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02692"
+  },
+  "cache_key_hash": "4efd584566a902bbae16c6aa533860ff0d723dbc48b36211dea655297d1428f5",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        20,
+        18
+      ],
+      "label": "not_supported",
+      "rationale": "The supplied evidence does not establish that the first store would be located on the shores of Doctor's Cave Beach or that it would offer views of the Caribbean Sea. Evidence [20] only states the first store is slated to open in Montego Bay, which does not confirm the specific Doctor's Cave Beach location or any views. Evidence [18] mentions a licensing agreement, which is unrelated to the location or views. Therefore, the parent claim is not supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [20, 18],\n  \"label\": \"not_supported\",\n  \"rationale\": \"The supplied evidence does not establish that the first store would be located on the shores of Doctor's Cave Beach or that it would offer views of the Caribbean Sea. Evidence [20] only states the first store is slated to open in Montego Bay, which does not confirm the specific Doctor's Cave Beach location or any views. Evidence [18] mentions a licensing agreement, which is unrelated to the location or views. Therefore, the parent claim is not supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 458,
+      "completion_tokens": 5734,
+      "total_tokens": 6192,
+      "cost": 0.003270312,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003270312,
+        "upstream_inference_prompt_cost": 1.9134e-05,
+        "upstream_inference_completions_cost": 0.003251178
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5613,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795732945-9ZcobFZCSq5nMEFbgd8P",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 18.953,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            20,
+            18
+          ],
+          "label": "not_supported",
+          "rationale": "The supplied evidence does not establish that the first store would be located on the shores of Doctor's Cave Beach or that it would offer views of the Caribbean Sea. Evidence [20] only states the first store is slated to open in Montego Bay, which does not confirm the specific Doctor's Cave Beach location or any views. Evidence [18] mentions a licensing agreement, which is unrelated to the location or views. Therefore, the parent claim is not supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [20, 18],\n  \"label\": \"not_supported\",\n  \"rationale\": \"The supplied evidence does not establish that the first store would be located on the shores of Doctor's Cave Beach or that it would offer views of the Caribbean Sea. Evidence [20] only states the first store is slated to open in Montego Bay, which does not confirm the specific Doctor's Cave Beach location or any views. Evidence [18] mentions a licensing agreement, which is unrelated to the location or views. Therefore, the parent claim is not supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 458,
+          "completion_tokens": 5734,
+          "total_tokens": 6192,
+          "cost": 0.003270312,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.003270312,
+            "upstream_inference_prompt_cost": 1.9134e-05,
+            "upstream_inference_completions_cost": 0.003251178
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 5613,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795732945-9ZcobFZCSq5nMEFbgd8P",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 18.953,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    18,
+    20
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01451"
+  },
+  "cache_key_hash": "8858965de475bda1ab84782c047119d16594cd8c733f176c13e39dd8e5834a68",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "s1",
+        "text": "Richard Amardi was selected to play for the Canadian Senior Men's National Team.",
+        "source_span": "Richard Amardi was selected to play for the Canadian Senior Men's National Team",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "s2",
+        "text": "Richard Amardi's selection to play for the Canadian Senior Men's National Team occurred on August 22, 2017.",
+        "source_span": "On August 22, 2017, Richard Amardi was selected to play for the Canadian Senior Men's National Team",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "s3",
+        "text": "Richard Amardi was selected to compete in the FIBA AmeriCup 2017.",
+        "source_span": "to compete in the FIBA AmeriCup 2017",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "s4",
+        "text": "The FIBA AmeriCup 2017 was held in Argentina.",
+        "source_span": "FIBA AmeriCup 2017 in Argentina",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "s1",
+          "text": "Richard Amardi was selected to play for the Canadian Senior Men's National Team.",
+          "source_span": "Richard Amardi was selected to play for the Canadian Senior Men's National Team",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "s2",
+          "text": "Richard Amardi's selection to play for the Canadian Senior Men's National Team occurred on August 22, 2017.",
+          "source_span": "On August 22, 2017, Richard Amardi was selected to play for the Canadian Senior Men's National Team",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "s3",
+          "text": "Richard Amardi was selected to compete in the FIBA AmeriCup 2017.",
+          "source_span": "to compete in the FIBA AmeriCup 2017",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "s4",
+          "text": "The FIBA AmeriCup 2017 was held in Argentina.",
+          "source_span": "FIBA AmeriCup 2017 in Argentina",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"s1\", \"text\": \"Richard Amardi was selected to play for the Canadian Senior Men's National Team.\", \"source_span\": \"Richard Amardi was selected to play for the Canadian Senior Men's National Team\" , \"entities_resolved\": true, \"logical_relation\": \"SINGLE\" }, { \"id\": \"s2\", \"text\": \"Richard Amardi's selection to play for the Canadian Senior Men's National Team occurred on August 22, 2017.\", \"source_span\": \"On August 22, 2017, Richard Amardi was selected to play for the Canadian Senior Men's National Team\" , \"entities_resolved\": true, \"logical_relation\": \"SINGLE\" }, { \"id\": \"s3\", \"text\": \"Richard Amardi was selected to compete in the FIBA AmeriCup 2017.\", \"source_span\": \"to compete in the FIBA AmeriCup 2017\" , \"entities_resolved\": true, \"logical_relation\": \"SINGLE\" }, { \"id\": \"s4\", \"text\": \"The FIBA AmeriCup 2017 was held in Argentina.\", \"source_span\": \"FIBA AmeriCup 2017 in Argentina\" , \"entities_resolved\": true, \"logical_relation\": \"SINGLE\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 314,
+      "completion_tokens": 5043,
+      "total_tokens": 5357,
+      "cost": 0.0032652,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0032652,
+        "upstream_inference_prompt_cost": 3.768e-05,
+        "upstream_inference_completions_cost": 0.00322752
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4738,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795617898-jSQgdEj4PmbmHSCFhbzo",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 50.879,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

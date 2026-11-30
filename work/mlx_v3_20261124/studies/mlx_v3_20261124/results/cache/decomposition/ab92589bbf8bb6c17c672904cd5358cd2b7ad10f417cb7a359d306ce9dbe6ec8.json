@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03282"
+  },
+  "cache_key_hash": "ab92589bbf8bb6c17c672904cd5358cd2b7ad10f417cb7a359d306ce9dbe6ec8",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "As of October 2014, TFGM/TfGM had renewed interest in the Wythenshawe Loop.",
+        "source_span": "As of October 2014 there is renewed interest from TFGM",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": false
+      },
+      {
+        "id": "2",
+        "text": "The Wythenshawe Loop could link with HS2 Manchester Interchange.",
+        "source_span": "the route could link with HS2 Manchester Interchange",
+        "entities_resolved": true,
+        "logical_relation": "CONDITIONAL",
+        "unresolved_reference": false
+      },
+      {
+        "id": "3",
+        "text": "The possibility that the Wythenshawe Loop could link with HS2 Manchester Interchange was a particular reason for TFGM/TfGM's renewed interest as of October 2014.",
+        "source_span": "particularly as the route could link with HS2 Manchester Interchange",
+        "entities_resolved": true,
+        "logical_relation": "CAUSAL",
+        "unresolved_reference": false
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "As of October 2014, TFGM/TfGM had renewed interest in the Wythenshawe Loop.",
+          "source_span": "As of October 2014 there is renewed interest from TFGM",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": false
+        },
+        {
+          "id": "2",
+          "text": "The Wythenshawe Loop could link with HS2 Manchester Interchange.",
+          "source_span": "the route could link with HS2 Manchester Interchange",
+          "entities_resolved": true,
+          "logical_relation": "CONDITIONAL",
+          "unresolved_reference": false
+        },
+        {
+          "id": "3",
+          "text": "The possibility that the Wythenshawe Loop could link with HS2 Manchester Interchange was a particular reason for TFGM/TfGM's renewed interest as of October 2014.",
+          "source_span": "particularly as the route could link with HS2 Manchester Interchange",
+          "entities_resolved": true,
+          "logical_relation": "CAUSAL",
+          "unresolved_reference": false
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"As of October 2014, TFGM/TfGM had renewed interest in the Wythenshawe Loop.\",\n      \"source_span\": \"As of October 2014 there is renewed interest from TFGM\",\n      \"entities_resolved\":  true,\n      \"logical_relation\":  \"TEMPORAL\",\n      \"unresolved_reference\":  false\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"The Wythenshawe Loop could link with HS2 Manchester Interchange.\",\n      \"source_span\": \"the route could link with HS2 Manchester Interchange\",\n      \"entities_resolved\":  true,\n      \"logical_relation\":  \"CONDITIONAL\",\n      \"unresolved_reference\":  false\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"The possibility that the Wythenshawe Loop could link with HS2 Manchester Interchange was a particular reason for TFGM/TfGM's renewed interest as of October 2014.\",\n      \"source_span\": \"particularly as the route could link with HS2 Manchester Interchange\",\n      \"entities_resolved\":  true,\n      \"logical_relation\":  \"CAUSAL\",\n      \"unresolved_reference\":  false\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 191,
+      "completion_tokens": 5248,
+      "total_tokens": 5439,
+      "cost": 0.00254196,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00254196,
+        "upstream_inference_prompt_cost": 2.292e-05,
+        "upstream_inference_completions_cost": 0.00251904
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4947,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795539445-7NfD2YxHyXQWo2iTwjgj",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 38.816,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

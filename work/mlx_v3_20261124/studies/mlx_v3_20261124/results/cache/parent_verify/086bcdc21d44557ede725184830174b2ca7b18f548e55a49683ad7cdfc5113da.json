@@ -1,0 +1,93 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01859"
+  },
+  "cache_key_hash": "086bcdc21d44557ede725184830174b2ca7b18f548e55a49683ad7cdfc5113da",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "Late-1890s employment as an engineer",
+          "evidence_ids": [
+            32,
+            45,
+            54
+          ],
+          "status": "not_supported"
+        },
+        {
+          "component": "William Dixson later donated/bequeathed Australiana to the State Library of New South Wales",
+          "evidence_ids": [
+            54,
+            59
+          ],
+          "status": "supported"
+        }
+      ],
+      "evidence_ids": [
+        54,
+        59
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [54][59] confirms William Dixson as collector and bequest to State Library, but no evidence supports his late-1890s employment as an engineer."
+    },
+    "raw": "{ \"audit\": [ { \"component\": \"Late-1890s employment as an engineer\", \"evidence_ids\": [32, 45, 54], \"status\": \"not_supported\" }, { \"component\": \"William Dixson later donated/bequeathed Australiana to the State Library of New South Wales\", \"evidence_ids\": [54, 59], \"status\": \"supported\" } ], \"evidence_ids\": [54, 59], \"label\": \"partially_supported\", \"rationale\": \"Evidence [54][59] confirms William Dixson as collector and bequest to State Library, but no evidence supports his late-1890s employment as an engineer.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 835,
+      "completion_tokens": 1160,
+      "total_tokens": 1995,
+      "cost": 0.001118979,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001118979,
+        "upstream_inference_prompt_cost": 7.4979e-05,
+        "upstream_inference_completions_cost": 0.001044
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1012,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "DigitalOcean",
+    "endpoint_id": "gen-1795537289-QVsSWvhcDy0wfYSNd6AM",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.291,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    59,
+    32,
+    61,
+    54,
+    45
+  ]
+}

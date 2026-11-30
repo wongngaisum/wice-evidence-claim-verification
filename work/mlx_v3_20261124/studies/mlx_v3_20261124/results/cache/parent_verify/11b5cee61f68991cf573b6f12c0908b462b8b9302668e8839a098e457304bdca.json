@@ -1,0 +1,106 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03421"
+  },
+  "cache_key_hash": "11b5cee61f68991cf573b6f12c0908b462b8b9302668e8839a098e457304bdca",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        4,
+        2,
+        3,
+        0
+      ],
+      "rationale": "Evidence confirms ICRC 2016 name and October 2016 dates, but not 'larger, open'; location is Del Mar, California, not clearly San Diego city.",
+      "audit": [
+        {
+          "component": "larger, open conference",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "IEEE International Conference on Rebooting Computing (ICRC 2016)",
+          "status": "supported",
+          "evidence_ids": [
+            2,
+            3,
+            0
+          ]
+        },
+        {
+          "component": "held in October 2016",
+          "status": "supported",
+          "evidence_ids": [
+            4
+          ]
+        },
+        {
+          "component": "in San Diego, California",
+          "status": "partially_supported",
+          "evidence_ids": [
+            4
+          ]
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [4, 2, 3, 0],\n  \"rationale\": \"Evidence confirms ICRC 2016 name and October 2016 dates, but not 'larger, open'; location is Del Mar, California, not clearly San Diego city.\",\n  \"audit\": [\n    {\n      \"component\": \"larger, open conference\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"IEEE International Conference on Rebooting Computing (ICRC 2016)\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [2, 3, 0]\n    },\n    {\n      \"component\": \"held in October 2016\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [4]\n    },\n    {\n      \"component\": \"in San Diego, California\",\n      \"status\": \"partially_supported\",\n      \"evidence_ids\": [4]\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 361,
+      "completion_tokens": 1499,
+      "total_tokens": 1860,
+      "cost": 0.0019071,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0019071,
+        "upstream_inference_prompt_cost": 0.0001083,
+        "upstream_inference_completions_cost": 0.0017988
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1280,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Together",
+    "endpoint_id": "gen-1795534565-8ZfoRXU7kWyTP4X673nJ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.564,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    4,
+    2,
+    3,
+    0,
+    1
+  ]
+}

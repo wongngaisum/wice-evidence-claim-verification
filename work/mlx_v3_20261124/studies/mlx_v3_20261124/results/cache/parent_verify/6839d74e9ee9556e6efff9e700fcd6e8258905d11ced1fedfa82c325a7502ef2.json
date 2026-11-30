@@ -1,0 +1,129 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01296"
+  },
+  "cache_key_hash": "6839d74e9ee9556e6efff9e700fcd6e8258905d11ced1fedfa82c325a7502ef2",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        0,
+        10
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [0] shows Winslet and Lancôme launched a UK literacy programme, and [10] shows Lancôme and the National Literacy Trust partnered to launch a programme helping disadvantaged young women in the UK develop literacy skills. However, no evidence establishes the 2018 date or that Winslet teamed with the National Literacy Trust. Thus some but not all components of the parent claim are supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [0, 10],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [0] shows Winslet and Lancôme launched a UK literacy programme, and [10] shows Lancôme and the National Literacy Trust partnered to launch a programme helping disadvantaged young women in the UK develop literacy skills. However, no evidence establishes the 2018 date or that Winslet teamed with the National Literacy Trust. Thus some but not all components of the parent claim are supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 524,
+      "completion_tokens": 1520,
+      "total_tokens": 2044,
+      "cost": 0.0014859,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0014859,
+        "upstream_inference_prompt_cost": 0.0001179,
+        "upstream_inference_completions_cost": 0.001368
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1411,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "DigitalOcean",
+    "endpoint_id": "gen-1795733291-kVK84cOD2F2DviXXgs9e",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.649,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            0,
+            10
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [0] shows Winslet and Lancôme launched a UK literacy programme, and [10] shows Lancôme and the National Literacy Trust partnered to launch a programme helping disadvantaged young women in the UK develop literacy skills. However, no evidence establishes the 2018 date or that Winslet teamed with the National Literacy Trust. Thus some but not all components of the parent claim are supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [0, 10],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [0] shows Winslet and Lancôme launched a UK literacy programme, and [10] shows Lancôme and the National Literacy Trust partnered to launch a programme helping disadvantaged young women in the UK develop literacy skills. However, no evidence establishes the 2018 date or that Winslet teamed with the National Literacy Trust. Thus some but not all components of the parent claim are supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 524,
+          "completion_tokens": 1520,
+          "total_tokens": 2044,
+          "cost": 0.0014859,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0014859,
+            "upstream_inference_prompt_cost": 0.0001179,
+            "upstream_inference_completions_cost": 0.001368
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1411,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "DigitalOcean",
+        "endpoint_id": "gen-1795733291-kVK84cOD2F2DviXXgs9e",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.649,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    0,
+    5,
+    10
+  ]
+}

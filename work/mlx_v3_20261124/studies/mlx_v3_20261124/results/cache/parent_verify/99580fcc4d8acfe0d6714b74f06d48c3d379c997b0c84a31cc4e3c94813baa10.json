@@ -1,0 +1,102 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03920"
+  },
+  "cache_key_hash": "99580fcc4d8acfe0d6714b74f06d48c3d379c997b0c84a31cc4e3c94813baa10",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "Glossopteris occurred in Australia, New Zealand, Africa, and India",
+          "evidence_ids": [
+            171,
+            69
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "Antarctica's ancient climate was warm enough to support trees",
+          "evidence_ids": [
+            172
+          ],
+          "status": "partially_supported"
+        },
+        {
+          "component": "Antarctica was united to the other landmasses",
+          "evidence_ids": [
+            71,
+            173
+          ],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        171,
+        69,
+        172,
+        71,
+        173
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence shows Glossopteris grew in those regions and a mild Permian climate supported trees, but the Antarctica-landmass link is only a hint/question, not established."
+    },
+    "raw": "{\"audit\":[{\"component\":\"Glossopteris occurred in Australia, New Zealand, Africa, and India\",\"evidence_ids\":[171,69],\"status\":\"supported\"},{\"component\":\"Antarctica's ancient climate was warm enough to support trees\",\"evidence_ids\":[172],\"status\":\"partially_supported\"},{\"component\":\"Antarctica was united to the other landmasses\",\"evidence_ids\":[71,173],\"status\":\"not_supported\"}],\"evidence_ids\":[171,69,172,71,173],\"label\":\"partially_supported\",\"rationale\":\"Evidence shows Glossopteris grew in those regions and a mild Permian climate supported trees, but the Antarctica-landmass link is only a hint/question, not established.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1092,
+      "completion_tokens": 2391,
+      "total_tokens": 3483,
+      "cost": 0.000502100352,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000502100352,
+        "upstream_inference_prompt_cost": 1.7205552e-05,
+        "upstream_inference_completions_cost": 0.0004848948
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2241,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Baidu",
+    "endpoint_id": "gen-1795538990-YPN1MCqE9nEvREAqKC1y",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 17.694,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    171,
+    69,
+    173,
+    71,
+    172
+  ]
+}

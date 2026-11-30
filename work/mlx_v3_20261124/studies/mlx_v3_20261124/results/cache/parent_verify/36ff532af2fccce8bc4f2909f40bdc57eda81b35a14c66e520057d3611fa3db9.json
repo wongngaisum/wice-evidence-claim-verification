@@ -1,0 +1,134 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02208"
+  },
+  "cache_key_hash": "36ff532af2fccce8bc4f2909f40bdc57eda81b35a14c66e520057d3611fa3db9",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        31,
+        37,
+        40,
+        41
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence shows a specific world premiere/new Cello Concerto and Runnicles' stated importance on creating new music, which supports part of the claim. However, it does not provide a comparison over recent years to establish an increase in premieres and commissions, nor does it establish that any such increase is due to Runnicles' emphasis. Thus only some factual content is supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [31, 37, 40, 41],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The evidence shows a specific world premiere/new Cello Concerto and Runnicles' stated importance on creating new music, which supports part of the claim. However, it does not provide a comparison over recent years to establish an increase in premieres and commissions, nor does it establish that any such increase is due to Runnicles' emphasis. Thus only some factual content is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 617,
+      "completion_tokens": 7043,
+      "total_tokens": 7660,
+      "cost": 0.004672396,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004672396,
+        "upstream_inference_prompt_cost": 9.4446e-05,
+        "upstream_inference_completions_cost": 0.00457795
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6930,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733349-LjMqi6AK3hnOb8P2YYaG",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 24.271,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            31,
+            37,
+            40,
+            41
+          ],
+          "label": "partially_supported",
+          "rationale": "The evidence shows a specific world premiere/new Cello Concerto and Runnicles' stated importance on creating new music, which supports part of the claim. However, it does not provide a comparison over recent years to establish an increase in premieres and commissions, nor does it establish that any such increase is due to Runnicles' emphasis. Thus only some factual content is supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [31, 37, 40, 41],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The evidence shows a specific world premiere/new Cello Concerto and Runnicles' stated importance on creating new music, which supports part of the claim. However, it does not provide a comparison over recent years to establish an increase in premieres and commissions, nor does it establish that any such increase is due to Runnicles' emphasis. Thus only some factual content is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 617,
+          "completion_tokens": 7043,
+          "total_tokens": 7660,
+          "cost": 0.004672396,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.004672396,
+            "upstream_inference_prompt_cost": 9.4446e-05,
+            "upstream_inference_completions_cost": 0.00457795
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 6930,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795733349-LjMqi6AK3hnOb8P2YYaG",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 24.271,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    31,
+    37,
+    40,
+    41
+  ]
+}

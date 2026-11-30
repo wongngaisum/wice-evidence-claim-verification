@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02854"
+  },
+  "cache_key_hash": "6a72c3efae02638234dcef9ce87ea59cadfdac18a77a1de83b05053d9fb08c21",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        50,
+        49
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence 49 shows Hernandez roomed with the Pounceys; evidence 50 shows the three grew close and staff viewed the Pounceys positively. The \"twins\" descriptor and \"after\" sequence are not established by the shown evidence."
+    },
+    "raw": "{\n  \"evidence_ids\": [50, 49],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence 49 shows Hernandez roomed with the Pounceys; evidence 50 shows the three grew close and staff viewed the Pounceys positively. The \\\"twins\\\" descriptor and \\\"after\\\" sequence are not established by the shown evidence.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 384,
+      "completion_tokens": 4906,
+      "total_tokens": 5290,
+      "cost": 0.002797062,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002797062,
+        "upstream_inference_prompt_cost": 1.536e-05,
+        "upstream_inference_completions_cost": 0.002781702
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4824,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795533922-1HjZIES7OT2vjDTnML5O",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 26.956,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    50,
+    49,
+    67,
+    54,
+    53
+  ]
+}

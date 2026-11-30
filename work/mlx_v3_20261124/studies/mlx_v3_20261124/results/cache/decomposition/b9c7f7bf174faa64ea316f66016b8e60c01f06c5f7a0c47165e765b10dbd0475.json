@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00624"
+  },
+  "cache_key_hash": "b9c7f7bf174faa64ea316f66016b8e60c01f06c5f7a0c47165e765b10dbd0475",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Portola High School",
+        "entities_resolved": true,
+        "id": "sc1",
+        "logical_relation": "TEMPORAL",
+        "source_span": "The school opened in fall 2016",
+        "text": "Portola High School opened in fall 2016."
+      },
+      {
+        "context_anchor": "Portola High School",
+        "entities_resolved": true,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "with 400 9th-grade students",
+        "text": "Portola High School had 400 9th-grade students at its opening."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Portola High School",
+          "entities_resolved": true,
+          "id": "sc1",
+          "logical_relation": "TEMPORAL",
+          "source_span": "The school opened in fall 2016",
+          "text": "Portola High School opened in fall 2016."
+        },
+        {
+          "context_anchor": "Portola High School",
+          "entities_resolved": true,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "with 400 9th-grade students",
+          "text": "Portola High School had 400 9th-grade students at its opening."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Portola High School\",\n      \"entities_resolved\": true,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"The school opened in fall 2016\",\n      \"text\": \"Portola High School opened in fall 2016.\"\n    },\n    {\n      \"context_anchor\": \"Portola High School\",\n      \"entities_resolved\": true,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"with 400 9th-grade students\",\n      \"text\": \"Portola High School had 400 9th-grade students at its opening.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 134,
+      "completion_tokens": 2308,
+      "total_tokens": 2442,
+      "cost": 0.00131547,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00131547,
+        "upstream_inference_prompt_cost": 6.834e-06,
+        "upstream_inference_completions_cost": 0.001308636
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2131,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795615617-47dQGa5G32jGRyyjgEwO",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.096,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

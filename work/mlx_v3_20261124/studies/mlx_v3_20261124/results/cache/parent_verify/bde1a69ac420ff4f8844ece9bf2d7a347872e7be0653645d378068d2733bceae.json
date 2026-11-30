@@ -1,0 +1,129 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_parent_top5_openrouter_dev349",
+    "condition": "J3_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01445"
+  },
+  "cache_key_hash": "bde1a69ac420ff4f8844ece9bf2d7a347872e7be0653645d378068d2733bceae",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        19
+      ],
+      "label": "supported",
+      "rationale": "Evidence 19 directly states that daybeds come in wood, metal, or a combination of wood and metal, which establishes the parent claim that their frames can be made from wood, metal, or a combination of both. The child decomposition preserves all factual components of the parent claim."
+    },
+    "raw": "{\"evidence_ids\": [19], \"label\": \"supported\", \"rationale\": \"Evidence 19 directly states that daybeds come in wood, metal, or a combination of wood and metal, which establishes the parent claim that their frames can be made from wood, metal, or a combination of both. The child decomposition preserves all factual components of the parent claim.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 550,
+      "completion_tokens": 322,
+      "total_tokens": 872,
+      "cost": 0.000291016,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000291016,
+        "upstream_inference_prompt_cost": 8.1716e-05,
+        "upstream_inference_completions_cost": 0.0002093
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 245,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795734020-LMr4UEZl9bBw0OgZJeJ6",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.623,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            19
+          ],
+          "label": "supported",
+          "rationale": "Evidence 19 directly states that daybeds come in wood, metal, or a combination of wood and metal, which establishes the parent claim that their frames can be made from wood, metal, or a combination of both. The child decomposition preserves all factual components of the parent claim."
+        },
+        "raw": "{\"evidence_ids\": [19], \"label\": \"supported\", \"rationale\": \"Evidence 19 directly states that daybeds come in wood, metal, or a combination of wood and metal, which establishes the parent claim that their frames can be made from wood, metal, or a combination of both. The child decomposition preserves all factual components of the parent claim.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 550,
+          "completion_tokens": 322,
+          "total_tokens": 872,
+          "cost": 0.000291016,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000291016,
+            "upstream_inference_prompt_cost": 8.1716e-05,
+            "upstream_inference_completions_cost": 0.0002093
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 245,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795734020-LMr4UEZl9bBw0OgZJeJ6",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.623,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    19,
+    32,
+    23,
+    24,
+    20
+  ]
+}

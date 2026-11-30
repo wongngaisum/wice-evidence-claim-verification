@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00315"
+  },
+  "cache_key_hash": "fe5be987f9e7bc813c296befa1654629032676a7c50250165502e4eb116bf873",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Quad Challenge",
+        "entities_resolved": true,
+        "id": "sc1",
+        "logical_relation": "CONDITIONAL",
+        "source_span": "Finishing each lap extends the game timer",
+        "text": "In Quad Challenge, finishing each lap extends the game timer."
+      },
+      {
+        "context_anchor": "most arcade-style racing games",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "CONDITIONAL",
+        "source_span": "like in most arcade-style racing games",
+        "text": "In most arcade-style racing games, finishing each lap extends the game timer."
+      },
+      {
+        "context_anchor": "Quad Challenge",
+        "entities_resolved": true,
+        "id": "sc3",
+        "logical_relation": "CONDITIONAL",
+        "source_span": "Finishing each lap extends the game timer like in most arcade-style racing games",
+        "text": "In Quad Challenge, finishing each lap extends the game timer in a manner similar to most arcade-style racing games."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Quad Challenge",
+          "entities_resolved": true,
+          "id": "sc1",
+          "logical_relation": "CONDITIONAL",
+          "source_span": "Finishing each lap extends the game timer",
+          "text": "In Quad Challenge, finishing each lap extends the game timer."
+        },
+        {
+          "context_anchor": "most arcade-style racing games",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "CONDITIONAL",
+          "source_span": "like in most arcade-style racing games",
+          "text": "In most arcade-style racing games, finishing each lap extends the game timer."
+        },
+        {
+          "context_anchor": "Quad Challenge",
+          "entities_resolved": true,
+          "id": "sc3",
+          "logical_relation": "CONDITIONAL",
+          "source_span": "Finishing each lap extends the game timer like in most arcade-style racing games",
+          "text": "In Quad Challenge, finishing each lap extends the game timer in a manner similar to most arcade-style racing games."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Quad Challenge\",\n      \"entities_resolved\": true,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"CONDITIONAL\",\n      \"source_span\": \"Finishing each lap extends the game timer\",\n      \"text\": \"In Quad Challenge, finishing each lap extends the game timer.\"\n    },\n    {\n      \"context_anchor\": \"most arcade-style racing games\",\n      \"entities_resolved\": false,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"CONDITIONAL\",\n      \"source_span\": \"like in most arcade-style racing games\",\n      \"text\": \"In most arcade-style racing games, finishing each lap extends the game timer.\"\n    },\n    {\n      \"context_anchor\": \"Quad Challenge\",\n      \"entities_resolved\": true,\n      \"id\": \"sc3\",\n      \"logical_relation\": \"CONDITIONAL\",\n      \"source_span\": \"Finishing each lap extends the game timer like in most arcade-style racing games\",\n      \"text\": \"In Quad Challenge, finishing each lap extends the game timer in a manner similar to most arcade-style racing games.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 242,
+      "completion_tokens": 3273,
+      "total_tokens": 3515,
+      "cost": 0.001868133,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001868133,
+        "upstream_inference_prompt_cost": 1.2342e-05,
+        "upstream_inference_completions_cost": 0.001855791
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3005,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795614439-UOBLKHQDl9o5NMxvZCWB",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 27.037,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

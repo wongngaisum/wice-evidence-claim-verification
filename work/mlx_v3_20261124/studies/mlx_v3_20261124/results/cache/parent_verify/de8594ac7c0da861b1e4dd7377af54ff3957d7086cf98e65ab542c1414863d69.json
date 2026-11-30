@@ -1,0 +1,182 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04133"
+  },
+  "cache_key_hash": "de8594ac7c0da861b1e4dd7377af54ff3957d7086cf98e65ab542c1414863d69",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        5,
+        9,
+        10,
+        23
+      ],
+      "rationale": "The evidence establishes that Matt Gaetz made a 2016 bid for the Florida Senate seat held by his father, Don Gaetz, but it does not establish the 2013 announcement, the '1st District' designation, or that Don Gaetz was term-limited out in 2016. Thus only part of the parent claim is supported.",
+      "audit": [
+        {
+          "component": "In 2013, Gaetz announced that in 2016 he would run for the 1st District state senate seat",
+          "status": "partially_supported",
+          "evidence_ids": [
+            5,
+            9,
+            10
+          ]
+        },
+        {
+          "component": "The seat was then held by his father, state senator Don Gaetz",
+          "status": "supported",
+          "evidence_ids": [
+            9,
+            23
+          ]
+        },
+        {
+          "component": "Don Gaetz was due to be term-limited out of the Senate in 2016",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [5, 9, 10, 23], \"rationale\": \"The evidence establishes that Matt Gaetz made a 2016 bid for the Florida Senate seat held by his father, Don Gaetz, but it does not establish the 2013 announcement, the '1st District' designation, or that Don Gaetz was term-limited out in 2016. Thus only part of the parent claim is supported.\", \"audit\": [{\"component\": \"In 2013, Gaetz announced that in 2016 he would run for the 1st District state senate seat\", \"status\": \"partially_supported\", \"evidence_ids\": [5, 9, 10]}, {\"component\": \"The seat was then held by his father, state senator Don Gaetz\", \"status\": \"supported\", \"evidence_ids\": [9, 23]}, {\"component\": \"Don Gaetz was due to be term-limited out of the Senate in 2016\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 890,
+      "completion_tokens": 1230,
+      "total_tokens": 2120,
+      "cost": 0.001335008,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001335008,
+        "upstream_inference_prompt_cost": 0.000154208,
+        "upstream_inference_completions_cost": 0.0011808
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 998,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Nebius",
+    "endpoint_id": "gen-1795733512-iSUWYcV5RSx6x8LKsCAb",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.491,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            5,
+            9,
+            10,
+            23
+          ],
+          "rationale": "The evidence establishes that Matt Gaetz made a 2016 bid for the Florida Senate seat held by his father, Don Gaetz, but it does not establish the 2013 announcement, the '1st District' designation, or that Don Gaetz was term-limited out in 2016. Thus only part of the parent claim is supported.",
+          "audit": [
+            {
+              "component": "In 2013, Gaetz announced that in 2016 he would run for the 1st District state senate seat",
+              "status": "partially_supported",
+              "evidence_ids": [
+                5,
+                9,
+                10
+              ]
+            },
+            {
+              "component": "The seat was then held by his father, state senator Don Gaetz",
+              "status": "supported",
+              "evidence_ids": [
+                9,
+                23
+              ]
+            },
+            {
+              "component": "Don Gaetz was due to be term-limited out of the Senate in 2016",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [5, 9, 10, 23], \"rationale\": \"The evidence establishes that Matt Gaetz made a 2016 bid for the Florida Senate seat held by his father, Don Gaetz, but it does not establish the 2013 announcement, the '1st District' designation, or that Don Gaetz was term-limited out in 2016. Thus only part of the parent claim is supported.\", \"audit\": [{\"component\": \"In 2013, Gaetz announced that in 2016 he would run for the 1st District state senate seat\", \"status\": \"partially_supported\", \"evidence_ids\": [5, 9, 10]}, {\"component\": \"The seat was then held by his father, state senator Don Gaetz\", \"status\": \"supported\", \"evidence_ids\": [9, 23]}, {\"component\": \"Don Gaetz was due to be term-limited out of the Senate in 2016\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 890,
+          "completion_tokens": 1230,
+          "total_tokens": 2120,
+          "cost": 0.001335008,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001335008,
+            "upstream_inference_prompt_cost": 0.000154208,
+            "upstream_inference_completions_cost": 0.0011808
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 998,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Nebius",
+        "endpoint_id": "gen-1795733512-iSUWYcV5RSx6x8LKsCAb",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 4.491,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    5,
+    9,
+    10,
+    23
+  ]
+}

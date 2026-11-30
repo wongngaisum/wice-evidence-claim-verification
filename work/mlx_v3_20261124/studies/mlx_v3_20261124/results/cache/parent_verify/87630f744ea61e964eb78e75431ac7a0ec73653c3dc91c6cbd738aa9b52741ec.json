@@ -1,0 +1,195 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04085"
+  },
+  "cache_key_hash": "87630f744ea61e964eb78e75431ac7a0ec73653c3dc91c6cbd738aa9b52741ec",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        60
+      ],
+      "rationale": "Evidence [60] supports that Dewey Weber is a prominent/familiar surfing figure, which corresponds to the claim's description of him as a surfing icon. However, the evidence does not mention Warshaw, Jim Lindberg, their class years (1956/1983), MCHS alumni recognition, or that Warshaw joined these alumni. The 'Class of 1978' snippets ([4], [164], [235]) are not tied to Warshaw, so they do not establish his graduation.",
+      "audit": [
+        {
+          "component": "Dewey Weber is a surfing icon",
+          "status": "supported",
+          "evidence_ids": [
+            60
+          ]
+        },
+        {
+          "component": "Warshaw is a graduate of the Class of 1978",
+          "status": "not_supported",
+          "evidence_ids": [
+            4,
+            164,
+            235
+          ]
+        },
+        {
+          "component": "Dewey Weber is Class of 1956",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Jim Lindberg is a punk rock musician of Class of 1983",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Warshaw joined Dewey Weber and Jim Lindberg among prominent MCHS alumni recognized for achievements",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [60],\n  \"rationale\": \"Evidence [60] supports that Dewey Weber is a prominent/familiar surfing figure, which corresponds to the claim's description of him as a surfing icon. However, the evidence does not mention Warshaw, Jim Lindberg, their class years (1956/1983), MCHS alumni recognition, or that Warshaw joined these alumni. The 'Class of 1978' snippets ([4], [164], [235]) are not tied to Warshaw, so they do not establish his graduation.\",\n  \"audit\": [\n    {\n      \"component\": \"Dewey Weber is a surfing icon\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [60]\n    },\n    {\n      \"component\": \"Warshaw is a graduate of the Class of 1978\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": [4, 164, 235]\n    },\n    {\n      \"component\": \"Dewey Weber is Class of 1956\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"Jim Lindberg is a punk rock musician of Class of 1983\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"Warshaw joined Dewey Weber and Jim Lindberg among prominent MCHS alumni recognized for achievements\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 838,
+      "completion_tokens": 4588,
+      "total_tokens": 5426,
+      "cost": 0.005606984,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005606984,
+        "upstream_inference_prompt_cost": 0.000101384,
+        "upstream_inference_completions_cost": 0.0055056
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4251,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795575981-4AJyOajVCkga52KldBiK",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 18.811,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "evidence_ids_presented": [
+    4,
+    60,
+    164,
+    235,
+    58
+  ],
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            60
+          ],
+          "rationale": "Evidence [60] supports that Dewey Weber is a prominent/familiar surfing figure, which corresponds to the claim's description of him as a surfing icon. However, the evidence does not mention Warshaw, Jim Lindberg, their class years (1956/1983), MCHS alumni recognition, or that Warshaw joined these alumni. The 'Class of 1978' snippets ([4], [164], [235]) are not tied to Warshaw, so they do not establish his graduation.",
+          "audit": [
+            {
+              "component": "Dewey Weber is a surfing icon",
+              "status": "supported",
+              "evidence_ids": [
+                60
+              ]
+            },
+            {
+              "component": "Warshaw is a graduate of the Class of 1978",
+              "status": "not_supported",
+              "evidence_ids": [
+                4,
+                164,
+                235
+              ]
+            },
+            {
+              "component": "Dewey Weber is Class of 1956",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "Jim Lindberg is a punk rock musician of Class of 1983",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "Warshaw joined Dewey Weber and Jim Lindberg among prominent MCHS alumni recognized for achievements",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [60],\n  \"rationale\": \"Evidence [60] supports that Dewey Weber is a prominent/familiar surfing figure, which corresponds to the claim's description of him as a surfing icon. However, the evidence does not mention Warshaw, Jim Lindberg, their class years (1956/1983), MCHS alumni recognition, or that Warshaw joined these alumni. The 'Class of 1978' snippets ([4], [164], [235]) are not tied to Warshaw, so they do not establish his graduation.\",\n  \"audit\": [\n    {\n      \"component\": \"Dewey Weber is a surfing icon\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [60]\n    },\n    {\n      \"component\": \"Warshaw is a graduate of the Class of 1978\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": [4, 164, 235]\n    },\n    {\n      \"component\": \"Dewey Weber is Class of 1956\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"Jim Lindberg is a punk rock musician of Class of 1983\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"Warshaw joined Dewey Weber and Jim Lindberg among prominent MCHS alumni recognized for achievements\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    }\n  ]\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 838,
+          "completion_tokens": 4588,
+          "total_tokens": 5426,
+          "cost": 0.005606984,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 512,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.005606984,
+            "upstream_inference_prompt_cost": 0.000101384,
+            "upstream_inference_completions_cost": 0.0055056
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 4251,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "BaseTen",
+        "endpoint_id": "gen-1795575981-4AJyOajVCkga52KldBiK",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 18.811,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1
+}

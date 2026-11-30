@@ -1,0 +1,129 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_openrouter_dev349",
+    "condition": "J3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01786"
+  },
+  "cache_key_hash": "f5f6b5f278521f36141fca716ea052fba597b14e163ecc1035cdf270f963db31",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        38
+      ],
+      "rationale": "Evidence [38] directly states that the right-to-work legislation applies to both public and private sector unions, which establishes the parent claim that the law applied to private employee unions as well as public employee unions."
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [38], \"rationale\": \"Evidence [38] directly states that the right-to-work legislation applies to both public and private sector unions, which establishes the parent claim that the law applied to private employee unions as well as public employee unions.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 669,
+      "completion_tokens": 263,
+      "total_tokens": 932,
+      "cost": 0.000226707,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000226707,
+        "upstream_inference_prompt_cost": 6.8907e-05,
+        "upstream_inference_completions_cost": 0.0001578
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 201,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795707650-v4JSztgPZt8HfWpaqnCw",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.449,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            38
+          ],
+          "rationale": "Evidence [38] directly states that the right-to-work legislation applies to both public and private sector unions, which establishes the parent claim that the law applied to private employee unions as well as public employee unions."
+        },
+        "raw": "{\"label\": \"supported\", \"evidence_ids\": [38], \"rationale\": \"Evidence [38] directly states that the right-to-work legislation applies to both public and private sector unions, which establishes the parent claim that the law applied to private employee unions as well as public employee unions.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 669,
+          "completion_tokens": 263,
+          "total_tokens": 932,
+          "cost": 0.000226707,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000226707,
+            "upstream_inference_prompt_cost": 6.8907e-05,
+            "upstream_inference_completions_cost": 0.0001578
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 201,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795707650-v4JSztgPZt8HfWpaqnCw",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.449,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    33,
+    35,
+    36,
+    38,
+    39
+  ]
+}

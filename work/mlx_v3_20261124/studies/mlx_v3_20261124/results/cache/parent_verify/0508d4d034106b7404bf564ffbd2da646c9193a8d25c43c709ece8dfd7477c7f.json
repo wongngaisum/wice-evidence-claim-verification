@@ -1,0 +1,70 @@
+{
+  "cache_key_hash": "0508d4d034106b7404bf564ffbd2da646c9193a8d25c43c709ece8dfd7477c7f",
+  "cache_key": {
+    "experiment_id": "J5_openrouter_dev349",
+    "condition": "J5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03983"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        32
+      ],
+      "rationale": "Evidence 32 establishes that the head of council is elected annually (one-year term) by a vote of council/councillors. However, it does not establish that the head is one of its members, and it identifies the office as Warden rather than reeve, so the 'reeve' component is unsupported. Thus some but not all factual content of the parent claim is supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[32],\"rationale\":\"Evidence 32 establishes that the head of council is elected annually (one-year term) by a vote of council/councillors. However, it does not establish that the head is one of its members, and it identifies the office as Warden rather than reeve, so the 'reeve' component is unsupported. Thus some but not all factual content of the parent claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 695,
+      "completion_tokens": 690,
+      "total_tokens": 1385,
+      "cost": 0.000961492,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000961492,
+        "upstream_inference_prompt_cost": 0.000133492,
+        "upstream_inference_completions_cost": 0.000828
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 591,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795706767-45bJCI4yKU9lXAwSA18j",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.195,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    32
+  ]
+}

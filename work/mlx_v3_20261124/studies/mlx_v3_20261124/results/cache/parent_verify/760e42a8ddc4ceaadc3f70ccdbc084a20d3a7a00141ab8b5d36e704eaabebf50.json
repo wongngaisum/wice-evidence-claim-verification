@@ -1,0 +1,102 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02466"
+  },
+  "cache_key_hash": "760e42a8ddc4ceaadc3f70ccdbc084a20d3a7a00141ab8b5d36e704eaabebf50",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        9,
+        11,
+        12
+      ],
+      "rationale": "Evidence identifies Palin as former Alaska governor and 2008 VP nominee and shows her taunting Murkowski, but never mentions Laura Ingraham or states either is considering a primary challenge.",
+      "audit": [
+        {
+          "component": "Sarah Palin is a former governor and vice presidential nominee",
+          "status": "supported",
+          "evidence_ids": [
+            9,
+            11
+          ]
+        },
+        {
+          "component": "Laura Ingraham is a Fox News host",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Sarah Palin is considering a primary challenge to Murkowski",
+          "status": "not_supported",
+          "evidence_ids": [
+            12
+          ]
+        },
+        {
+          "component": "Laura Ingraham is considering a primary challenge to Murkowski",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [9, 11, 12], \"rationale\": \"Evidence identifies Palin as former Alaska governor and 2008 VP nominee and shows her taunting Murkowski, but never mentions Laura Ingraham or states either is considering a primary challenge.\", \"audit\": [{\"component\": \"Sarah Palin is a former governor and vice presidential nominee\", \"status\": \"supported\", \"evidence_ids\": [9, 11]}, {\"component\": \"Laura Ingraham is a Fox News host\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Sarah Palin is considering a primary challenge to Murkowski\", \"status\": \"not_supported\", \"evidence_ids\": [12]}, {\"component\": \"Laura Ingraham is considering a primary challenge to Murkowski\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 576,
+      "completion_tokens": 2540,
+      "total_tokens": 3116,
+      "cost": 0.003145536,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003145536,
+        "upstream_inference_prompt_cost": 9.7536e-05,
+        "upstream_inference_completions_cost": 0.003048
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2343,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795533557-KL4ZWosgEl9IOmP762sc",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.343,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    9,
+    11,
+    0,
+    28,
+    12
+  ]
+}

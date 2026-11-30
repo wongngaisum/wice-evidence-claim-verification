@@ -1,0 +1,75 @@
+{
+  "cache_key_hash": "8bc81ae228bf3eacc61d8b9286c70d90175eddbae32507b9eb1a890dc0043ab2",
+  "cache_key": {
+    "experiment_id": "J8_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J8_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04121"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        11,
+        82
+      ],
+      "rationale": "Evidence [11] establishes the 2016 report by the Chief Public Health Officer of Canada, and evidence [82] establishes that 88% was the highest proportion among G7 countries in 2014 for people reporting good or very good health. However, no supplied evidence establishes that the report is 'comprehensive.' Thus some but not all factual content in the parent claim is supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [11, 82],\n  \"rationale\": \"Evidence [11] establishes the 2016 report by the Chief Public Health Officer of Canada, and evidence [82] establishes that 88% was the highest proportion among G7 countries in 2014 for people reporting good or very good health. However, no supplied evidence establishes that the report is 'comprehensive.' Thus some but not all factual content in the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 868,
+      "completion_tokens": 2893,
+      "total_tokens": 3761,
+      "cost": 0.004665,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004665,
+        "upstream_inference_prompt_cost": 0.0003255,
+        "upstream_inference_completions_cost": 0.0043395
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2784,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Together",
+    "endpoint_id": "gen-1795734833-bdTOuIZdR1qWGuYCjCXS",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.411,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    11,
+    82,
+    12,
+    0,
+    80
+  ]
+}

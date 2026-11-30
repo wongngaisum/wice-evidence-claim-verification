@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_coverage_openrouter_dev349",
+    "condition": "J5_prompt_coverage",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03292"
+  },
+  "cache_key_hash": "9a5cc35f2f6a82291d8ebb77e9e1b09f77b5aabacefb308b4a5b75ab70be4243",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        109,
+        107
+      ],
+      "label": "partially_supported",
+      "rationale": "The parent decomposes into three components: another Best Actress Oscar nomination, age 31, and becoming the youngest performer to accrue five Oscar nominations. Evidence 109 supports another Oscar nomination but not specifically Best Actress; evidence 107 supports age 31. The child2 rationale indicates the fifth nomination and youngest actress are established, but not youngest performer overall. Thus some, but not all, parent factual content is supported."
+    },
+    "raw": "{\"evidence_ids\": [109, 107], \"label\": \"partially_supported\", \"rationale\": \"The parent decomposes into three components: another Best Actress Oscar nomination, age 31, and becoming the youngest performer to accrue five Oscar nominations. Evidence 109 supports another Oscar nomination but not specifically Best Actress; evidence 107 supports age 31. The child2 rationale indicates the fifth nomination and youngest actress are established, but not youngest performer overall. Thus some, but not all, parent factual content is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 448,
+      "completion_tokens": 1584,
+      "total_tokens": 2032,
+      "cost": 0.001091936,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001091936,
+        "upstream_inference_prompt_cost": 6.2336e-05,
+        "upstream_inference_completions_cost": 0.0010296
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1474,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795738314-SzLTpVDVG0buc32Rucf1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.24,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            109,
+            107
+          ],
+          "label": "partially_supported",
+          "rationale": "The parent decomposes into three components: another Best Actress Oscar nomination, age 31, and becoming the youngest performer to accrue five Oscar nominations. Evidence 109 supports another Oscar nomination but not specifically Best Actress; evidence 107 supports age 31. The child2 rationale indicates the fifth nomination and youngest actress are established, but not youngest performer overall. Thus some, but not all, parent factual content is supported."
+        },
+        "raw": "{\"evidence_ids\": [109, 107], \"label\": \"partially_supported\", \"rationale\": \"The parent decomposes into three components: another Best Actress Oscar nomination, age 31, and becoming the youngest performer to accrue five Oscar nominations. Evidence 109 supports another Oscar nomination but not specifically Best Actress; evidence 107 supports age 31. The child2 rationale indicates the fifth nomination and youngest actress are established, but not youngest performer overall. Thus some, but not all, parent factual content is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 448,
+          "completion_tokens": 1584,
+          "total_tokens": 2032,
+          "cost": 0.001091936,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001091936,
+            "upstream_inference_prompt_cost": 6.2336e-05,
+            "upstream_inference_completions_cost": 0.0010296
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1474,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795738314-SzLTpVDVG0buc32Rucf1",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 8.24,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    107,
+    109
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_scope_openrouter_dev349",
+    "condition": "J5_prompt_scope",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00704"
+  },
+  "cache_key_hash": "140b723a0742a67e93ba2b8a51999146129b537dbbabcbc96082e736d8a8c0e2",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        24
+      ],
+      "rationale": "Child gen-1 and gen-2 are supported by evidence 24, which establishes the Isley Brothers' \"Shout\" reference and the James Brown-inspired choreography. Child gen-0 is not supported: the evidence does not establish that the song was performed in a shortened version as part of the Super Bowl XLVIII halftime show, only that Mars performed it and inserted the \"Shout\" bars. Because one factual component remains unestablished while the other two are established, the parent claim is partially_supported. The most affecting child assessment is gen-0."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [24], \"rationale\": \"Child gen-1 and gen-2 are supported by evidence 24, which establishes the Isley Brothers' \\\"Shout\\\" reference and the James Brown-inspired choreography. Child gen-0 is not supported: the evidence does not establish that the song was performed in a shortened version as part of the Super Bowl XLVIII halftime show, only that Mars performed it and inserted the \\\"Shout\\\" bars. Because one factual component remains unestablished while the other two are established, the parent claim is partially_supported. The most affecting child assessment is gen-0.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 700,
+      "completion_tokens": 2381,
+      "total_tokens": 3081,
+      "cost": 0.001494498,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001494498,
+        "upstream_inference_prompt_cost": 6.5898e-05,
+        "upstream_inference_completions_cost": 0.0014286
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2242,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795738476-pvqE7b7ug9uiVZCGCmxd",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 18.515,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            24
+          ],
+          "rationale": "Child gen-1 and gen-2 are supported by evidence 24, which establishes the Isley Brothers' \"Shout\" reference and the James Brown-inspired choreography. Child gen-0 is not supported: the evidence does not establish that the song was performed in a shortened version as part of the Super Bowl XLVIII halftime show, only that Mars performed it and inserted the \"Shout\" bars. Because one factual component remains unestablished while the other two are established, the parent claim is partially_supported. The most affecting child assessment is gen-0."
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [24], \"rationale\": \"Child gen-1 and gen-2 are supported by evidence 24, which establishes the Isley Brothers' \\\"Shout\\\" reference and the James Brown-inspired choreography. Child gen-0 is not supported: the evidence does not establish that the song was performed in a shortened version as part of the Super Bowl XLVIII halftime show, only that Mars performed it and inserted the \\\"Shout\\\" bars. Because one factual component remains unestablished while the other two are established, the parent claim is partially_supported. The most affecting child assessment is gen-0.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 700,
+          "completion_tokens": 2381,
+          "total_tokens": 3081,
+          "cost": 0.001494498,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 266,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001494498,
+            "upstream_inference_prompt_cost": 6.5898e-05,
+            "upstream_inference_completions_cost": 0.0014286
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2242,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795738476-pvqE7b7ug9uiVZCGCmxd",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 18.515,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    24
+  ]
+}

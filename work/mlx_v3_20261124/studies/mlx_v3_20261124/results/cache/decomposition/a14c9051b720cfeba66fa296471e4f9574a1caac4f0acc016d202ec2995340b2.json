@@ -1,0 +1,135 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02208"
+  },
+  "cache_key_hash": "a14c9051b720cfeba66fa296471e4f9574a1caac4f0acc016d202ec2995340b2",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "sc1",
+        "text": "The Grand Teton Music Festival has seen an increase in premieres and commissions in recent years.",
+        "source_span": "The Festival has seen an increase of premieres and commissions in recent years",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "context_anchor": "Claim title resolves 'The Festival' to Grand Teton Music Festival; 'recent years' has no explicit date range.",
+        "unresolved_reference": true
+      },
+      {
+        "id": "sc2",
+        "text": "Donald Runnicles is the current Music Director of the Grand Teton Music Festival.",
+        "source_span": "the current Music Director Donald Runnicles",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "context_anchor": "Claim title identifies the Festival as Grand Teton Music Festival; 'current' is relative to the claim context and has no explicit date.",
+        "unresolved_reference": true
+      },
+      {
+        "id": "sc3",
+        "text": "Donald Runnicles places importance on new works.",
+        "source_span": "the importance the current Music Director Donald Runnicles places on new works",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "context_anchor": "No unresolved pronoun in this subclaim; 'current' is handled in sc2.",
+        "unresolved_reference": false
+      },
+      {
+        "id": "sc4",
+        "text": "The increase in premieres and commissions at the Grand Teton Music Festival is due to the importance Donald Runnicles places on new works.",
+        "source_span": "The Festival has seen an increase of premieres and commissions in recent years due to the importance the current Music Director Donald Runnicles places on new works",
+        "entities_resolved": true,
+        "logical_relation": "CAUSAL",
+        "context_anchor": "Causal claim links the Festival increase to Runnicles's emphasis on new works; 'recent years' and 'current' remain temporally underspecified.",
+        "unresolved_reference": true
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "sc1",
+          "text": "The Grand Teton Music Festival has seen an increase in premieres and commissions in recent years.",
+          "source_span": "The Festival has seen an increase of premieres and commissions in recent years",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "context_anchor": "Claim title resolves 'The Festival' to Grand Teton Music Festival; 'recent years' has no explicit date range.",
+          "unresolved_reference": true
+        },
+        {
+          "id": "sc2",
+          "text": "Donald Runnicles is the current Music Director of the Grand Teton Music Festival.",
+          "source_span": "the current Music Director Donald Runnicles",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "context_anchor": "Claim title identifies the Festival as Grand Teton Music Festival; 'current' is relative to the claim context and has no explicit date.",
+          "unresolved_reference": true
+        },
+        {
+          "id": "sc3",
+          "text": "Donald Runnicles places importance on new works.",
+          "source_span": "the importance the current Music Director Donald Runnicles places on new works",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "context_anchor": "No unresolved pronoun in this subclaim; 'current' is handled in sc2.",
+          "unresolved_reference": false
+        },
+        {
+          "id": "sc4",
+          "text": "The increase in premieres and commissions at the Grand Teton Music Festival is due to the importance Donald Runnicles places on new works.",
+          "source_span": "The Festival has seen an increase of premieres and commissions in recent years due to the importance the current Music Director Donald Runnicles places on new works",
+          "entities_resolved": true,
+          "logical_relation": "CAUSAL",
+          "context_anchor": "Causal claim links the Festival increase to Runnicles's emphasis on new works; 'recent years' and 'current' remain temporally underspecified.",
+          "unresolved_reference": true
+        }
+      ]
+    },
+    "raw": "{\"subclaims\":[{\"id\":\"sc1\",\"text\":\"The Grand Teton Music Festival has seen an increase in premieres and commissions in recent years.\",\"source_span\":\"The Festival has seen an increase of premieres and commissions in recent years\",\"entities_resolved\":true,\"logical_relation\":\"SINGLE\",\"context_anchor\":\"Claim title resolves 'The Festival' to Grand Teton Music Festival; 'recent years' has no explicit date range.\",\"unresolved_reference\":true},{\"id\":\"sc2\",\"text\":\"Donald Runnicles is the current Music Director of the Grand Teton Music Festival.\",\"source_span\":\"the current Music Director Donald Runnicles\",\"entities_resolved\":true,\"logical_relation\":\"SINGLE\",\"context_anchor\":\"Claim title identifies the Festival as Grand Teton Music Festival; 'current' is relative to the claim context and has no explicit date.\",\"unresolved_reference\":true},{\"id\":\"sc3\",\"text\":\"Donald Runnicles places importance on new works.\",\"source_span\":\"the importance the current Music Director Donald Runnicles places on new works\",\"entities_resolved\":true,\"logical_relation\":\"SINGLE\",\"context_anchor\":\"No unresolved pronoun in this subclaim; 'current' is handled in sc2.\",\"unresolved_reference\":false},{\"id\":\"sc4\",\"text\":\"The increase in premieres and commissions at the Grand Teton Music Festival is due to the importance Donald Runnicles places on new works.\",\"source_span\":\"The Festival has seen an increase of premieres and commissions in recent years due to the importance the current Music Director Donald Runnicles places on new works\",\"entities_resolved\":true,\"logical_relation\":\"CAUSAL\",\"context_anchor\":\"Causal claim links the Festival increase to Runnicles's emphasis on new works; 'recent years' and 'current' remain temporally underspecified.\",\"unresolved_reference\":true}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 454,
+      "completion_tokens": 4259,
+      "total_tokens": 4713,
+      "cost": 0.000886743,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000886743,
+        "upstream_inference_prompt_cost": 2.30178e-05,
+        "upstream_inference_completions_cost": 0.0008637252
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3847,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Baidu",
+    "endpoint_id": "gen-1795620537-3TClepjDJVkieTYLLltN",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 22.838,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_qwen_openrouter_dev349",
+    "condition": "J5_judge_qwen",
+    "model": "qwen/qwen3.8-flash",
+    "parent_id": "dev03568"
+  },
+  "cache_key_hash": "acda77bad36c10212d871986f9d29dcd9ecc54f86acf688a5c71920fc9301d11",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        36,
+        34
+      ],
+      "rationale": "Evidence [36] supports that Jasmine Waltz is American and describes her as a model and actress. The shown evidence does not establish that she is from Las Vegas, Nevada; [34] only names her. The reality television personality component is also not clearly grounded in a cited evidence ID, so not all factual content in the parent claim is established."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [36, 34],\n  \"rationale\": \"Evidence [36] supports that Jasmine Waltz is American and describes her as a model and actress. The shown evidence does not establish that she is from Las Vegas, Nevada; [34] only names her. The reality television personality component is also not clearly grounded in a cited evidence ID, so not all factual content in the parent claim is established.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 557,
+      "completion_tokens": 1004,
+      "total_tokens": 1561,
+      "cost": 0.00055543,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00055543,
+        "upstream_inference_prompt_cost": 8.355e-05,
+        "upstream_inference_completions_cost": 0.00047188
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 894,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Alibaba",
+    "endpoint_id": "gen-1795737882-WIpePUFLUM3CbaqiXjCA",
+    "model": "qwen/qwen3.8-flash",
+    "latency_s": 11.991,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            36,
+            34
+          ],
+          "rationale": "Evidence [36] supports that Jasmine Waltz is American and describes her as a model and actress. The shown evidence does not establish that she is from Las Vegas, Nevada; [34] only names her. The reality television personality component is also not clearly grounded in a cited evidence ID, so not all factual content in the parent claim is established."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [36, 34],\n  \"rationale\": \"Evidence [36] supports that Jasmine Waltz is American and describes her as a model and actress. The shown evidence does not establish that she is from Las Vegas, Nevada; [34] only names her. The reality television personality component is also not clearly grounded in a cited evidence ID, so not all factual content in the parent claim is established.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 557,
+          "completion_tokens": 1004,
+          "total_tokens": 1561,
+          "cost": 0.00055543,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00055543,
+            "upstream_inference_prompt_cost": 8.355e-05,
+            "upstream_inference_completions_cost": 0.00047188
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 894,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Alibaba",
+        "endpoint_id": "gen-1795737882-WIpePUFLUM3CbaqiXjCA",
+        "model": "qwen/qwen3.8-flash",
+        "latency_s": 11.991,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    34,
+    36
+  ]
+}

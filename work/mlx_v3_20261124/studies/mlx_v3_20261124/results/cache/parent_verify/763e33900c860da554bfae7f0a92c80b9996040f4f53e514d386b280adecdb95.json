@@ -1,0 +1,77 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01868"
+  },
+  "cache_key_hash": "763e33900c860da554bfae7f0a92c80b9996040f4f53e514d386b280adecdb95",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        0,
+        81,
+        82,
+        102,
+        132
+      ],
+      "rationale": "Evidence [0], [81], [82], and [102] establish that Real Salt Lake won the 2009 MLS Cup over the Los Angeles Galaxy on penalty kicks after a 1–1 draw, and [132] places Clint Mathis in the Real Salt Lake match squad. However, the evidence does not establish that this came after 11 years in MLS or that Mathis scored the first penalty kick goal."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [0, 81, 82, 102, 132], \"rationale\": \"Evidence [0], [81], [82], and [102] establish that Real Salt Lake won the 2009 MLS Cup over the Los Angeles Galaxy on penalty kicks after a 1–1 draw, and [132] places Clint Mathis in the Real Salt Lake match squad. However, the evidence does not establish that this came after 11 years in MLS or that Mathis scored the first penalty kick goal.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 444,
+      "completion_tokens": 1154,
+      "total_tokens": 1598,
+      "cost": 0.00084822,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00084822,
+        "upstream_inference_prompt_cost": 8.658e-05,
+        "upstream_inference_completions_cost": 0.00076164
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1032,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795537580-DefuAmiiqiDlnU1jG9Qx",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.897,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    82,
+    132,
+    81,
+    102,
+    0
+  ]
+}

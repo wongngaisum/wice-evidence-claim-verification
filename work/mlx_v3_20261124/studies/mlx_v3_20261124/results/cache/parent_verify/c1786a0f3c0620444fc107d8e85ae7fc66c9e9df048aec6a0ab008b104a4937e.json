@@ -1,0 +1,163 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_citations_openrouter_dev349",
+    "condition": "J6_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04217"
+  },
+  "cache_key_hash": "c1786a0f3c0620444fc107d8e85ae7fc66c9e9df048aec6a0ab008b104a4937e",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        14,
+        23,
+        29
+      ],
+      "rationale": "The evidence supports the first component: the Devils were threatening to leave for Nashville, losing them would impose a heavy penalty, and the authority was prepared to seek a restraining order to keep the team from terminating its lease. However, the shown evidence does not establish that the state agreed to fund a renovation of the Devils' arena; it mentions an agreement in principle and efforts to keep the team, but no state funding commitment for arena renovation. Thus the parent claim is only partially supported.",
+      "audit": [
+        {
+          "component": "The state was staring at the prospect of losing the team.",
+          "status": "supported",
+          "evidence_ids": [
+            14,
+            23,
+            29
+          ]
+        },
+        {
+          "component": "The state agreed to fund a renovation of the Devils' arena.",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[14,23,29],\"rationale\":\"The evidence supports the first component: the Devils were threatening to leave for Nashville, losing them would impose a heavy penalty, and the authority was prepared to seek a restraining order to keep the team from terminating its lease. However, the shown evidence does not establish that the state agreed to fund a renovation of the Devils' arena; it mentions an agreement in principle and efforts to keep the team, but no state funding commitment for arena renovation. Thus the parent claim is only partially supported.\",\"audit\":[{\"component\":\"The state was staring at the prospect of losing the team.\",\"status\":\"supported\",\"evidence_ids\":[14,23,29]},{\"component\":\"The state agreed to fund a renovation of the Devils' arena.\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 733,
+      "completion_tokens": 653,
+      "total_tokens": 1386,
+      "cost": 0.000928492,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000928492,
+        "upstream_inference_prompt_cost": 0.000144892,
+        "upstream_inference_completions_cost": 0.0007836
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 473,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795733753-QVaecJE14DwGP0yoJHam",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.935,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            14,
+            23,
+            29
+          ],
+          "rationale": "The evidence supports the first component: the Devils were threatening to leave for Nashville, losing them would impose a heavy penalty, and the authority was prepared to seek a restraining order to keep the team from terminating its lease. However, the shown evidence does not establish that the state agreed to fund a renovation of the Devils' arena; it mentions an agreement in principle and efforts to keep the team, but no state funding commitment for arena renovation. Thus the parent claim is only partially supported.",
+          "audit": [
+            {
+              "component": "The state was staring at the prospect of losing the team.",
+              "status": "supported",
+              "evidence_ids": [
+                14,
+                23,
+                29
+              ]
+            },
+            {
+              "component": "The state agreed to fund a renovation of the Devils' arena.",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[14,23,29],\"rationale\":\"The evidence supports the first component: the Devils were threatening to leave for Nashville, losing them would impose a heavy penalty, and the authority was prepared to seek a restraining order to keep the team from terminating its lease. However, the shown evidence does not establish that the state agreed to fund a renovation of the Devils' arena; it mentions an agreement in principle and efforts to keep the team, but no state funding commitment for arena renovation. Thus the parent claim is only partially supported.\",\"audit\":[{\"component\":\"The state was staring at the prospect of losing the team.\",\"status\":\"supported\",\"evidence_ids\":[14,23,29]},{\"component\":\"The state agreed to fund a renovation of the Devils' arena.\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 733,
+          "completion_tokens": 653,
+          "total_tokens": 1386,
+          "cost": 0.000928492,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000928492,
+            "upstream_inference_prompt_cost": 0.000144892,
+            "upstream_inference_completions_cost": 0.0007836
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 473,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "BaseTen",
+        "endpoint_id": "gen-1795733753-QVaecJE14DwGP0yoJHam",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.935,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    14,
+    23,
+    29
+  ]
+}

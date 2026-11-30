@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J2_openrouter_dev349",
+    "condition": "J2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04156"
+  },
+  "cache_key_hash": "8eea4346a54b0e60a087ca2a53df84cc279edec7bd2bf82ee48b813f88ba9cce",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        42
+      ],
+      "rationale": "The only shown evidence [42] does not mention the Office identifying eight priority countries or list the specified countries. Therefore, the parent claim is not established by the supplied evidence."
+    },
+    "raw": "{\"label\":\"not_supported\",\"evidence_ids\":[42],\"rationale\":\"The only shown evidence [42] does not mention the Office identifying eight priority countries or list the specified countries. Therefore, the parent claim is not established by the supplied evidence.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 423,
+      "completion_tokens": 421,
+      "total_tokens": 844,
+      "cost": 0.000360345,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000360345,
+        "upstream_inference_prompt_cost": 8.2485e-05,
+        "upstream_inference_completions_cost": 0.00027786
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 368,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795707460-BjqzfRNbyC3l6mkO6Uhg",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.073,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            42
+          ],
+          "rationale": "The only shown evidence [42] does not mention the Office identifying eight priority countries or list the specified countries. Therefore, the parent claim is not established by the supplied evidence."
+        },
+        "raw": "{\"label\":\"not_supported\",\"evidence_ids\":[42],\"rationale\":\"The only shown evidence [42] does not mention the Office identifying eight priority countries or list the specified countries. Therefore, the parent claim is not established by the supplied evidence.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 423,
+          "completion_tokens": 421,
+          "total_tokens": 844,
+          "cost": 0.000360345,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000360345,
+            "upstream_inference_prompt_cost": 8.2485e-05,
+            "upstream_inference_completions_cost": 0.00027786
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 368,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795707460-BjqzfRNbyC3l6mkO6Uhg",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.073,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    42
+  ]
+}

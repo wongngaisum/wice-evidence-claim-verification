@@ -1,0 +1,76 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02271"
+  },
+  "cache_key_hash": "ddd99a9563f59e1c5004954bec0323e03e735df1443e8e3146d7381a82f4b80a",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "In the 2014 Wisconsin gubernatorial campaign in which Scott Walker faced Democrat Mary Burke, the polling was close through most of that campaign.",
+        "source_span": "The polling through most of the race was close",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "In the 2014 Wisconsin gubernatorial campaign in which Scott Walker faced Democrat Mary Burke, the polling was close through most of that campaign.",
+          "source_span": "The polling through most of the race was close",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n\"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"In the 2014 Wisconsin gubernatorial campaign in which Scott Walker faced Democrat Mary Burke, the polling was close through most of that campaign.\"\n    , \"source_span\": \"The polling through most of the race was close\"\n    , \"entities_resolved\": \n      \ttrue\n    , \"logical_relation\": \n      \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 204,
+      "completion_tokens": 4182,
+      "total_tokens": 4386,
+      "cost": 0.002530212,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002530212,
+        "upstream_inference_prompt_cost": 2.1012e-05,
+        "upstream_inference_completions_cost": 0.0025092
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4077,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795620893-c7D1TLdEV2dd0RrznsUg",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 24.154,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

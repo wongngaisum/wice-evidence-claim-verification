@@ -1,0 +1,75 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04389"
+  },
+  "cache_key_hash": "ce89e4d68b8b82f99cb338ef94ccc1f8430866fd8b5c8c132c4540a6e1f6bbc1",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        23,
+        24,
+        92
+      ],
+      "rationale": "Evidence [24] supports the title and that the biography was published by December following the August 1865 event in [23]. However, it does not fully establish publication exactly in December 1865, and [92] mentions the Lincoln assassination without providing its date, so the 'within a year' relation is not established by the supplied evidence."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [23, 24, 92], \"rationale\": \"Evidence [24] supports the title and that the biography was published by December following the August 1865 event in [23]. However, it does not fully establish publication exactly in December 1865, and [92] mentions the Lincoln assassination without providing its date, so the 'within a year' relation is not established by the supplied evidence.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 370,
+      "completion_tokens": 2046,
+      "total_tokens": 2416,
+      "cost": 0.00148316,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00148316,
+        "upstream_inference_prompt_cost": 5.096e-05,
+        "upstream_inference_completions_cost": 0.0014322
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1945,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795540222-RwRUJal9qQDZcGxzKNGh",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 13.443,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    23,
+    24,
+    4,
+    37,
+    92
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00398"
+  },
+  "cache_key_hash": "db623cc07ef0a2b932acf09e23b881de0d51f77b2872cbc823e6c94a0a4d4c5f",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [],
+      "rationale": "The supplied evidence mentions waivers of other players (James Cowser, Cheevers, and Townsend) but does not identify the claim's subject, provide the date November 5, 2018, or mention any re-signing to a practice squad. Therefore, the claim is not established by the shown evidence.",
+      "audit": [
+        {
+          "component": "He was waived on November 5, 2018",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "He was re-signed to the practice squad",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [], \"rationale\": \"The supplied evidence mentions waivers of other players (James Cowser, Cheevers, and Townsend) but does not identify the claim's subject, provide the date November 5, 2018, or mention any re-signing to a practice squad. Therefore, the claim is not established by the shown evidence.\", \"audit\": [{\"component\": \"He was waived on November 5, 2018\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"He was re-signed to the practice squad\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 843,
+      "completion_tokens": 1817,
+      "total_tokens": 2660,
+      "cost": 0.001129038,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 596,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001129038,
+        "upstream_inference_prompt_cost": 3.8838e-05,
+        "upstream_inference_completions_cost": 0.0010902
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1669,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795527671-cO5BUCw2cYlXAJPB95IX",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 23.512,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    23,
+    29,
+    42,
+    51,
+    28
+  ]
+}

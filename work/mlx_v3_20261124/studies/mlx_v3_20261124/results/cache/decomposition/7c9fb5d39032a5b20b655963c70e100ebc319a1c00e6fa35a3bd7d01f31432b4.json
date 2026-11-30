@@ -1,0 +1,117 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02670"
+  },
+  "cache_key_hash": "7c9fb5d39032a5b20b655963c70e100ebc319a1c00e6fa35a3bd7d01f31432b4",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "Dulles International Airport air traffic controllers initially thought American Airlines Flight 77 was a military fighter.",
+        "source_span": "we all thought in the radar room, all of us experienced air traffic controllers, that that was a military plane.",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "Danielle O'Brien, air traffic controller at Dulles International Airport[34]"
+      },
+      {
+        "id": "c2",
+        "text": "The Dulles International Airport air traffic controllers' initial belief that American Airlines Flight 77 was a military fighter was due to the aircraft's high speed.",
+        "source_span": "The speed ... we all thought in the radar room, all of us experienced air traffic controllers, that that was a military plane.",
+        "entities_resolved": true,
+        "logical_relation": "CAUSAL",
+        "unresolved_reference": false,
+        "context_anchor": "Danielle O'Brien, air traffic controller at Dulles International Airport[34]"
+      },
+      {
+        "id": "c3",
+        "text": "The Dulles International Airport air traffic controllers' initial belief that American Airlines Flight 77 was a military fighter was due to the aircraft's maneuvering.",
+        "source_span": "the maneuverability, the way that he turned ... we all thought in the radar room, all of us experienced air traffic controllers, that that was a military plane.",
+        "entities_resolved": true,
+        "logical_relation": "CAUSAL",
+        "unresolved_reference": false,
+        "context_anchor": "Danielle O'Brien, air traffic controller at Dulles International Airport[34]"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "Dulles International Airport air traffic controllers initially thought American Airlines Flight 77 was a military fighter.",
+          "source_span": "we all thought in the radar room, all of us experienced air traffic controllers, that that was a military plane.",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "Danielle O'Brien, air traffic controller at Dulles International Airport[34]"
+        },
+        {
+          "id": "c2",
+          "text": "The Dulles International Airport air traffic controllers' initial belief that American Airlines Flight 77 was a military fighter was due to the aircraft's high speed.",
+          "source_span": "The speed ... we all thought in the radar room, all of us experienced air traffic controllers, that that was a military plane.",
+          "entities_resolved": true,
+          "logical_relation": "CAUSAL",
+          "unresolved_reference": false,
+          "context_anchor": "Danielle O'Brien, air traffic controller at Dulles International Airport[34]"
+        },
+        {
+          "id": "c3",
+          "text": "The Dulles International Airport air traffic controllers' initial belief that American Airlines Flight 77 was a military fighter was due to the aircraft's maneuvering.",
+          "source_span": "the maneuverability, the way that he turned ... we all thought in the radar room, all of us experienced air traffic controllers, that that was a military plane.",
+          "entities_resolved": true,
+          "logical_relation": "CAUSAL",
+          "unresolved_reference": false,
+          "context_anchor": "Danielle O'Brien, air traffic controller at Dulles International Airport[34]"
+        }
+      ]
+    },
+    "raw": "{\"subclaims\":[{\"id\":\"c1\",\"text\":\"Dulles International Airport air traffic controllers initially thought American Airlines Flight 77 was a military fighter.\",\"source_span\":\"we all thought in the radar room, all of us experienced air traffic controllers, that that was a military plane.\",\"entities_resolved\":true,\"logical_relation\":\"SINGLE\",\"unresolved_reference\":false,\"context_anchor\":\"Danielle O'Brien, air traffic controller at Dulles International Airport[34]\"},{\"id\":\"c2\",\"text\":\"The Dulles International Airport air traffic controllers' initial belief that American Airlines Flight 77 was a military fighter was due to the aircraft's high speed.\",\"source_span\":\"The speed ... we all thought in the radar room, all of us experienced air traffic controllers, that that was a military plane.\",\"entities_resolved\":true,\"logical_relation\":\"CAUSAL\",\"unresolved_reference\":false,\"context_anchor\":\"Danielle O'Brien, air traffic controller at Dulles International Airport[34]\"},{\"id\":\"c3\",\"text\":\"The Dulles International Airport air traffic controllers' initial belief that American Airlines Flight 77 was a military fighter was due to the aircraft's maneuvering.\",\"source_span\":\"the maneuverability, the way that he turned ... we all thought in the radar room, all of us experienced air traffic controllers, that that was a military plane.\",\"entities_resolved\":true,\"logical_relation\":\"CAUSAL\",\"unresolved_reference\":false,\"context_anchor\":\"Danielle O'Brien, air traffic controller at Dulles International Airport[34]\"}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 478,
+      "completion_tokens": 5683,
+      "total_tokens": 6161,
+      "cost": 0.003460332,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 144,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003460332,
+        "upstream_inference_prompt_cost": 5.0532e-05,
+        "upstream_inference_completions_cost": 0.0034098
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5342,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795537449-P7VqiufrBWpeFjj9NNVJ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 40.355,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

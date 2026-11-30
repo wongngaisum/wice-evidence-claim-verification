@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00932"
+  },
+  "cache_key_hash": "a916b229429f3e607b8f36cc6b30785644b93e1f7a3ad6bd114a8cdda92cfcbe",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        0,
+        10,
+        12,
+        13
+      ],
+      "rationale": "The evidence establishes that Variety reported Rihanna would create/make a concept album for the DreamWorks Animation film 'Home' ([0], [10], [12]), and that she would also perform new songs in the film ([13]). However, it does not establish the claim's 2014 reporting date, her voice role, or the March 23, 2015 release date; [12] instead says the film was out in theaters in November.",
+      "audit": [
+        {
+          "component": "Variety reported Rihanna created/made a concept album for the film",
+          "status": "supported",
+          "evidence_ids": [
+            0,
+            10,
+            12
+          ]
+        },
+        {
+          "component": "Report occurred in 2014",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Rihanna had a voice role in the film",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Film was released on March 23, 2015",
+          "status": "not_supported",
+          "evidence_ids": [
+            12
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[0,10,12,13],\"rationale\":\"The evidence establishes that Variety reported Rihanna would create/make a concept album for the DreamWorks Animation film 'Home' ([0], [10], [12]), and that she would also perform new songs in the film ([13]). However, it does not establish the claim's 2014 reporting date, her voice role, or the March 23, 2015 release date; [12] instead says the film was out in theaters in November.\",\"audit\":[{\"component\":\"Variety reported Rihanna created/made a concept album for the film\",\"status\":\"supported\",\"evidence_ids\":[0,10,12]},{\"component\":\"Report occurred in 2014\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"Rihanna had a voice role in the film\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"Film was released on March 23, 2015\",\"status\":\"not_supported\",\"evidence_ids\":[12]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 538,
+      "completion_tokens": 1525,
+      "total_tokens": 2063,
+      "cost": 0.000961596,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 232,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000961596,
+        "upstream_inference_prompt_cost": 4.6596e-05,
+        "upstream_inference_completions_cost": 0.000915
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1300,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795524263-iFn9gIeVuiehiEbL3cav",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 13.913,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    12,
+    10,
+    0,
+    13,
+    39
+  ]
+}

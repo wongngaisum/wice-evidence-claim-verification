@@ -1,0 +1,76 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train05498"
+  },
+  "cache_key_hash": "e683cddb42d9544e37e0177c694bd2fcc92dad736fb57d216fd8c9c48d076266",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "As of January 2018, India has become member of Wassenaar Arrangement.",
+        "source_span": "As of January 2018, India has become member of Wassenaar Arrangement",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "As of January 2018, India has become member of Wassenaar Arrangement.",
+          "source_span": "As of January 2018, India has become member of Wassenaar Arrangement",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\":  \"As of January 2018, India has become member of Wassenaar Arrangement.\",\n      \"source_span\":  \"As of January 2018, India has become member of Wassenaar Arrangement\"\n    ,\n      \"entities_resolved\":  false\n    ,\n      \"logical_relation\":  \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 116,
+      "completion_tokens": 8700,
+      "total_tokens": 8816,
+      "cost": 0.005231948,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005231948,
+        "upstream_inference_prompt_cost": 1.1948e-05,
+        "upstream_inference_completions_cost": 0.00522
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8597,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795858282-oxm0oL4FxRy8syZgzBVj",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 42.631,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

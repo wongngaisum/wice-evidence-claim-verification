@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00866"
+  },
+  "cache_key_hash": "847e18a9220da2ea5a91761b28933c77e9db0758f62c7e78732618d80ef8cad8",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        2,
+        8,
+        29
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [8] identifies APC's third album as eMOTIVe, and [29] states it hits stores on Election Day, November 2. With [2] placing the article in 2004, the release date of November 2, 2004 is supported. However, the supplied evidence only says 'Election Day' and does not explicitly establish that this was the U.S. Presidential Election Day, so that specific component is not fully supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [2, 8, 29],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [8] identifies APC's third album as eMOTIVe, and [29] states it hits stores on Election Day, November 2. With [2] placing the article in 2004, the release date of November 2, 2004 is supported. However, the supplied evidence only says 'Election Day' and does not explicitly establish that this was the U.S. Presidential Election Day, so that specific component is not fully supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 487,
+      "completion_tokens": 6137,
+      "total_tokens": 6624,
+      "cost": 0.004058796,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004058796,
+        "upstream_inference_prompt_cost": 6.9746e-05,
+        "upstream_inference_completions_cost": 0.00398905
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6009,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733268-f6CDNbxxt4txer3VQETu",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 18.769,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            2,
+            8,
+            29
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [8] identifies APC's third album as eMOTIVe, and [29] states it hits stores on Election Day, November 2. With [2] placing the article in 2004, the release date of November 2, 2004 is supported. However, the supplied evidence only says 'Election Day' and does not explicitly establish that this was the U.S. Presidential Election Day, so that specific component is not fully supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [2, 8, 29],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [8] identifies APC's third album as eMOTIVe, and [29] states it hits stores on Election Day, November 2. With [2] placing the article in 2004, the release date of November 2, 2004 is supported. However, the supplied evidence only says 'Election Day' and does not explicitly establish that this was the U.S. Presidential Election Day, so that specific component is not fully supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 487,
+          "completion_tokens": 6137,
+          "total_tokens": 6624,
+          "cost": 0.004058796,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.004058796,
+            "upstream_inference_prompt_cost": 6.9746e-05,
+            "upstream_inference_completions_cost": 0.00398905
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 6009,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795733268-f6CDNbxxt4txer3VQETu",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 18.769,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    2,
+    8,
+    29
+  ]
+}

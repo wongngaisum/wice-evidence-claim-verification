@@ -1,0 +1,201 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_off_openrouter_confirmation200",
+    "condition": "L2_off",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train33341"
+  },
+  "cache_key_hash": "e5f562b80768113db7004d97be637f23f04bb1b1fad42db22978fed16e566b54",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        11,
+        15,
+        23
+      ],
+      "rationale": "Evidence [15] establishes that the WikiLeaks email release led Chairwoman Debbie Wasserman Schultz to announce her resignation. Evidence [11] establishes that Chief Executive Amy Dacey, Chief Financial Officer Brad Marshall, and Communications Director Luis Miranda would leave the DNC. Evidence [23] links the WikiLeaks release to Dacey's implication, supporting the causal connection for the departures. Together, the cited evidence establishes all factual content of the claim.",
+      "audit": [
+        {
+          "component": "WikiLeaks releases led to Debbie Wasserman Schultz's resignation",
+          "status": "supported",
+          "evidence_ids": [
+            15
+          ]
+        },
+        {
+          "component": "WikiLeaks releases led to Luis Miranda's resignation/departure",
+          "status": "supported",
+          "evidence_ids": [
+            11,
+            23
+          ]
+        },
+        {
+          "component": "WikiLeaks releases led to Brad Marshall's resignation/departure",
+          "status": "supported",
+          "evidence_ids": [
+            11,
+            23
+          ]
+        },
+        {
+          "component": "WikiLeaks releases led to Amy Dacey's resignation/departure",
+          "status": "supported",
+          "evidence_ids": [
+            11,
+            23
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [11, 15, 23], \"rationale\": \"Evidence [15] establishes that the WikiLeaks email release led Chairwoman Debbie Wasserman Schultz to announce her resignation. Evidence [11] establishes that Chief Executive Amy Dacey, Chief Financial Officer Brad Marshall, and Communications Director Luis Miranda would leave the DNC. Evidence [23] links the WikiLeaks release to Dacey's implication, supporting the causal connection for the departures. Together, the cited evidence establishes all factual content of the claim.\", \"audit\": [{\"component\": \"WikiLeaks releases led to Debbie Wasserman Schultz's resignation\", \"status\": \"supported\", \"evidence_ids\": [15]}, {\"component\": \"WikiLeaks releases led to Luis Miranda's resignation/departure\", \"status\": \"supported\", \"evidence_ids\": [11, 23]}, {\"component\": \"WikiLeaks releases led to Brad Marshall's resignation/departure\", \"status\": \"supported\", \"evidence_ids\": [11, 23]}, {\"component\": \"WikiLeaks releases led to Amy Dacey's resignation/departure\", \"status\": \"supported\", \"evidence_ids\": [11, 23]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 540,
+      "completion_tokens": 262,
+      "total_tokens": 802,
+      "cost": 0.000207624,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 208,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000207624,
+        "upstream_inference_prompt_cost": 5.0424e-05,
+        "upstream_inference_completions_cost": 0.0001572
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795864105-VTIkihOuevVSnB0ZVB3z",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.305,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": "none",
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "reasoning",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            11,
+            15,
+            23
+          ],
+          "rationale": "Evidence [15] establishes that the WikiLeaks email release led Chairwoman Debbie Wasserman Schultz to announce her resignation. Evidence [11] establishes that Chief Executive Amy Dacey, Chief Financial Officer Brad Marshall, and Communications Director Luis Miranda would leave the DNC. Evidence [23] links the WikiLeaks release to Dacey's implication, supporting the causal connection for the departures. Together, the cited evidence establishes all factual content of the claim.",
+          "audit": [
+            {
+              "component": "WikiLeaks releases led to Debbie Wasserman Schultz's resignation",
+              "status": "supported",
+              "evidence_ids": [
+                15
+              ]
+            },
+            {
+              "component": "WikiLeaks releases led to Luis Miranda's resignation/departure",
+              "status": "supported",
+              "evidence_ids": [
+                11,
+                23
+              ]
+            },
+            {
+              "component": "WikiLeaks releases led to Brad Marshall's resignation/departure",
+              "status": "supported",
+              "evidence_ids": [
+                11,
+                23
+              ]
+            },
+            {
+              "component": "WikiLeaks releases led to Amy Dacey's resignation/departure",
+              "status": "supported",
+              "evidence_ids": [
+                11,
+                23
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"supported\", \"evidence_ids\": [11, 15, 23], \"rationale\": \"Evidence [15] establishes that the WikiLeaks email release led Chairwoman Debbie Wasserman Schultz to announce her resignation. Evidence [11] establishes that Chief Executive Amy Dacey, Chief Financial Officer Brad Marshall, and Communications Director Luis Miranda would leave the DNC. Evidence [23] links the WikiLeaks release to Dacey's implication, supporting the causal connection for the departures. Together, the cited evidence establishes all factual content of the claim.\", \"audit\": [{\"component\": \"WikiLeaks releases led to Debbie Wasserman Schultz's resignation\", \"status\": \"supported\", \"evidence_ids\": [15]}, {\"component\": \"WikiLeaks releases led to Luis Miranda's resignation/departure\", \"status\": \"supported\", \"evidence_ids\": [11, 23]}, {\"component\": \"WikiLeaks releases led to Brad Marshall's resignation/departure\", \"status\": \"supported\", \"evidence_ids\": [11, 23]}, {\"component\": \"WikiLeaks releases led to Amy Dacey's resignation/departure\", \"status\": \"supported\", \"evidence_ids\": [11, 23]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 540,
+          "completion_tokens": 262,
+          "total_tokens": 802,
+          "cost": 0.000207624,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 208,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000207624,
+            "upstream_inference_prompt_cost": 5.0424e-05,
+            "upstream_inference_completions_cost": 0.0001572
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795864105-VTIkihOuevVSnB0ZVB3z",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.305,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": "none",
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "reasoning",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    11,
+    15,
+    21,
+    23,
+    25
+  ]
+}

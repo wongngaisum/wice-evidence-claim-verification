@@ -1,0 +1,83 @@
+{
+  "cache_key": {
+    "experiment_id": "L3_openrouter_dev349",
+    "condition": "L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01908"
+  },
+  "cache_key_hash": "d577d07fa0eb15430f8c93276c37a04202c5fcfbae6bbddf8498a97dcbad30d2",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        43,
+        84
+      ],
+      "rationale": "Evidence [43] supports that Ms. Adams was making her New York stage debut, but the 13-year theater absence statement in [84] is attributed to Ms. Murphy, not Ms. Adams. Thus only part of the claim is established."
+    },
+    "raw": "{ \"label\": \"partially_supported\"\t\t, \"evidence_ids\": [43, 84]\t\t, \"rationale\": \"Evidence [43] supports that Ms. Adams was making her New York stage debut, but the 13-year theater absence statement in [84] is attributed to Ms. Murphy, not Ms. Adams. Thus only part of the claim is established.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 663,
+      "completion_tokens": 5350,
+      "total_tokens": 6013,
+      "cost": 0.00275456,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00275456,
+        "upstream_inference_prompt_cost": 7.956e-05,
+        "upstream_inference_completions_cost": 0.002675
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5363,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795533365-DzKefaxFUqaduXFLw8NB",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 34.664,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    83,
+    84,
+    85,
+    42,
+    43,
+    44,
+    81,
+    82,
+    26,
+    27,
+    28,
+    30,
+    31,
+    32
+  ]
+}

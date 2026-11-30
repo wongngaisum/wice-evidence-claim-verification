@@ -1,0 +1,139 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_L3_openrouter_dev349",
+    "condition": "J6_L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00217"
+  },
+  "cache_key_hash": "efbb56d2a298bfc9e6d0574fd37aee8c236cdcb9ab14992fad8344a00ffa8f9a",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence establishes a $25 million additional financing and that Glynn Capital, Scott Cook, and Sound Ventures joined a new round, while A16z and Thrive Capital were involved in later financing. However, it does not establish that this was a Series B round in October 2015; it instead describes the Series B as a $15 million round led by Andreessen Horowitz. It also does not support 8VC or Sway Ventures. Thus only some components of the parent claim are supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [6, 7, 8, 9, 10],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The evidence establishes a $25 million additional financing and that Glynn Capital, Scott Cook, and Sound Ventures joined a new round, while A16z and Thrive Capital were involved in later financing. However, it does not establish that this was a Series B round in October 2015; it instead describes the Series B as a $15 million round led by Andreessen Horowitz. It also does not support 8VC or Sway Ventures. Thus only some components of the parent claim are supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1045,
+      "completion_tokens": 2793,
+      "total_tokens": 3838,
+      "cost": 0.001968432,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001968432,
+        "upstream_inference_prompt_cost": 0.000152982,
+        "upstream_inference_completions_cost": 0.00181545
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2652,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795735329-PiuT1ehh5UhM0JqP3Ybj",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.823,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "label": "partially_supported",
+          "rationale": "The evidence establishes a $25 million additional financing and that Glynn Capital, Scott Cook, and Sound Ventures joined a new round, while A16z and Thrive Capital were involved in later financing. However, it does not establish that this was a Series B round in October 2015; it instead describes the Series B as a $15 million round led by Andreessen Horowitz. It also does not support 8VC or Sway Ventures. Thus only some components of the parent claim are supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [6, 7, 8, 9, 10],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The evidence establishes a $25 million additional financing and that Glynn Capital, Scott Cook, and Sound Ventures joined a new round, while A16z and Thrive Capital were involved in later financing. However, it does not establish that this was a Series B round in October 2015; it instead describes the Series B as a $15 million round led by Andreessen Horowitz. It also does not support 8VC or Sway Ventures. Thus only some components of the parent claim are supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 1045,
+          "completion_tokens": 2793,
+          "total_tokens": 3838,
+          "cost": 0.001968432,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001968432,
+            "upstream_inference_prompt_cost": 0.000152982,
+            "upstream_inference_completions_cost": 0.00181545
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2652,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795735329-PiuT1ehh5UhM0JqP3Ybj",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 8.823,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    9,
+    10,
+    11,
+    7,
+    8,
+    5,
+    6
+  ]
+}

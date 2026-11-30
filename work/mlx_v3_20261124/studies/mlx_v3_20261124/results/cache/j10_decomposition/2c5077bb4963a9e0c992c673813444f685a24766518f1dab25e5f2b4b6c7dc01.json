@@ -1,0 +1,137 @@
+{
+  "parent_id": "dev03965",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "prompt": "Decompose the original claim into a minimal set of independently verifiable statements that together preserve its entire meaning. Work from the claim alone. Never add facts. In each subclaim's text, keep the original relation explicit, including its arguments, direction, polarity, modality, attribution and scope. A relation tag alone is insufficient.\nFor a causal statement, retain the asserted link from cause to effect in one statement. Separate statements that its endpoints occurred do not cover the causal assertion. For temporal statements, keep the events and their ordering, duration, or date anchor together. Do not infer a date that the claim leaves unspecified. For conditionals, retain the antecedent and consequent together and preserve distinctions such as \"if\", \"only if\", and \"unless\". Do not assert either side as an unconditional fact. Preserve disjunctions and negation as written. Do not invent any causal, temporal or conditional link in a claim that lacks it.\nSplit independent facts where useful. If splitting would weaken or change a relation, keep the linked clause intact, even if the result is one unit. Give each unit a logical_relation tag and a verbatim, contiguous source_span from the parent. Recheck that the units jointly cover the original claim before returning JSON.\n\nCLAIM: It was shown on 18 October 2018 as part of the 2018 BFI London Film Festival and given a limited cinema release on 9 November 2018, with a DVD and digital release on 12 November.",
+  "response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "It was shown on 18 October 2018 as part of the 2018 BFI London Film Festival.",
+          "source_span": "It was shown on 18 October 2018 as part of the 2018 BFI London Film Festival",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL",
+          "context_anchor": "2018 BFI London Film Festival"
+        },
+        {
+          "id": "2",
+          "text": "It was given a limited cinema release on 9 November 2018, with a DVD and digital release on 12 November.",
+          "source_span": "and given a limited cinema release on 9 November 2018, with a DVD and digital release on 12 November",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL",
+          "context_anchor": "limited cinema release on 9 November 2018; DVD and digital release on 12 November"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"It was shown on 18 October 2018 as part of the 2018 BFI London Film Festival.\",\n      \"source_span\": \"It was shown on 18 October 2018 as part of the 2018 BFI London Film Festival\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"TEMPORAL\",\n      \"context_anchor\": \"2018 BFI London Film Festival\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"It was given a limited cinema release on 9 November 2018, with a DVD and digital release on 12 November.\",\n      \"source_span\": \"and given a limited cinema release on 9 November 2018, with a DVD and digital release on 12 November\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"TEMPORAL\",\n      \"context_anchor\": \"limited cinema release on 9 November 2018; DVD and digital release on 12 November\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 332,
+      "completion_tokens": 9417,
+      "total_tokens": 9749,
+      "cost": 0.00474834,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00474834,
+        "upstream_inference_prompt_cost": 3.984e-05,
+        "upstream_inference_completions_cost": 0.0047085
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9647,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795763651-WIi8CCfQ9v0oD2ytpFPb",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 63.297,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "hierarchical_call_log": [
+      {
+        "phase": "initial",
+        "response": {
+          "parsed": {
+            "subclaims": [
+              {
+                "id": "1",
+                "text": "It was shown on 18 October 2018 as part of the 2018 BFI London Film Festival.",
+                "source_span": "It was shown on 18 October 2018 as part of the 2018 BFI London Film Festival",
+                "entities_resolved": false,
+                "logical_relation": "TEMPORAL",
+                "context_anchor": "2018 BFI London Film Festival"
+              },
+              {
+                "id": "2",
+                "text": "It was given a limited cinema release on 9 November 2018, with a DVD and digital release on 12 November.",
+                "source_span": "and given a limited cinema release on 9 November 2018, with a DVD and digital release on 12 November",
+                "entities_resolved": false,
+                "logical_relation": "TEMPORAL",
+                "context_anchor": "limited cinema release on 9 November 2018; DVD and digital release on 12 November"
+              }
+            ]
+          },
+          "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"It was shown on 18 October 2018 as part of the 2018 BFI London Film Festival.\",\n      \"source_span\": \"It was shown on 18 October 2018 as part of the 2018 BFI London Film Festival\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"TEMPORAL\",\n      \"context_anchor\": \"2018 BFI London Film Festival\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"It was given a limited cinema release on 9 November 2018, with a DVD and digital release on 12 November.\",\n      \"source_span\": \"and given a limited cinema release on 9 November 2018, with a DVD and digital release on 12 November\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"TEMPORAL\",\n      \"context_anchor\": \"limited cinema release on 9 November 2018; DVD and digital release on 12 November\"\n    }\n  ]\n}",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 332,
+            "completion_tokens": 9417,
+            "total_tokens": 9749,
+            "cost": 0.00474834,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": 0.00474834,
+              "upstream_inference_prompt_cost": 3.984e-05,
+              "upstream_inference_completions_cost": 0.0047085
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 9647,
+              "image_tokens": 0,
+              "audio_tokens": 0
+            }
+          },
+          "provider": "Relace",
+          "endpoint_id": "gen-1795763651-WIi8CCfQ9v0oD2ytpFPb",
+          "model": "deepseek/deepseek-v4.1-flash",
+          "latency_s": 63.297,
+          "validation_error": null,
+          "request_max_tokens": 16384,
+          "reasoning_effort": null,
+          "request_body_keys": [
+            "max_tokens",
+            "messages",
+            "model",
+            "provider",
+            "response_format",
+            "temperature"
+          ]
+        }
+      }
+    ],
+    "attempt_count": 1
+  },
+  "errors": [],
+  "success": true
+}

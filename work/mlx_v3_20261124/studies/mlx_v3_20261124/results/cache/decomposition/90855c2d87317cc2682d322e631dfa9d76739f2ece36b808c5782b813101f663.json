@@ -1,0 +1,98 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00219"
+  },
+  "cache_key_hash": "90855c2d87317cc2682d322e631dfa9d76739f2ece36b808c5782b813101f663",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "The film Contagion was a commercial success.",
+        "source_span": "\"Contagion\" was a commercial success",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false,
+        "context_anchor": "Contagion (film)"
+      },
+      {
+        "id": "c2",
+        "text": "David Denby of The New Yorker praised Kate Winslet for capturing the essence of an exasperated woman in her performance in Contagion.",
+        "source_span": "David Denby of \"The New Yorker\" praised Winslet for capturing the essence of an exasperated woman",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false,
+        "context_anchor": "Kate Winslet; Contagion"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "The film Contagion was a commercial success.",
+          "source_span": "\"Contagion\" was a commercial success",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false,
+          "context_anchor": "Contagion (film)"
+        },
+        {
+          "id": "c2",
+          "text": "David Denby of The New Yorker praised Kate Winslet for capturing the essence of an exasperated woman in her performance in Contagion.",
+          "source_span": "David Denby of \"The New Yorker\" praised Winslet for capturing the essence of an exasperated woman",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false,
+          "context_anchor": "Kate Winslet; Contagion"
+        }
+      ]
+    },
+    "raw": "{\"subclaims\":[{\"id\":\"c1\",\"text\":\"The film Contagion was a commercial success.\",\"source_span\":\"\\\"Contagion\\\" was a commercial success\",\"entities_resolved\":true,\"logical_relation\":\"CONJUNCTION\",\"unresolved_reference\":false,\"context_anchor\":\"Contagion (film)\"},{\"id\":\"c2\",\"text\":\"David Denby of The New Yorker praised Kate Winslet for capturing the essence of an exasperated woman in her performance in Contagion.\",\"source_span\":\"David Denby of \\\"The New Yorker\\\" praised Winslet for capturing the essence of an exasperated woman\",\"entities_resolved\":true,\"logical_relation\":\"CONJUNCTION\",\"unresolved_reference\":false,\"context_anchor\":\"Kate Winslet; Contagion\"}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 581,
+      "completion_tokens": 5336,
+      "total_tokens": 5917,
+      "cost": 0.0065775,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0065775,
+        "upstream_inference_prompt_cost": 0.0001743,
+        "upstream_inference_completions_cost": 0.0064032
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5164,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795613971-kEvZZkl7jGfrtUTrXy4Q",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.551,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

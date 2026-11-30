@@ -1,0 +1,106 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03583"
+  },
+  "cache_key_hash": "075f66d88f114192400b903e587397398165374360f8542abd022e0f97fe7f88",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        129,
+        128,
+        59
+      ],
+      "rationale": "Evidence shows a comedian joked about Spice Girls [129] and names Peter Kay [128], plus Hyde Park acts [59], but never links Peter Kay to introducing The Who at Hyde Park.",
+      "audit": [
+        {
+          "component": "Hyde Park concert",
+          "status": "supported",
+          "evidence_ids": [
+            59,
+            29,
+            119
+          ]
+        },
+        {
+          "component": "British comedian Peter Kay",
+          "status": "partially_supported",
+          "evidence_ids": [
+            128,
+            129
+          ]
+        },
+        {
+          "component": "jokingly introduced the Spice Girls",
+          "status": "partially_supported",
+          "evidence_ids": [
+            129
+          ]
+        },
+        {
+          "component": "while introducing The Who",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [129, 128, 59], \"rationale\": \"Evidence shows a comedian joked about Spice Girls [129] and names Peter Kay [128], plus Hyde Park acts [59], but never links Peter Kay to introducing The Who at Hyde Park.\", \"audit\": [ { \"component\": \"Hyde Park concert\", \"status\": \"supported\", \"evidence_ids\": [59, 29, 119] }, { \"component\": \"British comedian Peter Kay\", \"status\": \"partially_supported\", \"evidence_ids\": [128, 129] }, { \"component\": \"jokingly introduced the Spice Girls\", \"status\": \"partially_supported\", \"evidence_ids\": [129] }, { \"component\": \"while introducing The Who\", \"status\": \"not_supported\", \"evidence_ids\": [] } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 350,
+      "completion_tokens": 5455,
+      "total_tokens": 5805,
+      "cost": 0.00386546,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00386546,
+        "upstream_inference_prompt_cost": 4.696e-05,
+        "upstream_inference_completions_cost": 0.0038185
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5264,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795534716-xvyC709pzfDoRouwxxX8",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 32.767,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    129,
+    128,
+    59,
+    119,
+    29
+  ]
+}

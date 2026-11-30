@@ -1,0 +1,105 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02746"
+  },
+  "cache_key_hash": "6d1ae7e92f5911ce0a072599143761bc55b6481d359bd6b851ea32cfd4ece091",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "In March he won the Candidates Tournament 2018 with a score of 9/14.",
+        "text": "In March he won the Candidates Tournament 2018 with a score of 9/14.",
+        "source_span": "In March he won the Candidates Tournament 2018 with a score of 9/14",
+        "entities_resolved": false,
+        "logical_relation": "CAUSAL"
+      },
+      {
+        "id": "Thus he won the right to challenge Magnus Carlsen in the World Chess Championship 2018.",
+        "text": "Thus he won the right to challenge Magnus Carlsen in the World Chess Championship 2018.",
+        "source_span": "he won the Candidates Tournament 2018 with a score of 9/14, thus winning the right to challenge Magnus Carlsen in the World Chess Championship 2018",
+        "entities_resolved": false,
+        "logical_relation": "CONDITIONAL"
+      },
+      {
+        "id": "The World Chess Championship 2018 was in London in November 2018.",
+        "text": "The World Chess Championship 2018 was in London in November 2018.",
+        "source_span": "in the World Chess Championship 2018 in London in November 2018",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "In March he won the Candidates Tournament 2018 with a score of 9/14.",
+          "text": "In March he won the Candidates Tournament 2018 with a score of 9/14.",
+          "source_span": "In March he won the Candidates Tournament 2018 with a score of 9/14",
+          "entities_resolved": false,
+          "logical_relation": "CAUSAL"
+        },
+        {
+          "id": "Thus he won the right to challenge Magnus Carlsen in the World Chess Championship 2018.",
+          "text": "Thus he won the right to challenge Magnus Carlsen in the World Chess Championship 2018.",
+          "source_span": "he won the Candidates Tournament 2018 with a score of 9/14, thus winning the right to challenge Magnus Carlsen in the World Chess Championship 2018",
+          "entities_resolved": false,
+          "logical_relation": "CONDITIONAL"
+        },
+        {
+          "id": "The World Chess Championship 2018 was in London in November 2018.",
+          "text": "The World Chess Championship 2018 was in London in November 2018.",
+          "source_span": "in the World Chess Championship 2018 in London in November 2018",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"In March he won the Candidates Tournament 2018 with a score of 9/14.\",\n      \"text\": \"In March he won the Candidates Tournament 2018 with a score of 9/14.\",\n      \"source_span\": \"In March he won the Candidates Tournament 2018 with a score of 9/14\"\n    ,\n      \"entities_resolved\": false,\n      \"logical_relation\": \"CAUSAL\"\n    },\n    {\n      \"id\": \"Thus he won the right to challenge Magnus Carlsen in the World Chess Championship 2018.\",\n      \"text\": \"Thus he won the right to challenge Magnus Carlsen in the World Chess Championship 2018.\",\n      \"source_span\": \"he won the Candidates Tournament 2018 with a score of 9/14, thus winning the right to challenge Magnus Carlsen in the World Chess Championship 2018\"\n    ,\n      \"entities_resolved\": false,\n      \"logical_relation\": \"CONDITIONAL\"\n    },\n    {\n      \"id\": \"The World Chess Championship 2018 was in London in November 2018.\",\n      \"text\": \"The World Chess Championship 2018 was in London in November 2018.\",\n      \"source_span\": \"in the World Chess Championship 2018 in London in November 2018\"\n    ,\n      \"entities_resolved\": false,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 132,
+      "completion_tokens": 14752,
+      "total_tokens": 14884,
+      "cost": 0.008864796,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.008864796,
+        "upstream_inference_prompt_cost": 1.3596e-05,
+        "upstream_inference_completions_cost": 0.0088512
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 14418,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795582240-r8oD17oMMf95MpoIcYYs",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 94.671,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

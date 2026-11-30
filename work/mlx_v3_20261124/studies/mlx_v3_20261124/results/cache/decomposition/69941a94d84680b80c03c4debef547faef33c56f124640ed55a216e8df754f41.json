@@ -1,0 +1,76 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04214"
+  },
+  "cache_key_hash": "69941a94d84680b80c03c4debef547faef33c56f124640ed55a216e8df754f41",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "TagMaster is a public company.",
+        "source_span": "TagMaster is a public company",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "TagMaster is a public company.",
+          "source_span": "TagMaster is a public company",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"TagMaster is a public company.\",\n      \"source_span\": \"TagMaster is a public company\"\n    , \"entities_resolved\": true\n    , \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 110,
+      "completion_tokens": 8368,
+      "total_tokens": 8478,
+      "cost": 0.00503213,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00503213,
+        "upstream_inference_prompt_cost": 1.133e-05,
+        "upstream_inference_completions_cost": 0.0050208
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8292,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795687006-3orVl0BGQpE6lmxBipqp",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 37.182,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

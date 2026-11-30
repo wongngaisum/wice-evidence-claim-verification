@@ -1,0 +1,110 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04211"
+  },
+  "cache_key_hash": "8033c7ccb83714a0d6a47845c6fe05eac504f0d0209fcde4b1566b30476c1d0a",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "It is popular in Iraq.",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "popular in Iraq",
+        "text": "It is popular in Iraq."
+      },
+      {
+        "context_anchor": "It is popular in Libya.",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "popular in Iraq, Libya",
+        "text": "It is popular in Libya."
+      },
+      {
+        "context_anchor": "It is popular in Nepal.",
+        "entities_resolved": false,
+        "id": "sc3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "popular in Iraq, Libya and Nepal",
+        "text": "It is popular in Nepal."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "It is popular in Iraq.",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "popular in Iraq",
+          "text": "It is popular in Iraq."
+        },
+        {
+          "context_anchor": "It is popular in Libya.",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "popular in Iraq, Libya",
+          "text": "It is popular in Libya."
+        },
+        {
+          "context_anchor": "It is popular in Nepal.",
+          "entities_resolved": false,
+          "id": "sc3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "popular in Iraq, Libya and Nepal",
+          "text": "It is popular in Nepal."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"It is popular in Iraq.\",\n      \"entities_resolved\": false,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"popular in Iraq\"\n    ,\n      \"text\": \"It is popular in Iraq.\"\n    },\n    {\n      \"context_anchor\": \"It is popular in Libya.\",\n      \"entities_resolved\": false,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"popular in Iraq, Libya\"\n    ,\n      \"text\": \"It is popular in Libya.\"\n    },\n    {\n      \"context_anchor\": \"It is popular in Nepal.\",\n      \"entities_resolved\": false,\n      \"id\": \"sc3\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"popular in Iraq, Libya and Nepal\"\n    ,\n      \"text\": \"It is popular in Nepal.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 99,
+      "completion_tokens": 8521,
+      "total_tokens": 8620,
+      "cost": 0.00555746,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00555746,
+        "upstream_inference_prompt_cost": 1.881e-05,
+        "upstream_inference_completions_cost": 0.00553865
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8278,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795589185-psQTLmM2SOKH6EOBGHPP",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 37.861,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

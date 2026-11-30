@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_parent_top5_openrouter_dev349",
+    "condition": "J3_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04359"
+  },
+  "cache_key_hash": "58be24bc53f5a0aea84b329882afa44ef74ec3feb8cfa121d4af7e69410d1ae3",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        53,
+        16
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence 53 establishes that the dogs were found and training began about three months before, and evidence 16 confirms real dogs were used in the film. However, no supplied evidence specifies that this three-month interval was prior to the start of filming, so the parent claim is only partially supported."
+    },
+    "raw": "{\"evidence_ids\": [53, 16], \"label\": \"partially_supported\", \"rationale\": \"Evidence 53 establishes that the dogs were found and training began about three months before, and evidence 16 confirms real dogs were used in the film. However, no supplied evidence specifies that this three-month interval was prior to the start of filming, so the parent claim is only partially supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 523,
+      "completion_tokens": 1402,
+      "total_tokens": 1925,
+      "cost": 0.000817383,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000817383,
+        "upstream_inference_prompt_cost": 2.2449e-05,
+        "upstream_inference_completions_cost": 0.000794934
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1318,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795734316-270g6AMyhHePG3Hq3ybi",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.996,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            53,
+            16
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence 53 establishes that the dogs were found and training began about three months before, and evidence 16 confirms real dogs were used in the film. However, no supplied evidence specifies that this three-month interval was prior to the start of filming, so the parent claim is only partially supported."
+        },
+        "raw": "{\"evidence_ids\": [53, 16], \"label\": \"partially_supported\", \"rationale\": \"Evidence 53 establishes that the dogs were found and training began about three months before, and evidence 16 confirms real dogs were used in the film. However, no supplied evidence specifies that this three-month interval was prior to the start of filming, so the parent claim is only partially supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 523,
+          "completion_tokens": 1402,
+          "total_tokens": 1925,
+          "cost": 0.000817383,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000817383,
+            "upstream_inference_prompt_cost": 2.2449e-05,
+            "upstream_inference_completions_cost": 0.000794934
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1318,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795734316-270g6AMyhHePG3Hq3ybi",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.996,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    53,
+    20,
+    16,
+    54,
+    7
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00164"
+  },
+  "cache_key_hash": "24f567188a41f6e1ea0759e7ba49c8c828939dc8b1bcaf2d790552277645fd89",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "This company is also home to historic imprints including Verve Forecast Records.",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "This company is also home to historic imprints including Verve Forecast Records",
+        "text": "This company is also home to historic imprints including Verve Forecast Records."
+      },
+      {
+        "context_anchor": "This company is also home to historic imprints including Impulse! Records.",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "This company is also home to historic imprints including Verve Forecast Records, Impulse! Records",
+        "text": "This company is also home to historic imprints including Impulse! Records."
+      },
+      {
+        "context_anchor": "This company is also home to historic imprints including Decca Records.",
+        "entities_resolved": false,
+        "id": "sc3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "This company is also home to historic imprints including Verve Forecast Records, Impulse! Records and Decca Records.",
+        "text": "This company is also home to historic imprints including Decca Records."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "This company is also home to historic imprints including Verve Forecast Records.",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "This company is also home to historic imprints including Verve Forecast Records",
+          "text": "This company is also home to historic imprints including Verve Forecast Records."
+        },
+        {
+          "context_anchor": "This company is also home to historic imprints including Impulse! Records.",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "This company is also home to historic imprints including Verve Forecast Records, Impulse! Records",
+          "text": "This company is also home to historic imprints including Impulse! Records."
+        },
+        {
+          "context_anchor": "This company is also home to historic imprints including Decca Records.",
+          "entities_resolved": false,
+          "id": "sc3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "This company is also home to historic imprints including Verve Forecast Records, Impulse! Records and Decca Records.",
+          "text": "This company is also home to historic imprints including Decca Records."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"This company is also home to historic imprints including Verve Forecast Records.\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"This company is also home to historic imprints including Verve Forecast Records\",\n      \"text\": \"This company is also home to historic imprints including Verve Forecast Records.\"\n    },\n    {\n      \"context_anchor\": \"This company is also home to historic imprints including Impulse! Records.\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"This company is also home to historic imprints including Verve Forecast Records, Impulse! Records\",\n      \"text\": \"This company is also home to historic imprints including Impulse! Records.\"\n    },\n    {\n      \"context_anchor\": \"This company is also home to historic imprints including Decca Records.\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc3\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"This company is also home to historic imprints including Verve Forecast Records, Impulse! Records and Decca Records.\",\n      \"text\": \"This company is also home to historic imprints including Decca Records.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 112,
+      "completion_tokens": 9233,
+      "total_tokens": 9345,
+      "cost": 0.005240823,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005240823,
+        "upstream_inference_prompt_cost": 5.712e-06,
+        "upstream_inference_completions_cost": 0.005235111
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8905,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795525171-q9N9FEat0ZXBgx7VWJxS",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 40.818,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

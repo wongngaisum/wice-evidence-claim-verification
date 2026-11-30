@@ -1,0 +1,94 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train13300"
+  },
+  "cache_key_hash": "67058284a93b7c02e0a2557bc99bab5cb3a2b4725394c186f2e73bb2ada070dc",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "its traditional orientation towards arts and crafts and design",
+        "entities_resolved": true,
+        "id": "subclaim_1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "its traditional orientation towards arts and crafts and design",
+        "text": "The museum has a traditional orientation towards arts and crafts and design."
+      },
+      {
+        "context_anchor": "the museum especially focuses on architecture and contemporary art",
+        "entities_resolved": true,
+        "id": "subclaim_2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "the museum especially focuses on architecture and contemporary art",
+        "text": "The museum especially focuses on architecture and contemporary art."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "its traditional orientation towards arts and crafts and design",
+          "entities_resolved": true,
+          "id": "subclaim_1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "its traditional orientation towards arts and crafts and design",
+          "text": "The museum has a traditional orientation towards arts and crafts and design."
+        },
+        {
+          "context_anchor": "the museum especially focuses on architecture and contemporary art",
+          "entities_resolved": true,
+          "id": "subclaim_2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "the museum especially focuses on architecture and contemporary art",
+          "text": "The museum especially focuses on architecture and contemporary art."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"its traditional orientation towards arts and crafts and design\",\n      \"entities_resolved\": true,\n      \"id\":  \"subclaim_1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"its traditional orientation towards arts and crafts and design\",\n      \"text\": \"The museum has a traditional orientation towards arts and crafts and design.\"\n    },\n    {\n      \"context_anchor\": \"the museum especially focuses on architecture and contemporary art\",\n      \"entities_resolved\": true,\n      \"id\": \"subclaim_2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"the museum especially focuses on architecture and contemporary art\",\n      \"text\": \"The museum especially focuses on architecture and contemporary art.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 109,
+      "completion_tokens": 7136,
+      "total_tokens": 7245,
+      "cost": 0.004051671,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004051671,
+        "upstream_inference_prompt_cost": 5.559e-06,
+        "upstream_inference_completions_cost": 0.004046112
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6947,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795858608-aMOeUfhtrh8xl36PO2nx",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 23.665,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "parent_id": "dev03609",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "prompt": "Decompose the original claim into a minimal set of independently verifiable statements that together preserve its entire meaning. Work from the claim alone. Never add facts. In each subclaim's text, keep the original relation explicit, including its arguments, direction, polarity, modality, attribution and scope. A relation tag alone is insufficient.\nFor a causal statement, retain the asserted link from cause to effect in one statement. Separate statements that its endpoints occurred do not cover the causal assertion. For temporal statements, keep the events and their ordering, duration, or date anchor together. Do not infer a date that the claim leaves unspecified. For conditionals, retain the antecedent and consequent together and preserve distinctions such as \"if\", \"only if\", and \"unless\". Do not assert either side as an unconditional fact. Preserve disjunctions and negation as written. Do not invent any causal, temporal or conditional link in a claim that lacks it.\nSplit independent facts where useful. If splitting would weaken or change a relation, keep the linked clause intact, even if the result is one unit. Give each unit a logical_relation tag and a verbatim, contiguous source_span from the parent. Recheck that the units jointly cover the original claim before returning JSON.\n\nCLAIM: As diabetes becomes a rising epidemic, the Center for Disease Control and Prevention estimates that up to nearly 8 million U.S. citizens may have undiagnosed diabetes or its precursor.",
+  "response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "s1",
+          "text": "Diabetes is becoming a rising epidemic.",
+          "source_span": "As diabetes becomes a rising epidemic",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "s2",
+          "text": "The Center for Disease Control and Prevention estimates that up to nearly 8 million U.S. citizens may have undiagnosed diabetes or its precursor.",
+          "source_span": "the Center for Disease Control and Prevention estimates that up to nearly 8 million U.S. citizens may have undiagnosed diabetes or its precursor",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "s3",
+          "text": "The CDC's estimate is made as diabetes becomes a rising epidemic.",
+          "source_span": "As diabetes becomes a rising epidemic, the Center for Disease Control and Prevention estimates that",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"s1\",\n      \"text\": \"Diabetes is becoming a rising epidemic.\",\n      \"source_span\": \"As diabetes becomes a rising epidemic\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"s2\",\n      \"text\": \"The Center for Disease Control and Prevention estimates that up to nearly 8 million U.S. citizens may have undiagnosed diabetes or its precursor.\",\n      \"source_span\": \"the Center for Disease Control and Prevention estimates that up to nearly 8 million U.S. citizens may have undiagnosed diabetes or its precursor\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"s3\",\n      \"text\": \"The CDC's estimate is made as diabetes becomes a rising epidemic.\",\n      \"source_span\": \"As diabetes becomes a rising epidemic, the Center for Disease Control and Prevention estimates that\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"TEMPORAL\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 520,
+      "completion_tokens": 12548,
+      "total_tokens": 13068,
+      "cost": 0.015138592,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.015138592,
+        "upstream_inference_prompt_cost": 8.0992e-05,
+        "upstream_inference_completions_cost": 0.0150576
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 12302,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795763518-a7EI3BQm69M5BYugm3sr",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 43.891,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "hierarchical_call_log": [
+      {
+        "phase": "initial",
+        "response": {
+          "parsed": {
+            "subclaims": [
+              {
+                "id": "s1",
+                "text": "Diabetes is becoming a rising epidemic.",
+                "source_span": "As diabetes becomes a rising epidemic",
+                "entities_resolved": true,
+                "logical_relation": "SINGLE"
+              },
+              {
+                "id": "s2",
+                "text": "The Center for Disease Control and Prevention estimates that up to nearly 8 million U.S. citizens may have undiagnosed diabetes or its precursor.",
+                "source_span": "the Center for Disease Control and Prevention estimates that up to nearly 8 million U.S. citizens may have undiagnosed diabetes or its precursor",
+                "entities_resolved": true,
+                "logical_relation": "SINGLE"
+              },
+              {
+                "id": "s3",
+                "text": "The CDC's estimate is made as diabetes becomes a rising epidemic.",
+                "source_span": "As diabetes becomes a rising epidemic, the Center for Disease Control and Prevention estimates that",
+                "entities_resolved": true,
+                "logical_relation": "TEMPORAL"
+              }
+            ]
+          },
+          "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"s1\",\n      \"text\": \"Diabetes is becoming a rising epidemic.\",\n      \"source_span\": \"As diabetes becomes a rising epidemic\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"s2\",\n      \"text\": \"The Center for Disease Control and Prevention estimates that up to nearly 8 million U.S. citizens may have undiagnosed diabetes or its precursor.\",\n      \"source_span\": \"the Center for Disease Control and Prevention estimates that up to nearly 8 million U.S. citizens may have undiagnosed diabetes or its precursor\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"s3\",\n      \"text\": \"The CDC's estimate is made as diabetes becomes a rising epidemic.\",\n      \"source_span\": \"As diabetes becomes a rising epidemic, the Center for Disease Control and Prevention estimates that\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"TEMPORAL\"\n    }\n  ]\n}",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 520,
+            "completion_tokens": 12548,
+            "total_tokens": 13068,
+            "cost": 0.015138592,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 256,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": 0.015138592,
+              "upstream_inference_prompt_cost": 8.0992e-05,
+              "upstream_inference_completions_cost": 0.0150576
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 12302,
+              "image_tokens": 0,
+              "audio_tokens": 0
+            }
+          },
+          "provider": "BaseTen",
+          "endpoint_id": "gen-1795763518-a7EI3BQm69M5BYugm3sr",
+          "model": "deepseek/deepseek-v4.1-flash",
+          "latency_s": 43.891,
+          "validation_error": null,
+          "request_max_tokens": 16384,
+          "reasoning_effort": null,
+          "request_body_keys": [
+            "max_tokens",
+            "messages",
+            "model",
+            "provider",
+            "response_format",
+            "temperature"
+          ]
+        }
+      }
+    ],
+    "attempt_count": 1
+  },
+  "errors": [],
+  "success": true
+}

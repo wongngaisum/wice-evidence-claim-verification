@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01908"
+  },
+  "cache_key_hash": "3b326747c67d688fda9e12c6cf16d5d3d63638512d71d780a76e224ff8ea26f7",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "It was her New York stage debut.",
+        "source_span": "It was her New York stage debut",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "It was her first theater appearance in 13 years.",
+        "source_span": "her first theater appearance in 13 years",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "It was her New York stage debut.",
+          "source_span": "It was her New York stage debut",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "It was her first theater appearance in 13 years.",
+          "source_span": "her first theater appearance in 13 years",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"It was her New York stage debut.\",\n      \"source_span\": \"It was her New York stage debut\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"It was her first theater appearance in 13 years.\",\n      \"source_span\": \"her first theater appearance in 13 years\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 105,
+      "completion_tokens": 6379,
+      "total_tokens": 6484,
+      "cost": 0.0032021,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0032021,
+        "upstream_inference_prompt_cost": 1.26e-05,
+        "upstream_inference_completions_cost": 0.0031895
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6646,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795579005-sdQ2jrifjygKrWtJpyq0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 26.65,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

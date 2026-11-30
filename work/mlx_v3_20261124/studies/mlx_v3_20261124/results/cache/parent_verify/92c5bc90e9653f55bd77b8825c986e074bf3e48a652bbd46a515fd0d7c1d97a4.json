@@ -1,0 +1,153 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev00219"
+  },
+  "cache_key_hash": "92c5bc90e9653f55bd77b8825c986e074bf3e48a652bbd46a515fd0d7c1d97a4",
+  "prediction": null,
+  "success": false,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": false,
+    "errors": [
+      "cited evidence {1} not in presented set set()"
+    ]
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        1
+      ],
+      "rationale": "The child claim that 'Contagion' was a commercial success is directly supported by the evidence (Box Office Mojo headline showing it reached the top spot), which establishes the commercial success aspect of the parent claim. The second part of the parent claim regarding David Denby's praise is not addressed in the child assessment, but the decomposition preserves the factual component that is supported by the evidence.",
+      "audit": [
+        {
+          "component": "Contagion was a commercial success",
+          "status": "supported",
+          "evidence_ids": [
+            1
+          ]
+        },
+        {
+          "component": "David Denby of 'The New Yorker' praised Winslet for capturing the essence of an exasperated woman",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [1], \"rationale\": \"The child claim that 'Contagion' was a commercial success is directly supported by the evidence (Box Office Mojo headline showing it reached the top spot), which establishes the commercial success aspect of the parent claim. The second part of the parent claim regarding David Denby's praise is not addressed in the child assessment, but the decomposition preserves the factual component that is supported by the evidence.\", \"audit\": [{\"component\": \"Contagion was a commercial success\", \"status\": \"supported\", \"evidence_ids\": [1]}, {\"component\": \"David Denby of 'The New Yorker' praised Winslet for capturing the essence of an exasperated woman\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 307,
+      "completion_tokens": 172,
+      "total_tokens": 479,
+      "cost": 0.000139821,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000139821,
+        "upstream_inference_prompt_cost": 2.6301e-05,
+        "upstream_inference_completions_cost": 0.00011352
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795741314-DSYk4qwCRv23Vd5MmcqV",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.233,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            1
+          ],
+          "rationale": "The child claim that 'Contagion' was a commercial success is directly supported by the evidence (Box Office Mojo headline showing it reached the top spot), which establishes the commercial success aspect of the parent claim. The second part of the parent claim regarding David Denby's praise is not addressed in the child assessment, but the decomposition preserves the factual component that is supported by the evidence.",
+          "audit": [
+            {
+              "component": "Contagion was a commercial success",
+              "status": "supported",
+              "evidence_ids": [
+                1
+              ]
+            },
+            {
+              "component": "David Denby of 'The New Yorker' praised Winslet for capturing the essence of an exasperated woman",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\": \"supported\", \"evidence_ids\": [1], \"rationale\": \"The child claim that 'Contagion' was a commercial success is directly supported by the evidence (Box Office Mojo headline showing it reached the top spot), which establishes the commercial success aspect of the parent claim. The second part of the parent claim regarding David Denby's praise is not addressed in the child assessment, but the decomposition preserves the factual component that is supported by the evidence.\", \"audit\": [{\"component\": \"Contagion was a commercial success\", \"status\": \"supported\", \"evidence_ids\": [1]}, {\"component\": \"David Denby of 'The New Yorker' praised Winslet for capturing the essence of an exasperated woman\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 307,
+          "completion_tokens": 172,
+          "total_tokens": 479,
+          "cost": 0.000139821,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000139821,
+            "upstream_inference_prompt_cost": 2.6301e-05,
+            "upstream_inference_completions_cost": 0.00011352
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795741314-DSYk4qwCRv23Vd5MmcqV",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.233,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

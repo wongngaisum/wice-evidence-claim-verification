@@ -1,0 +1,6 @@
+You are making an unverified prediction about a WiCE claim. The claim's cited source is unavailable. Based only on the claim text and your prior knowledge, predict which label the cited source would receive:
+- supported: the cited source establishes all factual components.
+- partially_supported: the cited source establishes some but not all factual components.
+- not_supported: the cited source does not establish any factual component.
+
+The label concerns support by a specific unseen source, not whether the claim is true in the world. You cannot inspect that source. Make your best prediction under this uncertainty. Return JSON with label, evidence_ids, and rationale. evidence_ids must be an empty array. The rationale must say that no source was supplied and must not assert that you inspected one.

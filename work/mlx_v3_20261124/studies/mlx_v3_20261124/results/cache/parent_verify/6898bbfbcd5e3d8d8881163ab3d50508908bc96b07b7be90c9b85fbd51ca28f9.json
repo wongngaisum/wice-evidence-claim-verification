@@ -1,0 +1,284 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev00217"
+  },
+  "cache_key_hash": "6898bbfbcd5e3d8d8881163ab3d50508908bc96b07b7be90c9b85fbd51ca28f9",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "rationale": "The parent claim asserts multiple factual components: (1) a $25M Series B round in October 2015, (2) specific investors in that round (Andreessen Horowitz, 8VC, Thrive Capital, Sway Ventures), and (3) new investors (Glynn Capital, Scott Cook, Ashton Kutcher and Guy Oseary’s Sound Ventures). The child assessments reveal partial support: Evidence [7] confirms Andreessen Horowitz invested in the Series B round, but the round's size ($25M), timing (October 2015), and other investors (8VC, Thrive Capital, Sway Ventures) are not supported by the cited evidence. New investors like Glynn Capital and Sound Ventures are tied to a later/new round, not the Series B, while Scott Cook is not mentioned in the Series B at all. Thus, only one investor (Andreessen Horowitz) is supported for the Series B round, and the broader claim about the round's composition, timing, and size lacks sufficient evidence.",
+      "audit": [
+        {
+          "component": "Series B round existence, size ($25M), and timing (October 2015)",
+          "status": "not_supported",
+          "evidence_ids": [
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "component": "Andreessen Horowitz investment in Series B round",
+          "status": "supported",
+          "evidence_ids": [
+            7
+          ]
+        },
+        {
+          "component": "8VC investment in Series B round",
+          "status": "not_supported",
+          "evidence_ids": [
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "component": "Thrive Capital investment in Series B round",
+          "status": "not_supported",
+          "evidence_ids": [
+            7,
+            8
+          ]
+        },
+        {
+          "component": "Sway Ventures investment in Series B round",
+          "status": "not_supported",
+          "evidence_ids": [
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "component": "Glynn Capital as new investor in Series B round",
+          "status": "not_supported",
+          "evidence_ids": [
+            7,
+            9,
+            10
+          ]
+        },
+        {
+          "component": "Scott Cook as new investor in Series B round",
+          "status": "not_supported",
+          "evidence_ids": [
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "component": "Ashton Kutcher and Guy Oseary’s Sound Ventures as new investor in Series B round",
+          "status": "not_supported",
+          "evidence_ids": [
+            7,
+            9,
+            10
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [7, 8, 9, 10], \"rationale\": \"The parent claim asserts multiple factual components: (1) a $25M Series B round in October 2015, (2) specific investors in that round (Andreessen Horowitz, 8VC, Thrive Capital, Sway Ventures), and (3) new investors (Glynn Capital, Scott Cook, Ashton Kutcher and Guy Oseary’s Sound Ventures). The child assessments reveal partial support: Evidence [7] confirms Andreessen Horowitz invested in the Series B round, but the round's size ($25M), timing (October 2015), and other investors (8VC, Thrive Capital, Sway Ventures) are not supported by the cited evidence. New investors like Glynn Capital and Sound Ventures are tied to a later/new round, not the Series B, while Scott Cook is not mentioned in the Series B at all. Thus, only one investor (Andreessen Horowitz) is supported for the Series B round, and the broader claim about the round's composition, timing, and size lacks sufficient evidence.\", \"audit\": [{\"component\": \"Series B round existence, size ($25M), and timing (October 2015)\", \"status\": \"not_supported\", \"evidence_ids\": [7, 8, 9, 10]}, {\"component\": \"Andreessen Horowitz investment in Series B round\", \"status\": \"supported\", \"evidence_ids\": [7]}, {\"component\": \"8VC investment in Series B round\", \"status\": \"not_supported\", \"evidence_ids\": [7, 8, 9, 10]}, {\"component\": \"Thrive Capital investment in Series B round\", \"status\": \"not_supported\", \"evidence_ids\": [7, 8]}, {\"component\": \"Sway Ventures investment in Series B round\", \"status\": \"not_supported\", \"evidence_ids\": [7, 8, 9, 10]}, {\"component\": \"Glynn Capital as new investor in Series B round\", \"status\": \"not_supported\", \"evidence_ids\": [7, 9, 10]}, {\"component\": \"Scott Cook as new investor in Series B round\", \"status\": \"not_supported\", \"evidence_ids\": [7, 8, 9, 10]}, {\"component\": \"Ashton Kutcher and Guy Oseary’s Sound Ventures as new investor in Series B round\", \"status\": \"not_supported\", \"evidence_ids\": [7, 9, 10]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 882,
+      "completion_tokens": 574,
+      "total_tokens": 1456,
+      "cost": 0.00049764,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 180,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00049764,
+        "upstream_inference_prompt_cost": 0.0001188,
+        "upstream_inference_completions_cost": 0.00037884
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738084-pcphLh8UzMmtmcf0k5L2",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 4.023,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "rationale": "The parent claim asserts multiple factual components: (1) a $25M Series B round in October 2015, (2) specific investors in that round (Andreessen Horowitz, 8VC, Thrive Capital, Sway Ventures), and (3) new investors (Glynn Capital, Scott Cook, Ashton Kutcher and Guy Oseary’s Sound Ventures). The child assessments reveal partial support: Evidence [7] confirms Andreessen Horowitz invested in the Series B round, but the round's size ($25M), timing (October 2015), and other investors (8VC, Thrive Capital, Sway Ventures) are not supported by the cited evidence. New investors like Glynn Capital and Sound Ventures are tied to a later/new round, not the Series B, while Scott Cook is not mentioned in the Series B at all. Thus, only one investor (Andreessen Horowitz) is supported for the Series B round, and the broader claim about the round's composition, timing, and size lacks sufficient evidence.",
+          "audit": [
+            {
+              "component": "Series B round existence, size ($25M), and timing (October 2015)",
+              "status": "not_supported",
+              "evidence_ids": [
+                7,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "component": "Andreessen Horowitz investment in Series B round",
+              "status": "supported",
+              "evidence_ids": [
+                7
+              ]
+            },
+            {
+              "component": "8VC investment in Series B round",
+              "status": "not_supported",
+              "evidence_ids": [
+                7,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "component": "Thrive Capital investment in Series B round",
+              "status": "not_supported",
+              "evidence_ids": [
+                7,
+                8
+              ]
+            },
+            {
+              "component": "Sway Ventures investment in Series B round",
+              "status": "not_supported",
+              "evidence_ids": [
+                7,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "component": "Glynn Capital as new investor in Series B round",
+              "status": "not_supported",
+              "evidence_ids": [
+                7,
+                9,
+                10
+              ]
+            },
+            {
+              "component": "Scott Cook as new investor in Series B round",
+              "status": "not_supported",
+              "evidence_ids": [
+                7,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "component": "Ashton Kutcher and Guy Oseary’s Sound Ventures as new investor in Series B round",
+              "status": "not_supported",
+              "evidence_ids": [
+                7,
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [7, 8, 9, 10], \"rationale\": \"The parent claim asserts multiple factual components: (1) a $25M Series B round in October 2015, (2) specific investors in that round (Andreessen Horowitz, 8VC, Thrive Capital, Sway Ventures), and (3) new investors (Glynn Capital, Scott Cook, Ashton Kutcher and Guy Oseary’s Sound Ventures). The child assessments reveal partial support: Evidence [7] confirms Andreessen Horowitz invested in the Series B round, but the round's size ($25M), timing (October 2015), and other investors (8VC, Thrive Capital, Sway Ventures) are not supported by the cited evidence. New investors like Glynn Capital and Sound Ventures are tied to a later/new round, not the Series B, while Scott Cook is not mentioned in the Series B at all. Thus, only one investor (Andreessen Horowitz) is supported for the Series B round, and the broader claim about the round's composition, timing, and size lacks sufficient evidence.\", \"audit\": [{\"component\": \"Series B round existence, size ($25M), and timing (October 2015)\", \"status\": \"not_supported\", \"evidence_ids\": [7, 8, 9, 10]}, {\"component\": \"Andreessen Horowitz investment in Series B round\", \"status\": \"supported\", \"evidence_ids\": [7]}, {\"component\": \"8VC investment in Series B round\", \"status\": \"not_supported\", \"evidence_ids\": [7, 8, 9, 10]}, {\"component\": \"Thrive Capital investment in Series B round\", \"status\": \"not_supported\", \"evidence_ids\": [7, 8]}, {\"component\": \"Sway Ventures investment in Series B round\", \"status\": \"not_supported\", \"evidence_ids\": [7, 8, 9, 10]}, {\"component\": \"Glynn Capital as new investor in Series B round\", \"status\": \"not_supported\", \"evidence_ids\": [7, 9, 10]}, {\"component\": \"Scott Cook as new investor in Series B round\", \"status\": \"not_supported\", \"evidence_ids\": [7, 8, 9, 10]}, {\"component\": \"Ashton Kutcher and Guy Oseary’s Sound Ventures as new investor in Series B round\", \"status\": \"not_supported\", \"evidence_ids\": [7, 9, 10]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 882,
+          "completion_tokens": 574,
+          "total_tokens": 1456,
+          "cost": 0.00049764,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 180,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00049764,
+            "upstream_inference_prompt_cost": 0.0001188,
+            "upstream_inference_completions_cost": 0.00037884
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738084-pcphLh8UzMmtmcf0k5L2",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 4.023,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    7,
+    8,
+    9,
+    10
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_confirmation200",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train35652"
+  },
+  "cache_key_hash": "c58e17118c4435880b94b41cd8251d55c5b8c629286285144635441e5babda72",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        16,
+        49
+      ],
+      "rationale": "Evidence [16] states that philosophical ideas are found in the Bible (e.g., monotheism), and [49] refers to the philosophy of the Bible. This supports the presence of philosophical ideas in the Bible. However, the evidence does not explicitly establish that these are 'Ancient Israeli' ideas or that an 'approach' as such is found in the Bible, so the full claim is only partially supported."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [16, 49], \"rationale\": \"Evidence [16] states that philosophical ideas are found in the Bible (e.g., monotheism), and [49] refers to the philosophy of the Bible. This supports the presence of philosophical ideas in the Bible. However, the evidence does not explicitly establish that these are 'Ancient Israeli' ideas or that an 'approach' as such is found in the Bible, so the full claim is only partially supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 592,
+      "completion_tokens": 1738,
+      "total_tokens": 2330,
+      "cost": 0.001097496,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 232,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001097496,
+        "upstream_inference_prompt_cost": 5.4696e-05,
+        "upstream_inference_completions_cost": 0.0010428
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1628,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795857998-NzvEwQyKlb0WQErlNKix",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.964,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            16,
+            49
+          ],
+          "rationale": "Evidence [16] states that philosophical ideas are found in the Bible (e.g., monotheism), and [49] refers to the philosophy of the Bible. This supports the presence of philosophical ideas in the Bible. However, the evidence does not explicitly establish that these are 'Ancient Israeli' ideas or that an 'approach' as such is found in the Bible, so the full claim is only partially supported."
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [16, 49], \"rationale\": \"Evidence [16] states that philosophical ideas are found in the Bible (e.g., monotheism), and [49] refers to the philosophy of the Bible. This supports the presence of philosophical ideas in the Bible. However, the evidence does not explicitly establish that these are 'Ancient Israeli' ideas or that an 'approach' as such is found in the Bible, so the full claim is only partially supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 592,
+          "completion_tokens": 1738,
+          "total_tokens": 2330,
+          "cost": 0.001097496,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 232,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001097496,
+            "upstream_inference_prompt_cost": 5.4696e-05,
+            "upstream_inference_completions_cost": 0.0010428
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1628,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795857998-NzvEwQyKlb0WQErlNKix",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 8.964,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    16,
+    49,
+    44,
+    28,
+    60
+  ]
+}

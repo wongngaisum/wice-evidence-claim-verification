@@ -1,0 +1,110 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01774"
+  },
+  "cache_key_hash": "41d9fbefd7c5af2974bc3901b9003c5f961b00918ea4b505b709bfe4886c8502",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "For the latter, she led an initiative called Lead Like A Woman.",
+        "entities_resolved": false,
+        "id": "subclaim_1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "For the latter, she led an initiative called Lead Like A Woman",
+        "text": "For the latter, she led an initiative called Lead Like A Woman."
+      },
+      {
+        "context_anchor": "For the latter, she featured in a short film named \"Leading with Intensity\" (2019).",
+        "entities_resolved": false,
+        "id": "subclaim_2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "For the latter, she led an initiative called Lead Like A Woman, and featured in a short film named \"Leading with Intensity\" (2019)",
+        "text": "For the latter, she featured in a short film named \"Leading with Intensity\" (2019)."
+      },
+      {
+        "context_anchor": "A short film named \"Leading with Intensity\" (2019) was made by an all-female cast and crew.",
+        "entities_resolved": false,
+        "id": "subclaim_3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "a short film named \"Leading with Intensity\" (2019) made by an all-female cast and crew",
+        "text": "A short film named \"Leading with Intensity\" (2019) was made by an all-female cast and crew."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "For the latter, she led an initiative called Lead Like A Woman.",
+          "entities_resolved": false,
+          "id": "subclaim_1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "For the latter, she led an initiative called Lead Like A Woman",
+          "text": "For the latter, she led an initiative called Lead Like A Woman."
+        },
+        {
+          "context_anchor": "For the latter, she featured in a short film named \"Leading with Intensity\" (2019).",
+          "entities_resolved": false,
+          "id": "subclaim_2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "For the latter, she led an initiative called Lead Like A Woman, and featured in a short film named \"Leading with Intensity\" (2019)",
+          "text": "For the latter, she featured in a short film named \"Leading with Intensity\" (2019)."
+        },
+        {
+          "context_anchor": "A short film named \"Leading with Intensity\" (2019) was made by an all-female cast and crew.",
+          "entities_resolved": false,
+          "id": "subclaim_3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "a short film named \"Leading with Intensity\" (2019) made by an all-female cast and crew",
+          "text": "A short film named \"Leading with Intensity\" (2019) was made by an all-female cast and crew."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"For the latter, she led an initiative called Lead Like A Woman.\",\n      \"entities_resolved\": false,\n      \"id\":  \"subclaim_1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"For the latter, she led an initiative called Lead Like A Woman\",\n      \"text\": \"For the latter, she led an initiative called Lead Like A Woman.\"\n    },\n    {\n      \"context_anchor\": \"For the latter, she featured in a short film named \\\"Leading with Intensity\\\" (2019).\",\n      \"entities_resolved\": false,\n      \"id\":  \"subclaim_2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"For the latter, she led an initiative called Lead Like A Woman, and featured in a short film named \\\"Leading with Intensity\\\" (2019)\",\n      \"text\": \"For the latter, she featured in a short film named \\\"Leading with Intensity\\\" (2019).\"\n    },\n    {\n      \"context_anchor\": \"A short film named \\\"Leading with Intensity\\\" (2019) was made by an all-female cast and crew.\",\n      \"entities_resolved\": false,\n      \"id\":  \"subclaim_3\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"a short film named \\\"Leading with Intensity\\\" (2019) made by an all-female cast and crew\",\n      \"text\": \"A short film named \\\"Leading with Intensity\\\" (2019) was made by an all-female cast and crew.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 128,
+      "completion_tokens": 11540,
+      "total_tokens": 11668,
+      "cost": 0.00752532,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00752532,
+        "upstream_inference_prompt_cost": 2.432e-05,
+        "upstream_inference_completions_cost": 0.007501
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 11168,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795673121-T6cV64EWrCzdNtIyGUg7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 46.083,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

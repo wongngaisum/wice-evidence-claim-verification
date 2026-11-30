@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02300"
+  },
+  "cache_key_hash": "ad9b0cbc06dc6b8b38b8572732b234a06e350f28cb0c08e5644bffb1d1fbf9fa",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "sc1",
+        "text": "Mel Robbins received a J.D. degree.",
+        "source_span": "She received a J.D. degree",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "sc2",
+        "text": "Mel Robbins received a J.D. degree from Boston College Law School.",
+        "source_span": "from Boston College Law School",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "sc3",
+        "text": "Mel Robbins received a J.D. degree in 1994.",
+        "source_span": "in 1994",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "sc1",
+          "text": "Mel Robbins received a J.D. degree.",
+          "source_span": "She received a J.D. degree",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "sc2",
+          "text": "Mel Robbins received a J.D. degree from Boston College Law School.",
+          "source_span": "from Boston College Law School",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "sc3",
+          "text": "Mel Robbins received a J.D. degree in 1994.",
+          "source_span": "in 1994",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"sc1\",\n      \"text\": \"Mel Robbins received a J.D. degree.\",\n      \"source_span\": \"She received a J.D. degree\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"sc2\",\n      \"text\": \"Mel Robbins received a J.D. degree from Boston College Law School.\",\n      \"source_span\": \"from Boston College Law School\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"sc3\",\n      \"text\": \"Mel Robbins received a J.D. degree in 1994.\",\n      \"source_span\": \"in 1994\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 155,
+      "completion_tokens": 4818,
+      "total_tokens": 4973,
+      "cost": 0.00233124,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00233124,
+        "upstream_inference_prompt_cost": 1.86e-05,
+        "upstream_inference_completions_cost": 0.00231264
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4619,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795536548-dhrdlbgLOQZpOEz0B4w4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 28.236,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

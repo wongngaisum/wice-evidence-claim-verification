@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00219"
+  },
+  "cache_key_hash": "e76826b05cd0efd42655f8d551c7a0607e054c97d7fe5283cce47bebd04e104e",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "\"Contagion\" was a commercial success.",
+        "source_span": "\"Contagion\" was a commercial success",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "c2",
+        "text": "David Denby of \"The New Yorker\" praised Winslet for capturing the essence of an exasperated woman.",
+        "source_span": "David Denby of \"The New Yorker\" praised Winslet for capturing the essence of an exasperated woman",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "\"Contagion\" was a commercial success.",
+          "source_span": "\"Contagion\" was a commercial success",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "c2",
+          "text": "David Denby of \"The New Yorker\" praised Winslet for capturing the essence of an exasperated woman.",
+          "source_span": "David Denby of \"The New Yorker\" praised Winslet for capturing the essence of an exasperated woman",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\"subclaims\":[{\"id\":\"c1\",\"text\":\"\\\"Contagion\\\" was a commercial success.\",\"source_span\":\"\\\"Contagion\\\" was a commercial success\",\"entities_resolved\":true,\"logical_relation\":\"CONJUNCTION\"},{\"id\":\"c2\",\"text\":\"David Denby of \\\"The New Yorker\\\" praised Winslet for capturing the essence of an exasperated woman.\",\"source_span\":\"David Denby of \\\"The New Yorker\\\" praised Winslet for capturing the essence of an exasperated woman\",\"entities_resolved\":true,\"logical_relation\":\"CONJUNCTION\"}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 324,
+      "completion_tokens": 1729,
+      "total_tokens": 2053,
+      "cost": 0.00106248,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 160,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00106248,
+        "upstream_inference_prompt_cost": 2.508e-05,
+        "upstream_inference_completions_cost": 0.0010374
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1601,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795666360-BQWmP5cHiBR4OOPB1h9J",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 21.152,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

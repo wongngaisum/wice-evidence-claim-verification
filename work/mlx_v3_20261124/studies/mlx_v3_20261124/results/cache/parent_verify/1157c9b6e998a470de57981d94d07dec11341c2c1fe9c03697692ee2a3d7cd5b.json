@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_coverage_openrouter_dev349",
+    "condition": "J5_prompt_coverage",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03634"
+  },
+  "cache_key_hash": "1157c9b6e998a470de57981d94d07dec11341c2c1fe9c03697692ee2a3d7cd5b",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        50
+      ],
+      "rationale": "The parent claim decomposes into three factual components: (1) the homosphere starts at Earth's surface, (2) it extends to the turbopause, and (3) the turbopause is at about 100 km. All three were assessed by the child claims. The only supplied evidence, [50], states that the atmosphere is bounded by Earth's surface, but it does not mention the homosphere, the turbopause, or an altitude of about 100 km. Therefore none of the parent claim's factual content is established by the shown evidence."
+    },
+    "raw": "{\n  \"label\": \"not_supported\",\n  \"evidence_ids\": [50],\n  \"rationale\": \"The parent claim decomposes into three factual components: (1) the homosphere starts at Earth's surface, (2) it extends to the turbopause, and (3) the turbopause is at about 100 km. All three were assessed by the child claims. The only supplied evidence, [50], states that the atmosphere is bounded by Earth's surface, but it does not mention the homosphere, the turbopause, or an altitude of about 100 km. Therefore none of the parent claim's factual content is established by the shown evidence.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 458,
+      "completion_tokens": 906,
+      "total_tokens": 1364,
+      "cost": 0.000590774,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000590774,
+        "upstream_inference_prompt_cost": 4.7174e-05,
+        "upstream_inference_completions_cost": 0.0005436
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 767,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795738339-1sVmDTdTYJGGnxtHAUDv",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.239,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            50
+          ],
+          "rationale": "The parent claim decomposes into three factual components: (1) the homosphere starts at Earth's surface, (2) it extends to the turbopause, and (3) the turbopause is at about 100 km. All three were assessed by the child claims. The only supplied evidence, [50], states that the atmosphere is bounded by Earth's surface, but it does not mention the homosphere, the turbopause, or an altitude of about 100 km. Therefore none of the parent claim's factual content is established by the shown evidence."
+        },
+        "raw": "{\n  \"label\": \"not_supported\",\n  \"evidence_ids\": [50],\n  \"rationale\": \"The parent claim decomposes into three factual components: (1) the homosphere starts at Earth's surface, (2) it extends to the turbopause, and (3) the turbopause is at about 100 km. All three were assessed by the child claims. The only supplied evidence, [50], states that the atmosphere is bounded by Earth's surface, but it does not mention the homosphere, the turbopause, or an altitude of about 100 km. Therefore none of the parent claim's factual content is established by the shown evidence.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 458,
+          "completion_tokens": 906,
+          "total_tokens": 1364,
+          "cost": 0.000590774,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000590774,
+            "upstream_inference_prompt_cost": 4.7174e-05,
+            "upstream_inference_completions_cost": 0.0005436
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 767,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795738339-1sVmDTdTYJGGnxtHAUDv",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.239,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    50
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train03619"
+  },
+  "cache_key_hash": "7730ac273332e60ef2d900c7a8c2f9d2511a4fdd35068bdc7f2b4021ea3136df",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "The Crown Prosecution Service decided not to charge him.",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "The Crown Prosecution Service decided not to charge him",
+        "text": "The Crown Prosecution Service decided not to charge him."
+      },
+      {
+        "context_anchor": "The case was dropped.",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "the case was dropped.",
+        "text": "The case was dropped."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "The Crown Prosecution Service decided not to charge him.",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "The Crown Prosecution Service decided not to charge him",
+          "text": "The Crown Prosecution Service decided not to charge him."
+        },
+        {
+          "context_anchor": "The case was dropped.",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "the case was dropped.",
+          "text": "The case was dropped."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"The Crown Prosecution Service decided not to charge him.\",\n      \"entities_resolved\": false,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"The Crown Prosecution Service decided not to charge him\",\n      \"text\": \"The Crown Prosecution Service decided not to charge him.\"\n    },\n    {\n      \"context_anchor\": \"The case was dropped.\",\n      \"entities_resolved\": false,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"the case was dropped.\",\n      \"text\": \"The case was dropped.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 105,
+      "completion_tokens": 2050,
+      "total_tokens": 2155,
+      "cost": 0.001167705,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001167705,
+        "upstream_inference_prompt_cost": 5.355e-06,
+        "upstream_inference_completions_cost": 0.00116235
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1872,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795858253-N0uE7eSgyaQhZiiiLZEd",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.28,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev02628"
+  },
+  "cache_key_hash": "4eb4d63b529b8c07e903405c23a0c98be4f94562970a84033fc8531ef0cfaa1b",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        68,
+        328
+      ],
+      "rationale": "The parent claim asserts multiple factual components: (1) Howard lives in Camden, London (supported by Evidence 68), (2) Howard lives with his wife Cerys (partially supported; Evidence 328 confirms cohabitation but describes Cerys as a girlfriend, not a wife), (3) Cerys is a doctor (supported by Evidence 328), (4) Howard lives with their dog (not supported; no evidence mentions a dog), (5) the dog is a Jack Russell Terrier (supported by Evidence 328), and (6) the dog is named Archie (supported by Evidence 328). Since not all components are fully supported (marital status and dog cohabitation are either unsupported or partially supported), the parent claim is only partially_supported.",
+      "audit": [
+        {
+          "component": "Howard lives in Camden, London",
+          "status": "supported",
+          "evidence_ids": [
+            68
+          ]
+        },
+        {
+          "component": "Howard lives with his wife Cerys",
+          "status": "partially_supported",
+          "evidence_ids": [
+            328
+          ]
+        },
+        {
+          "component": "Cerys is a doctor",
+          "status": "supported",
+          "evidence_ids": [
+            328
+          ]
+        },
+        {
+          "component": "Howard lives with their dog",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Their dog is a Jack Russell Terrier",
+          "status": "supported",
+          "evidence_ids": [
+            328
+          ]
+        },
+        {
+          "component": "Their dog is named Archie",
+          "status": "supported",
+          "evidence_ids": [
+            328
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [68, 328], \"rationale\": \"The parent claim asserts multiple factual components: (1) Howard lives in Camden, London (supported by Evidence 68), (2) Howard lives with his wife Cerys (partially supported; Evidence 328 confirms cohabitation but describes Cerys as a girlfriend, not a wife), (3) Cerys is a doctor (supported by Evidence 328), (4) Howard lives with their dog (not supported; no evidence mentions a dog), (5) the dog is a Jack Russell Terrier (supported by Evidence 328), and (6) the dog is named Archie (supported by Evidence 328). Since not all components are fully supported (marital status and dog cohabitation are either unsupported or partially supported), the parent claim is only partially_supported.\", \"audit\": [{\"component\": \"Howard lives in Camden, London\", \"status\": \"supported\", \"evidence_ids\": [68]}, {\"component\": \"Howard lives with his wife Cerys\", \"status\": \"partially_supported\", \"evidence_ids\": [328]}, {\"component\": \"Cerys is a doctor\", \"status\": \"supported\", \"evidence_ids\": [328]}, {\"component\": \"Howard lives with their dog\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Their dog is a Jack Russell Terrier\", \"status\": \"supported\", \"evidence_ids\": [328]}, {\"component\": \"Their dog is named Archie\", \"status\": \"supported\", \"evidence_ids\": [328]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 599,
+      "completion_tokens": 368,
+      "total_tokens": 967,
+      "cost": 0.000314985,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 180,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000314985,
+        "upstream_inference_prompt_cost": 7.2105e-05,
+        "upstream_inference_completions_cost": 0.00024288
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738114-T0iieE6OeAnvizsKPmn1",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.827,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            68,
+            328
+          ],
+          "rationale": "The parent claim asserts multiple factual components: (1) Howard lives in Camden, London (supported by Evidence 68), (2) Howard lives with his wife Cerys (partially supported; Evidence 328 confirms cohabitation but describes Cerys as a girlfriend, not a wife), (3) Cerys is a doctor (supported by Evidence 328), (4) Howard lives with their dog (not supported; no evidence mentions a dog), (5) the dog is a Jack Russell Terrier (supported by Evidence 328), and (6) the dog is named Archie (supported by Evidence 328). Since not all components are fully supported (marital status and dog cohabitation are either unsupported or partially supported), the parent claim is only partially_supported.",
+          "audit": [
+            {
+              "component": "Howard lives in Camden, London",
+              "status": "supported",
+              "evidence_ids": [
+                68
+              ]
+            },
+            {
+              "component": "Howard lives with his wife Cerys",
+              "status": "partially_supported",
+              "evidence_ids": [
+                328
+              ]
+            },
+            {
+              "component": "Cerys is a doctor",
+              "status": "supported",
+              "evidence_ids": [
+                328
+              ]
+            },
+            {
+              "component": "Howard lives with their dog",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "Their dog is a Jack Russell Terrier",
+              "status": "supported",
+              "evidence_ids": [
+                328
+              ]
+            },
+            {
+              "component": "Their dog is named Archie",
+              "status": "supported",
+              "evidence_ids": [
+                328
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [68, 328], \"rationale\": \"The parent claim asserts multiple factual components: (1) Howard lives in Camden, London (supported by Evidence 68), (2) Howard lives with his wife Cerys (partially supported; Evidence 328 confirms cohabitation but describes Cerys as a girlfriend, not a wife), (3) Cerys is a doctor (supported by Evidence 328), (4) Howard lives with their dog (not supported; no evidence mentions a dog), (5) the dog is a Jack Russell Terrier (supported by Evidence 328), and (6) the dog is named Archie (supported by Evidence 328). Since not all components are fully supported (marital status and dog cohabitation are either unsupported or partially supported), the parent claim is only partially_supported.\", \"audit\": [{\"component\": \"Howard lives in Camden, London\", \"status\": \"supported\", \"evidence_ids\": [68]}, {\"component\": \"Howard lives with his wife Cerys\", \"status\": \"partially_supported\", \"evidence_ids\": [328]}, {\"component\": \"Cerys is a doctor\", \"status\": \"supported\", \"evidence_ids\": [328]}, {\"component\": \"Howard lives with their dog\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Their dog is a Jack Russell Terrier\", \"status\": \"supported\", \"evidence_ids\": [328]}, {\"component\": \"Their dog is named Archie\", \"status\": \"supported\", \"evidence_ids\": [328]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 599,
+          "completion_tokens": 368,
+          "total_tokens": 967,
+          "cost": 0.000314985,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 180,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000314985,
+            "upstream_inference_prompt_cost": 7.2105e-05,
+            "upstream_inference_completions_cost": 0.00024288
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738114-T0iieE6OeAnvizsKPmn1",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.827,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    68,
+    328
+  ]
+}

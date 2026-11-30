@@ -1,0 +1,100 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_dev349",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03250"
+  },
+  "cache_key_hash": "a25f85467f609bd749f6e440a9f1c881d74200f20d8abb96ea3b086a2cf889f5",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        9,
+        1,
+        0
+      ],
+      "rationale": "Evidence [9] contains the quoted description of the \"Style\" video as \"mature, tasteful, and, dare I say... sexy?\" Evidence [1] identifies the author as Emilee Lindner, and evidence [0] identifies the source as MTV. Together these establish that Emilee Lindner of MTV called the video mature, tasteful, and sexy.",
+      "audit": [
+        {
+          "component": "quote content",
+          "status": "supported",
+          "evidence_ids": [
+            9
+          ]
+        },
+        {
+          "component": "author attribution to Emilee Lindner",
+          "status": "supported",
+          "evidence_ids": [
+            1,
+            6
+          ]
+        },
+        {
+          "component": "MTV source attribution",
+          "status": "supported",
+          "evidence_ids": [
+            0,
+            4
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [9, 1, 0], \"rationale\": \"Evidence [9] contains the quoted description of the \\\"Style\\\" video as \\\"mature, tasteful, and, dare I say... sexy?\\\" Evidence [1] identifies the author as Emilee Lindner, and evidence [0] identifies the source as MTV. Together these establish that Emilee Lindner of MTV called the video mature, tasteful, and sexy.\", \"audit\": [{\"component\": \"quote content\", \"status\": \"supported\", \"evidence_ids\": [9]}, {\"component\": \"author attribution to Emilee Lindner\", \"status\": \"supported\", \"evidence_ids\": [1, 6]}, {\"component\": \"MTV source attribution\", \"status\": \"supported\", \"evidence_ids\": [0, 4]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 500,
+      "completion_tokens": 700,
+      "total_tokens": 1200,
+      "cost": 0.000914736,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000914736,
+        "upstream_inference_prompt_cost": 7.4736e-05,
+        "upstream_inference_completions_cost": 0.00084
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 516,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795529966-jUdAHKY8V95PTtRTpJH5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.311,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    9,
+    6,
+    0,
+    4,
+    1
+  ]
+}

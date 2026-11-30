@@ -1,0 +1,110 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00932"
+  },
+  "cache_key_hash": "559503d235d3ae36168f0166f8c471ab53668851ac0cc226891f6ff4942062e7",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        0,
+        9,
+        10,
+        12,
+        15
+      ],
+      "rationale": "The evidence shows Variety reported in 2014 that Rihanna would create a concept album for the animated film 'Home' and that she had a voice role in it. However, the claim's specific release date of March 23, 2015 is not supported; the evidence instead says the film was 'out in theaters in November.' The evidence also uses future tense ('will create') rather than confirming she had already created the album.",
+      "audit": [
+        {
+          "component": "Variety reported in 2014",
+          "status": "supported",
+          "evidence_ids": [
+            0,
+            9
+          ]
+        },
+        {
+          "component": "Rihanna had a voice role in the film",
+          "status": "supported",
+          "evidence_ids": [
+            15
+          ]
+        },
+        {
+          "component": "Rihanna created/would create a concept album for the film",
+          "status": "partially_supported",
+          "evidence_ids": [
+            0,
+            10,
+            12
+          ]
+        },
+        {
+          "component": "Film was released on March 23, 2015",
+          "status": "not_supported",
+          "evidence_ids": [
+            12
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[0,9,10,12,15],\"rationale\":\"The evidence shows Variety reported in 2014 that Rihanna would create a concept album for the animated film 'Home' and that she had a voice role in it. However, the claim's specific release date of March 23, 2015 is not supported; the evidence instead says the film was 'out in theaters in November.' The evidence also uses future tense ('will create') rather than confirming she had already created the album.\",\"audit\":[{\"component\":\"Variety reported in 2014\",\"status\":\"supported\",\"evidence_ids\":[0,9]},{\"component\":\"Rihanna had a voice role in the film\",\"status\":\"supported\",\"evidence_ids\":[15]},{\"component\":\"Rihanna created/would create a concept album for the film\",\"status\":\"partially_supported\",\"evidence_ids\":[0,10,12]},{\"component\":\"Film was released on March 23, 2015\",\"status\":\"not_supported\",\"evidence_ids\":[12]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 548,
+      "completion_tokens": 1272,
+      "total_tokens": 1820,
+      "cost": 0.000811002,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 234,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000811002,
+        "upstream_inference_prompt_cost": 4.7802e-05,
+        "upstream_inference_completions_cost": 0.0007632
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1047,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795536968-FY7DcSc7M656zcWmJN5e",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.393,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    0,
+    9,
+    15,
+    12,
+    10
+  ]
+}

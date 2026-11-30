@@ -1,0 +1,77 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00624"
+  },
+  "cache_key_hash": "083d89d0831d615d6938b00154e3faaca5ba09cf0ac5f631feeab50feb7cbc27",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        11,
+        42,
+        0,
+        32,
+        50
+      ],
+      "rationale": "The evidence establishes that Portola High School opened to 400 freshmen/9th-grade students, but it does not establish that this occurred in fall 2016."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [11, 42, 0, 32, 50]  \n  , \"rationale\": \"The evidence establishes that Portola High School opened to 400 freshmen/9th-grade students, but it does not establish that this occurred in fall 2016.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 686,
+      "completion_tokens": 575,
+      "total_tokens": 1261,
+      "cost": 0.00035832,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00035832,
+        "upstream_inference_prompt_cost": 8.232e-05,
+        "upstream_inference_completions_cost": 0.000276
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 502,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795527873-OND6wivRq3aFaCbLyjBz",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.764,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    11,
+    0,
+    42,
+    50,
+    32
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "cache_key": {
+    "experiment_id": "J8_L3_openrouter_dev349",
+    "condition": "J8_L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02060"
+  },
+  "cache_key_hash": "cea6ccda4851b7cfc2c9e95205379b6f045fd1a605058321fa4ed22624ab681d",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        2,
+        5,
+        6,
+        7,
+        8
+      ],
+      "rationale": "Evidence [5] and [2] date the report to 13 Sep 2013; [6] names Charlotte Crosby as winner of Celebrity Big Brother 2013; [7] says Emma Willis announced Charlotte finished ahead of Abz Love; and [8] explicitly calls Abz the runner-up. Together these establish that Love/Abz was runner-up behind Charlotte Crosby on that date. However, the supplied evidence does not explicitly identify the series as CBB12, so the full claim is only partially supported by the shown evidence."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[2,5,6,7,8],\"rationale\":\"Evidence [5] and [2] date the report to 13 Sep 2013; [6] names Charlotte Crosby as winner of Celebrity Big Brother 2013; [7] says Emma Willis announced Charlotte finished ahead of Abz Love; and [8] explicitly calls Abz the runner-up. Together these establish that Love/Abz was runner-up behind Charlotte Crosby on that date. However, the supplied evidence does not explicitly identify the series as CBB12, so the full claim is only partially supported by the shown evidence.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 778,
+      "completion_tokens": 8445,
+      "total_tokens": 9223,
+      "cost": 0.005110654,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 384,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005110654,
+        "upstream_inference_prompt_cost": 4.3654e-05,
+        "upstream_inference_completions_cost": 0.005067
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8308,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795735908-uWF5xmWa9w0Adly39N7u",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 47.275,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            2,
+            5,
+            6,
+            7,
+            8
+          ],
+          "rationale": "Evidence [5] and [2] date the report to 13 Sep 2013; [6] names Charlotte Crosby as winner of Celebrity Big Brother 2013; [7] says Emma Willis announced Charlotte finished ahead of Abz Love; and [8] explicitly calls Abz the runner-up. Together these establish that Love/Abz was runner-up behind Charlotte Crosby on that date. However, the supplied evidence does not explicitly identify the series as CBB12, so the full claim is only partially supported by the shown evidence."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[2,5,6,7,8],\"rationale\":\"Evidence [5] and [2] date the report to 13 Sep 2013; [6] names Charlotte Crosby as winner of Celebrity Big Brother 2013; [7] says Emma Willis announced Charlotte finished ahead of Abz Love; and [8] explicitly calls Abz the runner-up. Together these establish that Love/Abz was runner-up behind Charlotte Crosby on that date. However, the supplied evidence does not explicitly identify the series as CBB12, so the full claim is only partially supported by the shown evidence.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 778,
+          "completion_tokens": 8445,
+          "total_tokens": 9223,
+          "cost": 0.005110654,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 384,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.005110654,
+            "upstream_inference_prompt_cost": 4.3654e-05,
+            "upstream_inference_completions_cost": 0.005067
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 8308,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795735908-uWF5xmWa9w0Adly39N7u",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 47.275,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    5,
+    6,
+    7,
+    2,
+    3,
+    4,
+    8,
+    0,
+    1
+  ]
+}

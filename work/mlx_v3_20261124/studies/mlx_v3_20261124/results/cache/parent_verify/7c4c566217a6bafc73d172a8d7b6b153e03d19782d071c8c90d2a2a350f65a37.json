@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J1_openrouter_dev349",
+    "condition": "J1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02178"
+  },
+  "cache_key_hash": "7c4c566217a6bafc73d172a8d7b6b153e03d19782d071c8c90d2a2a350f65a37",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The two subclaims jointly cover the parent claim's core components: child 0 covers being towed back to England by the AA, and child 1 covers the 'by their own account' attribution. Both children are assessed as partially_supported, so the combined parent claim is also only partially supported. No integer evidence IDs were provided in the input to cite."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The two subclaims jointly cover the parent claim's core components: child 0 covers being towed back to England by the AA, and child 1 covers the 'by their own account' attribution. Both children are assessed as partially_supported, so the combined parent claim is also only partially supported. No integer evidence IDs were provided in the input to cite.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 316,
+      "completion_tokens": 3366,
+      "total_tokens": 3682,
+      "cost": 0.002052148,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002052148,
+        "upstream_inference_prompt_cost": 3.2548e-05,
+        "upstream_inference_completions_cost": 0.0020196
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3267,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795706895-o8dQnh6dA8KU3WLpNv4i",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 21.876,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The two subclaims jointly cover the parent claim's core components: child 0 covers being towed back to England by the AA, and child 1 covers the 'by their own account' attribution. Both children are assessed as partially_supported, so the combined parent claim is also only partially supported. No integer evidence IDs were provided in the input to cite."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The two subclaims jointly cover the parent claim's core components: child 0 covers being towed back to England by the AA, and child 1 covers the 'by their own account' attribution. Both children are assessed as partially_supported, so the combined parent claim is also only partially supported. No integer evidence IDs were provided in the input to cite.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 316,
+          "completion_tokens": 3366,
+          "total_tokens": 3682,
+          "cost": 0.002052148,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002052148,
+            "upstream_inference_prompt_cost": 3.2548e-05,
+            "upstream_inference_completions_cost": 0.0020196
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3267,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795706895-o8dQnh6dA8KU3WLpNv4i",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 21.876,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

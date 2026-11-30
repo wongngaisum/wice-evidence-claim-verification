@@ -1,0 +1,175 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01220"
+  },
+  "cache_key_hash": "914351bc84e1f63b6c7da8919c2d8f343fd6b3cae14464c0adda57819bb1f599",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        6,
+        5
+      ],
+      "rationale": "Evidence 6 establishes that William DuVall joined Alice in Chains in 2006 following Layne Staley's 2002 death, and evidence 5 identifies DuVall as the band's singer/guitarist. However, the evidence does not establish that the band toured in 2006 or that DuVall took over as lead vocalist full-time.",
+      "audit": [
+        {
+          "component": "They toured in 2006",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "William DuVall joined in 2006",
+          "status": "supported",
+          "evidence_ids": [
+            6
+          ]
+        },
+        {
+          "component": "William DuVall took over as lead vocalist full-time",
+          "status": "partially_supported",
+          "evidence_ids": [
+            6,
+            5
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [6, 5], \"rationale\": \"Evidence 6 establishes that William DuVall joined Alice in Chains in 2006 following Layne Staley's 2002 death, and evidence 5 identifies DuVall as the band's singer/guitarist. However, the evidence does not establish that the band toured in 2006 or that DuVall took over as lead vocalist full-time.\", \"audit\": [{\"component\": \"They toured in 2006\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"William DuVall joined in 2006\", \"status\": \"supported\", \"evidence_ids\": [6]}, {\"component\": \"William DuVall took over as lead vocalist full-time\", \"status\": \"partially_supported\", \"evidence_ids\": [6, 5]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 974,
+      "completion_tokens": 1112,
+      "total_tokens": 2086,
+      "cost": 0.0016266,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0016266,
+        "upstream_inference_prompt_cost": 0.0002922,
+        "upstream_inference_completions_cost": 0.0013344
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 916,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795575176-kJTkVbMX6srCgFBYTXxI",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.91,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "evidence_ids_presented": [
+    6,
+    17,
+    3,
+    0,
+    5
+  ],
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            6,
+            5
+          ],
+          "rationale": "Evidence 6 establishes that William DuVall joined Alice in Chains in 2006 following Layne Staley's 2002 death, and evidence 5 identifies DuVall as the band's singer/guitarist. However, the evidence does not establish that the band toured in 2006 or that DuVall took over as lead vocalist full-time.",
+          "audit": [
+            {
+              "component": "They toured in 2006",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "William DuVall joined in 2006",
+              "status": "supported",
+              "evidence_ids": [
+                6
+              ]
+            },
+            {
+              "component": "William DuVall took over as lead vocalist full-time",
+              "status": "partially_supported",
+              "evidence_ids": [
+                6,
+                5
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [6, 5], \"rationale\": \"Evidence 6 establishes that William DuVall joined Alice in Chains in 2006 following Layne Staley's 2002 death, and evidence 5 identifies DuVall as the band's singer/guitarist. However, the evidence does not establish that the band toured in 2006 or that DuVall took over as lead vocalist full-time.\", \"audit\": [{\"component\": \"They toured in 2006\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"William DuVall joined in 2006\", \"status\": \"supported\", \"evidence_ids\": [6]}, {\"component\": \"William DuVall took over as lead vocalist full-time\", \"status\": \"partially_supported\", \"evidence_ids\": [6, 5]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 974,
+          "completion_tokens": 1112,
+          "total_tokens": 2086,
+          "cost": 0.0016266,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0016266,
+            "upstream_inference_prompt_cost": 0.0002922,
+            "upstream_inference_completions_cost": 0.0013344
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 916,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Parasail",
+        "endpoint_id": "gen-1795575176-kJTkVbMX6srCgFBYTXxI",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.91,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1
+}

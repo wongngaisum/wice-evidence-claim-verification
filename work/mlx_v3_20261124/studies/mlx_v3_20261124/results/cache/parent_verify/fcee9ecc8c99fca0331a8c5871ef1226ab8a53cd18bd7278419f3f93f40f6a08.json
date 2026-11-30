@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "B0_openrouter_confirmation200",
+    "condition": "B0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train41394"
+  },
+  "cache_key_hash": "fcee9ecc8c99fca0331a8c5871ef1226ab8a53cd18bd7278419f3f93f40f6a08",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [],
+      "rationale": "No source was supplied for inspection. Based only on prior knowledge, the biographical details in the claim are consistent with a single person’s known biography, so the unseen cited source would likely establish all factual components."
+    },
+    "raw": "{\"label\":\"supported\",\"evidence_ids\":[],\"rationale\":\"No source was supplied for inspection. Based only on prior knowledge, the biographical details in the claim are consistent with a single person’s known biography, so the unseen cited source would likely establish all factual components.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 243,
+      "completion_tokens": 1006,
+      "total_tokens": 1249,
+      "cost": 0.000628629,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000628629,
+        "upstream_inference_prompt_cost": 2.5029e-05,
+        "upstream_inference_completions_cost": 0.0006036
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 948,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795885852-P5Cn2x1D2Ojzwiistx4f",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.893,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [],
+          "rationale": "No source was supplied for inspection. Based only on prior knowledge, the biographical details in the claim are consistent with a single person’s known biography, so the unseen cited source would likely establish all factual components."
+        },
+        "raw": "{\"label\":\"supported\",\"evidence_ids\":[],\"rationale\":\"No source was supplied for inspection. Based only on prior knowledge, the biographical details in the claim are consistent with a single person’s known biography, so the unseen cited source would likely establish all factual components.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 243,
+          "completion_tokens": 1006,
+          "total_tokens": 1249,
+          "cost": 0.000628629,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000628629,
+            "upstream_inference_prompt_cost": 2.5029e-05,
+            "upstream_inference_completions_cost": 0.0006036
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 948,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795885852-P5Cn2x1D2Ojzwiistx4f",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.893,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

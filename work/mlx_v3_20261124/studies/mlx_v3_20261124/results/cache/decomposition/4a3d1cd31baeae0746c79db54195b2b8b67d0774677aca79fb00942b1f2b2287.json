@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00633"
+  },
+  "cache_key_hash": "4a3d1cd31baeae0746c79db54195b2b8b67d0774677aca79fb00942b1f2b2287",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Also some other softenings were foreseen.",
+        "source_span": "Also some other softenings were foreseen",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "Softenings for women having 3 and more children were foreseen, as an example of the other softenings.",
+        "source_span": "some other softenings were foreseen, e.g. for women having 3 and more children",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Also some other softenings were foreseen.",
+          "source_span": "Also some other softenings were foreseen",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "Softenings for women having 3 and more children were foreseen, as an example of the other softenings.",
+          "source_span": "some other softenings were foreseen, e.g. for women having 3 and more children",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"Also some other softenings were foreseen.\",\n      \"source_span\": \"Also some other softenings were foreseen\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"Softenings for women having 3 and more children were foreseen, as an example of the other softenings.\",\n      \"source_span\": \"some other softenings were foreseen, e.g. for women having 3 and more children\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 109,
+      "completion_tokens": 9730,
+      "total_tokens": 9839,
+      "cost": 0.00624028,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00624028,
+        "upstream_inference_prompt_cost": 1.308e-05,
+        "upstream_inference_completions_cost": 0.0062272
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9558,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795526675-Hcl57HXsXfZD1U2NS0dy",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 59.834,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

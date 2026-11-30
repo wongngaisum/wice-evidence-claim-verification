@@ -1,0 +1,77 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03583"
+  },
+  "cache_key_hash": "91bd37a3c929d1c6b180dc8c83dab14cf6e5e74aa483d31c37d9d555fe6af0f6",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        128,
+        129,
+        59,
+        29,
+        119
+      ],
+      "rationale": "Evidence [129] supports that a comedian introduced 'the Spice Girls! No,' and [128] identifies Peter Kay as a comedian, but no evidence establishes that this occurred while he was introducing The Who. Hyde Park concert context is supported by [59], [29], and [119], but the full claim is not fully established."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [128, 129, 59, 29, 119] \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r, \"rationale\": \"Evidence [129] supports that a comedian introduced 'the Spice Girls! No,' and [128] identifies Peter Kay as a comedian, but no evidence establishes that this occurred while he was introducing The Who. Hyde Park concert context is supported by [59], [29], and [119], but the full claim is not fully established.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 340,
+      "completion_tokens": 6690,
+      "total_tokens": 7030,
+      "cost": 0.004751,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004751,
+        "upstream_inference_prompt_cost": 6.8e-05,
+        "upstream_inference_completions_cost": 0.004683
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6553,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795526310-6f28n2syZfTToajPIgBI",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 55.61,
+    "validation_error": null,
+    "request_max_tokens": 8192,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    129,
+    128,
+    59,
+    119,
+    29
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "B0_openrouter_confirmation200",
+    "condition": "B0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train33341"
+  },
+  "cache_key_hash": "b925c97fc5ad4512438f8481d1f88237241a37a0bfa32974240655d18c1af9e7",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [],
+      "rationale": "No source was supplied for inspection. Based on prior knowledge, the 2016 WikiLeaks release of DNC emails was widely reported as leading to the resignations of Debbie Wasserman Schultz, Luis Miranda, Brad Marshall, and Amy Dacey, so the unseen source would likely establish all factual components of the claim."
+    },
+    "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"No source was supplied for inspection. Based on prior knowledge, the 2016 WikiLeaks release of DNC emails was widely reported as leading to the resignations of Debbie Wasserman Schultz, Luis Miranda, Brad Marshall, and Amy Dacey, so the unseen source would likely establish all factual components of the claim.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 222,
+      "completion_tokens": 518,
+      "total_tokens": 740,
+      "cost": 0.000333666,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000333666,
+        "upstream_inference_prompt_cost": 2.2866e-05,
+        "upstream_inference_completions_cost": 0.0003108
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 431,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795885783-uuADvEi2pckwi9SPijMg",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.995,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [],
+          "rationale": "No source was supplied for inspection. Based on prior knowledge, the 2016 WikiLeaks release of DNC emails was widely reported as leading to the resignations of Debbie Wasserman Schultz, Luis Miranda, Brad Marshall, and Amy Dacey, so the unseen source would likely establish all factual components of the claim."
+        },
+        "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"No source was supplied for inspection. Based on prior knowledge, the 2016 WikiLeaks release of DNC emails was widely reported as leading to the resignations of Debbie Wasserman Schultz, Luis Miranda, Brad Marshall, and Amy Dacey, so the unseen source would likely establish all factual components of the claim.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 222,
+          "completion_tokens": 518,
+          "total_tokens": 740,
+          "cost": 0.000333666,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000333666,
+            "upstream_inference_prompt_cost": 2.2866e-05,
+            "upstream_inference_completions_cost": 0.0003108
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 431,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795885783-uuADvEi2pckwi9SPijMg",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.995,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

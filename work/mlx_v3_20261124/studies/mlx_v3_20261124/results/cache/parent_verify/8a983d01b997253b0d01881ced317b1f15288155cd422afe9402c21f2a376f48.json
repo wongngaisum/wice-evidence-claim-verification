@@ -1,0 +1,129 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_confirmation200",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train30184"
+  },
+  "cache_key_hash": "8a983d01b997253b0d01881ced317b1f15288155cd422afe9402c21f2a376f48",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        61
+      ],
+      "rationale": "Evidence [61] establishes that gilets jaunes participants looted an Apple Store in Bordeaux, but it does not establish that the looting occurred in Paris or that multiple Apple Stores were looted. The December 2018 timing is also not directly established by the shown evidence."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [61], \"rationale\": \"Evidence [61] establishes that gilets jaunes participants looted an Apple Store in Bordeaux, but it does not establish that the looting occurred in Paris or that multiple Apple Stores were looted. The December 2018 timing is also not directly established by the shown evidence.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 356,
+      "completion_tokens": 1280,
+      "total_tokens": 1636,
+      "cost": 0.00091422,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00091422,
+        "upstream_inference_prompt_cost": 6.942e-05,
+        "upstream_inference_completions_cost": 0.0008448
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1198,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795857968-rrmcadC2IEAKKJcMMQGv",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.645,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            61
+          ],
+          "rationale": "Evidence [61] establishes that gilets jaunes participants looted an Apple Store in Bordeaux, but it does not establish that the looting occurred in Paris or that multiple Apple Stores were looted. The December 2018 timing is also not directly established by the shown evidence."
+        },
+        "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [61], \"rationale\": \"Evidence [61] establishes that gilets jaunes participants looted an Apple Store in Bordeaux, but it does not establish that the looting occurred in Paris or that multiple Apple Stores were looted. The December 2018 timing is also not directly established by the shown evidence.\" }",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 356,
+          "completion_tokens": 1280,
+          "total_tokens": 1636,
+          "cost": 0.00091422,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00091422,
+            "upstream_inference_prompt_cost": 6.942e-05,
+            "upstream_inference_completions_cost": 0.0008448
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1198,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795857968-rrmcadC2IEAKKJcMMQGv",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.645,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    61,
+    65,
+    58,
+    0,
+    71
+  ]
+}

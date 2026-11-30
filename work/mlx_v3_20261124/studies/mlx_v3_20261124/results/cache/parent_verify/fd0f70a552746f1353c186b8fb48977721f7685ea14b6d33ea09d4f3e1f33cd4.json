@@ -1,0 +1,77 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03712"
+  },
+  "cache_key_hash": "fd0f70a552746f1353c186b8fb48977721f7685ea14b6d33ea09d4f3e1f33cd4",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        19,
+        20,
+        30,
+        31,
+        33
+      ],
+      "rationale": "Evidence 33 states the student-run clinics provide culturally sensitive health care in a respectful and comfortable environment, and evidence 19 notes significant contributions to health, supporting the claim that patients receive quality care. Evidence 20 states the clinics train students in delivering primary care services, and evidence 31 says the clinics are integral to the first two years' curriculum, supporting real-world clinical experience during early training. Evidence 30 further shows most UC Davis medical students volunteer at these clinics during medical school."
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [19, 20, 30, 31, 33], \"rationale\": \"Evidence 33 states the student-run clinics provide culturally sensitive health care in a respectful and comfortable environment, and evidence 19 notes significant contributions to health, supporting the claim that patients receive quality care. Evidence 20 states the clinics train students in delivering primary care services, and evidence 31 says the clinics are integral to the first two years' curriculum, supporting real-world clinical experience during early training. Evidence 30 further shows most UC Davis medical students volunteer at these clinics during medical school.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 525,
+      "completion_tokens": 1705,
+      "total_tokens": 2230,
+      "cost": 0.001067646,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 232,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001067646,
+        "upstream_inference_prompt_cost": 4.4646e-05,
+        "upstream_inference_completions_cost": 0.001023
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1575,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795539487-Loomtoo3ShK9HNTbLz5a",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.056,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    19,
+    20,
+    30,
+    33,
+    31
+  ]
+}

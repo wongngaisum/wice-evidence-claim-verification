@@ -1,0 +1,143 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_mistral_openrouter_dev349",
+    "condition": "J5_child_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01694"
+  },
+  "cache_key_hash": "9bd489109cd6e97e90b541be7bd2537989481139ba7aabb872024d56651ba213",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The parent claim requires uniqueness in both obstacles and location. The obstacles component is not supported by any shown evidence, while the location component is only partially supported (evidence indicates different locations but does not fully establish uniqueness for every event). Therefore, some but not all factual content of the parent claim is established.",
+      "audit": [
+        {
+          "component": "obstacles uniqueness",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "location uniqueness",
+          "status": "partially_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\n\"label\": \"partially_supported\",\n\"evidence_ids\": [],\n\"rationale\": \"The parent claim requires uniqueness in both obstacles and location. The obstacles component is not supported by any shown evidence, while the location component is only partially supported (evidence indicates different locations but does not fully establish uniqueness for every event). Therefore, some but not all factual content of the parent claim is established.\",\n\"audit\": [\n{\n\"component\": \"obstacles uniqueness\",\n\"status\": \"not_supported\",\n\"evidence_ids\": []\n},\n{\n\"component\": \"location uniqueness\",\n\"status\": \"partially_supported\",\n\"evidence_ids\": []\n}\n]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 567,
+      "completion_tokens": 2271,
+      "total_tokens": 2838,
+      "cost": 0.001408548,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001408548,
+        "upstream_inference_prompt_cost": 4.5948e-05,
+        "upstream_inference_completions_cost": 0.0013626
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2135,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795739983-xBotOifQNEpwOvQ994Ix",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.722,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The parent claim requires uniqueness in both obstacles and location. The obstacles component is not supported by any shown evidence, while the location component is only partially supported (evidence indicates different locations but does not fully establish uniqueness for every event). Therefore, some but not all factual content of the parent claim is established.",
+          "audit": [
+            {
+              "component": "obstacles uniqueness",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "location uniqueness",
+              "status": "partially_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\n\"label\": \"partially_supported\",\n\"evidence_ids\": [],\n\"rationale\": \"The parent claim requires uniqueness in both obstacles and location. The obstacles component is not supported by any shown evidence, while the location component is only partially supported (evidence indicates different locations but does not fully establish uniqueness for every event). Therefore, some but not all factual content of the parent claim is established.\",\n\"audit\": [\n{\n\"component\": \"obstacles uniqueness\",\n\"status\": \"not_supported\",\n\"evidence_ids\": []\n},\n{\n\"component\": \"location uniqueness\",\n\"status\": \"partially_supported\",\n\"evidence_ids\": []\n}\n]\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 567,
+          "completion_tokens": 2271,
+          "total_tokens": 2838,
+          "cost": 0.001408548,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 266,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001408548,
+            "upstream_inference_prompt_cost": 4.5948e-05,
+            "upstream_inference_completions_cost": 0.0013626
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2135,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795739983-xBotOifQNEpwOvQ994Ix",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 14.722,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

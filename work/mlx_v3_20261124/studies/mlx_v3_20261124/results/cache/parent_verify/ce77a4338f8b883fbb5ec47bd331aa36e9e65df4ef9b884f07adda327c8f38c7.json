@@ -1,0 +1,159 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev01935"
+  },
+  "cache_key_hash": "ce77a4338f8b883fbb5ec47bd331aa36e9e65df4ef9b884f07adda327c8f38c7",
+  "prediction": null,
+  "success": false,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": false,
+    "errors": [
+      "cited evidence {1, 2} not in presented set set()"
+    ]
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "rationale": "The child assessment for 'In Israel the show airs on yes Drama channel' is labeled 'partially_supported' because the evidence confirms the show airs on Yes in Israel but does not specify the 'yes Drama channel' subset. The child assessment for 'In Israel the show airs on Cellcom TV' is labeled 'supported' as the evidence explicitly states the show aired on Cellcom TV in Israel. Since one subclaim is only partially supported and the other is fully supported, the parent claim is only partially supported by the provided evidence.",
+      "audit": [
+        {
+          "component": "In Israel the show airs on yes Drama channel",
+          "status": "partially_supported",
+          "evidence_ids": [
+            1
+          ]
+        },
+        {
+          "component": "In Israel the show airs on Cellcom TV",
+          "status": "supported",
+          "evidence_ids": [
+            2
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [1, 2], \"rationale\": \"The child assessment for 'In Israel the show airs on yes Drama channel' is labeled 'partially_supported' because the evidence confirms the show airs on Yes in Israel but does not specify the 'yes Drama channel' subset. The child assessment for 'In Israel the show airs on Cellcom TV' is labeled 'supported' as the evidence explicitly states the show aired on Cellcom TV in Israel. Since one subclaim is only partially supported and the other is fully supported, the parent claim is only partially supported by the provided evidence.\", \"audit\": [{\"component\": \"In Israel the show airs on yes Drama channel\", \"status\": \"partially_supported\", \"evidence_ids\": [1]}, {\"component\": \"In Israel the show airs on Cellcom TV\", \"status\": \"supported\", \"evidence_ids\": [2]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 347,
+      "completion_tokens": 199,
+      "total_tokens": 546,
+      "cost": 0.000188595,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000188595,
+        "upstream_inference_prompt_cost": 5.7255e-05,
+        "upstream_inference_completions_cost": 0.00013134
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795741318-WSJA1WDkrQxCzmR4iL3h",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.111,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            1,
+            2
+          ],
+          "rationale": "The child assessment for 'In Israel the show airs on yes Drama channel' is labeled 'partially_supported' because the evidence confirms the show airs on Yes in Israel but does not specify the 'yes Drama channel' subset. The child assessment for 'In Israel the show airs on Cellcom TV' is labeled 'supported' as the evidence explicitly states the show aired on Cellcom TV in Israel. Since one subclaim is only partially supported and the other is fully supported, the parent claim is only partially supported by the provided evidence.",
+          "audit": [
+            {
+              "component": "In Israel the show airs on yes Drama channel",
+              "status": "partially_supported",
+              "evidence_ids": [
+                1
+              ]
+            },
+            {
+              "component": "In Israel the show airs on Cellcom TV",
+              "status": "supported",
+              "evidence_ids": [
+                2
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [1, 2], \"rationale\": \"The child assessment for 'In Israel the show airs on yes Drama channel' is labeled 'partially_supported' because the evidence confirms the show airs on Yes in Israel but does not specify the 'yes Drama channel' subset. The child assessment for 'In Israel the show airs on Cellcom TV' is labeled 'supported' as the evidence explicitly states the show aired on Cellcom TV in Israel. Since one subclaim is only partially supported and the other is fully supported, the parent claim is only partially supported by the provided evidence.\", \"audit\": [{\"component\": \"In Israel the show airs on yes Drama channel\", \"status\": \"partially_supported\", \"evidence_ids\": [1]}, {\"component\": \"In Israel the show airs on Cellcom TV\", \"status\": \"supported\", \"evidence_ids\": [2]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 347,
+          "completion_tokens": 199,
+          "total_tokens": 546,
+          "cost": 0.000188595,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000188595,
+            "upstream_inference_prompt_cost": 5.7255e-05,
+            "upstream_inference_completions_cost": 0.00013134
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795741318-WSJA1WDkrQxCzmR4iL3h",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.111,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

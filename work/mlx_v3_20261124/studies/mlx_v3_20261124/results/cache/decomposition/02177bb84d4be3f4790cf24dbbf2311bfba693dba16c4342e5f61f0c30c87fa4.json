@@ -1,0 +1,92 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04385"
+  },
+  "cache_key_hash": "02177bb84d4be3f4790cf24dbbf2311bfba693dba16c4342e5f61f0c30c87fa4",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "A Canadian nickel is primarily made of steel.",
+        "source_span": "a Canadian nickel (which is primarily made of steel)",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "2",
+        "text": "A Canadian nickel still costs less than its face value to produce as of 2013.",
+        "source_span": "a Canadian nickel (which is primarily made of steel) still costs less than its face value to produce as of 2013",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "context_anchor": "By comparison"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "A Canadian nickel is primarily made of steel.",
+          "source_span": "a Canadian nickel (which is primarily made of steel)",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "2",
+          "text": "A Canadian nickel still costs less than its face value to produce as of 2013.",
+          "source_span": "a Canadian nickel (which is primarily made of steel) still costs less than its face value to produce as of 2013",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "context_anchor": "By comparison"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"A Canadian nickel is primarily made of steel.\",\n      \"source_span\": \"a Canadian nickel (which is primarily made of steel)\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"A Canadian nickel still costs less than its face value to produce as of 2013.\",\n      \"source_span\": \"a Canadian nickel (which is primarily made of steel) still costs less than its face value to produce as of 2013\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\",\n      \"context_anchor\": \"By comparison\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 313,
+      "completion_tokens": 5546,
+      "total_tokens": 5859,
+      "cost": 0.006674092,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.006674092,
+        "upstream_inference_prompt_cost": 1.8892e-05,
+        "upstream_inference_completions_cost": 0.0066552
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5374,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795590019-i3RAxWXEhwoJo84PXf0x",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 18.526,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

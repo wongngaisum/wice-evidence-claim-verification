@@ -1,0 +1,134 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00953"
+  },
+  "cache_key_hash": "7983ffa335c75ebab45648394b0edff5da76f54d467444448dcc170b00347acb",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        29,
+        17,
+        12,
+        10
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [29] establishes that he was among the invited, and [17][12] identify the Allen & Co. Sun Valley conference. Evidence [10] establishes the 2018 year. However, the evidence does not establish that he was invited specifically to speak, so the parent claim is only partially supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [29, 17, 12, 10],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [29] establishes that he was among the invited, and [17][12] identify the Allen & Co. Sun Valley conference. Evidence [10] establishes the 2018 year. However, the evidence does not establish that he was invited specifically to speak, so the parent claim is only partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 511,
+      "completion_tokens": 586,
+      "total_tokens": 1097,
+      "cost": 0.000455206,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000455206,
+        "upstream_inference_prompt_cost": 7.4306e-05,
+        "upstream_inference_completions_cost": 0.0003809
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 487,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733272-SxY5G0Qv8GlAiPQo0H08",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.607,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            29,
+            17,
+            12,
+            10
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [29] establishes that he was among the invited, and [17][12] identify the Allen & Co. Sun Valley conference. Evidence [10] establishes the 2018 year. However, the evidence does not establish that he was invited specifically to speak, so the parent claim is only partially supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [29, 17, 12, 10],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [29] establishes that he was among the invited, and [17][12] identify the Allen & Co. Sun Valley conference. Evidence [10] establishes the 2018 year. However, the evidence does not establish that he was invited specifically to speak, so the parent claim is only partially supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 511,
+          "completion_tokens": 586,
+          "total_tokens": 1097,
+          "cost": 0.000455206,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000455206,
+            "upstream_inference_prompt_cost": 7.4306e-05,
+            "upstream_inference_completions_cost": 0.0003809
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 487,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795733272-SxY5G0Qv8GlAiPQo0H08",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.607,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    10,
+    12,
+    17,
+    29
+  ]
+}

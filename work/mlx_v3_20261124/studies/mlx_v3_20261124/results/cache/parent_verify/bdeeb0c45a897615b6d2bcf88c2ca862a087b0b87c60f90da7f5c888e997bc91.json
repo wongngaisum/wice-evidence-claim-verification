@@ -1,0 +1,141 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_L3_openrouter_dev349",
+    "condition": "J3_L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02628"
+  },
+  "cache_key_hash": "bdeeb0c45a897615b6d2bcf88c2ca862a087b0b87c60f90da7f5c888e997bc91",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        328,
+        68
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [328] establishes that Cerys is Howard's doctor girlfriend and that they have a Jack Russell named Archie, supporting the doctor and dog components. Evidence [68] places his local pub in Camden after moving to London, but does not establish that he lives in Camden, and [328] instead says he lives in Leamington Spa with Cerys. No evidence establishes Cerys as his wife; the evidence calls her his girlfriend/medic girlfriend. Thus only some factual components of the parent claim are supported."
+    },
+    "raw": "{\"evidence_ids\": [328, 68], \"label\": \"partially_supported\", \"rationale\": \"Evidence [328] establishes that Cerys is Howard's doctor girlfriend and that they have a Jack Russell named Archie, supporting the doctor and dog components. Evidence [68] places his local pub in Camden after moving to London, but does not establish that he lives in Camden, and [328] instead says he lives in Leamington Spa with Cerys. No evidence establishes Cerys as his wife; the evidence calls her his girlfriend/medic girlfriend. Thus only some factual components of the parent claim are supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 965,
+      "completion_tokens": 1538,
+      "total_tokens": 2503,
+      "cost": 0.000904365,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000904365,
+        "upstream_inference_prompt_cost": 3.2319e-05,
+        "upstream_inference_completions_cost": 0.000872046
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1408,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795735079-d2H8sU6fXQZTgVESKHlE",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.294,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            328,
+            68
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [328] establishes that Cerys is Howard's doctor girlfriend and that they have a Jack Russell named Archie, supporting the doctor and dog components. Evidence [68] places his local pub in Camden after moving to London, but does not establish that he lives in Camden, and [328] instead says he lives in Leamington Spa with Cerys. No evidence establishes Cerys as his wife; the evidence calls her his girlfriend/medic girlfriend. Thus only some factual components of the parent claim are supported."
+        },
+        "raw": "{\"evidence_ids\": [328, 68], \"label\": \"partially_supported\", \"rationale\": \"Evidence [328] establishes that Cerys is Howard's doctor girlfriend and that they have a Jack Russell named Archie, supporting the doctor and dog components. Evidence [68] places his local pub in Camden after moving to London, but does not establish that he lives in Camden, and [328] instead says he lives in Leamington Spa with Cerys. No evidence establishes Cerys as his wife; the evidence calls her his girlfriend/medic girlfriend. Thus only some factual components of the parent claim are supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 965,
+          "completion_tokens": 1538,
+          "total_tokens": 2503,
+          "cost": 0.000904365,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 512,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000904365,
+            "upstream_inference_prompt_cost": 3.2319e-05,
+            "upstream_inference_completions_cost": 0.000872046
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1408,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795735079-d2H8sU6fXQZTgVESKHlE",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.294,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    327,
+    328,
+    329,
+    67,
+    68,
+    69,
+    253,
+    254,
+    255,
+    72,
+    73,
+    74,
+    55,
+    56,
+    57
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_qwen_openrouter_dev349",
+    "condition": "J5_judge_qwen",
+    "model": "qwen/qwen3.8-flash",
+    "parent_id": "dev02191"
+  },
+  "cache_key_hash": "8758bf34d155541c9ed122d7f530b92b60678cbbae602fe335fa2bd8816e1380",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        17,
+        32
+      ],
+      "rationale": "The decomposition preserves the parent claim's factual components: the tour participants, the tour's name, its timing and locations, and the album-title origin. The child assessments are evidence-grounded: the supplied evidence does not establish the United States/Canada, late 2010, co-touring with Mastodon and Deftones, or the amalgam explanation. However, it partially supports at least one factual component by mentioning 'Crack the Skye' in connection with Mastodon, so the parent claim is partially supported rather than wholly unsupported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [17, 32],\n  \"rationale\": \"The decomposition preserves the parent claim's factual components: the tour participants, the tour's name, its timing and locations, and the album-title origin. The child assessments are evidence-grounded: the supplied evidence does not establish the United States/Canada, late 2010, co-touring with Mastodon and Deftones, or the amalgam explanation. However, it partially supports at least one factual component by mentioning 'Crack the Skye' in connection with Mastodon, so the parent claim is partially supported rather than wholly unsupported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 624,
+      "completion_tokens": 1653,
+      "total_tokens": 2277,
+      "cost": 0.00087051,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00087051,
+        "upstream_inference_prompt_cost": 9.36e-05,
+        "upstream_inference_completions_cost": 0.00077691
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1503,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Alibaba",
+    "endpoint_id": "gen-1795737644-UePb4rcWd7CZmxIz7iiw",
+    "model": "qwen/qwen3.8-flash",
+    "latency_s": 36.198,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            17,
+            32
+          ],
+          "rationale": "The decomposition preserves the parent claim's factual components: the tour participants, the tour's name, its timing and locations, and the album-title origin. The child assessments are evidence-grounded: the supplied evidence does not establish the United States/Canada, late 2010, co-touring with Mastodon and Deftones, or the amalgam explanation. However, it partially supports at least one factual component by mentioning 'Crack the Skye' in connection with Mastodon, so the parent claim is partially supported rather than wholly unsupported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [17, 32],\n  \"rationale\": \"The decomposition preserves the parent claim's factual components: the tour participants, the tour's name, its timing and locations, and the album-title origin. The child assessments are evidence-grounded: the supplied evidence does not establish the United States/Canada, late 2010, co-touring with Mastodon and Deftones, or the amalgam explanation. However, it partially supports at least one factual component by mentioning 'Crack the Skye' in connection with Mastodon, so the parent claim is partially supported rather than wholly unsupported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 624,
+          "completion_tokens": 1653,
+          "total_tokens": 2277,
+          "cost": 0.00087051,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00087051,
+            "upstream_inference_prompt_cost": 9.36e-05,
+            "upstream_inference_completions_cost": 0.00077691
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1503,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Alibaba",
+        "endpoint_id": "gen-1795737644-UePb4rcWd7CZmxIz7iiw",
+        "model": "qwen/qwen3.8-flash",
+        "latency_s": 36.198,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    17,
+    32
+  ]
+}

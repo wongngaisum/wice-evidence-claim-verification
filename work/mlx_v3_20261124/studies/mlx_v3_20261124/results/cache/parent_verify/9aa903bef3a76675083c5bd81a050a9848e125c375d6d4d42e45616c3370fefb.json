@@ -1,0 +1,75 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02178"
+  },
+  "cache_key_hash": "9aa903bef3a76675083c5bd81a050a9848e125c375d6d4d42e45616c3370fefb",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        145,
+        146,
+        147
+      ],
+      "rationale": "Evidence [145]-[146] directly states that they were towed all the way back to England, and [147] states they had just joined the AA the day before, which in context establishes the AA as the towing service. The quoted wording also supports that this is by their own account."
+    },
+    "raw": "{\"label\":\"supported\",\"evidence_ids\":[145,146,147],\"rationale\":\"Evidence [145]-[146] directly states that they were towed all the way back to England, and [147] states they had just joined the AA the day before, which in context establishes the AA as the towing service. The quoted wording also supports that this is by their own account.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 436,
+      "completion_tokens": 2167,
+      "total_tokens": 2603,
+      "cost": 0.002656192,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002656192,
+        "upstream_inference_prompt_cost": 5.5792e-05,
+        "upstream_inference_completions_cost": 0.0026004
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2086,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795537783-pRHPlpX1F7XnuLgN0eIv",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.516,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    145,
+    146,
+    147,
+    81,
+    77
+  ]
+}

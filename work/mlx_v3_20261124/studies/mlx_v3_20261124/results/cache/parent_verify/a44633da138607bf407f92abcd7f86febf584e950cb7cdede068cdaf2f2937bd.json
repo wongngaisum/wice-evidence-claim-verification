@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_dev349",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04446"
+  },
+  "cache_key_hash": "a44633da138607bf407f92abcd7f86febf584e950cb7cdede068cdaf2f2937bd",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        0,
+        3,
+        6
+      ],
+      "rationale": "The evidence establishes that MyHeritage launched a DNA testing service, but it does not establish the year 2016 or the use of cheek swabs to collect samples."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [0, 3, 6], \"rationale\": \"The evidence establishes that MyHeritage launched a DNA testing service, but it does not establish the year 2016 or the use of cheek swabs to collect samples.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 427,
+      "completion_tokens": 432,
+      "total_tokens": 859,
+      "cost": 0.000368385,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000368385,
+        "upstream_inference_prompt_cost": 8.3265e-05,
+        "upstream_inference_completions_cost": 0.00028512
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 366,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795578075-qYk8FRUgPT2sClQw7H0a",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.03,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "evidence_ids_presented": [
+    0,
+    3,
+    6,
+    20,
+    23
+  ],
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            0,
+            3,
+            6
+          ],
+          "rationale": "The evidence establishes that MyHeritage launched a DNA testing service, but it does not establish the year 2016 or the use of cheek swabs to collect samples."
+        },
+        "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [0, 3, 6], \"rationale\": \"The evidence establishes that MyHeritage launched a DNA testing service, but it does not establish the year 2016 or the use of cheek swabs to collect samples.\" }",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 427,
+          "completion_tokens": 432,
+          "total_tokens": 859,
+          "cost": 0.000368385,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000368385,
+            "upstream_inference_prompt_cost": 8.3265e-05,
+            "upstream_inference_completions_cost": 0.00028512
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 366,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795578075-qYk8FRUgPT2sClQw7H0a",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.03,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1
+}

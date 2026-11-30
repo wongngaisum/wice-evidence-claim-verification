@@ -1,0 +1,76 @@
+{
+  "cache_key_hash": "fceaeda4a91fa27579ce56932b4145240c61ceecff2e678511f1b22fc0d9295d",
+  "cache_key": {
+    "experiment_id": "J3_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J3_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02246"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        19,
+        24,
+        30
+      ],
+      "rationale": "Evidence [19] and [30] establish that Williams held/cleared for a 10-7 lead overnight, and [24] shows Higgins had fought back before Williams later led 10-7, supporting the pull-away and score components. However, no cited evidence states that Williams won the final three frames, so that factual component is unsupported. Therefore the parent claim is only partially supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[19,24,30],\"rationale\":\"Evidence [19] and [30] establish that Williams held/cleared for a 10-7 lead overnight, and [24] shows Higgins had fought back before Williams later led 10-7, supporting the pull-away and score components. However, no cited evidence states that Williams won the final three frames, so that factual component is unsupported. Therefore the parent claim is only partially supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 575,
+      "completion_tokens": 2028,
+      "total_tokens": 2603,
+      "cost": 0.00104244,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00104244,
+        "upstream_inference_prompt_cost": 6.9e-05,
+        "upstream_inference_completions_cost": 0.00097344
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1923,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795734096-5C9m5p0z4ttqQ5Iooe4H",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 12.0,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    17,
+    24,
+    0,
+    19,
+    30
+  ]
+}

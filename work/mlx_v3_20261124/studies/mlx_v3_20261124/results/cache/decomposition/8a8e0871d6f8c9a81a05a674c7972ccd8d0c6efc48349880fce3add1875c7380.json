@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train48233"
+  },
+  "cache_key_hash": "8a8e0871d6f8c9a81a05a674c7972ccd8d0c6efc48349880fce3add1875c7380",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "The tradition of a National Day Song started in the 1980s",
+        "entities_resolved": false,
+        "id": "subclaim_1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "The tradition of a National Day Song started in the 1980s",
+        "text": "The tradition of a National Day Song started in the 1980s."
+      },
+      {
+        "context_anchor": "there may not be a song every year",
+        "entities_resolved": false,
+        "id": "subclaim_2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "there may not be a song every year",
+        "text": "There may not be a song every year."
+      },
+      {
+        "context_anchor": "in 2014 when older songs were reprised",
+        "entities_resolved": false,
+        "id": "subclaim_3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "in 2014 when older songs were reprised",
+        "text": "In 2014, older songs were reprised."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "The tradition of a National Day Song started in the 1980s",
+          "entities_resolved": false,
+          "id": "subclaim_1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "The tradition of a National Day Song started in the 1980s",
+          "text": "The tradition of a National Day Song started in the 1980s."
+        },
+        {
+          "context_anchor": "there may not be a song every year",
+          "entities_resolved": false,
+          "id": "subclaim_2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "there may not be a song every year",
+          "text": "There may not be a song every year."
+        },
+        {
+          "context_anchor": "in 2014 when older songs were reprised",
+          "entities_resolved": false,
+          "id": "subclaim_3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "in 2014 when older songs were reprised",
+          "text": "In 2014, older songs were reprised."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"The tradition of a National Day Song started in the 1980s\",\n      \"entities_resolved\": false,\n      \"id\":  \"subclaim_1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"The tradition of a National Day Song started in the 1980s\",\n      \"text\": \"The tradition of a National Day Song started in the 1980s.\"\n    },\n    {\n      \"context_anchor\": \"there may not be a song every year\",\n      \"entities_resolved\": false,\n      \"id\": \"subclaim_2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"there may not be a song every year\",\n      \"text\": \"There may not be a song every year.\"\n    },\n    {\n      \"context_anchor\": \"in 2014 when older songs were reprised\",\n      \"entities_resolved\": false,\n      \"id\": \"subclaim_3\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"in 2014 when older songs were reprised\",\n      \"text\": \"In 2014, older songs were reprised.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 126,
+      "completion_tokens": 7385,
+      "total_tokens": 7511,
+      "cost": 0.004193721,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004193721,
+        "upstream_inference_prompt_cost": 6.426e-06,
+        "upstream_inference_completions_cost": 0.004187295
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7101,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795859781-vP3sKDHGnIgW79YKLEkk",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 26.903,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

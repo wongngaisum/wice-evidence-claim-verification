@@ -1,0 +1,138 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_openrouter_dev349",
+    "condition": "J6",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02319"
+  },
+  "cache_key_hash": "0efbe6d1303cc5ca98854049078f4783c1a37e3b1be4eabeee37171ec5392e0e",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        2,
+        6,
+        8
+      ],
+      "rationale": "Evidence [6] states that Velvet Revolver and the remaining Alice in Chains members would join forces for a run of U.S. and Canadian gigs late in the summer and into the fall. Evidence [8] specifies that the trek kicks off in August and runs through October. Evidence [2] dates the article to 2007, anchoring the year. Together these establish the parent claim's components. The child decomposition covers the same factual content; the Canada subclaim is actually supported by [6]'s explicit mention of Canadian gigs, so the child's partially_supported label there is overly strict, but the parent claim remains supported."
+    },
+    "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [2, 6, 8],\n  \"rationale\": \"Evidence [6] states that Velvet Revolver and the remaining Alice in Chains members would join forces for a run of U.S. and Canadian gigs late in the summer and into the fall. Evidence [8] specifies that the trek kicks off in August and runs through October. Evidence [2] dates the article to 2007, anchoring the year. Together these establish the parent claim's components. The child decomposition covers the same factual content; the Canada subclaim is actually supported by [6]'s explicit mention of Canadian gigs, so the child's partially_supported label there is overly strict, but the parent claim remains supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1650,
+      "completion_tokens": 2550,
+      "total_tokens": 4200,
+      "cost": 0.003555,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003555,
+        "upstream_inference_prompt_cost": 0.000495,
+        "upstream_inference_completions_cost": 0.00306
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2388,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795732318-HVGuWnd1qfbWz29p6Mw0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.695,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            2,
+            6,
+            8
+          ],
+          "rationale": "Evidence [6] states that Velvet Revolver and the remaining Alice in Chains members would join forces for a run of U.S. and Canadian gigs late in the summer and into the fall. Evidence [8] specifies that the trek kicks off in August and runs through October. Evidence [2] dates the article to 2007, anchoring the year. Together these establish the parent claim's components. The child decomposition covers the same factual content; the Canada subclaim is actually supported by [6]'s explicit mention of Canadian gigs, so the child's partially_supported label there is overly strict, but the parent claim remains supported."
+        },
+        "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [2, 6, 8],\n  \"rationale\": \"Evidence [6] states that Velvet Revolver and the remaining Alice in Chains members would join forces for a run of U.S. and Canadian gigs late in the summer and into the fall. Evidence [8] specifies that the trek kicks off in August and runs through October. Evidence [2] dates the article to 2007, anchoring the year. Together these establish the parent claim's components. The child decomposition covers the same factual content; the Canada subclaim is actually supported by [6]'s explicit mention of Canadian gigs, so the child's partially_supported label there is overly strict, but the parent claim remains supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 1650,
+          "completion_tokens": 2550,
+          "total_tokens": 4200,
+          "cost": 0.003555,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.003555,
+            "upstream_inference_prompt_cost": 0.000495,
+            "upstream_inference_completions_cost": 0.00306
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2388,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "BaseTen",
+        "endpoint_id": "gen-1795732318-HVGuWnd1qfbWz29p6Mw0",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 10.695,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    0,
+    2,
+    3,
+    6,
+    8,
+    9,
+    10,
+    11,
+    40,
+    62
+  ]
+}

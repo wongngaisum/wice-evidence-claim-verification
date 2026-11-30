@@ -1,0 +1,129 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_openrouter_dev349",
+    "condition": "J3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04389"
+  },
+  "cache_key_hash": "c63d518982adcd7a2812a3e4fcd5f57cd1817196c80be8bfda2f8bab384da52e",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        24
+      ],
+      "rationale": "Evidence [24] establishes the exact title and that the biography was published by December, so some factual content is supported. However, [24] does not give the year 1865, does not establish that it was the first, and no supplied evidence dates Lincoln's assassination or connects the publication to within a year of it. Thus the parent claim is only partially supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[24],\"rationale\":\"Evidence [24] establishes the exact title and that the biography was published by December, so some factual content is supported. However, [24] does not give the year 1865, does not establish that it was the first, and no supplied evidence dates Lincoln's assassination or connects the publication to within a year of it. Thus the parent claim is only partially supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 937,
+      "completion_tokens": 1873,
+      "total_tokens": 2810,
+      "cost": 0.001220311,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001220311,
+        "upstream_inference_prompt_cost": 9.6511e-05,
+        "upstream_inference_completions_cost": 0.0011238
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1779,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795732158-GPc8BIi3Ei4mvg0HEqBb",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.385,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            24
+          ],
+          "rationale": "Evidence [24] establishes the exact title and that the biography was published by December, so some factual content is supported. However, [24] does not give the year 1865, does not establish that it was the first, and no supplied evidence dates Lincoln's assassination or connects the publication to within a year of it. Thus the parent claim is only partially supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[24],\"rationale\":\"Evidence [24] establishes the exact title and that the biography was published by December, so some factual content is supported. However, [24] does not give the year 1865, does not establish that it was the first, and no supplied evidence dates Lincoln's assassination or connects the publication to within a year of it. Thus the parent claim is only partially supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 937,
+          "completion_tokens": 1873,
+          "total_tokens": 2810,
+          "cost": 0.001220311,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001220311,
+            "upstream_inference_prompt_cost": 9.6511e-05,
+            "upstream_inference_completions_cost": 0.0011238
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1779,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795732158-GPc8BIi3Ei4mvg0HEqBb",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 11.385,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    4,
+    24,
+    37,
+    92,
+    167
+  ]
+}

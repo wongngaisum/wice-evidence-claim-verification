@@ -1,0 +1,127 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02319"
+  },
+  "cache_key_hash": "41edc81aca6df955aa86ca7de37ca12633b4161cd491a64577df524af77213d1",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Alice in Chains",
+        "entities_resolved": true,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Alice in Chains joined Velvet Revolver for a run of U.S. and Canadian gigs from August through October 2007.",
+        "text": "The band Alice in Chains joined the band Velvet Revolver for a run of concert dates."
+      },
+      {
+        "context_anchor": "U.S. and Canadian gigs",
+        "entities_resolved": true,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "U.S. and Canadian gigs",
+        "text": "The run of concert dates for which the band Alice in Chains joined the band Velvet Revolver included gigs in the United States."
+      },
+      {
+        "context_anchor": "U.S. and Canadian gigs",
+        "entities_resolved": true,
+        "id": "sc3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "U.S. and Canadian gigs",
+        "text": "The run of concert dates for which the band Alice in Chains joined the band Velvet Revolver included gigs in Canada."
+      },
+      {
+        "context_anchor": "from August through October 2007",
+        "entities_resolved": true,
+        "id": "sc4",
+        "logical_relation": "TEMPORAL",
+        "source_span": "from August through October 2007",
+        "text": "The run of concert dates for which the band Alice in Chains joined the band Velvet Revolver took place from August through October 2007."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Alice in Chains",
+          "entities_resolved": true,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Alice in Chains joined Velvet Revolver for a run of U.S. and Canadian gigs from August through October 2007.",
+          "text": "The band Alice in Chains joined the band Velvet Revolver for a run of concert dates."
+        },
+        {
+          "context_anchor": "U.S. and Canadian gigs",
+          "entities_resolved": true,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "U.S. and Canadian gigs",
+          "text": "The run of concert dates for which the band Alice in Chains joined the band Velvet Revolver included gigs in the United States."
+        },
+        {
+          "context_anchor": "U.S. and Canadian gigs",
+          "entities_resolved": true,
+          "id": "sc3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "U.S. and Canadian gigs",
+          "text": "The run of concert dates for which the band Alice in Chains joined the band Velvet Revolver included gigs in Canada."
+        },
+        {
+          "context_anchor": "from August through October 2007",
+          "entities_resolved": true,
+          "id": "sc4",
+          "logical_relation": "TEMPORAL",
+          "source_span": "from August through October 2007",
+          "text": "The run of concert dates for which the band Alice in Chains joined the band Velvet Revolver took place from August through October 2007."
+        }
+      ]
+    },
+    "raw": "{\t\"subclaims\": [\t\t{\t\t\t\"context_anchor\": \"Alice in Chains\",\t\t\t\"entities_resolved\": true,\t\t\t\"id\": \"sc1\",\t\t\t\"logical_relation\": \"CONJUNCTION\",\t\t\t\"source_span\": \"Alice in Chains joined Velvet Revolver for a run of U.S. and Canadian gigs from August through October 2007.\",\t\t\t\"text\": \"The band Alice in Chains joined the band Velvet Revolver for a run of concert dates.\"\t\t},\t\t{\t\t\t\"context_anchor\": \"U.S. and Canadian gigs\",\t\t\t\"entities_resolved\": true,\t\t\t\"id\": \"sc2\",\t\t\t\"logical_relation\": \"CONJUNCTION\",\t\t\t\"source_span\": \"U.S. and Canadian gigs\",\t\t\t\"text\": \"The run of concert dates for which the band Alice in Chains joined the band Velvet Revolver included gigs in the United States.\"\t\t},\t\t{\t\t\t\"context_anchor\": \"U.S. and Canadian gigs\",\t\t\t\"entities_resolved\": true,\t\t\t\"id\": \"sc3\",\t\t\t\"logical_relation\": \"CONJUNCTION\",\t\t\t\"source_span\": \"U.S. and Canadian gigs\",\t\t\t\"text\": \"The run of concert dates for which the band Alice in Chains joined the band Velvet Revolver included gigs in Canada.\"\t\t},\t\t{\t\t\t\"context_anchor\": \"from August through October 2007\",\t\t\t\"entities_resolved\": true,\t\t\t\"id\": \"sc4\",\t\t\t\"logical_relation\": \"TEMPORAL\",\t\t\t\"source_span\": \"from August through October 2007\",\t\t\t\"text\": \"The run of concert dates for which the band Alice in Chains joined the band Velvet Revolver took place from August through October 2007.\"\t\t}\t]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 308,
+      "completion_tokens": 5421,
+      "total_tokens": 5729,
+      "cost": 0.003089415,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003089415,
+        "upstream_inference_prompt_cost": 1.5708e-05,
+        "upstream_inference_completions_cost": 0.003073707
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4972,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795536621-r1mHDvQd4NsRJ832mwGG",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 22.031,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

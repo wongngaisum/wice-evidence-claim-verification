@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_scope_openrouter_dev349",
+    "condition": "J5_prompt_scope",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04220"
+  },
+  "cache_key_hash": "9b98051735991ab0e23471823da1f1fa1aa2f9af8f067b293d6893d92d6b595c",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        6,
+        71
+      ],
+      "rationale": "The launch date component is supported by [6] and [71]. However, the crew transport component is not supported by any cited evidence ID in the child assessment; child1's rationale lacks specific evidence IDs, so the full claim cannot be fully verified from the shown evidence. Child1 most affects the verdict."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [6, 71],\n  \"rationale\": \"The launch date component is supported by [6] and [71]. However, the crew transport component is not supported by any cited evidence ID in the child assessment; child1's rationale lacks specific evidence IDs, so the full claim cannot be fully verified from the shown evidence. Child1 most affects the verdict.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 436,
+      "completion_tokens": 4148,
+      "total_tokens": 4584,
+      "cost": 0.002748972,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 384,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002748972,
+        "upstream_inference_prompt_cost": 1.1292e-05,
+        "upstream_inference_completions_cost": 0.00273768
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4055,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795738703-qfvwTSLs0ubnaa7Nf3Vv",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.893,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            6,
+            71
+          ],
+          "rationale": "The launch date component is supported by [6] and [71]. However, the crew transport component is not supported by any cited evidence ID in the child assessment; child1's rationale lacks specific evidence IDs, so the full claim cannot be fully verified from the shown evidence. Child1 most affects the verdict."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [6, 71],\n  \"rationale\": \"The launch date component is supported by [6] and [71]. However, the crew transport component is not supported by any cited evidence ID in the child assessment; child1's rationale lacks specific evidence IDs, so the full claim cannot be fully verified from the shown evidence. Child1 most affects the verdict.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 436,
+          "completion_tokens": 4148,
+          "total_tokens": 4584,
+          "cost": 0.002748972,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 384,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002748972,
+            "upstream_inference_prompt_cost": 1.1292e-05,
+            "upstream_inference_completions_cost": 0.00273768
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 4055,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795738703-qfvwTSLs0ubnaa7Nf3Vv",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 15.893,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    6,
+    71
+  ]
+}

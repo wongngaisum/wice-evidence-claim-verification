@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03292"
+  },
+  "cache_key_hash": "267ce2705c162d95ee09b5ed589bbbb8f7a10d8a08f5d7d2bf87279968c61604",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        103,
+        105
+      ],
+      "label": "partially_supported",
+      "rationale": "[103] supports that Winslet was the youngest actress to earn five Oscar nominations, and [105] supports that she earned a fifth Oscar nomination. However, the supplied evidence does not establish that she was 31 at the time or that the nomination was specifically for Best Actress."
+    },
+    "raw": "{ \"evidence_ids\": [103, 105], \"label\": \"partially_supported\" , \"rationale\": \"[103] supports that Winslet was the youngest actress to earn five Oscar nominations, and [105] supports that she earned a fifth Oscar nomination. However, the supplied evidence does not establish that she was 31 at the time or that the nomination was specifically for Best Actress.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 687,
+      "completion_tokens": 1580,
+      "total_tokens": 2267,
+      "cost": 0.000914001,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000914001,
+        "upstream_inference_prompt_cost": 1.8141e-05,
+        "upstream_inference_completions_cost": 0.00089586
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1497,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795529918-UMMTKKoLwBt5S1sIR1Rq",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.332,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    103,
+    109,
+    105,
+    42,
+    40
+  ]
+}

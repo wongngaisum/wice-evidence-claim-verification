@@ -1,0 +1,98 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02746"
+  },
+  "cache_key_hash": "aeed9944e44d615fa157236736900829a2aa4bd7a8c2aaa5782358a4c0118cff",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "won Candidates Tournament and earned challenge bid",
+          "evidence_ids": [
+            16
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "will face Magnus Carlsen in London in November",
+          "evidence_ids": [
+            12
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "March, 2018, and score 9/14",
+          "evidence_ids": [
+            12,
+            16
+          ],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        12,
+        16
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence supports the Candidates win and Carlsen challenge in London November, but not the March date, 2018 year, or 9/14 score."
+    },
+    "raw": "{\"audit\": [{\"component\": \"won Candidates Tournament and earned challenge bid\", \"evidence_ids\": [16], \"status\": \"supported\"}, {\"component\": \"will face Magnus Carlsen in London in November\", \"evidence_ids\": [12], \"status\": \"supported\"}, {\"component\": \"March, 2018, and score 9/14\", \"evidence_ids\": [12, 16], \"status\": \"not_supported\"}], \"evidence_ids\": [12, 16], \"label\": \"partially_supported\", \"rationale\": \"Evidence supports the Candidates win and Carlsen challenge in London November, but not the March date, 2018 year, or 9/14 score.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 778,
+      "completion_tokens": 1001,
+      "total_tokens": 1779,
+      "cost": 0.000707334,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000707334,
+        "upstream_inference_prompt_cost": 5.6684e-05,
+        "upstream_inference_completions_cost": 0.00065065
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 846,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795538022-hCp5i31cjto2zIyUWuLa",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.148,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    12,
+    16,
+    38,
+    23,
+    15
+  ]
+}

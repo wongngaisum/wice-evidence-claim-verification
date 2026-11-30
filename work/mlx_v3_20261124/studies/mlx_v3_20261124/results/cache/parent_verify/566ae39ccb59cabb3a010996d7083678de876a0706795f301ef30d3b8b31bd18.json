@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_qwen_openrouter_dev349",
+    "condition": "J5_judge_qwen",
+    "model": "qwen/qwen3.8-flash",
+    "parent_id": "dev02968"
+  },
+  "cache_key_hash": "566ae39ccb59cabb3a010996d7083678de876a0706795f301ef30d3b8b31bd18",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        11,
+        13
+      ],
+      "rationale": "The decomposition preserves all factual components of the parent claim: the date, Powell’s inclusion among three applicants for the vacant Supreme Court seat, and the identities/attributes of the other two applicants. The child assessments are evidence-grounded: [11] establishes that Powell, Hardwick, and Lipman were the three final nominees/applicants, and [13] supports that Lipman was an attorney. The date component is supported by the cited March 2 article’s reference to Wednesday evening, i.e., March 1. No factual component is unsupported."
+    },
+    "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [11, 13],\n  \"rationale\": \"The decomposition preserves all factual components of the parent claim: the date, Powell’s inclusion among three applicants for the vacant Supreme Court seat, and the identities/attributes of the other two applicants. The child assessments are evidence-grounded: [11] establishes that Powell, Hardwick, and Lipman were the three final nominees/applicants, and [13] supports that Lipman was an attorney. The date component is supported by the cited March 2 article’s reference to Wednesday evening, i.e., March 1. No factual component is unsupported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 473,
+      "completion_tokens": 815,
+      "total_tokens": 1288,
+      "cost": 0.000454,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000454,
+        "upstream_inference_prompt_cost": 7.095e-05,
+        "upstream_inference_completions_cost": 0.00038305
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 667,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Alibaba",
+    "endpoint_id": "gen-1795737778-8chdUDqenbn5FFjA1kot",
+    "model": "qwen/qwen3.8-flash",
+    "latency_s": 15.983,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            11,
+            13
+          ],
+          "rationale": "The decomposition preserves all factual components of the parent claim: the date, Powell’s inclusion among three applicants for the vacant Supreme Court seat, and the identities/attributes of the other two applicants. The child assessments are evidence-grounded: [11] establishes that Powell, Hardwick, and Lipman were the three final nominees/applicants, and [13] supports that Lipman was an attorney. The date component is supported by the cited March 2 article’s reference to Wednesday evening, i.e., March 1. No factual component is unsupported."
+        },
+        "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [11, 13],\n  \"rationale\": \"The decomposition preserves all factual components of the parent claim: the date, Powell’s inclusion among three applicants for the vacant Supreme Court seat, and the identities/attributes of the other two applicants. The child assessments are evidence-grounded: [11] establishes that Powell, Hardwick, and Lipman were the three final nominees/applicants, and [13] supports that Lipman was an attorney. The date component is supported by the cited March 2 article’s reference to Wednesday evening, i.e., March 1. No factual component is unsupported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 473,
+          "completion_tokens": 815,
+          "total_tokens": 1288,
+          "cost": 0.000454,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000454,
+            "upstream_inference_prompt_cost": 7.095e-05,
+            "upstream_inference_completions_cost": 0.00038305
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 667,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Alibaba",
+        "endpoint_id": "gen-1795737778-8chdUDqenbn5FFjA1kot",
+        "model": "qwen/qwen3.8-flash",
+        "latency_s": 15.983,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    11,
+    13
+  ]
+}

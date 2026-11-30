@@ -1,0 +1,117 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03756"
+  },
+  "cache_key_hash": "2555fbfea3c9ec600a4cdbc4fe2903ee862b3a54ad7f11f73d12593900888b08",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "sc1",
+        "text": "In the United States, an increase in coal usage would greatly increase air pollution.",
+        "source_span": "Increase of coal usage would greatly increase air pollution",
+        "entities_resolved": true,
+        "logical_relation": "CAUSAL",
+        "unresolved_reference": false,
+        "context_anchor": "Air pollution in the United States"
+      },
+      {
+        "id": "sc2",
+        "text": "In the United States, the increase in air pollution from increased coal usage would be especially great in areas surrounding the facilities.",
+        "source_span": "especially in areas surrounding the facilities",
+        "entities_resolved": false,
+        "logical_relation": "CONDITIONAL",
+        "unresolved_reference": true,
+        "context_anchor": "Revival of the Coal Industry"
+      },
+      {
+        "id": "sc3",
+        "text": "In the United States, many of the facilities are located in communities of color and low-income.",
+        "source_span": "many of which are located in communities of color and low-income",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": true,
+        "context_anchor": "Environmental Justices and the Trump Administration"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "sc1",
+          "text": "In the United States, an increase in coal usage would greatly increase air pollution.",
+          "source_span": "Increase of coal usage would greatly increase air pollution",
+          "entities_resolved": true,
+          "logical_relation": "CAUSAL",
+          "unresolved_reference": false,
+          "context_anchor": "Air pollution in the United States"
+        },
+        {
+          "id": "sc2",
+          "text": "In the United States, the increase in air pollution from increased coal usage would be especially great in areas surrounding the facilities.",
+          "source_span": "especially in areas surrounding the facilities",
+          "entities_resolved": false,
+          "logical_relation": "CONDITIONAL",
+          "unresolved_reference": true,
+          "context_anchor": "Revival of the Coal Industry"
+        },
+        {
+          "id": "sc3",
+          "text": "In the United States, many of the facilities are located in communities of color and low-income.",
+          "source_span": "many of which are located in communities of color and low-income",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": true,
+          "context_anchor": "Environmental Justices and the Trump Administration"
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"sc1\", \"text\": \"In the United States, an increase in coal usage would greatly increase air pollution.\", \"source_span\": \"Increase of coal usage would greatly increase air pollution\", \"entities_resolved\": true, \"logical_relation\": \"CAUSAL\", \"unresolved_reference\": false, \"context_anchor\": \"Air pollution in the United States\" }, { \"id\": \"sc2\", \"text\": \"In the United States, the increase in air pollution from increased coal usage would be especially great in areas surrounding the facilities.\", \"source_span\": \"especially in areas surrounding the facilities\", \"entities_resolved\": false, \"logical_relation\": \"CONDITIONAL\", \"unresolved_reference\": true, \"context_anchor\": \"Revival of the Coal Industry\" }, { \"id\": \"sc3\", \"text\": \"In the United States, many of the facilities are located in communities of color and low-income.\", \"source_span\": \"many of which are located in communities of color and low-income\", \"entities_resolved\": false, \"logical_relation\": \"CONJUNCTION\", \"unresolved_reference\": true, \"context_anchor\": \"Environmental Justices and the Trump Administration\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 262,
+      "completion_tokens": 8848,
+      "total_tokens": 9110,
+      "cost": 0.00427848,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00427848,
+        "upstream_inference_prompt_cost": 3.144e-05,
+        "upstream_inference_completions_cost": 0.00424704
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8569,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795626062-CeibUr7h0kiob4FAh9uj",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 48.989,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

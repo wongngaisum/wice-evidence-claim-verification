@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01861"
+  },
+  "cache_key_hash": "37317962ca8b9b10865ceac1f7a292c167f6c22d80c86dc2db25804bebedfd89",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        9,
+        4
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence indicates an exhibition and dates beginning August 25 through April 1, 2018, but it does not establish the title “The Hoppers” or explicitly confirm an August 2017 opening."
+    },
+    "raw": "{\"evidence_ids\":[9,4],\"label\":\"partially_supported\",\"rationale\":\"The evidence indicates an exhibition and dates beginning August 25 through April 1, 2018, but it does not establish the title “The Hoppers” or explicitly confirm an August 2017 opening.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 361,
+      "completion_tokens": 1550,
+      "total_tokens": 1911,
+      "cost": 0.001053306,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001053306,
+        "upstream_inference_prompt_cost": 4.5806e-05,
+        "upstream_inference_completions_cost": 0.0010075
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1487,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795575148-IYZUn9lNC5NoFTtZCqof",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.787,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "evidence_ids_presented": [
+    9,
+    10,
+    4,
+    13,
+    22
+  ],
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            9,
+            4
+          ],
+          "label": "partially_supported",
+          "rationale": "The evidence indicates an exhibition and dates beginning August 25 through April 1, 2018, but it does not establish the title “The Hoppers” or explicitly confirm an August 2017 opening."
+        },
+        "raw": "{\"evidence_ids\":[9,4],\"label\":\"partially_supported\",\"rationale\":\"The evidence indicates an exhibition and dates beginning August 25 through April 1, 2018, but it does not establish the title “The Hoppers” or explicitly confirm an August 2017 opening.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 361,
+          "completion_tokens": 1550,
+          "total_tokens": 1911,
+          "cost": 0.001053306,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001053306,
+            "upstream_inference_prompt_cost": 4.5806e-05,
+            "upstream_inference_completions_cost": 0.0010075
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1487,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795575148-IYZUn9lNC5NoFTtZCqof",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 11.787,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1
+}

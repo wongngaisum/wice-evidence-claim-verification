@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_parent_top5_openrouter_dev349",
+    "condition": "J6_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02851"
+  },
+  "cache_key_hash": "912880e94b6390f84e056a7a00325815e9467911836b4ce87728bdad0527464d",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        125,
+        151,
+        169
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [169] indicates the Shuttleworth Collection acquired a Spitfire Vc and had a Sea Hurricane, but it does not establish the Collection is in England, that the Sea Hurricane is a Merlin-powered Hawker Sea Hurricane IB, that the aircraft are operated, or that both can be seen flying at home displays throughout the summer months. Thus only some components of the parent claim are supported."
+    },
+    "raw": "{\"evidence_ids\": [125, 151, 169], \"label\": \"partially_supported\", \"rationale\": \"Evidence [169] indicates the Shuttleworth Collection acquired a Spitfire Vc and had a Sea Hurricane, but it does not establish the Collection is in England, that the Sea Hurricane is a Merlin-powered Hawker Sea Hurricane IB, that the aircraft are operated, or that both can be seen flying at home displays throughout the summer months. Thus only some components of the parent claim are supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 740,
+      "completion_tokens": 2249,
+      "total_tokens": 2989,
+      "cost": 0.001308699,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001308699,
+        "upstream_inference_prompt_cost": 3.3516e-05,
+        "upstream_inference_completions_cost": 0.001275183
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2140,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795734535-Kv7KSKwLE2mc87cxnagI",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.024,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            125,
+            151,
+            169
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [169] indicates the Shuttleworth Collection acquired a Spitfire Vc and had a Sea Hurricane, but it does not establish the Collection is in England, that the Sea Hurricane is a Merlin-powered Hawker Sea Hurricane IB, that the aircraft are operated, or that both can be seen flying at home displays throughout the summer months. Thus only some components of the parent claim are supported."
+        },
+        "raw": "{\"evidence_ids\": [125, 151, 169], \"label\": \"partially_supported\", \"rationale\": \"Evidence [169] indicates the Shuttleworth Collection acquired a Spitfire Vc and had a Sea Hurricane, but it does not establish the Collection is in England, that the Sea Hurricane is a Merlin-powered Hawker Sea Hurricane IB, that the aircraft are operated, or that both can be seen flying at home displays throughout the summer months. Thus only some components of the parent claim are supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 740,
+          "completion_tokens": 2249,
+          "total_tokens": 2989,
+          "cost": 0.001308699,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001308699,
+            "upstream_inference_prompt_cost": 3.3516e-05,
+            "upstream_inference_completions_cost": 0.001275183
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2140,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795734535-Kv7KSKwLE2mc87cxnagI",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 8.024,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    125,
+    169,
+    285,
+    154,
+    151
+  ]
+}

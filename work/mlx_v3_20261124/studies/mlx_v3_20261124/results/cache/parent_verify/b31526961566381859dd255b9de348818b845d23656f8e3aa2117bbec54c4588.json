@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_off_openrouter_confirmation200",
+    "condition": "L2_off",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train35652"
+  },
+  "cache_key_hash": "b31526961566381859dd255b9de348818b845d23656f8e3aa2117bbec54c4588",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        16,
+        49
+      ],
+      "label": "supported",
+      "rationale": "Evidence 16 states that philosophical ideas are found in the Bible, and evidence 49 explicitly refers to 'the philosophy of the Bible,' establishing that ancient Israeli philosophical ideas and approach can be found in the Bible."
+    },
+    "raw": "{ \"evidence_ids\": [16, 49], \"label\": \"supported\" , \"rationale\": \"Evidence 16 states that philosophical ideas are found in the Bible, and evidence 49 explicitly refers to 'the philosophy of the Bible,' establishing that ancient Israeli philosophical ideas and approach can be found in the Bible.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 367,
+      "completion_tokens": 67,
+      "total_tokens": 434,
+      "cost": 9.0496e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 9.0496e-05,
+        "upstream_inference_prompt_cost": 4.6946e-05,
+        "upstream_inference_completions_cost": 4.355e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795864106-ntJc9QEoJmXQPluq9jGP",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 0.751,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": "none",
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "reasoning",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            16,
+            49
+          ],
+          "label": "supported",
+          "rationale": "Evidence 16 states that philosophical ideas are found in the Bible, and evidence 49 explicitly refers to 'the philosophy of the Bible,' establishing that ancient Israeli philosophical ideas and approach can be found in the Bible."
+        },
+        "raw": "{ \"evidence_ids\": [16, 49], \"label\": \"supported\" , \"rationale\": \"Evidence 16 states that philosophical ideas are found in the Bible, and evidence 49 explicitly refers to 'the philosophy of the Bible,' establishing that ancient Israeli philosophical ideas and approach can be found in the Bible.\" }",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 367,
+          "completion_tokens": 67,
+          "total_tokens": 434,
+          "cost": 9.0496e-05,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 9.0496e-05,
+            "upstream_inference_prompt_cost": 4.6946e-05,
+            "upstream_inference_completions_cost": 4.355e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795864106-ntJc9QEoJmXQPluq9jGP",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 0.751,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": "none",
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "reasoning",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    16,
+    49,
+    44,
+    28,
+    60
+  ]
+}

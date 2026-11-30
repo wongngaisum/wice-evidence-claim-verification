@@ -1,0 +1,117 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00877"
+  },
+  "cache_key_hash": "ea521d06868a88ccd7e44e77b82a6e72b6fbcea8804f0011db77eb66d8a4a10c",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "In November 2015, Lázaro Bruzón finished clear first in the 6th Iberoamerican championship in Bilbao.",
+        "source_span": "In November 2015 he finished clear first in the 6th Iberoamerican championship in Bilbao",
+        "entities_resolved": false,
+        "logical_relation": "DISJUNCTION",
+        "unresolved_reference": false,
+        "context_anchor": "In November 2015 he finished clear first in the 6th Iberoamerican championship in Bilbao"
+      },
+      {
+        "id": "2",
+        "text": "In November 2015, Lázaro Bruzón won the Iberoamerican championship in Bilbao.",
+        "source_span": "winning this tournament for the second time",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": true,
+        "context_anchor": "this tournament"
+      },
+      {
+        "id": "3",
+        "text": "Lázaro Bruzón’s November 2015 Iberoamerican championship win in Bilbao was his second win of the Iberoamerican championship.",
+        "source_span": "winning this tournament for the second time",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": true,
+        "context_anchor": "for the second time"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "In November 2015, Lázaro Bruzón finished clear first in the 6th Iberoamerican championship in Bilbao.",
+          "source_span": "In November 2015 he finished clear first in the 6th Iberoamerican championship in Bilbao",
+          "entities_resolved": false,
+          "logical_relation": "DISJUNCTION",
+          "unresolved_reference": false,
+          "context_anchor": "In November 2015 he finished clear first in the 6th Iberoamerican championship in Bilbao"
+        },
+        {
+          "id": "2",
+          "text": "In November 2015, Lázaro Bruzón won the Iberoamerican championship in Bilbao.",
+          "source_span": "winning this tournament for the second time",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": true,
+          "context_anchor": "this tournament"
+        },
+        {
+          "id": "3",
+          "text": "Lázaro Bruzón’s November 2015 Iberoamerican championship win in Bilbao was his second win of the Iberoamerican championship.",
+          "source_span": "winning this tournament for the second time",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": true,
+          "context_anchor": "for the second time"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"In November 2015, Lázaro Bruzón finished clear first in the 6th Iberoamerican championship in Bilbao.\"\n    , \"source_span\": \"In November 2015 he finished clear first in the 6th Iberoamerican championship in Bilbao\"\n    , \"entities_resolved\":  false,\n    \"logical_relation\": \"DISJUNCTION\",\n    \"unresolved_reference\": false,\n    \"context_anchor\": \"In November 2015 he finished clear first in the 6th Iberoamerican championship in Bilbao\"\n    }\n    ,\n    {\n      \"id\":  \"2\",\n      \"text\": \"In November 2015, Lázaro Bruzón won the Iberoamerican championship in Bilbao.\"\n    , \"source_span\": \"winning this tournament for the second time\"\n    , \"entities_resolved\":  false,\n    \"logical_relation\": \"CONJUNCTION\",\n    \"unresolved_reference\": true,\n    \"context_anchor\": \"this tournament\"\n    }\n    ,\n    {\n      \"id\":  \"3\",\n      \"text\": \"Lázaro Bruzón’s November 2015 Iberoamerican championship win in Bilbao was his second win of the Iberoamerican championship.\"\n    , \"source_span\": \"winning this tournament for the second time\"\n    , \"entities_resolved\":  false,\n    \"logical_relation\": \"CONJUNCTION\",\n    \"unresolved_reference\": true,\n    \"context_anchor\": \"for the second time\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 347,
+      "completion_tokens": 9247,
+      "total_tokens": 9594,
+      "cost": 0.005583941,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005583941,
+        "upstream_inference_prompt_cost": 3.5741e-05,
+        "upstream_inference_completions_cost": 0.0055482
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8882,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795532880-WQIxwDd9bk96VCKjGT0y",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 43.491,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

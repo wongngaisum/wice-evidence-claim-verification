@@ -1,0 +1,137 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_confirmation200",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train05238"
+  },
+  "cache_key_hash": "3faf75a0230aff8950b44740a0fe0ef2267bbd5677f555eb3ab3e41d4b1cfa6c",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        8,
+        0,
+        7,
+        10,
+        12
+      ],
+      "rationale": "The supplied evidence only provides titles/headings for AAMC applicants and matriculants data. It does not contain the specific figures 40,174 positions, 95,797 applicants, or 41.9% matriculation rate for MD-only programs."
+    },
+    "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [8, 0, 7, 10, 12], \"rationale\": \"The supplied evidence only provides titles/headings for AAMC applicants and matriculants data. It does not contain the specific figures 40,174 positions, 95,797 applicants, or 41.9% matriculation rate for MD-only programs.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 569,
+      "completion_tokens": 439,
+      "total_tokens": 1008,
+      "cost": 0.000400695,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000400695,
+        "upstream_inference_prompt_cost": 0.000110955,
+        "upstream_inference_completions_cost": 0.00028974
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 352,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795857849-UpOmegZqf957wgWamLQS",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.444,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            8,
+            0,
+            7,
+            10,
+            12
+          ],
+          "rationale": "The supplied evidence only provides titles/headings for AAMC applicants and matriculants data. It does not contain the specific figures 40,174 positions, 95,797 applicants, or 41.9% matriculation rate for MD-only programs."
+        },
+        "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [8, 0, 7, 10, 12], \"rationale\": \"The supplied evidence only provides titles/headings for AAMC applicants and matriculants data. It does not contain the specific figures 40,174 positions, 95,797 applicants, or 41.9% matriculation rate for MD-only programs.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 569,
+          "completion_tokens": 439,
+          "total_tokens": 1008,
+          "cost": 0.000400695,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000400695,
+            "upstream_inference_prompt_cost": 0.000110955,
+            "upstream_inference_completions_cost": 0.00028974
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 352,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795857849-UpOmegZqf957wgWamLQS",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.444,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    8,
+    0,
+    7,
+    10,
+    12
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_qwen_openrouter_dev349",
+    "condition": "J5_judge_qwen",
+    "model": "qwen/qwen3.8-flash",
+    "parent_id": "dev02851"
+  },
+  "cache_key_hash": "6a7fb84b3cd167c69836fa27334416ce930f6f0ea568024a3cd0e97b07a103c4",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        7,
+        13
+      ],
+      "rationale": "The decomposition preserves the parent claim’s components: England location, ownership/operation of a Merlin-powered Hawker Sea Hurricane IB, ownership/operation of a Supermarine Spitfire VC, and both aircraft flying at home displays in summer. The shown evidence supports only fragments: [7] relates to a Sea Hurricane IB conversion/title and [13] links Shuttleworth to a Spitfire VC reference, but neither establishes England, Merlin power, ownership/operation for both aircraft, or flying at home displays throughout summer. Since some factual content is established but not the full claim, the parent label is partially_supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [7, 13],\n  \"rationale\": \"The decomposition preserves the parent claim’s components: England location, ownership/operation of a Merlin-powered Hawker Sea Hurricane IB, ownership/operation of a Supermarine Spitfire VC, and both aircraft flying at home displays in summer. The shown evidence supports only fragments: [7] relates to a Sea Hurricane IB conversion/title and [13] links Shuttleworth to a Spitfire VC reference, but neither establishes England, Merlin power, ownership/operation for both aircraft, or flying at home displays throughout summer. Since some factual content is established but not the full claim, the parent label is partially_supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 643,
+      "completion_tokens": 1720,
+      "total_tokens": 2363,
+      "cost": 0.00090485,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00090485,
+        "upstream_inference_prompt_cost": 9.645e-05,
+        "upstream_inference_completions_cost": 0.0008084
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1562,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Alibaba",
+    "endpoint_id": "gen-1795737767-K6i9Mw7rtaMcxdJMGMD3",
+    "model": "qwen/qwen3.8-flash",
+    "latency_s": 31.66,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            7,
+            13
+          ],
+          "rationale": "The decomposition preserves the parent claim’s components: England location, ownership/operation of a Merlin-powered Hawker Sea Hurricane IB, ownership/operation of a Supermarine Spitfire VC, and both aircraft flying at home displays in summer. The shown evidence supports only fragments: [7] relates to a Sea Hurricane IB conversion/title and [13] links Shuttleworth to a Spitfire VC reference, but neither establishes England, Merlin power, ownership/operation for both aircraft, or flying at home displays throughout summer. Since some factual content is established but not the full claim, the parent label is partially_supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [7, 13],\n  \"rationale\": \"The decomposition preserves the parent claim’s components: England location, ownership/operation of a Merlin-powered Hawker Sea Hurricane IB, ownership/operation of a Supermarine Spitfire VC, and both aircraft flying at home displays in summer. The shown evidence supports only fragments: [7] relates to a Sea Hurricane IB conversion/title and [13] links Shuttleworth to a Spitfire VC reference, but neither establishes England, Merlin power, ownership/operation for both aircraft, or flying at home displays throughout summer. Since some factual content is established but not the full claim, the parent label is partially_supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 643,
+          "completion_tokens": 1720,
+          "total_tokens": 2363,
+          "cost": 0.00090485,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00090485,
+            "upstream_inference_prompt_cost": 9.645e-05,
+            "upstream_inference_completions_cost": 0.0008084
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1562,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Alibaba",
+        "endpoint_id": "gen-1795737767-K6i9Mw7rtaMcxdJMGMD3",
+        "model": "qwen/qwen3.8-flash",
+        "latency_s": 31.66,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    7,
+    13
+  ]
+}

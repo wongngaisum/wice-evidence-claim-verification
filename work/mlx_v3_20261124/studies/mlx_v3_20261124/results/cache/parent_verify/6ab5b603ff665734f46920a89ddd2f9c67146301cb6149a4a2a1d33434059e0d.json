@@ -1,0 +1,77 @@
+{
+  "cache_key_hash": "6ab5b603ff665734f46920a89ddd2f9c67146301cb6149a4a2a1d33434059e0d",
+  "cache_key": {
+    "experiment_id": "J3_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J3_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01524"
+  },
+  "prediction": "supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        18,
+        23,
+        41,
+        13
+      ],
+      "rationale": "Evidence [18] states Teresa Mosqueda defeated Jon Grant in a Seattle City Council race, [23] identifies her as winning the citywide Council Position 8 race, and [41] confirms Position 8. Evidence [13] dates the source to November 7, 2017, establishing the election year. Together these support the full claim that she was elected to the Seattle City Council in 2017 to represent the at-large Position 8."
+    },
+    "raw": "{\"label\":\"supported\",\"evidence_ids\":[18,23,41,13],\"rationale\":\"Evidence [18] states Teresa Mosqueda defeated Jon Grant in a Seattle City Council race, [23] identifies her as winning the citywide Council Position 8 race, and [41] confirms Position 8. Evidence [13] dates the source to November 7, 2017, establishing the election year. Together these support the full claim that she was elected to the Seattle City Council in 2017 to represent the at-large Position 8.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 492,
+      "completion_tokens": 556,
+      "total_tokens": 1048,
+      "cost": 0.000384276,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000384276,
+        "upstream_inference_prompt_cost": 5.0676e-05,
+        "upstream_inference_completions_cost": 0.0003336
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 442,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795734023-iaW2FLE2OZDtosZMLKeT",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.651,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    18,
+    41,
+    23,
+    0,
+    13
+  ]
+}

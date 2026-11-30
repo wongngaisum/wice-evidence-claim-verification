@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_scope_openrouter_dev349",
+    "condition": "J5_prompt_scope",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00572"
+  },
+  "cache_key_hash": "cf2624f5bb09f47723484d864e19780531ce41e1f159f7eda27b5b3c37df0fbc",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        15
+      ],
+      "label": "partially_supported",
+      "rationale": "The decomposition covers the parent's components. The decisive child is gen-2: the main claim that 'pisser' is a positive Northeastern New England intensifier is not supported, because the evidence distinguishes 'pisser' (unpleasant/painful) from r-dropped 'pissa'/'wicked pissa' (positive). Gen-1 gives only partial support for the spelling component: [15] supports pisser→pissa via r-dropping, but not the '(h)' variant. Gen-0 and gen-3 are unsupported. Thus some factual content is established, but not all."
+    },
+    "raw": "{\n  \"evidence_ids\": [15],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The decomposition covers the parent's components. The decisive child is gen-2: the main claim that 'pisser' is a positive Northeastern New England intensifier is not supported, because the evidence distinguishes 'pisser' (unpleasant/painful) from r-dropped 'pissa'/'wicked pissa' (positive). Gen-1 gives only partial support for the spelling component: [15] supports pisser→pissa via r-dropping, but not the '(h)' variant. Gen-0 and gen-3 are unsupported. Thus some factual content is established, but not all.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 621,
+      "completion_tokens": 4314,
+      "total_tokens": 4935,
+      "cost": 0.002473485,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002473485,
+        "upstream_inference_prompt_cost": 2.7447e-05,
+        "upstream_inference_completions_cost": 0.002446038
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4161,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795738466-t4oZSwRAvuUvOIR2v1Dr",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 17.367,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            15
+          ],
+          "label": "partially_supported",
+          "rationale": "The decomposition covers the parent's components. The decisive child is gen-2: the main claim that 'pisser' is a positive Northeastern New England intensifier is not supported, because the evidence distinguishes 'pisser' (unpleasant/painful) from r-dropped 'pissa'/'wicked pissa' (positive). Gen-1 gives only partial support for the spelling component: [15] supports pisser→pissa via r-dropping, but not the '(h)' variant. Gen-0 and gen-3 are unsupported. Thus some factual content is established, but not all."
+        },
+        "raw": "{\n  \"evidence_ids\": [15],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The decomposition covers the parent's components. The decisive child is gen-2: the main claim that 'pisser' is a positive Northeastern New England intensifier is not supported, because the evidence distinguishes 'pisser' (unpleasant/painful) from r-dropped 'pissa'/'wicked pissa' (positive). Gen-1 gives only partial support for the spelling component: [15] supports pisser→pissa via r-dropping, but not the '(h)' variant. Gen-0 and gen-3 are unsupported. Thus some factual content is established, but not all.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 621,
+          "completion_tokens": 4314,
+          "total_tokens": 4935,
+          "cost": 0.002473485,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002473485,
+            "upstream_inference_prompt_cost": 2.7447e-05,
+            "upstream_inference_completions_cost": 0.002446038
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 4161,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795738466-t4oZSwRAvuUvOIR2v1Dr",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 17.367,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    15
+  ]
+}

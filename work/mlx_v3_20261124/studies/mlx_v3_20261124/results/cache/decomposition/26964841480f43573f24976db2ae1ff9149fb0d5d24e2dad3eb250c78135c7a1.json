@@ -1,0 +1,163 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02115"
+  },
+  "cache_key_hash": "26964841480f43573f24976db2ae1ff9149fb0d5d24e2dad3eb250c78135c7a1",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "A study was conducted in 2013.",
+        "source_span": "A 2013 ... study",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": false
+      },
+      {
+        "id": "c2",
+        "text": "The study was conducted by Oxford University.",
+        "source_span": "Oxford University ... study",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false
+      },
+      {
+        "id": "c3",
+        "text": "The study used radiocarbon dating.",
+        "source_span": "radio carbon dating study",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false
+      },
+      {
+        "id": "c4",
+        "text": "The study concerned the Predynastic period.",
+        "source_span": "study of the Predynastic period",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false
+      },
+      {
+        "id": "c5",
+        "text": "The study suggests that [UNRESOLVED: the beginning of what?] occurred sometime between 3,800 and 3,700 BC.",
+        "source_span": "suggests a much later date beginning sometime between 3,800-3,700 BC",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": true,
+        "context_anchor": "Claim title: Naqada culture; context: Naqada culture is an archaeological culture of Chalcolithic Predynastic Egypt (ca. 4400–3000 BC). The claim does not explicitly state the subject of 'beginning'."
+      },
+      {
+        "id": "c6",
+        "text": "The study characterizes the suggested date as much later than [UNRESOLVED: comparison date/entity].",
+        "source_span": "much later date",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": true,
+        "context_anchor": "The claim uses 'however' to signal contrast, but the prior claim/date being contrasted is not supplied in the claim. Context gives Naqada culture ca. 4400–3000 BC, but the claim does not explicitly state the comparison target."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "A study was conducted in 2013.",
+          "source_span": "A 2013 ... study",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": false
+        },
+        {
+          "id": "c2",
+          "text": "The study was conducted by Oxford University.",
+          "source_span": "Oxford University ... study",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false
+        },
+        {
+          "id": "c3",
+          "text": "The study used radiocarbon dating.",
+          "source_span": "radio carbon dating study",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false
+        },
+        {
+          "id": "c4",
+          "text": "The study concerned the Predynastic period.",
+          "source_span": "study of the Predynastic period",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false
+        },
+        {
+          "id": "c5",
+          "text": "The study suggests that [UNRESOLVED: the beginning of what?] occurred sometime between 3,800 and 3,700 BC.",
+          "source_span": "suggests a much later date beginning sometime between 3,800-3,700 BC",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": true,
+          "context_anchor": "Claim title: Naqada culture; context: Naqada culture is an archaeological culture of Chalcolithic Predynastic Egypt (ca. 4400–3000 BC). The claim does not explicitly state the subject of 'beginning'."
+        },
+        {
+          "id": "c6",
+          "text": "The study characterizes the suggested date as much later than [UNRESOLVED: comparison date/entity].",
+          "source_span": "much later date",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": true,
+          "context_anchor": "The claim uses 'however' to signal contrast, but the prior claim/date being contrasted is not supplied in the claim. Context gives Naqada culture ca. 4400–3000 BC, but the claim does not explicitly state the comparison target."
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"c1\", \"text\": \"A study was conducted in 2013.\", \"source_span\": \"A 2013 ... study\", \"entities_resolved\": true, \"logical_relation\": \"TEMPORAL\", \"unresolved_reference\": false }, { \"id\": \"c2\", \"text\": \"The study was conducted by Oxford University.\", \"source_span\": \"Oxford University ... study\", \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\", \"unresolved_reference\": false }, { \"id\": \"c3\", \"text\": \"The study used radiocarbon dating.\", \"source_span\": \"radio carbon dating study\", \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\", \"unresolved_reference\": false }, { \"id\": \"c4\", \"text\": \"The study concerned the Predynastic period.\", \"source_span\": \"study of the Predynastic period\", \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\", \"unresolved_reference\": false }, { \"id\": \"c5\", \"text\": \"The study suggests that [UNRESOLVED: the beginning of what?] occurred sometime between 3,800 and 3,700 BC.\", \"source_span\": \"suggests a much later date beginning sometime between 3,800-3,700 BC\", \"entities_resolved\": false, \"logical_relation\": \"TEMPORAL\", \"unresolved_reference\": true, \"context_anchor\": \"Claim title: Naqada culture; context: Naqada culture is an archaeological culture of Chalcolithic Predynastic Egypt (ca. 4400–3000 BC). The claim does not explicitly state the subject of 'beginning'.\" }, { \"id\": \"c6\", \"text\": \"The study characterizes the suggested date as much later than [UNRESOLVED: comparison date/entity].\", \"source_span\": \"much later date\", \"entities_resolved\": false, \"logical_relation\": \"TEMPORAL\", \"unresolved_reference\": true, \"context_anchor\": \"The claim uses 'however' to signal contrast, but the prior claim/date being contrasted is not supplied in the claim. Context gives Naqada culture ca. 4400–3000 BC, but the claim does not explicitly state the comparison target.\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 250,
+      "completion_tokens": 8449,
+      "total_tokens": 8699,
+      "cost": 0.0059643,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0059643,
+        "upstream_inference_prompt_cost": 5e-05,
+        "upstream_inference_completions_cost": 0.0059143
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7915,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795620107-KXwv6XFRGPXR3cz4BATK",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 46.77,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

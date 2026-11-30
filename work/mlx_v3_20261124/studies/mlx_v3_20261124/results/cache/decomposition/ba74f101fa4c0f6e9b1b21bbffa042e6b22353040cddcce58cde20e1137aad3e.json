@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00764"
+  },
+  "cache_key_hash": "ba74f101fa4c0f6e9b1b21bbffa042e6b22353040cddcce58cde20e1137aad3e",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "She still bowls for the Whitchurch Bowling Club in North Cardiff.",
+        "source_span": "She still bowls for the Whitchurch Bowling Club in North Cardiff",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "In 1988, she became the clubs first member to be capped by Wales.",
+        "source_span": "in 1988 became the clubs first member to be capped by Wales",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "She still bowls for the Whitchurch Bowling Club in North Cardiff.",
+          "source_span": "She still bowls for the Whitchurch Bowling Club in North Cardiff",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "In 1988, she became the clubs first member to be capped by Wales.",
+          "source_span": "in 1988 became the clubs first member to be capped by Wales",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"She still bowls for the Whitchurch Bowling Club in North Cardiff.\",\n      \"source_span\": \"She still bowls for the Whitchurch Bowling Club in North Cardiff\"\n    ,\n    \"entities_resolved\": false\n    ,\"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"In 1988, she became the clubs first member to be capped by Wales.\",\n      \"source_span\": \"in 1988 became the clubs first member to be capped by Wales\",\n      \"entities_resolved\": false\n    ,\"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 117,
+      "completion_tokens": 7612,
+      "total_tokens": 7729,
+      "cost": 0.004579251,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004579251,
+        "upstream_inference_prompt_cost": 1.2051e-05,
+        "upstream_inference_completions_cost": 0.0045672
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7448,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795527043-laPGVIBDc1ki0XgJ90y4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 45.646,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

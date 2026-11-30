@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_qwen_openrouter_dev349",
+    "condition": "J5_judge_qwen",
+    "model": "qwen/qwen3.8-flash",
+    "parent_id": "dev00028"
+  },
+  "cache_key_hash": "3f3fa0fc09081f7ab9bf904256ee964947f535f6cf5270150663118b90bd658c",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        11
+      ],
+      "rationale": "The child decomposition preserves the parent claim's factual components. Evidence [11] supports that Tom Perez was the Democratic National Committee chairman. However, the shown evidence does not establish that Tom Perez personally made the December 20, 2018 announcement; it supports only that the DNC announced the debate plan. The June 2019 start component is accepted as supported by the child rationale, but the actor attribution for the announcement is not fully established. Therefore the parent claim is partially supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [11],\n  \"rationale\": \"The child decomposition preserves the parent claim's factual components. Evidence [11] supports that Tom Perez was the Democratic National Committee chairman. However, the shown evidence does not establish that Tom Perez personally made the December 20, 2018 announcement; it supports only that the DNC announced the debate plan. The June 2019 start component is accepted as supported by the child rationale, but the actor attribution for the announcement is not fully established. Therefore the parent claim is partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 537,
+      "completion_tokens": 1438,
+      "total_tokens": 1975,
+      "cost": 0.00075641,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00075641,
+        "upstream_inference_prompt_cost": 8.055e-05,
+        "upstream_inference_completions_cost": 0.00067586
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1302,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Alibaba",
+    "endpoint_id": "gen-1795737456-GmYpg2el9VEfaaE8J5EG",
+    "model": "qwen/qwen3.8-flash",
+    "latency_s": 16.511,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            11
+          ],
+          "rationale": "The child decomposition preserves the parent claim's factual components. Evidence [11] supports that Tom Perez was the Democratic National Committee chairman. However, the shown evidence does not establish that Tom Perez personally made the December 20, 2018 announcement; it supports only that the DNC announced the debate plan. The June 2019 start component is accepted as supported by the child rationale, but the actor attribution for the announcement is not fully established. Therefore the parent claim is partially supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [11],\n  \"rationale\": \"The child decomposition preserves the parent claim's factual components. Evidence [11] supports that Tom Perez was the Democratic National Committee chairman. However, the shown evidence does not establish that Tom Perez personally made the December 20, 2018 announcement; it supports only that the DNC announced the debate plan. The June 2019 start component is accepted as supported by the child rationale, but the actor attribution for the announcement is not fully established. Therefore the parent claim is partially supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 537,
+          "completion_tokens": 1438,
+          "total_tokens": 1975,
+          "cost": 0.00075641,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00075641,
+            "upstream_inference_prompt_cost": 8.055e-05,
+            "upstream_inference_completions_cost": 0.00067586
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1302,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Alibaba",
+        "endpoint_id": "gen-1795737456-GmYpg2el9VEfaaE8J5EG",
+        "model": "qwen/qwen3.8-flash",
+        "latency_s": 16.511,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    11
+  ]
+}

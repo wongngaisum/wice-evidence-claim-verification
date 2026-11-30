@@ -1,0 +1,169 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev00572"
+  },
+  "cache_key_hash": "1dcde79ea743c8e2118ccf7f58aa01a23cb46b3e0102f9920008219dccf744f9",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [],
+      "rationale": "The child assessments collectively fail to support the parent claim. Specifically: (1) The claim that 'wicked' is widespread is not supported by the evidence (dev00572-gen-0). (2) The spelling variant '(h)' for 'pissa(h)' lacks evidence (dev00572-gen-1). (3) The intensifier usage of 'pisser' (or its variants) for something highly regarded is contradicted by evidence describing it as unpleasant/painful (dev00572-gen-2). (4) The uncountable noun usage for something highly regarded is not supported by the evidence (dev00572-gen-3). Thus, none of the factual components of the parent claim are established by the cited evidence.",
+      "audit": [
+        {
+          "component": "The term 'wicked' is widespread.",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The word 'pisser' is often phonetically spelled 'pissa(h)'.",
+          "status": "partially_supported",
+          "evidence_ids": [
+            15
+          ]
+        },
+        {
+          "component": "The word 'pisser' is another Northeastern New England intensifier for something that is very highly regarded by the speaker.",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The word 'pisser' is sometimes an uncountable noun for something that is very highly regarded by the speaker.",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [], \"rationale\": \"The child assessments collectively fail to support the parent claim. Specifically: (1) The claim that 'wicked' is widespread is not supported by the evidence (dev00572-gen-0). (2) The spelling variant '(h)' for 'pissa(h)' lacks evidence (dev00572-gen-1). (3) The intensifier usage of 'pisser' (or its variants) for something highly regarded is contradicted by evidence describing it as unpleasant/painful (dev00572-gen-2). (4) The uncountable noun usage for something highly regarded is not supported by the evidence (dev00572-gen-3). Thus, none of the factual components of the parent claim are established by the cited evidence.\", \"audit\": [{\"component\": \"The term 'wicked' is widespread.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The word 'pisser' is often phonetically spelled 'pissa(h)'.\", \"status\": \"partially_supported\", \"evidence_ids\": [15]}, {\"component\": \"The word 'pisser' is another Northeastern New England intensifier for something that is very highly regarded by the speaker.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The word 'pisser' is sometimes an uncountable noun for something that is very highly regarded by the speaker.\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 601,
+      "completion_tokens": 344,
+      "total_tokens": 945,
+      "cost": 0.000299475,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 180,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000299475,
+        "upstream_inference_prompt_cost": 7.2435e-05,
+        "upstream_inference_completions_cost": 0.00022704
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738089-rB200Y7H9lxpLoYLzWn8",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.421,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [],
+          "rationale": "The child assessments collectively fail to support the parent claim. Specifically: (1) The claim that 'wicked' is widespread is not supported by the evidence (dev00572-gen-0). (2) The spelling variant '(h)' for 'pissa(h)' lacks evidence (dev00572-gen-1). (3) The intensifier usage of 'pisser' (or its variants) for something highly regarded is contradicted by evidence describing it as unpleasant/painful (dev00572-gen-2). (4) The uncountable noun usage for something highly regarded is not supported by the evidence (dev00572-gen-3). Thus, none of the factual components of the parent claim are established by the cited evidence.",
+          "audit": [
+            {
+              "component": "The term 'wicked' is widespread.",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "The word 'pisser' is often phonetically spelled 'pissa(h)'.",
+              "status": "partially_supported",
+              "evidence_ids": [
+                15
+              ]
+            },
+            {
+              "component": "The word 'pisser' is another Northeastern New England intensifier for something that is very highly regarded by the speaker.",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "The word 'pisser' is sometimes an uncountable noun for something that is very highly regarded by the speaker.",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [], \"rationale\": \"The child assessments collectively fail to support the parent claim. Specifically: (1) The claim that 'wicked' is widespread is not supported by the evidence (dev00572-gen-0). (2) The spelling variant '(h)' for 'pissa(h)' lacks evidence (dev00572-gen-1). (3) The intensifier usage of 'pisser' (or its variants) for something highly regarded is contradicted by evidence describing it as unpleasant/painful (dev00572-gen-2). (4) The uncountable noun usage for something highly regarded is not supported by the evidence (dev00572-gen-3). Thus, none of the factual components of the parent claim are established by the cited evidence.\", \"audit\": [{\"component\": \"The term 'wicked' is widespread.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The word 'pisser' is often phonetically spelled 'pissa(h)'.\", \"status\": \"partially_supported\", \"evidence_ids\": [15]}, {\"component\": \"The word 'pisser' is another Northeastern New England intensifier for something that is very highly regarded by the speaker.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The word 'pisser' is sometimes an uncountable noun for something that is very highly regarded by the speaker.\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 601,
+          "completion_tokens": 344,
+          "total_tokens": 945,
+          "cost": 0.000299475,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 180,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000299475,
+            "upstream_inference_prompt_cost": 7.2435e-05,
+            "upstream_inference_completions_cost": 0.00022704
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738089-rB200Y7H9lxpLoYLzWn8",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.421,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    15
+  ]
+}

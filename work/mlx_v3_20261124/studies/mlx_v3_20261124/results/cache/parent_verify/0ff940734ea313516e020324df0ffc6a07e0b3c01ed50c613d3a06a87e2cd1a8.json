@@ -1,0 +1,86 @@
+{
+  "cache_key": {
+    "experiment_id": "L3_openrouter_dev349",
+    "condition": "L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03292"
+  },
+  "cache_key_hash": "0ff940734ea313516e020324df0ffc6a07e0b3c01ed50c613d3a06a87e2cd1a8",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        103,
+        105,
+        40,
+        42,
+        102,
+        106
+      ],
+      "rationale": "[103] and [105] establish that Winslet earned a fifth Oscar nomination and is the youngest actress to earn five Oscar nominations; [40], [42], [102], and [106] support the Best Actress context. However, the evidence does not establish that she was 31 or that she was the youngest performer rather than youngest actress."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [103, 105, 40, 42, 102, 106] , \"rationale\": \"[103] and [105] establish that Winslet earned a fifth Oscar nomination and is the youngest actress to earn five Oscar nominations; [40], [42], [102], and [106] support the Best Actress context. However, the evidence does not establish that she was 31 or that she was the youngest performer rather than youngest actress.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 525,
+      "completion_tokens": 1640,
+      "total_tokens": 2165,
+      "cost": 0.001184775,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001184775,
+        "upstream_inference_prompt_cost": 0.000102375,
+        "upstream_inference_completions_cost": 0.0010824
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1530,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795534841-S7EFeubDm8rti2OkDhYa",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.78,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    102,
+    103,
+    104,
+    108,
+    109,
+    110,
+    105,
+    106,
+    41,
+    42,
+    43,
+    39,
+    40
+  ]
+}

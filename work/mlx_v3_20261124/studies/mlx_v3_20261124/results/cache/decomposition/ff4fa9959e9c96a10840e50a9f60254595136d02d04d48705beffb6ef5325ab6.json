@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02199"
+  },
+  "cache_key_hash": "ff4fa9959e9c96a10840e50a9f60254595136d02d04d48705beffb6ef5325ab6",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Workshops are low-cost or free-of-charge.",
+        "source_span": "Workshops are low-cost or free-of-charge",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "Workshops include art-making lessons.",
+        "source_span": "include art-making and music lessons",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "Workshops include music lessons.",
+        "source_span": "include art-making and music lessons",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "4",
+        "text": "Afro-Puerto Rican drum classes are an example of music lessons.",
+        "source_span": "music lessons, such as Afro-Puerto Rican drum classes",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "5",
+        "text": "Afro-Puerto Rican drum classes are offered by Jose \"Dr. Drum\" Ortiz.",
+        "source_span": "Afro-Puerto Rican drum classes offered by Jose \"Dr. Drum\" Ortiz",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Workshops are low-cost or free-of-charge.",
+          "source_span": "Workshops are low-cost or free-of-charge",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "Workshops include art-making lessons.",
+          "source_span": "include art-making and music lessons",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "Workshops include music lessons.",
+          "source_span": "include art-making and music lessons",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "4",
+          "text": "Afro-Puerto Rican drum classes are an example of music lessons.",
+          "source_span": "music lessons, such as Afro-Puerto Rican drum classes",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "5",
+          "text": "Afro-Puerto Rican drum classes are offered by Jose \"Dr. Drum\" Ortiz.",
+          "source_span": "Afro-Puerto Rican drum classes offered by Jose \"Dr. Drum\" Ortiz",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\"subclaims\":[{\"id\": \"1\", \"text\": \"Workshops are low-cost or free-of-charge.\", \"source_span\": \"Workshops are low-cost or free-of-charge\" , \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\"}, {\"id\": \"2\", \"text\": \"Workshops include art-making lessons.\", \"source_span\": \"include art-making and music lessons\" , \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\"}, {\"id\": \"3\", \"text\": \"Workshops include music lessons.\", \"source_span\": \"include art-making and music lessons\" , \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\"}, {\"id\": \"4\", \"text\": \"Afro-Puerto Rican drum classes are an example of music lessons.\", \"source_span\": \"music lessons, such as Afro-Puerto Rican drum classes\" , \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\"}, {\"id\": \"5\", \"text\": \"Afro-Puerto Rican drum classes are offered by Jose \\\"Dr. Drum\\\" Ortiz.\", \"source_span\": \"Afro-Puerto Rican drum classes offered by Jose \\\"Dr. Drum\\\" Ortiz\" , \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\"}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 124,
+      "completion_tokens": 8757,
+      "total_tokens": 8881,
+      "cost": 0.0061547,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0061547,
+        "upstream_inference_prompt_cost": 2.48e-05,
+        "upstream_inference_completions_cost": 0.0061299
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8459,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795588703-cEQe7WLZtTiYo9PS04hb",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 39.588,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

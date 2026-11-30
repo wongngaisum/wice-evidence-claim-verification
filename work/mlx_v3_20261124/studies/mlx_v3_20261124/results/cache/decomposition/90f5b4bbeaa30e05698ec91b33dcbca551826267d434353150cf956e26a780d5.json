@@ -1,0 +1,105 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00971"
+  },
+  "cache_key_hash": "90f5b4bbeaa30e05698ec91b33dcbca551826267d434353150cf956e26a780d5",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "s1",
+        "text": "There is a Michigan Department of Transportation building in Lansing.",
+        "source_span": "the Michigan Department of Transportation building in Lansing",
+        "entities_resolved": true,
+        "logical_relation": "DISJUNCTION"
+      },
+      {
+        "id": "s2",
+        "text": "The Michigan Department of Transportation building in Lansing is named after Murray Van Wagoner.",
+        "source_span": "is named after him",
+        "entities_resolved": true,
+        "logical_relation": "DISJUNCTION"
+      },
+      {
+        "id": "s3",
+        "text": "The name of the Michigan Department of Transportation building in Lansing is 'The Murray Van Wagoner Transportation Building'.",
+        "source_span": "\"The Murray Van Wagoner Transportation Building\"",
+        "entities_resolved": true,
+        "logical_relation": "DISJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "s1",
+          "text": "There is a Michigan Department of Transportation building in Lansing.",
+          "source_span": "the Michigan Department of Transportation building in Lansing",
+          "entities_resolved": true,
+          "logical_relation": "DISJUNCTION"
+        },
+        {
+          "id": "s2",
+          "text": "The Michigan Department of Transportation building in Lansing is named after Murray Van Wagoner.",
+          "source_span": "is named after him",
+          "entities_resolved": true,
+          "logical_relation": "DISJUNCTION"
+        },
+        {
+          "id": "s3",
+          "text": "The name of the Michigan Department of Transportation building in Lansing is 'The Murray Van Wagoner Transportation Building'.",
+          "source_span": "\"The Murray Van Wagoner Transportation Building\"",
+          "entities_resolved": true,
+          "logical_relation": "DISJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"s1\",\n      \"text\": \"There is a Michigan Department of Transportation building in Lansing.\",\n      \"source_span\": \"the Michigan Department of Transportation building in Lansing\"\n    ,\n      \"entities_resolved\": true,\n      \"logical_relation\": \"DISJUNCTION\"\n    },\n    {\n      \"id\": \"s2\",\n      \"text\": \"The Michigan Department of Transportation building in Lansing is named after Murray Van Wagoner.\",\n      \"source_span\": \"is named after him\"\n    ,\n      \"entities_resolved\": true,\n      \"logical_relation\": \"DISJUNCTION\"\n    },\n    {\n      \"id\": \"s3\",\n      \"text\": \"The name of the Michigan Department of Transportation building in Lansing is 'The Murray Van Wagoner Transportation Building'.\",\n      \"source_span\": \"\\\"The Murray Van Wagoner Transportation Building\\\"\"\n    ,\n      \"entities_resolved\": true,\n      \"logical_relation\": \"DISJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 216,
+      "completion_tokens": 2976,
+      "total_tokens": 3192,
+      "cost": 0.001807848,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001807848,
+        "upstream_inference_prompt_cost": 2.2248e-05,
+        "upstream_inference_completions_cost": 0.0017856
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2741,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795533208-nx61VhNsasEgoo7izKnk",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 20.135,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

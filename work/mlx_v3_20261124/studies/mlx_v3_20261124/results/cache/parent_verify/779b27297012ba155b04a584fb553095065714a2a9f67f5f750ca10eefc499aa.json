@@ -1,0 +1,99 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01120"
+  },
+  "cache_key_hash": "779b27297012ba155b04a584fb553095065714a2a9f67f5f750ca10eefc499aa",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        21,
+        58,
+        13
+      ],
+      "rationale": "Evidence supports exceptional quality ([21],[58]) and date c. 1491–1510 ([13]), but only says very good condition ([58]), not best condition.",
+      "audit": [
+        {
+          "component": "The panel in Bruges is in the best condition",
+          "status": "not_supported",
+          "evidence_ids": [
+            58
+          ]
+        },
+        {
+          "component": "The panel in Bruges is of exceptional quality",
+          "status": "supported",
+          "evidence_ids": [
+            21,
+            58
+          ]
+        },
+        {
+          "component": "The panel dates from c. 1491–1510",
+          "status": "supported",
+          "evidence_ids": [
+            13
+          ]
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [21, 58, 13],\n  \"rationale\": \"Evidence supports exceptional quality ([21],[58]) and date c. 1491–1510 ([13]), but only says very good condition ([58]), not best condition.\",\n  \"audit\": [\n    {\n      \"component\": \"The panel in Bruges is in the best condition\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": [58]\n    },\n    {\n      \"component\": \"The panel in Bruges is of exceptional quality\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [21, 58]\n    },\n    {\n      \"component\": \"The panel dates from c. 1491–1510\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [13]\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 341,
+      "completion_tokens": 867,
+      "total_tokens": 1208,
+      "cost": 0.0005958,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005958,
+        "upstream_inference_prompt_cost": 4.092e-05,
+        "upstream_inference_completions_cost": 0.00055488
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 679,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795532265-TX77pipRzCTHNEnDi5YB",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.496,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    21,
+    58,
+    13,
+    55,
+    17
+  ]
+}

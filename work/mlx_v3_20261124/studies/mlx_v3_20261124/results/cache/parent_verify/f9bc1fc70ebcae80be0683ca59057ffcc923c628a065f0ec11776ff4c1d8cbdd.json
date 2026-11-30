@@ -1,0 +1,96 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02039"
+  },
+  "cache_key_hash": "f9bc1fc70ebcae80be0683ca59057ffcc923c628a065f0ec11776ff4c1d8cbdd",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        59,
+        219
+      ],
+      "rationale": "Evidence [59] and [219] support Dee playing Liz in Richard Billingham's Ray & Liz, but no evidence establishes the 2019 year.",
+      "audit": [
+        {
+          "component": "She/Dee plays Liz in Ray & Liz",
+          "status": "supported",
+          "evidence_ids": [
+            59,
+            219
+          ]
+        },
+        {
+          "component": "Film is 2019",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Directed by Richard Billingham",
+          "status": "supported",
+          "evidence_ids": [
+            219
+          ]
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [59, 219],\n  \"rationale\": \"Evidence [59] and [219] support Dee playing Liz in Richard Billingham's Ray & Liz, but no evidence establishes the 2019 year.\",\n  \"audit\": [\n    {\n      \"component\": \"She/Dee plays Liz in Ray & Liz\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [59, 219]\n    },\n    {\n      \"component\": \"Film is 2019\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"Directed by Richard Billingham\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [219]\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 303,
+      "completion_tokens": 3261,
+      "total_tokens": 3564,
+      "cost": 0.00232026,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00232026,
+        "upstream_inference_prompt_cost": 3.756e-05,
+        "upstream_inference_completions_cost": 0.0022827
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3092,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795533037-8NzYD4xPbiiKqltbBOV1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 18.479,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    219,
+    59,
+    103,
+    52,
+    91
+  ]
+}

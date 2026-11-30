@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J2_openrouter_dev349",
+    "condition": "J2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01861"
+  },
+  "cache_key_hash": "b36a229734afd5ea3c4e9aaff84863d5a869e0f7a7f219e390f8d6e90aedb9a5",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        4,
+        10
+      ],
+      "label": "partially_supported",
+      "rationale": "The opening-date component is supported by [4], which indicates an August 25 start (with an April 1, 2018 end), so the exhibition opens in August 2017. However, the title component is not established by the supplied evidence; [10] mentions the Hoppers' lives but not an exhibition title. Thus some but not all factual content in the parent claim is supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [4, 10],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The opening-date component is supported by [4], which indicates an August 25 start (with an April 1, 2018 end), so the exhibition opens in August 2017. However, the title component is not established by the supplied evidence; [10] mentions the Hoppers' lives but not an exhibition title. Thus some but not all factual content in the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 378,
+      "completion_tokens": 2719,
+      "total_tokens": 3097,
+      "cost": 0.001552503,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001552503,
+        "upstream_inference_prompt_cost": 1.083e-05,
+        "upstream_inference_completions_cost": 0.001541673
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2607,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795707240-Z7EYnylSqVd46z8eURS1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.053,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            4,
+            10
+          ],
+          "label": "partially_supported",
+          "rationale": "The opening-date component is supported by [4], which indicates an August 25 start (with an April 1, 2018 end), so the exhibition opens in August 2017. However, the title component is not established by the supplied evidence; [10] mentions the Hoppers' lives but not an exhibition title. Thus some but not all factual content in the parent claim is supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [4, 10],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The opening-date component is supported by [4], which indicates an August 25 start (with an April 1, 2018 end), so the exhibition opens in August 2017. However, the title component is not established by the supplied evidence; [10] mentions the Hoppers' lives but not an exhibition title. Thus some but not all factual content in the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 378,
+          "completion_tokens": 2719,
+          "total_tokens": 3097,
+          "cost": 0.001552503,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001552503,
+            "upstream_inference_prompt_cost": 1.083e-05,
+            "upstream_inference_completions_cost": 0.001541673
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2607,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795707240-Z7EYnylSqVd46z8eURS1",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 11.053,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    4,
+    10
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00292"
+  },
+  "cache_key_hash": "2bd7cf0071d741c07f38debceea0f21c6b203d89818fc2d9333a5adf4f491aff",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        14,
+        27,
+        30
+      ],
+      "rationale": "The evidence supports that Bolton Wanderers announced Le Fondre on a permanent deal that would keep him for two seasons ([27][30]), but it does not establish the exact 6 June 2017 confirmation date ([14] only shows a June 2017 URL/archive timestamp of 7 June 2017) or any option of an extension. Thus some, but not all, factual components of the parent claim are supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [14, 27, 30],\n  \"rationale\": \"The evidence supports that Bolton Wanderers announced Le Fondre on a permanent deal that would keep him for two seasons ([27][30]), but it does not establish the exact 6 June 2017 confirmation date ([14] only shows a June 2017 URL/archive timestamp of 7 June 2017) or any option of an extension. Thus some, but not all, factual components of the parent claim are supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 572,
+      "completion_tokens": 1245,
+      "total_tokens": 1817,
+      "cost": 0.00096286,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00096286,
+        "upstream_inference_prompt_cost": 9.136e-05,
+        "upstream_inference_completions_cost": 0.0008715
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1124,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795733232-8q7fCqgkm9dfpuEXnHAl",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.813,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            14,
+            27,
+            30
+          ],
+          "rationale": "The evidence supports that Bolton Wanderers announced Le Fondre on a permanent deal that would keep him for two seasons ([27][30]), but it does not establish the exact 6 June 2017 confirmation date ([14] only shows a June 2017 URL/archive timestamp of 7 June 2017) or any option of an extension. Thus some, but not all, factual components of the parent claim are supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [14, 27, 30],\n  \"rationale\": \"The evidence supports that Bolton Wanderers announced Le Fondre on a permanent deal that would keep him for two seasons ([27][30]), but it does not establish the exact 6 June 2017 confirmation date ([14] only shows a June 2017 URL/archive timestamp of 7 June 2017) or any option of an extension. Thus some, but not all, factual components of the parent claim are supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 572,
+          "completion_tokens": 1245,
+          "total_tokens": 1817,
+          "cost": 0.00096286,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00096286,
+            "upstream_inference_prompt_cost": 9.136e-05,
+            "upstream_inference_completions_cost": 0.0008715
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1124,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Ionstream",
+        "endpoint_id": "gen-1795733232-8q7fCqgkm9dfpuEXnHAl",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.813,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    14,
+    27,
+    30
+  ]
+}

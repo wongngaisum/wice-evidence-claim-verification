@@ -1,0 +1,153 @@
+{
+  "cache_key": {
+    "experiment_id": "J_ungated_h4_confirmation200",
+    "condition": "J_ungated_h4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train38461",
+    "child_id": "train38461-gen-1"
+  },
+  "cache_key_hash": "5446eb3ec7f91cae50685ce1f332ad12e9c394d1ea50bfe0624a86ba80c612b4",
+  "prediction": "supported",
+  "success": true,
+  "attempts": [
+    {
+      "phase": "initial",
+      "request_max_tokens": 16384,
+      "reasoning_effort": null,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 274,
+        "completion_tokens": 214,
+        "total_tokens": 488,
+        "cost": 0.000168376,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 128,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000168376,
+          "upstream_inference_prompt_cost": 2.9276e-05,
+          "upstream_inference_completions_cost": 0.0001391
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 141,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Wafer",
+      "validation_error": null,
+      "raw_response": {
+        "parsed": {
+          "evidence_ids": [
+            13,
+            11
+          ],
+          "label": "supported",
+          "rationale": "Evidence [13] states the Child Mind Institute was founded in 2009 by Dr. Koplewicz, and [11] identifies Harold S. Koplewicz as its founding president, establishing that Koplewicz started the institute."
+        },
+        "raw": "{\"evidence_ids\": [13, 11], \"label\": \"supported\", \"rationale\": \"Evidence [13] states the Child Mind Institute was founded in 2009 by Dr. Koplewicz, and [11] identifies Harold S. Koplewicz as its founding president, establishing that Koplewicz started the institute.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 274,
+          "completion_tokens": 214,
+          "total_tokens": 488,
+          "cost": 0.000168376,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000168376,
+            "upstream_inference_prompt_cost": 2.9276e-05,
+            "upstream_inference_completions_cost": 0.0001391
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 141,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795859529-F2igOKoe0cNwY3RsjvFU",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 1.29,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "failure_reasons": [],
+  "attempt_count": 1,
+  "final_response": {
+    "parsed": {
+      "evidence_ids": [
+        13,
+        11
+      ],
+      "label": "supported",
+      "rationale": "Evidence [13] states the Child Mind Institute was founded in 2009 by Dr. Koplewicz, and [11] identifies Harold S. Koplewicz as its founding president, establishing that Koplewicz started the institute."
+    },
+    "raw": "{\"evidence_ids\": [13, 11], \"label\": \"supported\", \"rationale\": \"Evidence [13] states the Child Mind Institute was founded in 2009 by Dr. Koplewicz, and [11] identifies Harold S. Koplewicz as its founding president, establishing that Koplewicz started the institute.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 274,
+      "completion_tokens": 214,
+      "total_tokens": 488,
+      "cost": 0.000168376,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000168376,
+        "upstream_inference_prompt_cost": 2.9276e-05,
+        "upstream_inference_completions_cost": 0.0001391
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 141,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795859529-F2igOKoe0cNwY3RsjvFU",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 1.29,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "validation_status": {
+      "json_ok": true,
+      "schema_ok": true,
+      "semantic_ok": true,
+      "errors": []
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01864"
+  },
+  "cache_key_hash": "074d77abb018ba7238a60c9baf9e18d704e69dab8ae826caaa835cf9c5ab54fd",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        16
+      ],
+      "rationale": "Evidence [16] shows Vic was associated with the 1985 album and appeared on the 1986 album cover, which partially supports album-artwork appearances. However, it does not establish that a front cover marked his debut or that he regularly appeared on subsequent album artwork."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[16],\"rationale\":\"Evidence [16] shows Vic was associated with the 1985 album and appeared on the 1986 album cover, which partially supports album-artwork appearances. However, it does not establish that a front cover marked his debut or that he regularly appeared on subsequent album artwork.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 449,
+      "completion_tokens": 4065,
+      "total_tokens": 4514,
+      "cost": 0.002485247,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002485247,
+        "upstream_inference_prompt_cost": 4.6247e-05,
+        "upstream_inference_completions_cost": 0.002439
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3991,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795733325-zK8HC39mA7aU9m6EdCry",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 23.229,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            16
+          ],
+          "rationale": "Evidence [16] shows Vic was associated with the 1985 album and appeared on the 1986 album cover, which partially supports album-artwork appearances. However, it does not establish that a front cover marked his debut or that he regularly appeared on subsequent album artwork."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[16],\"rationale\":\"Evidence [16] shows Vic was associated with the 1985 album and appeared on the 1986 album cover, which partially supports album-artwork appearances. However, it does not establish that a front cover marked his debut or that he regularly appeared on subsequent album artwork.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 449,
+          "completion_tokens": 4065,
+          "total_tokens": 4514,
+          "cost": 0.002485247,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002485247,
+            "upstream_inference_prompt_cost": 4.6247e-05,
+            "upstream_inference_completions_cost": 0.002439
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3991,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795733325-zK8HC39mA7aU9m6EdCry",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 23.229,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    16
+  ]
+}

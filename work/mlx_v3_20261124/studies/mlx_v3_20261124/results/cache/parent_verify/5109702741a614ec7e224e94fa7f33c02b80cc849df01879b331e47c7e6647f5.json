@@ -1,0 +1,167 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev04007"
+  },
+  "cache_key_hash": "5109702741a614ec7e224e94fa7f33c02b80cc849df01879b331e47c7e6647f5",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        61
+      ],
+      "rationale": "The child assessments indicate that the factual components of the parent claim are partially supported by the evidence. Specifically, evidence [61] confirms that Eric Ly received a Bachelor of Science in Symbolic Systems, which aligns with part of the parent claim. However, the evidence does not support the graduation year (1991) or membership in the Phi Beta Kappa Society. Additionally, the evidence does not mention graduation with distinction. Thus, while some factual content is established, key components of the parent claim remain unsupported by the provided evidence.",
+      "audit": [
+        {
+          "component": "Ly graduated with distinction in 1991.",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Ly graduated in 1991 with a Bachelor of Science in Symbolic Systems.",
+          "status": "partially_supported",
+          "evidence_ids": [
+            61
+          ]
+        },
+        {
+          "component": "Ly graduated in 1991 as a member of the Phi Beta Kappa Society.",
+          "status": "partially_supported",
+          "evidence_ids": [
+            61
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [61], \"rationale\": \"The child assessments indicate that the factual components of the parent claim are partially supported by the evidence. Specifically, evidence [61] confirms that Eric Ly received a Bachelor of Science in Symbolic Systems, which aligns with part of the parent claim. However, the evidence does not support the graduation year (1991) or membership in the Phi Beta Kappa Society. Additionally, the evidence does not mention graduation with distinction. Thus, while some factual content is established, key components of the parent claim remain unsupported by the provided evidence.\", \"audit\": [{\"component\": \"Ly graduated with distinction in 1991.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Ly graduated in 1991 with a Bachelor of Science in Symbolic Systems.\", \"status\": \"partially_supported\", \"evidence_ids\": [61]}, {\"component\": \"Ly graduated in 1991 as a member of the Phi Beta Kappa Society.\", \"status\": \"partially_supported\", \"evidence_ids\": [61]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 478,
+      "completion_tokens": 249,
+      "total_tokens": 727,
+      "cost": 0.000218856,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000218856,
+        "upstream_inference_prompt_cost": 5.4516e-05,
+        "upstream_inference_completions_cost": 0.00016434
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738133-id9Wn7tcumCEKjqU1Qbn",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.413,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            61
+          ],
+          "rationale": "The child assessments indicate that the factual components of the parent claim are partially supported by the evidence. Specifically, evidence [61] confirms that Eric Ly received a Bachelor of Science in Symbolic Systems, which aligns with part of the parent claim. However, the evidence does not support the graduation year (1991) or membership in the Phi Beta Kappa Society. Additionally, the evidence does not mention graduation with distinction. Thus, while some factual content is established, key components of the parent claim remain unsupported by the provided evidence.",
+          "audit": [
+            {
+              "component": "Ly graduated with distinction in 1991.",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "Ly graduated in 1991 with a Bachelor of Science in Symbolic Systems.",
+              "status": "partially_supported",
+              "evidence_ids": [
+                61
+              ]
+            },
+            {
+              "component": "Ly graduated in 1991 as a member of the Phi Beta Kappa Society.",
+              "status": "partially_supported",
+              "evidence_ids": [
+                61
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [61], \"rationale\": \"The child assessments indicate that the factual components of the parent claim are partially supported by the evidence. Specifically, evidence [61] confirms that Eric Ly received a Bachelor of Science in Symbolic Systems, which aligns with part of the parent claim. However, the evidence does not support the graduation year (1991) or membership in the Phi Beta Kappa Society. Additionally, the evidence does not mention graduation with distinction. Thus, while some factual content is established, key components of the parent claim remain unsupported by the provided evidence.\", \"audit\": [{\"component\": \"Ly graduated with distinction in 1991.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Ly graduated in 1991 with a Bachelor of Science in Symbolic Systems.\", \"status\": \"partially_supported\", \"evidence_ids\": [61]}, {\"component\": \"Ly graduated in 1991 as a member of the Phi Beta Kappa Society.\", \"status\": \"partially_supported\", \"evidence_ids\": [61]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 478,
+          "completion_tokens": 249,
+          "total_tokens": 727,
+          "cost": 0.000218856,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000218856,
+            "upstream_inference_prompt_cost": 5.4516e-05,
+            "upstream_inference_completions_cost": 0.00016434
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738133-id9Wn7tcumCEKjqU1Qbn",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.413,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    61
+  ]
+}

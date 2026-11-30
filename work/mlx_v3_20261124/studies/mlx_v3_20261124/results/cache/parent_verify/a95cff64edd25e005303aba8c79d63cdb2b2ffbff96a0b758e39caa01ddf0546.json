@@ -1,0 +1,129 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_confirmation200",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train25338"
+  },
+  "cache_key_hash": "a95cff64edd25e005303aba8c79d63cdb2b2ffbff96a0b758e39caa01ddf0546",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        35
+      ],
+      "rationale": "Evidence [35] states the film had a B− CinemaScore and a 70% total positive score from Screen Engine/ComScore’s PostTrak, matching both parts of the claim."
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [35] \t,\"rationale\": \"Evidence [35] states the film had a B− CinemaScore and a 70% total positive score from Screen Engine/ComScore’s PostTrak, matching both parts of the claim.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 376,
+      "completion_tokens": 225,
+      "total_tokens": 601,
+      "cost": 0.000173728,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000173728,
+        "upstream_inference_prompt_cost": 3.8728e-05,
+        "upstream_inference_completions_cost": 0.000135
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 162,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795857938-5lEA4BjoW6Dr8rFeWMTI",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 1.729,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            35
+          ],
+          "rationale": "Evidence [35] states the film had a B− CinemaScore and a 70% total positive score from Screen Engine/ComScore’s PostTrak, matching both parts of the claim."
+        },
+        "raw": "{\"label\": \"supported\", \"evidence_ids\": [35] \t,\"rationale\": \"Evidence [35] states the film had a B− CinemaScore and a 70% total positive score from Screen Engine/ComScore’s PostTrak, matching both parts of the claim.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 376,
+          "completion_tokens": 225,
+          "total_tokens": 601,
+          "cost": 0.000173728,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000173728,
+            "upstream_inference_prompt_cost": 3.8728e-05,
+            "upstream_inference_completions_cost": 0.000135
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 162,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795857938-5lEA4BjoW6Dr8rFeWMTI",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 1.729,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    39,
+    35,
+    717,
+    581,
+    236
+  ]
+}

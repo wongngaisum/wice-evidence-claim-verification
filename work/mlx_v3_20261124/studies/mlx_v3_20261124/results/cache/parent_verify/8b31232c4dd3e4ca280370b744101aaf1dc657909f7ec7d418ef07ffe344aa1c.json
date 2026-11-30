@@ -1,0 +1,199 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_openrouter_dev349",
+    "condition": "J6",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03292"
+  },
+  "cache_key_hash": "8b31232c4dd3e4ca280370b744101aaf1dc657909f7ec7d418ef07ffe344aa1c",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        109,
+        107,
+        105,
+        103,
+        40,
+        42,
+        102
+      ],
+      "rationale": "The parent claim mixes supported and only partially supported components. [107] establishes Winslet was 31. [105] and [103] establish she had a fifth Oscar nomination and was the youngest actress to earn five Oscar nominations. [109] establishes another Oscar nomination, but not specifically a Best Actress nomination; [40], [42], and [102] provide Best Actress context but do not explicitly state that this particular nomination was for Best Actress. The claim also says 'youngest performer,' while the evidence says 'youngest actress,' so the gender-neutral scope is not fully established. Thus some but not all factual content is supported.",
+      "audit": [
+        {
+          "component": "another Academy Award for Best Actress nomination",
+          "status": "partially_supported",
+          "evidence_ids": [
+            109,
+            40,
+            42,
+            102
+          ]
+        },
+        {
+          "component": "Winslet was 31",
+          "status": "supported",
+          "evidence_ids": [
+            107
+          ]
+        },
+        {
+          "component": "became the youngest performer to accrue five Oscar nominations",
+          "status": "partially_supported",
+          "evidence_ids": [
+            105,
+            103
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [109, 107, 105, 103, 40, 42, 102], \"rationale\": \"The parent claim mixes supported and only partially supported components. [107] establishes Winslet was 31. [105] and [103] establish she had a fifth Oscar nomination and was the youngest actress to earn five Oscar nominations. [109] establishes another Oscar nomination, but not specifically a Best Actress nomination; [40], [42], and [102] provide Best Actress context but do not explicitly state that this particular nomination was for Best Actress. The claim also says 'youngest performer,' while the evidence says 'youngest actress,' so the gender-neutral scope is not fully established. Thus some but not all factual content is supported.\", \"audit\": [{\"component\": \"another Academy Award for Best Actress nomination\", \"status\": \"partially_supported\", \"evidence_ids\": [109, 40, 42, 102]}, {\"component\": \"Winslet was 31\", \"status\": \"supported\", \"evidence_ids\": [107]}, {\"component\": \"became the youngest performer to accrue five Oscar nominations\", \"status\": \"partially_supported\", \"evidence_ids\": [105, 103]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1020,
+      "completion_tokens": 2369,
+      "total_tokens": 3389,
+      "cost": 0.003035904,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 384,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003035904,
+        "upstream_inference_prompt_cost": 0.000193104,
+        "upstream_inference_completions_cost": 0.0028428
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2095,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795732360-uuAQ5i7xyxdlyzl4FOkK",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.715,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            109,
+            107,
+            105,
+            103,
+            40,
+            42,
+            102
+          ],
+          "rationale": "The parent claim mixes supported and only partially supported components. [107] establishes Winslet was 31. [105] and [103] establish she had a fifth Oscar nomination and was the youngest actress to earn five Oscar nominations. [109] establishes another Oscar nomination, but not specifically a Best Actress nomination; [40], [42], and [102] provide Best Actress context but do not explicitly state that this particular nomination was for Best Actress. The claim also says 'youngest performer,' while the evidence says 'youngest actress,' so the gender-neutral scope is not fully established. Thus some but not all factual content is supported.",
+          "audit": [
+            {
+              "component": "another Academy Award for Best Actress nomination",
+              "status": "partially_supported",
+              "evidence_ids": [
+                109,
+                40,
+                42,
+                102
+              ]
+            },
+            {
+              "component": "Winslet was 31",
+              "status": "supported",
+              "evidence_ids": [
+                107
+              ]
+            },
+            {
+              "component": "became the youngest performer to accrue five Oscar nominations",
+              "status": "partially_supported",
+              "evidence_ids": [
+                105,
+                103
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [109, 107, 105, 103, 40, 42, 102], \"rationale\": \"The parent claim mixes supported and only partially supported components. [107] establishes Winslet was 31. [105] and [103] establish she had a fifth Oscar nomination and was the youngest actress to earn five Oscar nominations. [109] establishes another Oscar nomination, but not specifically a Best Actress nomination; [40], [42], and [102] provide Best Actress context but do not explicitly state that this particular nomination was for Best Actress. The claim also says 'youngest performer,' while the evidence says 'youngest actress,' so the gender-neutral scope is not fully established. Thus some but not all factual content is supported.\", \"audit\": [{\"component\": \"another Academy Award for Best Actress nomination\", \"status\": \"partially_supported\", \"evidence_ids\": [109, 40, 42, 102]}, {\"component\": \"Winslet was 31\", \"status\": \"supported\", \"evidence_ids\": [107]}, {\"component\": \"became the youngest performer to accrue five Oscar nominations\", \"status\": \"partially_supported\", \"evidence_ids\": [105, 103]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 1020,
+          "completion_tokens": 2369,
+          "total_tokens": 3389,
+          "cost": 0.003035904,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 384,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.003035904,
+            "upstream_inference_prompt_cost": 0.000193104,
+            "upstream_inference_completions_cost": 0.0028428
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2095,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Parasail",
+        "endpoint_id": "gen-1795732360-uuAQ5i7xyxdlyzl4FOkK",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 7.715,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    40,
+    42,
+    47,
+    102,
+    103,
+    105,
+    106,
+    107,
+    109
+  ]
+}

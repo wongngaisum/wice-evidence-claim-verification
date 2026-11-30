@@ -1,0 +1,240 @@
+{
+  "dev349": {
+    "n": 349,
+    "coverage": 345,
+    "metrics": {
+      "n": 349,
+      "valid": 345,
+      "coverage": 0.9885386819484241,
+      "invalid_or_missing": 4,
+      "accuracy": 0.37249283667621774,
+      "macro_f1": 0.24285886009650884,
+      "weighted_f1": 0.2901150043568183,
+      "macro_precision": 0.31975798250966037,
+      "macro_recall": 0.34567114348584876,
+      "per_class": {
+        "supported": {
+          "precision": 0.34563758389261745,
+          "recall": 0.8956521739130435,
+          "f1": 0.49878934624697335,
+          "support": 115
+        },
+        "partially_supported": {
+          "precision": 0.6136363636363636,
+          "recall": 0.14136125654450263,
+          "f1": 0.22978723404255322,
+          "support": 191
+        },
+        "not_supported": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 43
+        }
+      },
+      "confusion_labels": [
+        "supported",
+        "partially_supported",
+        "not_supported",
+        "__invalid_or_missing__"
+      ],
+      "confusion_matrix": [
+        [
+          103,
+          10,
+          1,
+          1
+        ],
+        [
+          160,
+          27,
+          2,
+          2
+        ],
+        [
+          35,
+          7,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "binary_accuracy": 0.3982808022922636,
+      "binary_macro_f1": 0.37750855212704537,
+      "binary_supported_f1": 0.49878934624697335
+    },
+    "comparisons": {
+      "L1": {
+        "common_n": 345,
+        "baseline": {
+          "accuracy": 0.37681159420289856,
+          "macro_f1": 0.24391988555078684
+        },
+        "with_evidence": {
+          "accuracy": 0.7478260869565218,
+          "macro_f1": 0.7182130162775003
+        },
+        "n": 345,
+        "b_baseline_only_correct": 40,
+        "c_new_only_correct": 168,
+        "mcnemar_exact_p": 7.429621097562446e-20,
+        "delta_macro_f1": 0.47429313072671353,
+        "ci95_low": 0.41154622943981933,
+        "ci95_high": 0.5334813505011127,
+        "bootstrap_resamples": 10000,
+        "seed": 42
+      },
+      "L2": {
+        "common_n": 345,
+        "baseline": {
+          "accuracy": 0.37681159420289856,
+          "macro_f1": 0.24391988555078684
+        },
+        "with_evidence": {
+          "accuracy": 0.6695652173913044,
+          "macro_f1": 0.6161215452109893
+        },
+        "n": 345,
+        "b_baseline_only_correct": 80,
+        "c_new_only_correct": 181,
+        "mcnemar_exact_p": 3.6614256996899547e-10,
+        "delta_macro_f1": 0.37220165966020247,
+        "ci95_low": 0.3011992306648228,
+        "ci95_high": 0.43874787981411856,
+        "bootstrap_resamples": 10000,
+        "seed": 42
+      }
+    },
+    "usage": {
+      "calls": 368,
+      "prompt_tokens": 82580,
+      "completion_tokens": 1464391,
+      "reasoning_tokens": 1438001,
+      "cost_usd": 0.95281954814
+    }
+  },
+  "confirmation200": {
+    "n": 200,
+    "coverage": 197,
+    "metrics": {
+      "n": 200,
+      "valid": 197,
+      "coverage": 0.985,
+      "invalid_or_missing": 3,
+      "accuracy": 0.38,
+      "macro_f1": 0.25648117170365414,
+      "weighted_f1": 0.2898578119772499,
+      "macro_precision": 0.4018087855297157,
+      "macro_recall": 0.34124978860138677,
+      "per_class": {
+        "supported": {
+          "precision": 0.37209302325581395,
+          "recall": 0.8767123287671232,
+          "f1": 0.5224489795918368,
+          "support": 73
+        },
+        "partially_supported": {
+          "precision": 0.5,
+          "recall": 0.11,
+          "f1": 0.18032786885245902,
+          "support": 100
+        },
+        "not_supported": {
+          "precision": 0.3333333333333333,
+          "recall": 0.037037037037037035,
+          "f1": 0.06666666666666667,
+          "support": 27
+        }
+      },
+      "confusion_labels": [
+        "supported",
+        "partially_supported",
+        "not_supported",
+        "__invalid_or_missing__"
+      ],
+      "confusion_matrix": [
+        [
+          64,
+          7,
+          1,
+          1
+        ],
+        [
+          87,
+          11,
+          1,
+          1
+        ],
+        [
+          21,
+          4,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "binary_accuracy": 0.405,
+      "binary_macro_f1": 0.3730665950590763,
+      "binary_supported_f1": 0.5224489795918368
+    },
+    "comparisons": {
+      "L1": {
+        "common_n": 197,
+        "baseline": {
+          "accuracy": 0.38578680203045684,
+          "macro_f1": 0.25845795433132907
+        },
+        "with_evidence": {
+          "accuracy": 0.7055837563451777,
+          "macro_f1": 0.6870932988580046
+        },
+        "n": 197,
+        "b_baseline_only_correct": 29,
+        "c_new_only_correct": 92,
+        "mcnemar_exact_p": 7.977121970595981e-09,
+        "delta_macro_f1": 0.42863534452667557,
+        "ci95_low": 0.3309802825607711,
+        "ci95_high": 0.5186504609929491,
+        "bootstrap_resamples": 10000,
+        "seed": 42
+      },
+      "L2": {
+        "common_n": 197,
+        "baseline": {
+          "accuracy": 0.38578680203045684,
+          "macro_f1": 0.25845795433132907
+        },
+        "with_evidence": {
+          "accuracy": 0.6395939086294417,
+          "macro_f1": 0.6157264957264957
+        },
+        "n": 197,
+        "b_baseline_only_correct": 41,
+        "c_new_only_correct": 91,
+        "mcnemar_exact_p": 1.6057112657658862e-05,
+        "delta_macro_f1": 0.35726854139516667,
+        "ci95_low": 0.2536983983792707,
+        "ci95_high": 0.4530255350923469,
+        "bootstrap_resamples": 10000,
+        "seed": 42
+      }
+    },
+    "usage": {
+      "calls": 214,
+      "prompt_tokens": 46976,
+      "completion_tokens": 785550,
+      "reasoning_tokens": 770280,
+      "cost_usd": 0.5249108068519998
+    }
+  }
+}

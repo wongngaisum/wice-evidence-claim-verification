@@ -1,0 +1,129 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_openrouter_dev349",
+    "condition": "J3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00126"
+  },
+  "cache_key_hash": "4ce6e9969a3660f4b322b932ae74639d4317847c799e49110c00d61ee2db2664",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        8
+      ],
+      "rationale": "Evidence [8] explicitly calls Mad Love a cult classic, which supports the final component of the parent claim. However, the supplied evidence does not establish that its reputation has grown over the years or that modern film critics view it in a more positive light. Therefore, only part of the claim is supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[8],\"rationale\":\"Evidence [8] explicitly calls Mad Love a cult classic, which supports the final component of the parent claim. However, the supplied evidence does not establish that its reputation has grown over the years or that modern film critics view it in a more positive light. Therefore, only part of the claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1110,
+      "completion_tokens": 736,
+      "total_tokens": 1846,
+      "cost": 0.0012162,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0012162,
+        "upstream_inference_prompt_cost": 0.000333,
+        "upstream_inference_completions_cost": 0.0008832
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 656,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Together",
+    "endpoint_id": "gen-1795707524-pxMZ0jVjQZAtXf9kcJsK",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.188,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            8
+          ],
+          "rationale": "Evidence [8] explicitly calls Mad Love a cult classic, which supports the final component of the parent claim. However, the supplied evidence does not establish that its reputation has grown over the years or that modern film critics view it in a more positive light. Therefore, only part of the claim is supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[8],\"rationale\":\"Evidence [8] explicitly calls Mad Love a cult classic, which supports the final component of the parent claim. However, the supplied evidence does not establish that its reputation has grown over the years or that modern film critics view it in a more positive light. Therefore, only part of the claim is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 1110,
+          "completion_tokens": 736,
+          "total_tokens": 1846,
+          "cost": 0.0012162,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0012162,
+            "upstream_inference_prompt_cost": 0.000333,
+            "upstream_inference_completions_cost": 0.0008832
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 656,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Together",
+        "endpoint_id": "gen-1795707524-pxMZ0jVjQZAtXf9kcJsK",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.188,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    4,
+    8,
+    9,
+    10,
+    17
+  ]
+}

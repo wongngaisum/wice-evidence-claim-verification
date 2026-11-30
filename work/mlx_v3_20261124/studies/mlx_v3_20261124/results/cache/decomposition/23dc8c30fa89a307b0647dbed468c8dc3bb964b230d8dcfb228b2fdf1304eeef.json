@@ -1,0 +1,105 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04390"
+  },
+  "cache_key_hash": "23dc8c30fa89a307b0647dbed468c8dc3bb964b230d8dcfb228b2fdf1304eeef",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Maestro Tung retired in 1996.",
+        "source_span": "Maestro Tung’s retirement in 1996",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL"
+      },
+      {
+        "id": "2",
+        "text": "Eiji Oue served as music director from 1997 to 2003.",
+        "source_span": "Eiji Oue served as music director from 1997 to 2003",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL"
+      },
+      {
+        "id": "3",
+        "text": "Eiji Oue served as music director after Maestro Tung’s retirement in 1996.",
+        "source_span": "After Maestro Tung’s retirement in 1996, Eiji Oue served as music director",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Maestro Tung retired in 1996.",
+          "source_span": "Maestro Tung’s retirement in 1996",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL"
+        },
+        {
+          "id": "2",
+          "text": "Eiji Oue served as music director from 1997 to 2003.",
+          "source_span": "Eiji Oue served as music director from 1997 to 2003",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL"
+        },
+        {
+          "id": "3",
+          "text": "Eiji Oue served as music director after Maestro Tung’s retirement in 1996.",
+          "source_span": "After Maestro Tung’s retirement in 1996, Eiji Oue served as music director",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"Maestro Tung retired in 1996.\",\n      \"source_span\": \"Maestro Tung’s retirement in 1996\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"TEMPORAL\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"Eiji Oue served as music director from 1997 to 2003.\",\n      \"source_span\": \"Eiji Oue served as music director from 1997 to 2003\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"TEMPORAL\"\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"Eiji Oue served as music director after Maestro Tung’s retirement in 1996.\",\n      \"source_span\": \"After Maestro Tung’s retirement in 1996, Eiji Oue served as music director\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"TEMPORAL\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 117,
+      "completion_tokens": 6052,
+      "total_tokens": 6169,
+      "cost": 0.00304004,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00304004,
+        "upstream_inference_prompt_cost": 1.404e-05,
+        "upstream_inference_completions_cost": 0.003026
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5729,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795608244-4fpQkL43JM1uxU7YzBEk",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 32.071,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

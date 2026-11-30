@@ -1,0 +1,135 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_parent_top5_openrouter_dev349",
+    "condition": "J3_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04273"
+  },
+  "cache_key_hash": "d867efa5cc5cb2faa359a2183aa76c5485c4cac40998b5eb661e7a950b4da6ad",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        8,
+        6,
+        7,
+        25
+      ],
+      "rationale": "Evidence [8] and [6] establish that the handover occurred on July 27, and [7] places the article in 2018, supporting the date component. However, the evidence says she was handed over to the Department of Defense, not the RAN; [25] indicates RAN commissioning was still to come. Thus only part of the parent claim is supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [8, 6, 7, 25],\n  \"rationale\": \"Evidence [8] and [6] establish that the handover occurred on July 27, and [7] places the article in 2018, supporting the date component. However, the evidence says she was handed over to the Department of Defense, not the RAN; [25] indicates RAN commissioning was still to come. Thus only part of the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 557,
+      "completion_tokens": 595,
+      "total_tokens": 1152,
+      "cost": 0.0005279,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005279,
+        "upstream_inference_prompt_cost": 0.0001114,
+        "upstream_inference_completions_cost": 0.0004165
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 480,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795734304-CibiH19QUhqYcRjN19sX",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.592,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            8,
+            6,
+            7,
+            25
+          ],
+          "rationale": "Evidence [8] and [6] establish that the handover occurred on July 27, and [7] places the article in 2018, supporting the date component. However, the evidence says she was handed over to the Department of Defense, not the RAN; [25] indicates RAN commissioning was still to come. Thus only part of the parent claim is supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [8, 6, 7, 25],\n  \"rationale\": \"Evidence [8] and [6] establish that the handover occurred on July 27, and [7] places the article in 2018, supporting the date component. However, the evidence says she was handed over to the Department of Defense, not the RAN; [25] indicates RAN commissioning was still to come. Thus only part of the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 557,
+          "completion_tokens": 595,
+          "total_tokens": 1152,
+          "cost": 0.0005279,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0005279,
+            "upstream_inference_prompt_cost": 0.0001114,
+            "upstream_inference_completions_cost": 0.0004165
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 480,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Ionstream",
+        "endpoint_id": "gen-1795734304-CibiH19QUhqYcRjN19sX",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.592,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    8,
+    6,
+    25,
+    7,
+    0
+  ]
+}

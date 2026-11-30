@@ -1,0 +1,94 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02563"
+  },
+  "cache_key_hash": "7e780c6101579a43b3f2c4808f995b5a2d9e53ebd0ddfe32bf7b588d7a0c5082",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "The Tozzer library itself holds over 260,000 volumes.",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "The Tozzer library itself holds over 260,000 volumes",
+        "text": "The Tozzer library itself holds over 260,000 volumes."
+      },
+      {
+        "context_anchor": "The Tozzer library itself holds the first book acquired by the Peabody Museum Library.",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "including the first book acquired by the Peabody Museum Library",
+        "text": "The Tozzer library itself holds the first book acquired by the Peabody Museum Library."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "The Tozzer library itself holds over 260,000 volumes.",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "The Tozzer library itself holds over 260,000 volumes",
+          "text": "The Tozzer library itself holds over 260,000 volumes."
+        },
+        {
+          "context_anchor": "The Tozzer library itself holds the first book acquired by the Peabody Museum Library.",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "including the first book acquired by the Peabody Museum Library",
+          "text": "The Tozzer library itself holds the first book acquired by the Peabody Museum Library."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"The Tozzer library itself holds over 260,000 volumes.\",\n      \"entities_resolved\": false,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"The Tozzer library itself holds over 260,000 volumes\"\n    ,\n      \"text\": \"The Tozzer library itself holds over 260,000 volumes.\"\n    },\n    {\n      \"context_anchor\": \"The Tozzer library itself holds the first book acquired by the Peabody Museum Library.\",\n      \"entities_resolved\": false,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"including the first book acquired by the Peabody Museum Library\"\n    ,\n      \"text\": \"The Tozzer library itself holds the first book acquired by the Peabody Museum Library.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 115,
+      "completion_tokens": 7442,
+      "total_tokens": 7557,
+      "cost": 0.00485915,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00485915,
+        "upstream_inference_prompt_cost": 2.185e-05,
+        "upstream_inference_completions_cost": 0.0048373
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7223,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795581579-ID79la0mz40kOzaLjewo",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 39.417,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

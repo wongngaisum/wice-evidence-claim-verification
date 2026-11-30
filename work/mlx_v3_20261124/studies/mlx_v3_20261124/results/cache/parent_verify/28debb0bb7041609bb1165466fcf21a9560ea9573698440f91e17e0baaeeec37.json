@@ -1,0 +1,160 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev03989"
+  },
+  "cache_key_hash": "28debb0bb7041609bb1165466fcf21a9560ea9573698440f91e17e0baaeeec37",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        180,
+        24
+      ],
+      "rationale": "The parent claim asserts two factual components: (1) Easton was named one of America's top 5 'coolers towns' to buy a vacation home by Forbes, and (2) this naming occurred in 2018. The child assessments demonstrate that neither component is supported by the cited evidence. Specifically, evidence [180] indicates Easton was ranked 8th by Kiplinger's (not Forbes) and does not list Easton among the top 5 'coolest towns.' Evidence [24] is unrelated to the naming event or its timing. No evidence supports the Forbes ranking or the 2018 date, and the decomposition does not preserve the original claim's factual content or scope.",
+      "audit": [
+        {
+          "component": "Easton was named one of America's top 5 coolers towns to buy a vacation home by Forbes",
+          "status": "not_supported",
+          "evidence_ids": [
+            180
+          ]
+        },
+        {
+          "component": "The naming of Easton occurred in 2018",
+          "status": "not_supported",
+          "evidence_ids": [
+            24
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [180, 24], \"rationale\": \"The parent claim asserts two factual components: (1) Easton was named one of America's top 5 'coolers towns' to buy a vacation home by Forbes, and (2) this naming occurred in 2018. The child assessments demonstrate that neither component is supported by the cited evidence. Specifically, evidence [180] indicates Easton was ranked 8th by Kiplinger's (not Forbes) and does not list Easton among the top 5 'coolest towns.' Evidence [24] is unrelated to the naming event or its timing. No evidence supports the Forbes ranking or the 2018 date, and the decomposition does not preserve the original claim's factual content or scope.\", \"audit\": [{\"component\": \"Easton was named one of America's top 5 coolers towns to buy a vacation home by Forbes\", \"status\": \"not_supported\", \"evidence_ids\": [180]}, {\"component\": \"The naming of Easton occurred in 2018\", \"status\": \"not_supported\", \"evidence_ids\": [24]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 406,
+      "completion_tokens": 261,
+      "total_tokens": 667,
+      "cost": 0.00019536,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00019536,
+        "upstream_inference_prompt_cost": 3.876e-05,
+        "upstream_inference_completions_cost": 0.0001566
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738132-DD2bln7pyRIsVImiQNcs",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.077,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            180,
+            24
+          ],
+          "rationale": "The parent claim asserts two factual components: (1) Easton was named one of America's top 5 'coolers towns' to buy a vacation home by Forbes, and (2) this naming occurred in 2018. The child assessments demonstrate that neither component is supported by the cited evidence. Specifically, evidence [180] indicates Easton was ranked 8th by Kiplinger's (not Forbes) and does not list Easton among the top 5 'coolest towns.' Evidence [24] is unrelated to the naming event or its timing. No evidence supports the Forbes ranking or the 2018 date, and the decomposition does not preserve the original claim's factual content or scope.",
+          "audit": [
+            {
+              "component": "Easton was named one of America's top 5 coolers towns to buy a vacation home by Forbes",
+              "status": "not_supported",
+              "evidence_ids": [
+                180
+              ]
+            },
+            {
+              "component": "The naming of Easton occurred in 2018",
+              "status": "not_supported",
+              "evidence_ids": [
+                24
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [180, 24], \"rationale\": \"The parent claim asserts two factual components: (1) Easton was named one of America's top 5 'coolers towns' to buy a vacation home by Forbes, and (2) this naming occurred in 2018. The child assessments demonstrate that neither component is supported by the cited evidence. Specifically, evidence [180] indicates Easton was ranked 8th by Kiplinger's (not Forbes) and does not list Easton among the top 5 'coolest towns.' Evidence [24] is unrelated to the naming event or its timing. No evidence supports the Forbes ranking or the 2018 date, and the decomposition does not preserve the original claim's factual content or scope.\", \"audit\": [{\"component\": \"Easton was named one of America's top 5 coolers towns to buy a vacation home by Forbes\", \"status\": \"not_supported\", \"evidence_ids\": [180]}, {\"component\": \"The naming of Easton occurred in 2018\", \"status\": \"not_supported\", \"evidence_ids\": [24]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 406,
+          "completion_tokens": 261,
+          "total_tokens": 667,
+          "cost": 0.00019536,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00019536,
+            "upstream_inference_prompt_cost": 3.876e-05,
+            "upstream_inference_completions_cost": 0.0001566
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738132-DD2bln7pyRIsVImiQNcs",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.077,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    24,
+    180
+  ]
+}

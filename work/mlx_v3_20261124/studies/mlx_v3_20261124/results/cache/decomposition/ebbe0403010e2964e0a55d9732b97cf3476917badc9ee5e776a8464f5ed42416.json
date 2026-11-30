@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02304"
+  },
+  "cache_key_hash": "ebbe0403010e2964e0a55d9732b97cf3476917badc9ee5e776a8464f5ed42416",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "<span class=\"math-inline\">1</span>",
+        "text": "In October 2016, Nazir was appointed as the inaugural chair of World Economic Forum's ASEAN Regional Business Council.",
+        "source_span": "In October 2016, Nazir was appointed as the inaugural chair of World Economic Forum's ASEAN Regional Business Council",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "<span class=\"math-inline\">2</span>",
+        "text": "World Economic Forum's ASEAN Regional Business Council aims to champion initiatives that call for trust and co-operation between the public and private sectors in the region.",
+        "source_span": "World Economic Forum's ASEAN Regional Business Council, which aims to champion initiatives that call for trust and co-operation between the public and private sectors in the region",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "<span class=\"math-inline\">1</span>",
+          "text": "In October 2016, Nazir was appointed as the inaugural chair of World Economic Forum's ASEAN Regional Business Council.",
+          "source_span": "In October 2016, Nazir was appointed as the inaugural chair of World Economic Forum's ASEAN Regional Business Council",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "<span class=\"math-inline\">2</span>",
+          "text": "World Economic Forum's ASEAN Regional Business Council aims to champion initiatives that call for trust and co-operation between the public and private sectors in the region.",
+          "source_span": "World Economic Forum's ASEAN Regional Business Council, which aims to champion initiatives that call for trust and co-operation between the public and private sectors in the region",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"\\u003cspan class=\\\"math-inline\\\"\\u003e1\\u003c/span\\u003e\",\n      \"text\": \"In October 2016, Nazir was appointed as the inaugural chair of World Economic Forum's ASEAN Regional Business Council.\",\n      \"source_span\": \"In October 2016, Nazir was appointed as the inaugural chair of World Economic Forum's ASEAN Regional Business Council\"\n    ,\n    \"entities_resolved\":  false\n    ,\n    \"logical_relation\":  \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"\\u003cspan class=\\\"math-inline\\\"\\u003e2\\u003c/span\\u003e\",\n      \"text\": \"World Economic Forum's ASEAN Regional Business Council aims to champion initiatives that call for trust and co-operation between the public and private sectors in the region.\",\n      \"source_span\": \"World Economic Forum's ASEAN Regional Business Council, which aims to champion initiatives that call for trust and co-operation between the public and private sectors in the region\"\n    ,\n    \"entities_resolved\":  true\n    ,\n    \"logical_relation\":  \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 134,
+      "completion_tokens": 6266,
+      "total_tokens": 6400,
+      "cost": 0.003773402,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003773402,
+        "upstream_inference_prompt_cost": 1.3802e-05,
+        "upstream_inference_completions_cost": 0.0037596
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5997,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795676624-h9iF28x84attv2O65oQE",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 26.214,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

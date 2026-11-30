@@ -1,0 +1,183 @@
+{
+  "cache_key": {
+    "experiment_id": "H2_openrouter_dev349",
+    "condition": "H2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01859",
+    "child_id": "dev01859-1"
+  },
+  "cache_key_hash": "5524fe756ccb1ddfd68497e87472e7c6abe081c5887c5086662afd9bab830456",
+  "prediction": "supported",
+  "success": true,
+  "attempts": [
+    {
+      "phase": "initial",
+      "request_max_tokens": 4096,
+      "reasoning_effort": null,
+      "finish_reason": "error",
+      "usage": {},
+      "provider": null,
+      "validation_error": "empty message content (finish_reason=length, reasoning_tokens=4096)",
+      "raw_response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 53.327,
+        "validation_error": "empty message content (finish_reason=length, reasoning_tokens=4096)",
+        "request_max_tokens": 4096,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "truncation_retry",
+      "request_max_tokens": 8192,
+      "reasoning_effort": null,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 545,
+        "completion_tokens": 252,
+        "total_tokens": 797,
+        "cost": 0.000195318,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000195318,
+          "upstream_inference_prompt_cost": 4.4118e-05,
+          "upstream_inference_completions_cost": 0.0001512
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 192,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Novita",
+      "validation_error": null,
+      "raw_response": {
+        "parsed": {
+          "evidence_ids": [
+            59,
+            54
+          ],
+          "label": "supported",
+          "rationale": "Evidence 59 shows Dixson gave/bequeathed his Australiana collections, including manuscripts, books, coins and stamps, to the library; 54 confirms he collected Australiana."
+        },
+        "raw": "{\"evidence_ids\": [59, 54], \"label\": \"supported\", \"rationale\": \"Evidence 59 shows Dixson gave/bequeathed his Australiana collections, including manuscripts, books, coins and stamps, to the library; 54 confirms he collected Australiana.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 545,
+          "completion_tokens": 252,
+          "total_tokens": 797,
+          "cost": 0.000195318,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000195318,
+            "upstream_inference_prompt_cost": 4.4118e-05,
+            "upstream_inference_completions_cost": 0.0001512
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 192,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Novita",
+        "endpoint_id": "gen-1795524651-WuYbKKqSyCwkw3ubehxh",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.925,
+        "validation_error": null,
+        "request_max_tokens": 8192,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "failure_reasons": [],
+  "attempt_count": 2,
+  "final_response": {
+    "parsed": {
+      "evidence_ids": [
+        59,
+        54
+      ],
+      "label": "supported",
+      "rationale": "Evidence 59 shows Dixson gave/bequeathed his Australiana collections, including manuscripts, books, coins and stamps, to the library; 54 confirms he collected Australiana."
+    },
+    "raw": "{\"evidence_ids\": [59, 54], \"label\": \"supported\", \"rationale\": \"Evidence 59 shows Dixson gave/bequeathed his Australiana collections, including manuscripts, books, coins and stamps, to the library; 54 confirms he collected Australiana.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 545,
+      "completion_tokens": 252,
+      "total_tokens": 797,
+      "cost": 0.000195318,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000195318,
+        "upstream_inference_prompt_cost": 4.4118e-05,
+        "upstream_inference_completions_cost": 0.0001512
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 192,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Novita",
+    "endpoint_id": "gen-1795524651-WuYbKKqSyCwkw3ubehxh",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.925,
+    "validation_error": null,
+    "request_max_tokens": 8192,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "validation_status": {
+      "json_ok": true,
+      "schema_ok": true,
+      "semantic_ok": true,
+      "errors": []
+    }
+  }
+}

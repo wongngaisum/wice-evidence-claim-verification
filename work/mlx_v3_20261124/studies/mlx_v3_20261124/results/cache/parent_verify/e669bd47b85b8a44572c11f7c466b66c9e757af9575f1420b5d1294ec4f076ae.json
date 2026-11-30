@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_parent_top5_openrouter_dev349",
+    "condition": "J3_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03957"
+  },
+  "cache_key_hash": "e669bd47b85b8a44572c11f7c466b66c9e757af9575f1420b5d1294ec4f076ae",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        10,
+        5,
+        2
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [10] states Wild Canaries opens February 25, and [5]/[2] supply the 2015 date, so the release-date component is established. However, no shown evidence establishes a limited release, video on demand, or Sundance Selects distribution. Thus only part of the parent claim is supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [10, 5, 2],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [10] states Wild Canaries opens February 25, and [5]/[2] supply the 2015 date, so the release-date component is established. However, no shown evidence establishes a limited release, video on demand, or Sundance Selects distribution. Thus only part of the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 609,
+      "completion_tokens": 1452,
+      "total_tokens": 2061,
+      "cost": 0.001443825,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001443825,
+        "upstream_inference_prompt_cost": 0.000137025,
+        "upstream_inference_completions_cost": 0.0013068
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1352,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "DigitalOcean",
+    "endpoint_id": "gen-1795734252-q7EMCm0UgmSVwFX7Xqih",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.647,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            10,
+            5,
+            2
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [10] states Wild Canaries opens February 25, and [5]/[2] supply the 2015 date, so the release-date component is established. However, no shown evidence establishes a limited release, video on demand, or Sundance Selects distribution. Thus only part of the parent claim is supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [10, 5, 2],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [10] states Wild Canaries opens February 25, and [5]/[2] supply the 2015 date, so the release-date component is established. However, no shown evidence establishes a limited release, video on demand, or Sundance Selects distribution. Thus only part of the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 609,
+          "completion_tokens": 1452,
+          "total_tokens": 2061,
+          "cost": 0.001443825,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001443825,
+            "upstream_inference_prompt_cost": 0.000137025,
+            "upstream_inference_completions_cost": 0.0013068
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1352,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "DigitalOcean",
+        "endpoint_id": "gen-1795734252-q7EMCm0UgmSVwFX7Xqih",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.647,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    5,
+    73,
+    35,
+    10,
+    2
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00866"
+  },
+  "cache_key_hash": "09b92ba50a4ae2ade4d47fd5a3c0f3c3f89f1061c748b1cd0c4b7250d4b0e197",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        8,
+        29,
+        2,
+        4
+      ],
+      "rationale": "Evidence supports third-album status and release on November 2, 2004 [8][29][2], but does not establish the \"U.S. Presidential\" specification."
+    },
+    "raw": "{ \"label\": \"partially_supported\" \n, \"evidence_ids\": [8, 29, 2, 4]\n, \"rationale\": \"Evidence supports third-album status and release on November 2, 2004 [8][29][2], but does not establish the \\\"U.S. Presidential\\\" specification.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 709,
+      "completion_tokens": 6520,
+      "total_tokens": 7229,
+      "cost": 0.003936387,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003936387,
+        "upstream_inference_prompt_cost": 2.4387e-05,
+        "upstream_inference_completions_cost": 0.003912
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6445,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795536671-o5YgtRN320wG7emN75B7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 42.544,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    29,
+    4,
+    8,
+    2,
+    27
+  ]
+}

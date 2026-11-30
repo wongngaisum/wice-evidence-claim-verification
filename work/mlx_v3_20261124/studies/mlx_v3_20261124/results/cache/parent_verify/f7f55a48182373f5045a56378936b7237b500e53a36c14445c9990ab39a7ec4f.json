@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01665"
+  },
+  "cache_key_hash": "f7f55a48182373f5045a56378936b7237b500e53a36c14445c9990ab39a7ec4f",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        5,
+        4
+      ],
+      "rationale": "Evidence [5] states Mike Inez will play bass for Black Label Society on forthcoming West Coast dates and a subsequent Japanese tour, and [4] dates the report to March 5, 2003. This supports the tour and 2003 portions, but the claim's 'joined the band again' (rejoined) is not established by the shown evidence.",
+      "audit": [
+        {
+          "component": "Mike Inez will play bass for Black Label Society on West Coast dates and Japanese tour",
+          "status": "supported",
+          "evidence_ids": [
+            5
+          ]
+        },
+        {
+          "component": "The tour/report is in 2003",
+          "status": "supported",
+          "evidence_ids": [
+            4
+          ]
+        },
+        {
+          "component": "Inez joined the band again",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[5,4],\"rationale\":\"Evidence [5] states Mike Inez will play bass for Black Label Society on forthcoming West Coast dates and a subsequent Japanese tour, and [4] dates the report to March 5, 2003. This supports the tour and 2003 portions, but the claim's 'joined the band again' (rejoined) is not established by the shown evidence.\",\"audit\":[{\"component\":\"Mike Inez will play bass for Black Label Society on West Coast dates and Japanese tour\",\"status\":\"supported\",\"evidence_ids\":[5]},{\"component\":\"The tour/report is in 2003\",\"status\":\"supported\",\"evidence_ids\":[4]},{\"component\":\"Inez joined the band again\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 553,
+      "completion_tokens": 1548,
+      "total_tokens": 2101,
+      "cost": 0.0020235,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0020235,
+        "upstream_inference_prompt_cost": 0.0001659,
+        "upstream_inference_completions_cost": 0.0018576
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1376,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795524815-5uGLUVDimtf3RstgoDUb",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.154,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    5,
+    0,
+    4,
+    3,
+    6
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_off_openrouter_confirmation200",
+    "condition": "L2_off",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train12325"
+  },
+  "cache_key_hash": "9fc55828aeee896309f1f74abf2f30626b944d11c76ad4aef56cafb3f5a192b4",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        149,
+        198,
+        200
+      ],
+      "rationale": "Evidence 149 supports that Wren was Britain's most famous architect, and 198/200 support his connection to rebuilding St Paul's. However, the evidence does not establish that the archway is ascribed to Wren, nor that St Paul's is on Ludgate Hill."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [149, 198, 200], \"rationale\": \"Evidence 149 supports that Wren was Britain's most famous architect, and 198/200 support his connection to rebuilding St Paul's. However, the evidence does not establish that the archway is ascribed to Wren, nor that St Paul's is on Ludgate Hill.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 277,
+      "completion_tokens": 87,
+      "total_tokens": 364,
+      "cost": 8.0731e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.0731e-05,
+        "upstream_inference_prompt_cost": 2.8531e-05,
+        "upstream_inference_completions_cost": 5.22e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795864090-iHaQctjm6dzBeUO99aId",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 1.023,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": "none",
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "reasoning",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            149,
+            198,
+            200
+          ],
+          "rationale": "Evidence 149 supports that Wren was Britain's most famous architect, and 198/200 support his connection to rebuilding St Paul's. However, the evidence does not establish that the archway is ascribed to Wren, nor that St Paul's is on Ludgate Hill."
+        },
+        "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [149, 198, 200], \"rationale\": \"Evidence 149 supports that Wren was Britain's most famous architect, and 198/200 support his connection to rebuilding St Paul's. However, the evidence does not establish that the archway is ascribed to Wren, nor that St Paul's is on Ludgate Hill.\" }",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 277,
+          "completion_tokens": 87,
+          "total_tokens": 364,
+          "cost": 8.0731e-05,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 8.0731e-05,
+            "upstream_inference_prompt_cost": 2.8531e-05,
+            "upstream_inference_completions_cost": 5.22e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795864090-iHaQctjm6dzBeUO99aId",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 1.023,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": "none",
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "reasoning",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    149,
+    167,
+    198,
+    270,
+    200
+  ]
+}

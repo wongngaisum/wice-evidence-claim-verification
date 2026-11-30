@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04446"
+  },
+  "cache_key_hash": "886b9613e1502e4770ec882a1ca3d2f87d0c679bee16ea09fa4c275f3d9c79a1",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "MyHeritage launched its genetic testing service in 2016.",
+        "source_span": "MyHeritage launched its genetic testing service in 2016",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "MyHeritage allowed users to use cheek swabs to collect samples.",
+        "source_span": "MyHeritage launched its genetic testing service in 2016, allowing users to use cheek swabs to collect samples",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "MyHeritage launched its genetic testing service in 2016.",
+          "source_span": "MyHeritage launched its genetic testing service in 2016",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "MyHeritage allowed users to use cheek swabs to collect samples.",
+          "source_span": "MyHeritage launched its genetic testing service in 2016, allowing users to use cheek swabs to collect samples",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"MyHeritage launched its genetic testing service in 2016.\",\n      \"source_span\": \"MyHeritage launched its genetic testing service in 2016\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"MyHeritage allowed users to use cheek swabs to collect samples.\",\n      \"source_span\": \"MyHeritage launched its genetic testing service in 2016, allowing users to use cheek swabs to collect samples\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 112,
+      "completion_tokens": 9265,
+      "total_tokens": 9377,
+      "cost": 0.0065079,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0065079,
+        "upstream_inference_prompt_cost": 2.24e-05,
+        "upstream_inference_completions_cost": 0.0064855
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9092,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795608512-dyyWL3HBZN0rsZOsvB7U",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 51.882,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

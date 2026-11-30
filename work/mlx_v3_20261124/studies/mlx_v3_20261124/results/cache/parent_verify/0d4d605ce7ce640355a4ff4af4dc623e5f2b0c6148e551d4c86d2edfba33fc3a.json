@@ -1,0 +1,71 @@
+{
+  "cache_key_hash": "0d4d605ce7ce640355a4ff4af4dc623e5f2b0c6148e551d4c86d2edfba33fc3a",
+  "cache_key": {
+    "experiment_id": "J5_openrouter_dev349",
+    "condition": "J5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02466"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        9
+      ],
+      "rationale": "The claim contains multiple factual components. Evidence [9] establishes Sarah Palin as a vice presidential nominee, and the child rationale indicates she is also a former governor. However, the shown evidence does not establish Laura Ingraham as a Fox News host or that Palin and Ingraham are considering primary challenges to Murkowski. Thus only some factual content is supported."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [9], \"rationale\": \"The claim contains multiple factual components. Evidence [9] establishes Sarah Palin as a vice presidential nominee, and the child rationale indicates she is also a former governor. However, the shown evidence does not establish Laura Ingraham as a Fox News host or that Palin and Ingraham are considering primary challenges to Murkowski. Thus only some factual content is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 498,
+      "completion_tokens": 1712,
+      "total_tokens": 2210,
+      "cost": 0.00091576,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00091576,
+        "upstream_inference_prompt_cost": 5.976e-05,
+        "upstream_inference_completions_cost": 0.000856
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1901,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795706668-KgYNnbkPxx0thayHBmPM",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 16.029,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    9,
+    19
+  ]
+}

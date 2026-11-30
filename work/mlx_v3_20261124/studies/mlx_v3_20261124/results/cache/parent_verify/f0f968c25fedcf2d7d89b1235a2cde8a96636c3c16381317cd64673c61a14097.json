@@ -1,0 +1,189 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_scope_openrouter_dev349",
+    "condition": "J5_prompt_scope",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03920"
+  },
+  "cache_key_hash": "f0f968c25fedcf2d7d89b1235a2cde8a96636c3c16381317cd64673c61a14097",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        171,
+        172,
+        173,
+        71,
+        69
+      ],
+      "rationale": "The distribution component is supported by evidence 171, and the continental-union component is supported by evidence 71 (with 171/69). However, the climate component is only partially supported: evidence 172 links Glossopteris to a mild Permian climate for trees, and 173 links it to Antarctica, but the shown evidence does not establish that Antarctica's climate itself was warm enough to support trees. Child 1 most affects the verdict, making the parent claim partially_supported rather than fully supported.",
+      "audit": [
+        {
+          "component": "Glossopteris distribution in Australia, New Zealand, Africa, India",
+          "status": "supported",
+          "evidence_ids": [
+            171
+          ]
+        },
+        {
+          "component": "Glossopteris supported Antarctica's climate was warm enough to support trees",
+          "status": "partially_supported",
+          "evidence_ids": [
+            172,
+            173
+          ]
+        },
+        {
+          "component": "Glossopteris supported Antarctica was united to other landmasses",
+          "status": "supported",
+          "evidence_ids": [
+            71,
+            171,
+            69
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [171, 172, 173, 71, 69], \"rationale\": \"The distribution component is supported by evidence 171, and the continental-union component is supported by evidence 71 (with 171/69). However, the climate component is only partially supported: evidence 172 links Glossopteris to a mild Permian climate for trees, and 173 links it to Antarctica, but the shown evidence does not establish that Antarctica's climate itself was warm enough to support trees. Child 1 most affects the verdict, making the parent claim partially_supported rather than fully supported.\", \"audit\": [{\"component\": \"Glossopteris distribution in Australia, New Zealand, Africa, India\", \"status\": \"supported\", \"evidence_ids\": [171]}, {\"component\": \"Glossopteris supported Antarctica's climate was warm enough to support trees\", \"status\": \"partially_supported\", \"evidence_ids\": [172, 173]}, {\"component\": \"Glossopteris supported Antarctica was united to other landmasses\", \"status\": \"supported\", \"evidence_ids\": [71, 171, 69]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 809,
+      "completion_tokens": 1025,
+      "total_tokens": 1834,
+      "cost": 0.00117816,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00117816,
+        "upstream_inference_prompt_cost": 0.00019416,
+        "upstream_inference_completions_cost": 0.000984
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 772,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Nebius",
+    "endpoint_id": "gen-1795738670-KkqI4Uz5sj6OB3rrktxe",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.152,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            171,
+            172,
+            173,
+            71,
+            69
+          ],
+          "rationale": "The distribution component is supported by evidence 171, and the continental-union component is supported by evidence 71 (with 171/69). However, the climate component is only partially supported: evidence 172 links Glossopteris to a mild Permian climate for trees, and 173 links it to Antarctica, but the shown evidence does not establish that Antarctica's climate itself was warm enough to support trees. Child 1 most affects the verdict, making the parent claim partially_supported rather than fully supported.",
+          "audit": [
+            {
+              "component": "Glossopteris distribution in Australia, New Zealand, Africa, India",
+              "status": "supported",
+              "evidence_ids": [
+                171
+              ]
+            },
+            {
+              "component": "Glossopteris supported Antarctica's climate was warm enough to support trees",
+              "status": "partially_supported",
+              "evidence_ids": [
+                172,
+                173
+              ]
+            },
+            {
+              "component": "Glossopteris supported Antarctica was united to other landmasses",
+              "status": "supported",
+              "evidence_ids": [
+                71,
+                171,
+                69
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [171, 172, 173, 71, 69], \"rationale\": \"The distribution component is supported by evidence 171, and the continental-union component is supported by evidence 71 (with 171/69). However, the climate component is only partially supported: evidence 172 links Glossopteris to a mild Permian climate for trees, and 173 links it to Antarctica, but the shown evidence does not establish that Antarctica's climate itself was warm enough to support trees. Child 1 most affects the verdict, making the parent claim partially_supported rather than fully supported.\", \"audit\": [{\"component\": \"Glossopteris distribution in Australia, New Zealand, Africa, India\", \"status\": \"supported\", \"evidence_ids\": [171]}, {\"component\": \"Glossopteris supported Antarctica's climate was warm enough to support trees\", \"status\": \"partially_supported\", \"evidence_ids\": [172, 173]}, {\"component\": \"Glossopteris supported Antarctica was united to other landmasses\", \"status\": \"supported\", \"evidence_ids\": [71, 171, 69]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 809,
+          "completion_tokens": 1025,
+          "total_tokens": 1834,
+          "cost": 0.00117816,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00117816,
+            "upstream_inference_prompt_cost": 0.00019416,
+            "upstream_inference_completions_cost": 0.000984
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 772,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Nebius",
+        "endpoint_id": "gen-1795738670-KkqI4Uz5sj6OB3rrktxe",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 4.152,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    69,
+    71,
+    171,
+    172,
+    173
+  ]
+}

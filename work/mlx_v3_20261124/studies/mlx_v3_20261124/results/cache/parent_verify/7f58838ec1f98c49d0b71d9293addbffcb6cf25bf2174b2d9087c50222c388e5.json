@@ -1,0 +1,155 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_qwen_openrouter_dev349",
+    "condition": "J5_child_qwen",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04175"
+  },
+  "cache_key_hash": "7f58838ec1f98c49d0b71d9293addbffcb6cf25bf2174b2d9087c50222c388e5",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        16,
+        12,
+        7
+      ],
+      "rationale": "The decomposition preserves both original components. The Australia airing on March 4, 2019 is supported by [16], with [12] and [7] supporting the 2019 context. However, the Netflix component is only partially supported: the child rationale indicates the evidence supports a March 6, 2019 Netflix release context but says it was “due out,” not launched, and excludes Australia from the worldwide scope. Therefore some, but not all, of the parent claim’s factual content is established."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[16,12,7],\"rationale\":\"The decomposition preserves both original components. The Australia airing on March 4, 2019 is supported by [16], with [12] and [7] supporting the 2019 context. However, the Netflix component is only partially supported: the child rationale indicates the evidence supports a March 6, 2019 Netflix release context but says it was “due out,” not launched, and excludes Australia from the worldwide scope. Therefore some, but not all, of the parent claim’s factual content is established.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 394,
+      "completion_tokens": 1506,
+      "total_tokens": 1900,
+      "cost": 0.000944182,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000944182,
+        "upstream_inference_prompt_cost": 4.0582e-05,
+        "upstream_inference_completions_cost": 0.0009036
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1378,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795739917-AcqeFp50X14gG9iFXf7h",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.199,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 2
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 52.112,
+        "validation_error": "empty message content (finish_reason=length, reasoning_tokens=16384)",
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "truncation_retry",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            16,
+            12,
+            7
+          ],
+          "rationale": "The decomposition preserves both original components. The Australia airing on March 4, 2019 is supported by [16], with [12] and [7] supporting the 2019 context. However, the Netflix component is only partially supported: the child rationale indicates the evidence supports a March 6, 2019 Netflix release context but says it was “due out,” not launched, and excludes Australia from the worldwide scope. Therefore some, but not all, of the parent claim’s factual content is established."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[16,12,7],\"rationale\":\"The decomposition preserves both original components. The Australia airing on March 4, 2019 is supported by [16], with [12] and [7] supporting the 2019 context. However, the Netflix component is only partially supported: the child rationale indicates the evidence supports a March 6, 2019 Netflix release context but says it was “due out,” not launched, and excludes Australia from the worldwide scope. Therefore some, but not all, of the parent claim’s factual content is established.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 394,
+          "completion_tokens": 1506,
+          "total_tokens": 1900,
+          "cost": 0.000944182,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000944182,
+            "upstream_inference_prompt_cost": 4.0582e-05,
+            "upstream_inference_completions_cost": 0.0009036
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1378,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795739917-AcqeFp50X14gG9iFXf7h",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 9.199,
+        "validation_error": null,
+        "request_max_tokens": 32768,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 2,
+  "evidence_ids_presented": [
+    7,
+    12,
+    16
+  ]
+}

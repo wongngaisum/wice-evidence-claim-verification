@@ -1,0 +1,94 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train30481"
+  },
+  "cache_key_hash": "0e403ddfd8a312a18603b7b241cdd389cb31557447c6699eaae4230bdfb6802c",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "In 2018, My Brightest Diamond announced that they have a new album which is set to be released.",
+        "entities_resolved": false,
+        "id": "subclaim_1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "In 2018, My Brightest Diamond announced that they have a new album which is set to be released",
+        "text": "In 2018, My Brightest Diamond announced that they have a new album which is set to be released."
+      },
+      {
+        "context_anchor": "The entire album is co-produced by The Twilite Tone.",
+        "entities_resolved": false,
+        "id": "subclaim_2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "the entire album is co-produced by The Twilite Tone",
+        "text": "The entire album is co-produced by The Twilite Tone."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "In 2018, My Brightest Diamond announced that they have a new album which is set to be released.",
+          "entities_resolved": false,
+          "id": "subclaim_1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "In 2018, My Brightest Diamond announced that they have a new album which is set to be released",
+          "text": "In 2018, My Brightest Diamond announced that they have a new album which is set to be released."
+        },
+        {
+          "context_anchor": "The entire album is co-produced by The Twilite Tone.",
+          "entities_resolved": false,
+          "id": "subclaim_2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "the entire album is co-produced by The Twilite Tone",
+          "text": "The entire album is co-produced by The Twilite Tone."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"In 2018, My Brightest Diamond announced that they have a new album which is set to be released.\",\n      \"entities_resolved\": false,\n      \"id\":  \"subclaim_1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"In 2018, My Brightest Diamond announced that they have a new album which is set to be released\",\n      \"text\": \"In 2018, My Brightest Diamond announced that they have a new album which is set to be released.\"\n    },\n    {\n      \"context_anchor\": \"The entire album is co-produced by The Twilite Tone.\",\n      \"entities_resolved\": false,\n      \"id\": \"subclaim_2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"the entire album is co-produced by The Twilite Tone\",\n      \"text\": \"The entire album is co-produced by The Twilite Tone.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 124,
+      "completion_tokens": 8700,
+      "total_tokens": 8824,
+      "cost": 0.00567856,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00567856,
+        "upstream_inference_prompt_cost": 2.356e-05,
+        "upstream_inference_completions_cost": 0.005655
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8468,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795859301-ixSkAJKzGChfRt3yM62F",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 27.63,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

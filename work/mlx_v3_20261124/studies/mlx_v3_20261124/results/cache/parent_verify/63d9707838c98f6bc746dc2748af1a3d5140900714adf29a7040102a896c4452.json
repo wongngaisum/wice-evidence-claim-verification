@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03529"
+  },
+  "cache_key_hash": "63d9707838c98f6bc746dc2748af1a3d5140900714adf29a7040102a896c4452",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        16,
+        22,
+        25,
+        28,
+        49
+      ],
+      "rationale": "Evidence establishes Gove as education secretary and a debate over history curriculum and First World War portrayal, but does not name Evans or date the debate to 2014; [25] mentions 2013.",
+      "audit": [
+        {
+          "component": "In 2014",
+          "status": "not_supported",
+          "evidence_ids": [
+            25
+          ]
+        },
+        {
+          "component": "Evans was involved in a debate with Michael Gove",
+          "status": "partially_supported",
+          "evidence_ids": [
+            16,
+            22,
+            25,
+            49
+          ]
+        },
+        {
+          "component": "Michael Gove was the British education secretary",
+          "status": "supported",
+          "evidence_ids": [
+            22,
+            25
+          ]
+        },
+        {
+          "component": "The debate concerned the content and style of history teaching",
+          "status": "supported",
+          "evidence_ids": [
+            25,
+            28
+          ]
+        },
+        {
+          "component": "The debate concerned how the curriculum is structured",
+          "status": "supported",
+          "evidence_ids": [
+            25
+          ]
+        },
+        {
+          "component": "The debate concerned how the First World War should be portrayed",
+          "status": "supported",
+          "evidence_ids": [
+            16,
+            25,
+            49
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[16,22,25,28,49],\"rationale\":\"Evidence establishes Gove as education secretary and a debate over history curriculum and First World War portrayal, but does not name Evans or date the debate to 2014; [25] mentions 2013.\",\"audit\":[{\"component\":\"In 2014\",\"status\":\"not_supported\",\"evidence_ids\":[25]},{\"component\":\"Evans was involved in a debate with Michael Gove\",\"status\":\"partially_supported\",\"evidence_ids\":[16,22,25,49]},{\"component\":\"Michael Gove was the British education secretary\",\"status\":\"supported\",\"evidence_ids\":[22,25]},{\"component\":\"The debate concerned the content and style of history teaching\",\"status\":\"supported\",\"evidence_ids\":[25,28]},{\"component\":\"The debate concerned how the curriculum is structured\",\"status\":\"supported\",\"evidence_ids\":[25]},{\"component\":\"The debate concerned how the First World War should be portrayed\",\"status\":\"supported\",\"evidence_ids\":[16,25,49]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 693,
+      "completion_tokens": 2500,
+      "total_tokens": 3193,
+      "cost": 0.004724532,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 198,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004724532,
+        "upstream_inference_prompt_cost": 0.000224532,
+        "upstream_inference_completions_cost": 0.0045
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2278,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795534658-FVNFjBO0qwtLJ9QuwTyD",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.104,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    16,
+    49,
+    22,
+    25,
+    28
+  ]
+}

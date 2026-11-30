@@ -1,0 +1,70 @@
+{
+  "cache_key_hash": "533b8fe3fbdab863e07cd1fd39306355b6057c7e1b29f9c71b5aaa4498aabcac",
+  "cache_key": {
+    "experiment_id": "J2_openrouter_dev349",
+    "condition": "J2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03856"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        116
+      ],
+      "rationale": "Evidence 116 establishes that Sheldon McClellan was recalled by the Wizards, satisfying the recall component. However, it does not establish the temporal component that this happened \"a week later.\" Therefore, only part of the parent claim is supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[116],\"rationale\":\"Evidence 116 establishes that Sheldon McClellan was recalled by the Wizards, satisfying the recall component. However, it does not establish the temporal component that this happened \\\"a week later.\\\" Therefore, only part of the parent claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 350,
+      "completion_tokens": 581,
+      "total_tokens": 931,
+      "cost": 0.00036033,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00036033,
+        "upstream_inference_prompt_cost": 1.173e-05,
+        "upstream_inference_completions_cost": 0.0003486
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 513,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795707420-hk0Acm41xUi1Rc4qrL9V",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.22,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    116
+  ]
+}

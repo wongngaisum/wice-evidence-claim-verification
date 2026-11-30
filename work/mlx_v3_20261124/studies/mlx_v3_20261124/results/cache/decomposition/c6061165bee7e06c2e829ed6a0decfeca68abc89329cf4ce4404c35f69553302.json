@@ -1,0 +1,99 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01893"
+  },
+  "cache_key_hash": "c6061165bee7e06c2e829ed6a0decfeca68abc89329cf4ce4404c35f69553302",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The park area of Crater Lake National Park remains open throughout the year.",
+        "source_span": "the Park area remains open throughout the year",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false,
+        "context_anchor": "Crater Lake National Park (resolved from 'the Park')"
+      },
+      {
+        "id": "2",
+        "text": "Certain roads and facilities in Crater Lake National Park close in the winter season.",
+        "source_span": "certain roads and facilities close in the winter season",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false,
+        "context_anchor": "Crater Lake National Park (resolved from 'the Park'); 'winter season' left unspecified"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The park area of Crater Lake National Park remains open throughout the year.",
+          "source_span": "the Park area remains open throughout the year",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false,
+          "context_anchor": "Crater Lake National Park (resolved from 'the Park')"
+        },
+        {
+          "id": "2",
+          "text": "Certain roads and facilities in Crater Lake National Park close in the winter season.",
+          "source_span": "certain roads and facilities close in the winter season",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false,
+          "context_anchor": "Crater Lake National Park (resolved from 'the Park'); 'winter season' left unspecified"
+        }
+      ]
+    },
+    "raw": "{\"subclaims\":[{\"id\":\"1\",\"text\":\"The park area of Crater Lake National Park remains open throughout the year.\",\"source_span\":\"the Park area remains open throughout the year\",\"entities_resolved\":true,\"logical_relation\":\"CONJUNCTION\",\"unresolved_reference\":false,\"context_anchor\":\"Crater Lake National Park (resolved from 'the Park')\"},{\"id\":\"2\",\"text\":\"Certain roads and facilities in Crater Lake National Park close in the winter season.\",\"source_span\":\"certain roads and facilities close in the winter season\",\"entities_resolved\":true,\"logical_relation\":\"CONJUNCTION\",\"unresolved_reference\":false,\"context_anchor\":\"Crater Lake National Park (resolved from 'the Park'); 'winter season' left unspecified\"}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 452,
+      "completion_tokens": 4204,
+      "total_tokens": 4656,
+      "cost": 0.0051804,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0051804,
+        "upstream_inference_prompt_cost": 0.0001356,
+        "upstream_inference_completions_cost": 0.0050448
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4033,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795619346-F0g3zG1a1FYekTvuW8sD",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 13.199,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

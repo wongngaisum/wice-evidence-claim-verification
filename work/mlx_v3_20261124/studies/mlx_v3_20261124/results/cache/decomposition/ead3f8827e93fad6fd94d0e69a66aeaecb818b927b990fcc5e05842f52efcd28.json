@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01524"
+  },
+  "cache_key_hash": "ead3f8827e93fad6fd94d0e69a66aeaecb818b927b990fcc5e05842f52efcd28",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "Teresa Mosqueda was elected to the Seattle City Council in 2017.",
+        "source_span": "She was elected to the Seattle City Council in 2017",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": false
+      },
+      {
+        "id": "c2",
+        "text": "The position Teresa Mosqueda was elected to represent on the Seattle City Council in 2017 was at-large position 8.",
+        "source_span": "to represent the at-large position 8",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": false
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "Teresa Mosqueda was elected to the Seattle City Council in 2017.",
+          "source_span": "She was elected to the Seattle City Council in 2017",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": false
+        },
+        {
+          "id": "c2",
+          "text": "The position Teresa Mosqueda was elected to represent on the Seattle City Council in 2017 was at-large position 8.",
+          "source_span": "to represent the at-large position 8",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": false
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"c1\", \"text\": \"Teresa Mosqueda was elected to the Seattle City Council in 2017.\", \"source_span\": \"She was elected to the Seattle City Council in 2017\", \"entities_resolved\": true, \"logical_relation\": \"TEMPORAL\", \"unresolved_reference\": false }, { \"id\": \"c2\", \"text\": \"The position Teresa Mosqueda was elected to represent on the Seattle City Council in 2017 was at-large position 8.\", \"source_span\": \"to represent the at-large position 8\", \"entities_resolved\": true, \"logical_relation\": \"TEMPORAL\", \"unresolved_reference\": false } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 156,
+      "completion_tokens": 4842,
+      "total_tokens": 4998,
+      "cost": 0.00243972,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00243972,
+        "upstream_inference_prompt_cost": 1.872e-05,
+        "upstream_inference_completions_cost": 0.002421
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5214,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795534171-pnbSAH7JxhTbJ5u1P2X6",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 22.453,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

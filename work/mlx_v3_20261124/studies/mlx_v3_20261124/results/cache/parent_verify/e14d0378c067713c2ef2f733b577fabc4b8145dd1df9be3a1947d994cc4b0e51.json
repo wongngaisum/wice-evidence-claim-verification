@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J8_parent_top5_openrouter_dev349",
+    "condition": "J8_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04146"
+  },
+  "cache_key_hash": "e14d0378c067713c2ef2f733b577fabc4b8145dd1df9be3a1947d994cc4b0e51",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        51,
+        36
+      ],
+      "rationale": "Evidence [51] establishes that Hans Dobida was chairing the IIHF Continental Cup until recently and was succeeded by Igor Nemecek, supporting the chairmanship component. However, the supplied evidence does not establish the specific endpoint of 2018; [36] mentions 2018 only in relation to the IIHF Rule Book and does not connect that date to Dobida or the Continental Cup. Therefore the claim is only partially supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[51,36],\"rationale\":\"Evidence [51] establishes that Hans Dobida was chairing the IIHF Continental Cup until recently and was succeeded by Igor Nemecek, supporting the chairmanship component. However, the supplied evidence does not establish the specific endpoint of 2018; [36] mentions 2018 only in relation to the IIHF Rule Book and does not connect that date to Dobida or the Continental Cup. Therefore the claim is only partially supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 606,
+      "completion_tokens": 1228,
+      "total_tokens": 1834,
+      "cost": 0.000762738,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 384,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000762738,
+        "upstream_inference_prompt_cost": 2.5938e-05,
+        "upstream_inference_completions_cost": 0.0007368
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1119,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795734833-yoAGzjCfh7w8zHfBW1A5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.879,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            51,
+            36
+          ],
+          "rationale": "Evidence [51] establishes that Hans Dobida was chairing the IIHF Continental Cup until recently and was succeeded by Igor Nemecek, supporting the chairmanship component. However, the supplied evidence does not establish the specific endpoint of 2018; [36] mentions 2018 only in relation to the IIHF Rule Book and does not connect that date to Dobida or the Continental Cup. Therefore the claim is only partially supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[51,36],\"rationale\":\"Evidence [51] establishes that Hans Dobida was chairing the IIHF Continental Cup until recently and was succeeded by Igor Nemecek, supporting the chairmanship component. However, the supplied evidence does not establish the specific endpoint of 2018; [36] mentions 2018 only in relation to the IIHF Rule Book and does not connect that date to Dobida or the Continental Cup. Therefore the claim is only partially supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 606,
+          "completion_tokens": 1228,
+          "total_tokens": 1834,
+          "cost": 0.000762738,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 384,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000762738,
+            "upstream_inference_prompt_cost": 2.5938e-05,
+            "upstream_inference_completions_cost": 0.0007368
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1119,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795734833-yoAGzjCfh7w8zHfBW1A5",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.879,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    52,
+    48,
+    51,
+    50,
+    36
+  ]
+}

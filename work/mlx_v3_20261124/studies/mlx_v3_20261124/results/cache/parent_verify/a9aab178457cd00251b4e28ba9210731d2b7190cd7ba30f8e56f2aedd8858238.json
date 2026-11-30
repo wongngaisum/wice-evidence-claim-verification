@@ -1,0 +1,87 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03024"
+  },
+  "cache_key_hash": "a9aab178457cd00251b4e28ba9210731d2b7190cd7ba30f8e56f2aedd8858238",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        4
+      ],
+      "rationale": "Evidence [4] confirms Totton was a founder member of the Hampshire F.A. at its inauguration, but it does not state the inauguration was the following year.",
+      "audit": [
+        {
+          "component": "Totton became a founder member of the Hampshire F.A. when it was inaugurated",
+          "status": "supported",
+          "evidence_ids": [
+            4
+          ]
+        },
+        {
+          "component": "This occurred the following year",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[4],\"rationale\":\"Evidence [4] confirms Totton was a founder member of the Hampshire F.A. at its inauguration, but it does not state the inauguration was the following year.\",\"audit\":[{\"component\":\"Totton became a founder member of the Hampshire F.A. when it was inaugurated\",\"status\":\"supported\",\"evidence_ids\":[4]},{\"component\":\"This occurred the following year\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1016,
+      "completion_tokens": 1350,
+      "total_tokens": 2366,
+      "cost": 0.000873612,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 604,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000873612,
+        "upstream_inference_prompt_cost": 6.3612e-05,
+        "upstream_inference_completions_cost": 0.00081
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1245,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795538305-2NZmgvar6TxW8yAFAnlQ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.984,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    4,
+    9,
+    5,
+    8,
+    28
+  ]
+}

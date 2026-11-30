@@ -1,0 +1,100 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04425"
+  },
+  "cache_key_hash": "5d0762414cb9be67c2b61b894af3819d12986bf4e5fe2359ce7111bebca0d0f4",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "Reached number one in Australia",
+          "evidence_ids": [
+            6,
+            46,
+            3,
+            7
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "Featuring vocals from Kai",
+          "evidence_ids": [
+            6
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "Canadian singer Kai; following month; first single; Flume's first chart-topping song",
+          "evidence_ids": [],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        6,
+        46,
+        3,
+        7
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [6][46][3][7] confirms \"Never Be Like You\" featuring Kai hit No.1 in Australia, but not that Kai is Canadian, it was first single, following month, or Flume's first chart-topper."
+    },
+    "raw": "{\n  \"audit\": [\n    {\n      \"component\": \"Reached number one in Australia\",\n      \"evidence_ids\": [6, 46, 3, 7],\n      \"status\": \"supported\"\n    },\n    {\n      \"component\": \"Featuring vocals from Kai\",\n      \"evidence_ids\": [6],\n      \"status\": \"supported\"\n    },\n    {\n      \"component\": \"Canadian singer Kai; following month; first single; Flume's first chart-topping song\",\n      \"evidence_ids\": [],\n      \"status\": \"not_supported\"\n    }\n  ],\n  \"evidence_ids\": [6, 46, 3, 7],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [6][46][3][7] confirms \\\"Never Be Like You\\\" featuring Kai hit No.1 in Australia, but not that Kai is Canadian, it was first single, following month, or Flume's first chart-topper.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 774,
+      "completion_tokens": 1394,
+      "total_tokens": 2168,
+      "cost": 0.001315854,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001315854,
+        "upstream_inference_prompt_cost": 6.1254e-05,
+        "upstream_inference_completions_cost": 0.0012546
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1185,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "DigitalOcean",
+    "endpoint_id": "gen-1795539503-0wjastKwtF8ig1dLwVgo",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.569,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    6,
+    46,
+    3,
+    7,
+    0
+  ]
+}

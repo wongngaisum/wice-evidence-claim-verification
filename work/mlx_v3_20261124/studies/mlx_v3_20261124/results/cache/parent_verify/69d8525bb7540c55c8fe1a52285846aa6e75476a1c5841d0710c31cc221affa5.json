@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02273"
+  },
+  "cache_key_hash": "69d8525bb7540c55c8fe1a52285846aa6e75476a1c5841d0710c31cc221affa5",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        6,
+        31
+      ],
+      "rationale": "Evidence [6] establishes five AMA wins including Artist of the Year. Evidence [31] lists other wins but mentions Favorite Female Country Artist, not Favorite Country Album. Thus the claim is only partially supported by the shown evidence."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [6, 31], \"rationale\": \"Evidence [6] establishes five AMA wins including Artist of the Year. Evidence [31] lists other wins but mentions Favorite Female Country Artist, not Favorite Country Album. Thus the claim is only partially supported by the shown evidence.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 417,
+      "completion_tokens": 345,
+      "total_tokens": 762,
+      "cost": 0.0005391,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005391,
+        "upstream_inference_prompt_cost": 0.0001251,
+        "upstream_inference_completions_cost": 0.000414
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 270,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Together",
+    "endpoint_id": "gen-1795538037-ko1aQXXaBjHh7reKWkMK",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 1.429,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    6,
+    31,
+    3,
+    10,
+    8
+  ]
+}

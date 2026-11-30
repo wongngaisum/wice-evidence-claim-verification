@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J2_openrouter_dev349",
+    "condition": "J2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03245"
+  },
+  "cache_key_hash": "49e34efaaeedff3cc1f50497d32ad50b40055246088cde48c43707b041e1db51",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        23
+      ],
+      "label": "partially_supported",
+      "rationale": "The decomposition splits the claim into two subclaims but omits the 'as a result' causal link. Evidence 23 supports only that an architect went crazy, not that it was Horodecki or only slightly. The child rationales also indicate only partial support for the house/daughter-memory component: the house was planned after the daughter's death and decorated with linked figures, but it is not established that Horodecki built it in her memory. Thus some but not all factual content of the parent claim is established."
+    },
+    "raw": "{\n  \"evidence_ids\": [23],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The decomposition splits the claim into two subclaims but omits the 'as a result' causal link. Evidence 23 supports only that an architect went crazy, not that it was Horodecki or only slightly. The child rationales also indicate only partial support for the house/daughter-memory component: the house was planned after the daughter's death and decorated with linked figures, but it is not established that Horodecki built it in her memory. Thus some but not all factual content of the parent claim is established.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 381,
+      "completion_tokens": 3792,
+      "total_tokens": 4173,
+      "cost": 0.002491622,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002491622,
+        "upstream_inference_prompt_cost": 2.6822e-05,
+        "upstream_inference_completions_cost": 0.0024648
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3660,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795707363-8n9f5An3A708jQWvZlV1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 13.027,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            23
+          ],
+          "label": "partially_supported",
+          "rationale": "The decomposition splits the claim into two subclaims but omits the 'as a result' causal link. Evidence 23 supports only that an architect went crazy, not that it was Horodecki or only slightly. The child rationales also indicate only partial support for the house/daughter-memory component: the house was planned after the daughter's death and decorated with linked figures, but it is not established that Horodecki built it in her memory. Thus some but not all factual content of the parent claim is established."
+        },
+        "raw": "{\n  \"evidence_ids\": [23],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The decomposition splits the claim into two subclaims but omits the 'as a result' causal link. Evidence 23 supports only that an architect went crazy, not that it was Horodecki or only slightly. The child rationales also indicate only partial support for the house/daughter-memory component: the house was planned after the daughter's death and decorated with linked figures, but it is not established that Horodecki built it in her memory. Thus some but not all factual content of the parent claim is established.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 381,
+          "completion_tokens": 3792,
+          "total_tokens": 4173,
+          "cost": 0.002491622,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002491622,
+            "upstream_inference_prompt_cost": 2.6822e-05,
+            "upstream_inference_completions_cost": 0.0024648
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3660,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795707363-8n9f5An3A708jQWvZlV1",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 13.027,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    23
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train00363"
+  },
+  "cache_key_hash": "68c83d719668f7dcc8fdaaa125e9beed1ed2b352d6e0aa57215af307e3a45fd8",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Rotten Tomatoes is a review aggregator website.",
+        "source_span": "review aggregator website Rotten Tomatoes",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "On Rotten Tomatoes, the film received an approval rating of 39%.",
+        "source_span": "On the review aggregator website Rotten Tomatoes, the film received an approval rating of 39%",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "The approval rating was based on 23 reviews.",
+        "source_span": "based on 23 reviews",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "4",
+        "text": "The film received an average rating of 5.1/10 on Rotten Tomatoes.",
+        "source_span": "with an average rating of 5.1/10",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Rotten Tomatoes is a review aggregator website.",
+          "source_span": "review aggregator website Rotten Tomatoes",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "On Rotten Tomatoes, the film received an approval rating of 39%.",
+          "source_span": "On the review aggregator website Rotten Tomatoes, the film received an approval rating of 39%",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "The approval rating was based on 23 reviews.",
+          "source_span": "based on 23 reviews",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "4",
+          "text": "The film received an average rating of 5.1/10 on Rotten Tomatoes.",
+          "source_span": "with an average rating of 5.1/10",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"Rotten Tomatoes is a review aggregator website.\",\n      \"source_span\": \"review aggregator website Rotten Tomatoes\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"On Rotten Tomatoes, the film received an approval rating of 39%.\",\n      \"source_span\": \"On the review aggregator website Rotten Tomatoes, the film received an approval rating of 39%\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"The approval rating was based on 23 reviews.\",\n      \"source_span\": \"based on 23 reviews\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"4\",\n      \"text\": \"The film received an average rating of 5.1/10 on Rotten Tomatoes.\",\n      \"source_span\": \"with an average rating of 5.1/10\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 126,
+      "completion_tokens": 5687,
+      "total_tokens": 5813,
+      "cost": 0.00377799,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00377799,
+        "upstream_inference_prompt_cost": 2.457e-05,
+        "upstream_inference_completions_cost": 0.00375342
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5365,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795858184-XSc4LpvyAcaxJFxw97p6",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 21.758,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

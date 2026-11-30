@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J2_openrouter_dev349",
+    "condition": "J2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00588"
+  },
+  "cache_key_hash": "e1bc9d74a5389aa9af6e1d8d9732c3c9362e41c8f3a24d0c0ee94f294919faa5",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        42,
+        49
+      ],
+      "rationale": "The parent claim combines three factual components. Child 0 is partially supported: evidence shows the Academy unveiled Rahab for Neptune and it prevailed over Tarshish, but lacks the 2009 date and vote management. Child 1 is partially supported: evidence says Rahab is a Biblical/Talmudic sea monster, but does not mention the Book of Psalms. Child 2 is partially supported: evidence [42][49] shows Neptune was referred to by a non-Hebrew name, but not that it is Latin or specifically 'Neptun'. Thus some but not all factual content is established. Missing evidence is not contradiction. Overall, the parent claim is partially supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [42, 49],\n  \"rationale\": \"The parent claim combines three factual components. Child 0 is partially supported: evidence shows the Academy unveiled Rahab for Neptune and it prevailed over Tarshish, but lacks the 2009 date and vote management. Child 1 is partially supported: evidence says Rahab is a Biblical/Talmudic sea monster, but does not mention the Book of Psalms. Child 2 is partially supported: evidence [42][49] shows Neptune was referred to by a non-Hebrew name, but not that it is Latin or specifically 'Neptun'. Thus some but not all factual content is established. Missing evidence is not contradiction. Overall, the parent claim is partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 540,
+      "completion_tokens": 2675,
+      "total_tokens": 3215,
+      "cost": 0.0018708,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0018708,
+        "upstream_inference_prompt_cost": 0.0001053,
+        "upstream_inference_completions_cost": 0.0017655
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2507,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795707156-OMoK7cjY26ImuxS4KwZb",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.261,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            42,
+            49
+          ],
+          "rationale": "The parent claim combines three factual components. Child 0 is partially supported: evidence shows the Academy unveiled Rahab for Neptune and it prevailed over Tarshish, but lacks the 2009 date and vote management. Child 1 is partially supported: evidence says Rahab is a Biblical/Talmudic sea monster, but does not mention the Book of Psalms. Child 2 is partially supported: evidence [42][49] shows Neptune was referred to by a non-Hebrew name, but not that it is Latin or specifically 'Neptun'. Thus some but not all factual content is established. Missing evidence is not contradiction. Overall, the parent claim is partially supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [42, 49],\n  \"rationale\": \"The parent claim combines three factual components. Child 0 is partially supported: evidence shows the Academy unveiled Rahab for Neptune and it prevailed over Tarshish, but lacks the 2009 date and vote management. Child 1 is partially supported: evidence says Rahab is a Biblical/Talmudic sea monster, but does not mention the Book of Psalms. Child 2 is partially supported: evidence [42][49] shows Neptune was referred to by a non-Hebrew name, but not that it is Latin or specifically 'Neptun'. Thus some but not all factual content is established. Missing evidence is not contradiction. Overall, the parent claim is partially supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 540,
+          "completion_tokens": 2675,
+          "total_tokens": 3215,
+          "cost": 0.0018708,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0018708,
+            "upstream_inference_prompt_cost": 0.0001053,
+            "upstream_inference_completions_cost": 0.0017655
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2507,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795707156-OMoK7cjY26ImuxS4KwZb",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 14.261,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    42,
+    49
+  ]
+}

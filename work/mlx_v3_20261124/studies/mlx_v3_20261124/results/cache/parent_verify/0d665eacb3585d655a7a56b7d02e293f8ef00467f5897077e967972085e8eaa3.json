@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J2_openrouter_dev349",
+    "condition": "J2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02470"
+  },
+  "cache_key_hash": "0d665eacb3585d655a7a56b7d02e293f8ef00467f5897077e967972085e8eaa3",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        222,
+        225
+      ],
+      "rationale": "The decomposition preserves the original components. Evidence [222] supports regret for voting for Trump but does not establish the 2018 date; evidence [225] supports the quote \"he hasn't done shit.\" No supplied evidence supports the quote about \"taking care of the daggone people he's supposed to be getting rid of.\" Therefore, some but not all factual content in the parent claim is established."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[222,225],\"rationale\":\"The decomposition preserves the original components. Evidence [222] supports regret for voting for Trump but does not establish the 2018 date; evidence [225] supports the quote \\\"he hasn't done shit.\\\" No supplied evidence supports the quote about \\\"taking care of the daggone people he's supposed to be getting rid of.\\\" Therefore, some but not all factual content in the parent claim is established.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 464,
+      "completion_tokens": 1082,
+      "total_tokens": 1546,
+      "cost": 0.0014376,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0014376,
+        "upstream_inference_prompt_cost": 0.0001392,
+        "upstream_inference_completions_cost": 0.0012984
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 978,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Together",
+    "endpoint_id": "gen-1795707300-Oh4Aae6hlFzdsjRdoLJy",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.985,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            222,
+            225
+          ],
+          "rationale": "The decomposition preserves the original components. Evidence [222] supports regret for voting for Trump but does not establish the 2018 date; evidence [225] supports the quote \"he hasn't done shit.\" No supplied evidence supports the quote about \"taking care of the daggone people he's supposed to be getting rid of.\" Therefore, some but not all factual content in the parent claim is established."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[222,225],\"rationale\":\"The decomposition preserves the original components. Evidence [222] supports regret for voting for Trump but does not establish the 2018 date; evidence [225] supports the quote \\\"he hasn't done shit.\\\" No supplied evidence supports the quote about \\\"taking care of the daggone people he's supposed to be getting rid of.\\\" Therefore, some but not all factual content in the parent claim is established.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 464,
+          "completion_tokens": 1082,
+          "total_tokens": 1546,
+          "cost": 0.0014376,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0014376,
+            "upstream_inference_prompt_cost": 0.0001392,
+            "upstream_inference_completions_cost": 0.0012984
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 978,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Together",
+        "endpoint_id": "gen-1795707300-Oh4Aae6hlFzdsjRdoLJy",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 4.985,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    222,
+    225
+  ]
+}

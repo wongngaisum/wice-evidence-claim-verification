@@ -1,0 +1,81 @@
+{
+  "cache_key": {
+    "experiment_id": "L3_openrouter_dev349",
+    "condition": "L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02115"
+  },
+  "cache_key_hash": "1f54015ab89667f6d71f2377febff4b122cf102b543076b610b5b22076a035d5",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        15,
+        30
+      ],
+      "rationale": "Evidence [15] establishes a radiocarbon dating study, and [30] states the Predynastic period began in 3800–3700 BC. However, the shown evidence does not establish the claim’s Oxford University attribution for the study."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [15, 30], \"rationale\": \"Evidence [15] establishes a radiocarbon dating study, and [30] states the Predynastic period began in 3800–3700 BC. However, the shown evidence does not establish the claim’s Oxford University attribution for the study.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 496,
+      "completion_tokens": 1872,
+      "total_tokens": 2368,
+      "cost": 0.001174288,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001174288,
+        "upstream_inference_prompt_cost": 5.1088e-05,
+        "upstream_inference_completions_cost": 0.0011232
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1795,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795533630-E30Hz8qW5mfOxfmgDh11",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 12.406,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    29,
+    30,
+    31,
+    14,
+    15,
+    16,
+    9,
+    10,
+    11,
+    0,
+    1,
+    28
+  ]
+}

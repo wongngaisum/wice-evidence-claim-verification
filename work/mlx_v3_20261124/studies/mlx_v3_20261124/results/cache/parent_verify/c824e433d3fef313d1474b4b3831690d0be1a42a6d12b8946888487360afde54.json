@@ -1,0 +1,137 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_parent_top5_openrouter_dev349",
+    "condition": "J6_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03292"
+  },
+  "cache_key_hash": "c824e433d3fef313d1474b4b3831690d0be1a42a6d12b8946888487360afde54",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        103,
+        105,
+        109,
+        40,
+        42
+      ],
+      "rationale": "[105] establishes Winslet's fifth Oscar nomination, and [103] states she is the youngest actress to earn five Oscar nominations. [40]/[42] provide some Best Actress nominee context, and [109] supports another Oscar nomination. However, the claim's broader wording 'youngest performer' is not fully established because the evidence says 'youngest actress,' and the supplied parent evidence does not establish that she was 31 at the time. Thus the parent claim is only partially supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [103, 105, 109, 40, 42],\n  \"rationale\": \"[105] establishes Winslet's fifth Oscar nomination, and [103] states she is the youngest actress to earn five Oscar nominations. [40]/[42] provide some Best Actress nominee context, and [109] supports another Oscar nomination. However, the claim's broader wording 'youngest performer' is not fully established because the evidence says 'youngest actress,' and the supplied parent evidence does not establish that she was 31 at the time. Thus the parent claim is only partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 560,
+      "completion_tokens": 6537,
+      "total_tokens": 7097,
+      "cost": 0.00397988,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00397988,
+        "upstream_inference_prompt_cost": 5.768e-05,
+        "upstream_inference_completions_cost": 0.0039222
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6398,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795734557-A5x9EHmjSAq8E7uIGMsV",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 36.447,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            103,
+            105,
+            109,
+            40,
+            42
+          ],
+          "rationale": "[105] establishes Winslet's fifth Oscar nomination, and [103] states she is the youngest actress to earn five Oscar nominations. [40]/[42] provide some Best Actress nominee context, and [109] supports another Oscar nomination. However, the claim's broader wording 'youngest performer' is not fully established because the evidence says 'youngest actress,' and the supplied parent evidence does not establish that she was 31 at the time. Thus the parent claim is only partially supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [103, 105, 109, 40, 42],\n  \"rationale\": \"[105] establishes Winslet's fifth Oscar nomination, and [103] states she is the youngest actress to earn five Oscar nominations. [40]/[42] provide some Best Actress nominee context, and [109] supports another Oscar nomination. However, the claim's broader wording 'youngest performer' is not fully established because the evidence says 'youngest actress,' and the supplied parent evidence does not establish that she was 31 at the time. Thus the parent claim is only partially supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 560,
+          "completion_tokens": 6537,
+          "total_tokens": 7097,
+          "cost": 0.00397988,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00397988,
+            "upstream_inference_prompt_cost": 5.768e-05,
+            "upstream_inference_completions_cost": 0.0039222
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 6398,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795734557-A5x9EHmjSAq8E7uIGMsV",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 36.447,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    103,
+    109,
+    105,
+    42,
+    40
+  ]
+}

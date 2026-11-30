@@ -1,0 +1,113 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01927"
+  },
+  "cache_key_hash": "4c1174ff19bde0f92f481a868e4bfd3de4b22bee630747d11448f7a57f34dc88",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "Tjallingii had retirement looming/planned",
+          "evidence_ids": [
+            10,
+            100
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "Six-month contract",
+          "evidence_ids": [
+            10
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "Retire in June",
+          "evidence_ids": [
+            10,
+            100
+          ],
+          "status": "partially_supported"
+        },
+        {
+          "component": "Previously announced retirement",
+          "evidence_ids": [],
+          "status": "not_supported"
+        },
+        {
+          "component": "Signed six-month contract extension with Team Jumbo–Visma for 2016",
+          "evidence_ids": [
+            10,
+            128
+          ],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        10,
+        100,
+        128
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [10] supports a six-month contract ending in June and retirement looming, but not a prior announcement, extension, Team Jumbo–Visma, or 2016. [100] says later summer."
+    },
+    "raw": "{ \"audit\": [ { \"component\": \"Tjallingii had retirement looming/planned\", \"evidence_ids\": [10, 100], \"status\": \"supported\" }, { \"component\": \"Six-month contract\", \"evidence_ids\": [10], \"status\": \"supported\" }, { \"component\": \"Retire in June\", \"evidence_ids\": [10, 100], \"status\": \"partially_supported\" }, { \"component\": \"Previously announced retirement\", \"evidence_ids\": [], \"status\": \"not_supported\" }, { \"component\": \"Signed six-month contract extension with Team Jumbo–Visma for 2016\", \"evidence_ids\": [10, 128], \"status\": \"not_supported\" } ], \"evidence_ids\": [10, 100, 128], \"label\": \"partially_supported\", \"rationale\": \"Evidence [10] supports a six-month contract ending in June and retirement looming, but not a prior announcement, extension, Team Jumbo–Visma, or 2016. [100] says later summer.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 386,
+      "completion_tokens": 4217,
+      "total_tokens": 4603,
+      "cost": 0.00388215,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00388215,
+        "upstream_inference_prompt_cost": 8.685e-05,
+        "upstream_inference_completions_cost": 0.0037953
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3987,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "DigitalOcean",
+    "endpoint_id": "gen-1795532967-Uy9DPObqsxRjk4mXy4qt",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 19.464,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    10,
+    128,
+    100,
+    85,
+    15
+  ]
+}

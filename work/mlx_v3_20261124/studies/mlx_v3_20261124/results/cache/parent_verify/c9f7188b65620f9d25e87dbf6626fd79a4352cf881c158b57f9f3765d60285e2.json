@@ -1,0 +1,116 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02628"
+  },
+  "cache_key_hash": "c9f7188b65620f9d25e87dbf6626fd79a4352cf881c158b57f9f3765d60285e2",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        328,
+        68,
+        56
+      ],
+      "rationale": "Evidence 328 establishes that Cerys is his doctor girlfriend and that they have a Jack Russell named Archie, and evidence 68 also refers to his medic girlfriend and a move to London with a Camden pub as his local. However, the claim says Cerys is his wife, while the evidence says girlfriend; and it says he lives in Camden, London, while evidence 328 says he lives in Leamington Spa and evidence 68 only shows Camden as his local pub after moving to London, not that he lives in Camden. Thus some but not all claim content is supported.",
+      "audit": [
+        {
+          "component": "Howard is the person referred to",
+          "status": "supported",
+          "evidence_ids": [
+            56,
+            328
+          ]
+        },
+        {
+          "component": "Howard lives in Camden, London",
+          "status": "not_supported",
+          "evidence_ids": [
+            68,
+            328
+          ]
+        },
+        {
+          "component": "Cerys is his wife",
+          "status": "not_supported",
+          "evidence_ids": [
+            328,
+            68
+          ]
+        },
+        {
+          "component": "Cerys is a doctor",
+          "status": "supported",
+          "evidence_ids": [
+            328,
+            68
+          ]
+        },
+        {
+          "component": "They have a dog, a Jack Russell Terrier named Archie",
+          "status": "supported",
+          "evidence_ids": [
+            328
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[328,68,56],\"rationale\":\"Evidence 328 establishes that Cerys is his doctor girlfriend and that they have a Jack Russell named Archie, and evidence 68 also refers to his medic girlfriend and a move to London with a Camden pub as his local. However, the claim says Cerys is his wife, while the evidence says girlfriend; and it says he lives in Camden, London, while evidence 328 says he lives in Leamington Spa and evidence 68 only shows Camden as his local pub after moving to London, not that he lives in Camden. Thus some but not all claim content is supported.\",\"audit\":[{\"component\":\"Howard is the person referred to\",\"status\":\"supported\",\"evidence_ids\":[56,328]},{\"component\":\"Howard lives in Camden, London\",\"status\":\"not_supported\",\"evidence_ids\":[68,328]},{\"component\":\"Cerys is his wife\",\"status\":\"not_supported\",\"evidence_ids\":[328,68]},{\"component\":\"Cerys is a doctor\",\"status\":\"supported\",\"evidence_ids\":[328,68]},{\"component\":\"They have a dog, a Jack Russell Terrier named Archie\",\"status\":\"supported\",\"evidence_ids\":[328]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 562,
+      "completion_tokens": 1884,
+      "total_tokens": 2446,
+      "cost": 0.00235452,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00235452,
+        "upstream_inference_prompt_cost": 9.372e-05,
+        "upstream_inference_completions_cost": 0.0022608
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1629,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Venice",
+    "endpoint_id": "gen-1795525563-47b3VG22mpk3NuusMM7X",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.663,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    328,
+    68,
+    254,
+    73,
+    56
+  ]
+}

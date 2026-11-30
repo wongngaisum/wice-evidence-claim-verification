@@ -1,0 +1,68 @@
+{
+  "version": "mlx-v2-20261109",
+  "title": "From Claims to Verdicts: An Empirical Study of Decomposition, Retrieval, and Evidence Reasoning in LLM-Based Fact Verification",
+  "models": [
+    "qwen",
+    "llama",
+    "mistral",
+    "deepseek",
+    "gemma"
+  ],
+  "conditions": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+  ],
+  "primary_metric": "parent-level Macro-F1",
+  "split_selection": "all 349 official Dev parents",
+  "confirmation": "200 screened Train parents; freeze before confirmation inference",
+  "prompt_selection": "maximum unweighted mean Dev Macro-F1 across all five families; exact ties A1,A2,A3,A4",
+  "model_selection": "maximum selected-common-prompt Dev Macro-F1; exact ties alphabetical alias",
+  "voting_tie_priority": [
+    "not_supported",
+    "partially_supported",
+    "supported"
+  ],
+  "voting_tie_rule": "highest vote total; exact ties use fixed lexicographic label priority, not example errors",
+  "weighted_rule": "nonnegative Dev Macro-F1 normalized to sum1; fixed label priority for ties within1e-12; no class-specific weights",
+  "invalid_vote_policy": "any invalid constituent makes the full ensemble prediction invalid/incorrect; never silently vote with fewer models",
+  "generation": {
+    "temperature": 0.0,
+    "seed": 42,
+    "max_output_tokens": 512,
+    "max_input_tokens": 3072,
+    "retries": 1,
+    "thinking": "disabled for Qwen3; original DeepSeek has no reasoning-mode distinction",
+    "max_batch_size": 16,
+    "execution": "native MLX continuous batching up to16, greedy; single-request JSON repair",
+    "validation_version": "schema-and-membership-v3; explicit schema repair; instruction deviations reported separately"
+  },
+  "retrieval": {
+    "backend": "hybrid RRF",
+    "rrf_constant": 60,
+    "bm25_k1": 1.5,
+    "bm25_b": 0.75,
+    "k": 5,
+    "sentence_chars": 900,
+    "budget": "same evidence IDs and presented text across all models/conditions; validate all tokenizers before inference"
+  },
+  "decomposition": {
+    "model": "qwen",
+    "max_output_tokens": 768,
+    "query_ranking": "RRF over per-unit hybrid rankings, constant60; take union-fused top5 distinct IDs",
+    "verifier": "Dev-selected best individual under common best prompt",
+    "unit": "parent",
+    "fallback": "original query only if decomposition parse/span validation fails; record failures and costs"
+  },
+  "additional_course_baseline": "selected single-model closed-book Dev and confirmation; distinct new MLX IDs",
+  "confirmation_systems": [
+    "five individuals under frozen common prompt",
+    "plurality",
+    "Dev-weighted",
+    "selected-single closed book",
+    "D2 generated-query retrieval with selected verifier"
+  ],
+  "test_policy": "old public Test is historical only; never used in new prompt/model/weight selection",
+  "appendix_policy": "course only explicitly excludes references; main PDF6\u20138pages plus references, detailed appendix separate and not assumed exempt"
+}

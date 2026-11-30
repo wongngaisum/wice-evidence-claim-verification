@@ -1,0 +1,210 @@
+{
+  "cache_key": {
+    "experiment_id": "J7_openrouter_dev349",
+    "condition": "J7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01868"
+  },
+  "cache_key_hash": "fc67b5caa6c38449105b1ea77966963e107669b113ba788a085031b4cd577d61",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        82,
+        91
+      ],
+      "rationale": "The evidence establishes that Real Salt Lake won the 2009 MLS Cup over the Los Angeles Galaxy in a 1–1 draw decided by penalties (evidence 82, 91). However, none of the supplied evidence mentions Mathis, his 11 years in Major League Soccer, or that he scored the first penalty kick goal. Thus some but not all factual components of the parent claim are supported.",
+      "audit": [
+        {
+          "component": "Mathis had 11 years in Major League Soccer before the MLS Cup win",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Mathis won the MLS Cup with Real Salt Lake in 2009",
+          "status": "partially_supported",
+          "evidence_ids": [
+            82
+          ]
+        },
+        {
+          "component": "The MLS Cup win was by defeating Los Angeles Galaxy",
+          "status": "supported",
+          "evidence_ids": [
+            82
+          ]
+        },
+        {
+          "component": "The defeat was in a 1–1 draw",
+          "status": "supported",
+          "evidence_ids": [
+            82
+          ]
+        },
+        {
+          "component": "The 1–1 draw was decided in overtime by penalties",
+          "status": "supported",
+          "evidence_ids": [
+            82,
+            91
+          ]
+        },
+        {
+          "component": "Mathis scored the first penalty kick goal",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [82, 91], \"rationale\": \"The evidence establishes that Real Salt Lake won the 2009 MLS Cup over the Los Angeles Galaxy in a 1–1 draw decided by penalties (evidence 82, 91). However, none of the supplied evidence mentions Mathis, his 11 years in Major League Soccer, or that he scored the first penalty kick goal. Thus some but not all factual components of the parent claim are supported.\", \"audit\": [{\"component\": \"Mathis had 11 years in Major League Soccer before the MLS Cup win\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Mathis won the MLS Cup with Real Salt Lake in 2009\", \"status\": \"partially_supported\", \"evidence_ids\": [82]}, {\"component\": \"The MLS Cup win was by defeating Los Angeles Galaxy\", \"status\": \"supported\", \"evidence_ids\": [82]}, {\"component\": \"The defeat was in a 1–1 draw\", \"status\": \"supported\", \"evidence_ids\": [82]}, {\"component\": \"The 1–1 draw was decided in overtime by penalties\", \"status\": \"supported\", \"evidence_ids\": [82, 91]}, {\"component\": \"Mathis scored the first penalty kick goal\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1082,
+      "completion_tokens": 886,
+      "total_tokens": 1968,
+      "cost": 0.00111024,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00111024,
+        "upstream_inference_prompt_cost": 0.00025968,
+        "upstream_inference_completions_cost": 0.00085056
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 585,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Nebius",
+    "endpoint_id": "gen-1795732920-MX7qsv0zFH8R3dEBE0NF",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.509,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            82,
+            91
+          ],
+          "rationale": "The evidence establishes that Real Salt Lake won the 2009 MLS Cup over the Los Angeles Galaxy in a 1–1 draw decided by penalties (evidence 82, 91). However, none of the supplied evidence mentions Mathis, his 11 years in Major League Soccer, or that he scored the first penalty kick goal. Thus some but not all factual components of the parent claim are supported.",
+          "audit": [
+            {
+              "component": "Mathis had 11 years in Major League Soccer before the MLS Cup win",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "Mathis won the MLS Cup with Real Salt Lake in 2009",
+              "status": "partially_supported",
+              "evidence_ids": [
+                82
+              ]
+            },
+            {
+              "component": "The MLS Cup win was by defeating Los Angeles Galaxy",
+              "status": "supported",
+              "evidence_ids": [
+                82
+              ]
+            },
+            {
+              "component": "The defeat was in a 1–1 draw",
+              "status": "supported",
+              "evidence_ids": [
+                82
+              ]
+            },
+            {
+              "component": "The 1–1 draw was decided in overtime by penalties",
+              "status": "supported",
+              "evidence_ids": [
+                82,
+                91
+              ]
+            },
+            {
+              "component": "Mathis scored the first penalty kick goal",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [82, 91], \"rationale\": \"The evidence establishes that Real Salt Lake won the 2009 MLS Cup over the Los Angeles Galaxy in a 1–1 draw decided by penalties (evidence 82, 91). However, none of the supplied evidence mentions Mathis, his 11 years in Major League Soccer, or that he scored the first penalty kick goal. Thus some but not all factual components of the parent claim are supported.\", \"audit\": [{\"component\": \"Mathis had 11 years in Major League Soccer before the MLS Cup win\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Mathis won the MLS Cup with Real Salt Lake in 2009\", \"status\": \"partially_supported\", \"evidence_ids\": [82]}, {\"component\": \"The MLS Cup win was by defeating Los Angeles Galaxy\", \"status\": \"supported\", \"evidence_ids\": [82]}, {\"component\": \"The defeat was in a 1–1 draw\", \"status\": \"supported\", \"evidence_ids\": [82]}, {\"component\": \"The 1–1 draw was decided in overtime by penalties\", \"status\": \"supported\", \"evidence_ids\": [82, 91]}, {\"component\": \"Mathis scored the first penalty kick goal\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 1082,
+          "completion_tokens": 886,
+          "total_tokens": 1968,
+          "cost": 0.00111024,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00111024,
+            "upstream_inference_prompt_cost": 0.00025968,
+            "upstream_inference_completions_cost": 0.00085056
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 585,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Nebius",
+        "endpoint_id": "gen-1795732920-MX7qsv0zFH8R3dEBE0NF",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.509,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    82,
+    91
+  ]
+}

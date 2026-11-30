@@ -1,0 +1,110 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01523"
+  },
+  "cache_key_hash": "7510809b4a6d759488ae6e1c9fa0be5ad069760a134af646754e7fd89a207371",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "Stewart hit and killed a driver in a sprint car race",
+          "evidence_ids": [
+            12,
+            24,
+            78
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "Stewart would not start the Cheez-It 355 at The Glen",
+          "evidence_ids": [
+            12
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "Stewart's withdrawal was a day after the fatal sprint car incident",
+          "evidence_ids": [
+            12
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "Smith was hired to replace Tony Stewart",
+          "evidence_ids": [],
+          "status": "not_supported"
+        },
+        {
+          "component": "The date was August 10",
+          "evidence_ids": [],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        12,
+        24,
+        78
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence supports Stewart hitting/killing a driver and not starting the Cheez-It 355 at The Glen, but it never names Smith as replacement or gives August 10. [12][24][78]"
+    },
+    "raw": "{\n  \"audit\": [\n    {\n      \"component\": \"Stewart hit and killed a driver in a sprint car race\",\n      \"evidence_ids\": [12, 24, 78],\n      \"status\": \"supported\"\n    },\n    {\n      \"component\": \"Stewart would not start the Cheez-It 355 at The Glen\",\n      \"evidence_ids\": [12],\n      \"status\": \"supported\"\n    },\n    {\n      \"component\": \"Stewart's withdrawal was a day after the fatal sprint car incident\",\n      \"evidence_ids\": [12],\n      \"status\": \"supported\"\n    },\n    {\n      \"component\": \"Smith was hired to replace Tony Stewart\",\n      \"evidence_ids\": [],\n      \"status\": \"not_supported\"\n    },\n    {\n      \"component\": \"The date was August 10\",\n      \"evidence_ids\": [],\n      \"status\": \"not_supported\"\n    }\n  ],\n  \"evidence_ids\": [12, 24, 78],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence supports Stewart hitting/killing a driver and not starting the Cheez-It 355 at The Glen, but it never names Smith as replacement or gives August 10. [12][24][78]\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 376,
+      "completion_tokens": 2314,
+      "total_tokens": 2690,
+      "cost": 0.0021672,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0021672,
+        "upstream_inference_prompt_cost": 8.46e-05,
+        "upstream_inference_completions_cost": 0.0020826
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2045,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "DigitalOcean",
+    "endpoint_id": "gen-1795532579-YLO97afIsfV8WKt4yDmM",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 13.164,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    24,
+    12,
+    68,
+    78,
+    104
+  ]
+}

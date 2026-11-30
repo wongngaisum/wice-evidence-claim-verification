@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04146"
+  },
+  "cache_key_hash": "9a1f53e5d79593bca2270861d147debdf42166d24f8150ad8a2557b4989bdeda",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        51
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence 51 establishes that Hans Dobida was chairing the IIHF Continental Cup until recently and was succeeded by Igor Nemecek, but it does not establish that this continued specifically until 2018. Thus the claim is only partially supported."
+    },
+    "raw": "{\"evidence_ids\": [51], \"label\": \"partially_supported\", \"rationale\": \"Evidence 51 establishes that Hans Dobida was chairing the IIHF Continental Cup until recently and was succeeded by Igor Nemecek, but it does not establish that this continued specifically until 2018. Thus the claim is only partially supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 409,
+      "completion_tokens": 280,
+      "total_tokens": 689,
+      "cost": 0.000236926,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000236926,
+        "upstream_inference_prompt_cost": 5.4926e-05,
+        "upstream_inference_completions_cost": 0.000182
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 208,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733513-bQ4DDwx0UD35svTvxeJZ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 1.598,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            51
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence 51 establishes that Hans Dobida was chairing the IIHF Continental Cup until recently and was succeeded by Igor Nemecek, but it does not establish that this continued specifically until 2018. Thus the claim is only partially supported."
+        },
+        "raw": "{\"evidence_ids\": [51], \"label\": \"partially_supported\", \"rationale\": \"Evidence 51 establishes that Hans Dobida was chairing the IIHF Continental Cup until recently and was succeeded by Igor Nemecek, but it does not establish that this continued specifically until 2018. Thus the claim is only partially supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 409,
+          "completion_tokens": 280,
+          "total_tokens": 689,
+          "cost": 0.000236926,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000236926,
+            "upstream_inference_prompt_cost": 5.4926e-05,
+            "upstream_inference_completions_cost": 0.000182
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 208,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795733513-bQ4DDwx0UD35svTvxeJZ",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 1.598,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    51
+  ]
+}

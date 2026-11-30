@@ -1,0 +1,103 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01524"
+  },
+  "cache_key_hash": "e8e1ade1e2825adfc83f51de037fb131b69e2741111ce895090d93211959117d",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        0,
+        13,
+        18,
+        23,
+        41
+      ],
+      "rationale": "Evidence shows Mosqueda won the citywide Council Position 8 race in November 2017, with the article title confirming her Seattle City Council seat.",
+      "audit": [
+        {
+          "component": "She (Teresa Mosqueda) was elected to the Seattle City Council",
+          "status": "supported",
+          "evidence_ids": [
+            0,
+            18,
+            23
+          ]
+        },
+        {
+          "component": "in 2017",
+          "status": "supported",
+          "evidence_ids": [
+            13
+          ]
+        },
+        {
+          "component": "to represent the at-large position 8",
+          "status": "supported",
+          "evidence_ids": [
+            23,
+            41
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"supported\",\"evidence_ids\":[0,13,18,23,41],\"rationale\":\"Evidence shows Mosqueda won the citywide Council Position 8 race in November 2017, with the article title confirming her Seattle City Council seat.\",\"audit\":[{\"component\":\"She (Teresa Mosqueda) was elected to the Seattle City Council\",\"status\":\"supported\",\"evidence_ids\":[0,18,23]},{\"component\":\"in 2017\",\"status\":\"supported\",\"evidence_ids\":[13]},{\"component\":\"to represent the at-large position 8\",\"status\":\"supported\",\"evidence_ids\":[23,41]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 507,
+      "completion_tokens": 714,
+      "total_tokens": 1221,
+      "cost": 0.000933892,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000933892,
+        "upstream_inference_prompt_cost": 7.7092e-05,
+        "upstream_inference_completions_cost": 0.0008568
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 583,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795532592-iTBebCcJndPebvJIiovd",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.43,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    18,
+    41,
+    23,
+    0,
+    13
+  ]
+}

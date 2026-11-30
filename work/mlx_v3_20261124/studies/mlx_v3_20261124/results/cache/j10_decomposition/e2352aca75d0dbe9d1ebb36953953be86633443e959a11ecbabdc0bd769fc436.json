@@ -1,0 +1,137 @@
+{
+  "parent_id": "dev02950",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "prompt": "Decompose the original claim into a minimal set of independently verifiable statements that together preserve its entire meaning. Work from the claim alone. Never add facts. In each subclaim's text, keep the original relation explicit, including its arguments, direction, polarity, modality, attribution and scope. A relation tag alone is insufficient.\nFor a causal statement, retain the asserted link from cause to effect in one statement. Separate statements that its endpoints occurred do not cover the causal assertion. For temporal statements, keep the events and their ordering, duration, or date anchor together. Do not infer a date that the claim leaves unspecified. For conditionals, retain the antecedent and consequent together and preserve distinctions such as \"if\", \"only if\", and \"unless\". Do not assert either side as an unconditional fact. Preserve disjunctions and negation as written. Do not invent any causal, temporal or conditional link in a claim that lacks it.\nSplit independent facts where useful. If splitting would weaken or change a relation, keep the linked clause intact, even if the result is one unit. Give each unit a logical_relation tag and a verbatim, contiguous source_span from the parent. Recheck that the units jointly cover the original claim before returning JSON.\n\nCLAIM: On December 22, 2017, the merger agreement deadline was extended to June 21, 2018, under a big vote of confidence.",
+  "response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "On December 22, 2017, the merger agreement deadline was extended to June 21, 2018.",
+          "source_span": "On December 22, 2017, the merger agreement deadline was extended to June 21, 2018",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": false
+        },
+        {
+          "id": "2",
+          "text": "The merger agreement deadline was extended to June 21, 2018 under a big vote of confidence.",
+          "source_span": "the merger agreement deadline was extended to June 21, 2018, under a big vote of confidence",
+          "entities_resolved": true,
+          "logical_relation": "CONDITIONAL",
+          "unresolved_reference": false
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"On December 22, 2017, the merger agreement deadline was extended to June 21, 2018.\",\n      \"source_span\": \"On December 22, 2017, the merger agreement deadline was extended to June 21, 2018\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"TEMPORAL\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"The merger agreement deadline was extended to June 21, 2018 under a big vote of confidence.\",\n      \"source_span\": \"the merger agreement deadline was extended to June 21, 2018, under a big vote of confidence\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONDITIONAL\",\n      \"unresolved_reference\": false\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 316,
+      "completion_tokens": 8227,
+      "total_tokens": 8543,
+      "cost": 0.004944428,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004944428,
+        "upstream_inference_prompt_cost": 8.228e-06,
+        "upstream_inference_completions_cost": 0.0049362
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8014,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795763361-BiyMCfOGhjSpKTIDK8SZ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 46.53,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "hierarchical_call_log": [
+      {
+        "phase": "initial",
+        "response": {
+          "parsed": {
+            "subclaims": [
+              {
+                "id": "1",
+                "text": "On December 22, 2017, the merger agreement deadline was extended to June 21, 2018.",
+                "source_span": "On December 22, 2017, the merger agreement deadline was extended to June 21, 2018",
+                "entities_resolved": true,
+                "logical_relation": "TEMPORAL",
+                "unresolved_reference": false
+              },
+              {
+                "id": "2",
+                "text": "The merger agreement deadline was extended to June 21, 2018 under a big vote of confidence.",
+                "source_span": "the merger agreement deadline was extended to June 21, 2018, under a big vote of confidence",
+                "entities_resolved": true,
+                "logical_relation": "CONDITIONAL",
+                "unresolved_reference": false
+              }
+            ]
+          },
+          "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"On December 22, 2017, the merger agreement deadline was extended to June 21, 2018.\",\n      \"source_span\": \"On December 22, 2017, the merger agreement deadline was extended to June 21, 2018\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"TEMPORAL\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"The merger agreement deadline was extended to June 21, 2018 under a big vote of confidence.\",\n      \"source_span\": \"the merger agreement deadline was extended to June 21, 2018, under a big vote of confidence\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONDITIONAL\",\n      \"unresolved_reference\": false\n    }\n  ]\n}",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 316,
+            "completion_tokens": 8227,
+            "total_tokens": 8543,
+            "cost": 0.004944428,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 256,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": 0.004944428,
+              "upstream_inference_prompt_cost": 8.228e-06,
+              "upstream_inference_completions_cost": 0.0049362
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 8014,
+              "image_tokens": 0,
+              "audio_tokens": 0
+            }
+          },
+          "provider": "InferenceNet",
+          "endpoint_id": "gen-1795763361-BiyMCfOGhjSpKTIDK8SZ",
+          "model": "deepseek/deepseek-v4.1-flash",
+          "latency_s": 46.53,
+          "validation_error": null,
+          "request_max_tokens": 16384,
+          "reasoning_effort": null,
+          "request_body_keys": [
+            "max_tokens",
+            "messages",
+            "model",
+            "provider",
+            "response_format",
+            "temperature"
+          ]
+        }
+      }
+    ],
+    "attempt_count": 1
+  },
+  "errors": [],
+  "success": true
+}

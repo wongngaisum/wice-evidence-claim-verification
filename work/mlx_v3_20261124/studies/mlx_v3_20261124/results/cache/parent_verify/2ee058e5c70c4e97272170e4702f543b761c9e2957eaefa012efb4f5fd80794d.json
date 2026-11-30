@@ -1,0 +1,76 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02401"
+  },
+  "cache_key_hash": "2ee058e5c70c4e97272170e4702f543b761c9e2957eaefa012efb4f5fd80794d",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        71,
+        70,
+        65,
+        0
+      ],
+      "rationale": "Evidence [71] supports that the City of Milwaukee's Arts Board said the original search wasn't inclusive enough, and [70]/[65]/[0] support that the flag/search could head back to the drawing board. However, no evidence establishes the claim's timing detail, 'In November of that year.'"
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [71, 70, 65, 0], \"rationale\": \"Evidence [71] supports that the City of Milwaukee's Arts Board said the original search wasn't inclusive enough, and [70]/[65]/[0] support that the flag/search could head back to the drawing board. However, no evidence establishes the claim's timing detail, 'In November of that year.'\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 682,
+      "completion_tokens": 720,
+      "total_tokens": 1402,
+      "cost": 0.000509886,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000509886,
+        "upstream_inference_prompt_cost": 3.4686e-05,
+        "upstream_inference_completions_cost": 0.0004752
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 624,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795529255-EPnOhP1NXt6R2N4WdJSA",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.929,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    71,
+    70,
+    65,
+    0,
+    73
+  ]
+}

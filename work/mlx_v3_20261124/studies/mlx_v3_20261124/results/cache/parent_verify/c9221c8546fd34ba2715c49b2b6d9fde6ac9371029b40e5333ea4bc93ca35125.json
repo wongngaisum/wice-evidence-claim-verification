@@ -1,0 +1,83 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03973"
+  },
+  "cache_key_hash": "c9221c8546fd34ba2715c49b2b6d9fde6ac9371029b40e5333ea4bc93ca35125",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [],
+      "rationale": "Evidence only states no revote after a tie; it does not establish that the rest of the process stayed the same or that no tie votes occurred that season.",
+      "audit": [
+        {
+          "component": "The rest of the process remained the same",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "There turned out to be no tie votes in the season",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [], \"rationale\": \"Evidence only states no revote after a tie; it does not establish that the rest of the process stayed the same or that no tie votes occurred that season.\", \"audit\": [{\"component\": \"The rest of the process remained the same\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"There turned out to be no tie votes in the season\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 592,
+      "completion_tokens": 1735,
+      "total_tokens": 2327,
+      "cost": 0.00180768,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00180768,
+        "upstream_inference_prompt_cost": 0.00014208,
+        "upstream_inference_completions_cost": 0.0016656
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1621,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Nebius",
+    "endpoint_id": "gen-1795535284-AddA0WXpGaAjbZF7rPLC",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.051,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    0,
+    7,
+    23,
+    24,
+    29
+  ]
+}

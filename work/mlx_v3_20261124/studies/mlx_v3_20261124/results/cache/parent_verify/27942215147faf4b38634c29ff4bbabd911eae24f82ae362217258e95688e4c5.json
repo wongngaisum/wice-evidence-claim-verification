@@ -1,0 +1,92 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01435"
+  },
+  "cache_key_hash": "27942215147faf4b38634c29ff4bbabd911eae24f82ae362217258e95688e4c5",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        65
+      ],
+      "rationale": "The only relevant evidence states Baldacci's novels have sold 110 million copies worldwide, which does not establish the claim's over 130 million sales as of 2018. No evidence addresses publication in over 45 languages or more than 80 countries.",
+      "audit": [
+        {
+          "component": "published in over 45 languages",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "published in more than 80 countries",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "over 130 million worldwide sales as of 2018",
+          "status": "not_supported",
+          "evidence_ids": [
+            65
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"not_supported\",\"evidence_ids\":[65],\"rationale\":\"The only relevant evidence states Baldacci's novels have sold 110 million copies worldwide, which does not establish the claim's over 130 million sales as of 2018. No evidence addresses publication in over 45 languages or more than 80 countries.\",\"audit\":[{\"component\":\"published in over 45 languages\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"published in more than 80 countries\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"over 130 million worldwide sales as of 2018\",\"status\":\"not_supported\",\"evidence_ids\":[65]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 924,
+      "completion_tokens": 942,
+      "total_tokens": 1866,
+      "cost": 0.00125784,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00125784,
+        "upstream_inference_prompt_cost": 0.00012744,
+        "upstream_inference_completions_cost": 0.0011304
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 801,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Venice",
+    "endpoint_id": "gen-1795528519-CMvsJGaHEYsLjngtHoq5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.18,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    11,
+    65,
+    48,
+    3,
+    7
+  ]
+}

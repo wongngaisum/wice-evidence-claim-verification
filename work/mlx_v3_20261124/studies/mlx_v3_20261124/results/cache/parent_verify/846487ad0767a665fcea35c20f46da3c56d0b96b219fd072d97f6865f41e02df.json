@@ -1,0 +1,72 @@
+{
+  "cache_key_hash": "846487ad0767a665fcea35c20f46da3c56d0b96b219fd072d97f6865f41e02df",
+  "cache_key": {
+    "experiment_id": "J5_openrouter_dev349",
+    "condition": "J5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03292"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        109,
+        107
+      ],
+      "label": "partially_supported",
+      "rationale": "The decomposition preserves the parent claim's factual components. Evidence 109 supports another Oscar nomination but not specifically a Best Actress nomination; evidence 107 supports that Winslet was 31. The fifth-nomination/youngest-performer component is only partially supported because the shown evidence establishes at most a fifth nomination and youngest actress, not youngest performer overall. Therefore, some but not all factual content in the parent claim is established."
+    },
+    "raw": "{\n  \"evidence_ids\": [109, 107],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The decomposition preserves the parent claim's factual components. Evidence 109 supports another Oscar nomination but not specifically a Best Actress nomination; evidence 107 supports that Winslet was 31. The fifth-nomination/youngest-performer component is only partially supported because the shown evidence establishes at most a fifth nomination and youngest actress, not youngest performer overall. Therefore, some but not all factual content in the parent claim is established.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 424,
+      "completion_tokens": 1832,
+      "total_tokens": 2256,
+      "cost": 0.001248576,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001248576,
+        "upstream_inference_prompt_cost": 5.7776e-05,
+        "upstream_inference_completions_cost": 0.0011908
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1718,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795706719-pG5sNzTVllb9N05JOvES",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.734,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    107,
+    109
+  ]
+}

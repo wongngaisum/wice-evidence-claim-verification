@@ -1,0 +1,144 @@
+{
+  "version": "j-series-v1",
+  "status": "base_and_extensions_evaluated_with_reported_abstentions",
+  "dataset": "official_wice_dev_parent_349",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "aggregation": "second_stage_parent_judge",
+  "conditions": {
+    "J1": {
+      "decomposition": "gold",
+      "input": [
+        "parent_claim",
+        "subclaims",
+        "predicted_labels"
+      ]
+    },
+    "J2": {
+      "decomposition": "gold",
+      "input": [
+        "parent_claim",
+        "subclaims",
+        "predicted_labels",
+        "rationales"
+      ]
+    },
+    "J3": {
+      "decomposition": "gold",
+      "input": [
+        "parent_claim",
+        "subclaims",
+        "predicted_labels",
+        "rationales",
+        "evidence"
+      ]
+    },
+    "J4": {
+      "decomposition": "llm",
+      "input": [
+        "parent_claim",
+        "subclaims",
+        "predicted_labels"
+      ]
+    },
+    "J5": {
+      "decomposition": "llm",
+      "input": [
+        "parent_claim",
+        "subclaims",
+        "predicted_labels",
+        "rationales"
+      ]
+    },
+    "J6": {
+      "decomposition": "llm",
+      "input": [
+        "parent_claim",
+        "subclaims",
+        "predicted_labels",
+        "rationales",
+        "evidence"
+      ]
+    },
+    "J7": {
+      "decomposition": "llm",
+      "input": [
+        "parent_claim",
+        "subclaims",
+        "predicted_labels",
+        "rationales"
+      ],
+      "safety_gate": false
+    },
+    "J8": {
+      "decomposition": "llm",
+      "input": [
+        "parent_claim",
+        "subclaims",
+        "predicted_labels",
+        "rationales",
+        "evidence"
+      ],
+      "safety_gate": false
+    }
+  },
+  "evidence_variants": [
+    "union_child_citations",
+    "union_child_inputs",
+    "parent_top5",
+    "L3",
+    "L1"
+  ],
+  "evaluation": {
+    "primary_labels": [
+      "supported",
+      "partially_supported",
+      "not_supported"
+    ],
+    "join_key": "parent_id",
+    "bootstrap_resamples": 10000,
+    "seed": 42
+  },
+  "authorization": {
+    "source": "User authorized additional evidence-policy and voting inference without a spending cap.",
+    "workers": 8
+  },
+  "cache": {
+    "parent": "results/cache/parent_verify",
+    "children": "results/cache/hierarchical_children",
+    "initial_max_tokens": 16384,
+    "truncation_retry_max_tokens": 32768,
+    "resume": "Reuse saved valid verdicts, then per-call cache. Label-only recoveries preserve their provenance."
+  },
+  "evidence_presentation": {
+    "base": "Evidence grouped by child, preserving repeats",
+    "extra_policies": "Single ordered sentence list appended to the prompt",
+    "child_retrieval": {
+      "J1-J3": "shared parent top-5",
+      "J4-J6": "per-child top-5",
+      "J7-J8": "H4 per-child top-5 on accepted parents, shared parent top-5 on reconstructed rejects"
+    }
+  },
+  "voting": {
+    "cohort": "223 H4-accepted parents",
+    "child_families": [
+      "deepseek/deepseek-v4.1-flash",
+      "qwen/qwen3.8-flash",
+      "mistralai/mistral-small-2603"
+    ],
+    "parent_judge_families": [
+      "deepseek/deepseek-v4.1-flash",
+      "qwen/qwen3.8-flash",
+      "mistralai/mistral-small-2603"
+    ],
+    "smoke_restrictions": {
+      "openai/gpt-4.1-mini": "HTTP 403 from provider",
+      "google/gemini-2.5-flash": "HTTP 403 from provider"
+    },
+    "tie_priority": [
+      "not_supported",
+      "partially_supported",
+      "supported"
+    ],
+    "weights": "Macro-F1 from other four folds, assigned by SHA-256(parent_id) modulo 5, for exploratory Dev estimates."
+  }
+}

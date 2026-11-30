@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_mistral_openrouter_dev349",
+    "condition": "J5_child_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04470"
+  },
+  "cache_key_hash": "54feb535aefba4866ca119c29feb6636a121a8291716bdf21868de476552ec78",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [],
+      "rationale": "Both factual components of the parent claim are unestablished by the supplied evidence: no evidence shows that the second edition started in October 2017, and no evidence shows that the top four teams automatically qualified for the 2021 Women's Cricket World Cup. The child decomposition preserves the original claim's components, and both are not_supported, so the parent claim is not_supported."
+    },
+    "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [], \"rationale\": \"Both factual components of the parent claim are unestablished by the supplied evidence: no evidence shows that the second edition started in October 2017, and no evidence shows that the top four teams automatically qualified for the 2021 Women's Cricket World Cup. The child decomposition preserves the original claim's components, and both are not_supported, so the parent claim is not_supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 381,
+      "completion_tokens": 459,
+      "total_tokens": 840,
+      "cost": 0.000290323,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000290323,
+        "upstream_inference_prompt_cost": 1.4923e-05,
+        "upstream_inference_completions_cost": 0.0002754
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 361,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795740172-Hq1caBlFoIIPDyzneq0m",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.014,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [],
+          "rationale": "Both factual components of the parent claim are unestablished by the supplied evidence: no evidence shows that the second edition started in October 2017, and no evidence shows that the top four teams automatically qualified for the 2021 Women's Cricket World Cup. The child decomposition preserves the original claim's components, and both are not_supported, so the parent claim is not_supported."
+        },
+        "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [], \"rationale\": \"Both factual components of the parent claim are unestablished by the supplied evidence: no evidence shows that the second edition started in October 2017, and no evidence shows that the top four teams automatically qualified for the 2021 Women's Cricket World Cup. The child decomposition preserves the original claim's components, and both are not_supported, so the parent claim is not_supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 381,
+          "completion_tokens": 459,
+          "total_tokens": 840,
+          "cost": 0.000290323,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000290323,
+            "upstream_inference_prompt_cost": 1.4923e-05,
+            "upstream_inference_completions_cost": 0.0002754
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 361,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795740172-Hq1caBlFoIIPDyzneq0m",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.014,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

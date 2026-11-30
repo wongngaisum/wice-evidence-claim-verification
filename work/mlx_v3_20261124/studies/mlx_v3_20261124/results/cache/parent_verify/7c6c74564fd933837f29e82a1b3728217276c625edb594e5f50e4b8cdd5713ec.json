@@ -1,0 +1,97 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02041"
+  },
+  "cache_key_hash": "7c6c74564fd933837f29e82a1b3728217276c625edb594e5f50e4b8cdd5713ec",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "Draw/midfield entry",
+          "evidence_ids": [
+            33
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "Possession timing",
+          "evidence_ids": [
+            34
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "Only three total players",
+          "evidence_ids": [
+            33
+          ],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        33,
+        34
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [33] allows three players per team into midfield on draws, and [34] keeps remaining players behind until possession. It does not establish only three total players."
+    },
+    "raw": "{\n  \"audit\": [\n    {\n      \"component\": \"Draw/midfield entry\",\n      \"evidence_ids\": [33],\n      \"status\": \"supported\"\n    },\n    {\n      \"component\": \"Possession timing\",\n      \"evidence_ids\": [34],\n      \"status\": \"supported\"\n    },\n    {\n      \"component\": \"Only three total players\",\n      \"evidence_ids\": [33],\n      \"status\": \"not_supported\"\n    }\n  ],\n  \"evidence_ids\": [33, 34],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [33] allows three players per team into midfield on draws, and [34] keeps remaining players behind until possession. It does not establish only three total players.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 669,
+      "completion_tokens": 4002,
+      "total_tokens": 4671,
+      "cost": 0.002286357,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002286357,
+        "upstream_inference_prompt_cost": 1.7223e-05,
+        "upstream_inference_completions_cost": 0.002269134
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3834,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795537465-pjzgFDr3HAlOelogjR07",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 22.469,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    33,
+    34,
+    19,
+    36,
+    20
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "cache_key": {
+    "experiment_id": "L3_openrouter_dev349",
+    "condition": "L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03358"
+  },
+  "cache_key_hash": "d7e5e78044e3fb35e78720bee4aa860acdab085d5d7ee3bc59969e6215bf7cad",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        70,
+        71
+      ],
+      "rationale": "Evidence [70] and [71] indicate 27 Nobel Prize recipients with ties to Johns Hopkins, not 37, and do not mention a Fields Medalist or a 140-year span."
+    },
+    "raw": "{ \"label\": \"not_supported\", \"evidence_ids\": [70, 71], \"rationale\": \"Evidence [70] and [71] indicate 27 Nobel Prize recipients with ties to Johns Hopkins, not 37, and do not mention a Fields Medalist or a 140-year span.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 374,
+      "completion_tokens": 2721,
+      "total_tokens": 3095,
+      "cost": 0.00135096,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00135096,
+        "upstream_inference_prompt_cost": 4.488e-05,
+        "upstream_inference_completions_cost": 0.00130608
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2655,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795578342-3AgNoT7qDVejpf0jL68R",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.735,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "evidence_ids_presented": [
+    69,
+    70,
+    71,
+    33,
+    34,
+    35,
+    0,
+    1,
+    31,
+    32
+  ],
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            70,
+            71
+          ],
+          "rationale": "Evidence [70] and [71] indicate 27 Nobel Prize recipients with ties to Johns Hopkins, not 37, and do not mention a Fields Medalist or a 140-year span."
+        },
+        "raw": "{ \"label\": \"not_supported\", \"evidence_ids\": [70, 71], \"rationale\": \"Evidence [70] and [71] indicate 27 Nobel Prize recipients with ties to Johns Hopkins, not 37, and do not mention a Fields Medalist or a 140-year span.\" }",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 374,
+          "completion_tokens": 2721,
+          "total_tokens": 3095,
+          "cost": 0.00135096,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00135096,
+            "upstream_inference_prompt_cost": 4.488e-05,
+            "upstream_inference_completions_cost": 0.00130608
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2655,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "River",
+        "endpoint_id": "gen-1795578342-3AgNoT7qDVejpf0jL68R",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 15.735,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1
+}

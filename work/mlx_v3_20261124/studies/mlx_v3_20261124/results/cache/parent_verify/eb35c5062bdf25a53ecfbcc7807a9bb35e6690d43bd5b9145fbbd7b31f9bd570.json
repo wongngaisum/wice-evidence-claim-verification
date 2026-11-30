@@ -1,0 +1,165 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J6_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04214"
+  },
+  "cache_key_hash": "eb35c5062bdf25a53ecfbcc7807a9bb35e6690d43bd5b9145fbbd7b31f9bd570",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        2,
+        31
+      ],
+      "rationale": "The parent claim has two factual components: (1) TagMaster is a public company, and (2) its shares are traded on the First North Stock Exchange in Stockholm, Sweden. The child decomposition preserves both components. The shown evidence only identifies 'TagMaster AB' [2] and states its head office is in Stockholm, Sweden [31]; it does not establish public-company status or any share listing/trading on First North. Therefore the claim is not supported by the supplied evidence.",
+      "audit": [
+        {
+          "component": "TagMaster is a public company",
+          "status": "not_supported",
+          "evidence_ids": [
+            2
+          ]
+        },
+        {
+          "component": "TagMaster's shares are traded on the First North Stock Exchange in Stockholm, Sweden",
+          "status": "not_supported",
+          "evidence_ids": [
+            31
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"not_supported\",\"evidence_ids\":[2,31],\"rationale\":\"The parent claim has two factual components: (1) TagMaster is a public company, and (2) its shares are traded on the First North Stock Exchange in Stockholm, Sweden. The child decomposition preserves both components. The shown evidence only identifies 'TagMaster AB' [2] and states its head office is in Stockholm, Sweden [31]; it does not establish public-company status or any share listing/trading on First North. Therefore the claim is not supported by the supplied evidence.\",\"audit\":[{\"component\":\"TagMaster is a public company\",\"status\":\"not_supported\",\"evidence_ids\":[2]},{\"component\":\"TagMaster's shares are traded on the First North Stock Exchange in Stockholm, Sweden\",\"status\":\"not_supported\",\"evidence_ids\":[31]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 749,
+      "completion_tokens": 1228,
+      "total_tokens": 1977,
+      "cost": 0.000810048,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000810048,
+        "upstream_inference_prompt_cost": 7.3248e-05,
+        "upstream_inference_completions_cost": 0.0007368
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1052,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795741139-lflfaDDclxCLyyprwG76",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.03,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            2,
+            31
+          ],
+          "rationale": "The parent claim has two factual components: (1) TagMaster is a public company, and (2) its shares are traded on the First North Stock Exchange in Stockholm, Sweden. The child decomposition preserves both components. The shown evidence only identifies 'TagMaster AB' [2] and states its head office is in Stockholm, Sweden [31]; it does not establish public-company status or any share listing/trading on First North. Therefore the claim is not supported by the supplied evidence.",
+          "audit": [
+            {
+              "component": "TagMaster is a public company",
+              "status": "not_supported",
+              "evidence_ids": [
+                2
+              ]
+            },
+            {
+              "component": "TagMaster's shares are traded on the First North Stock Exchange in Stockholm, Sweden",
+              "status": "not_supported",
+              "evidence_ids": [
+                31
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\":\"not_supported\",\"evidence_ids\":[2,31],\"rationale\":\"The parent claim has two factual components: (1) TagMaster is a public company, and (2) its shares are traded on the First North Stock Exchange in Stockholm, Sweden. The child decomposition preserves both components. The shown evidence only identifies 'TagMaster AB' [2] and states its head office is in Stockholm, Sweden [31]; it does not establish public-company status or any share listing/trading on First North. Therefore the claim is not supported by the supplied evidence.\",\"audit\":[{\"component\":\"TagMaster is a public company\",\"status\":\"not_supported\",\"evidence_ids\":[2]},{\"component\":\"TagMaster's shares are traded on the First North Stock Exchange in Stockholm, Sweden\",\"status\":\"not_supported\",\"evidence_ids\":[31]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 749,
+          "completion_tokens": 1228,
+          "total_tokens": 1977,
+          "cost": 0.000810048,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 266,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000810048,
+            "upstream_inference_prompt_cost": 7.3248e-05,
+            "upstream_inference_completions_cost": 0.0007368
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1052,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795741139-lflfaDDclxCLyyprwG76",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 8.03,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    4,
+    31,
+    2,
+    29,
+    7,
+    0,
+    18
+  ]
+}

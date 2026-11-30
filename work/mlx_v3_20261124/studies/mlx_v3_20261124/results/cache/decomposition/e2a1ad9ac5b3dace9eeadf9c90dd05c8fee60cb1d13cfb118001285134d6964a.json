@@ -1,0 +1,91 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train23266"
+  },
+  "cache_key_hash": "e2a1ad9ac5b3dace9eeadf9c90dd05c8fee60cb1d13cfb118001285134d6964a",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Huerta Montiel was an army deserter",
+        "source_span": "Huerta Montiel was an army deserter",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "2",
+        "text": "Huerta Montiel joined Los Zetas",
+        "source_span": "before joining Los Zetas",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Huerta Montiel was an army deserter",
+          "source_span": "Huerta Montiel was an army deserter",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "2",
+          "text": "Huerta Montiel joined Los Zetas",
+          "source_span": "before joining Los Zetas",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL"
+        }
+      ]
+    },
+    "raw": "{\n\"subclaims\": [\n{\n\"id\": \"1\",\n\"text\": \"Huerta Montiel was an army deserter\",\n\"source_span\": \"Huerta Montiel was an army deserter\",\n\"entities_resolved\": true,\n\"logical_relation\": \"SINGLE\"\n},\n{\n\"id\": \"2\",\n\"text\": \"Huerta Montiel joined Los Zetas\",\n\"source_span\": \"before joining Los Zetas\",\n\"entities_resolved\": true,\n\"logical_relation\": \"TEMPORAL\"\n}\n]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 307,
+      "completion_tokens": 4927,
+      "total_tokens": 5234,
+      "cost": 0.00297873,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 160,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00297873,
+        "upstream_inference_prompt_cost": 2.253e-05,
+        "upstream_inference_completions_cost": 0.0029562
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4808,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795859031-vm8krUaqiXbryFH78Ojp",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 31.362,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

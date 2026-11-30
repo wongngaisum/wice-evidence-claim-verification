@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_dev349",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01209"
+  },
+  "cache_key_hash": "fa20f3264f5cac11d0f6d62833e5a1bfe091010ca21b49f3db946f28f2ea32e0",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        38,
+        153,
+        33,
+        148,
+        77
+      ],
+      "rationale": "The evidence establishes that John leased the brewery to Robert and Edwin Tooth, and that Robert and Edwin were John Tooth's nephews. It also identifies the Kent Brewery as the family's enduring legacy. However, none of the supplied evidence states that John Tooth was declared bankrupt.",
+      "audit": [
+        {
+          "component": "John Tooth was declared bankrupt",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The Kent Brewery was leased to his nephews, brothers Robert and Edwin Tooth",
+          "status": "supported",
+          "evidence_ids": [
+            38,
+            153,
+            33,
+            148,
+            77
+          ]
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [38, 153, 33, 148, 77],\n  \"rationale\": \"The evidence establishes that John leased the brewery to Robert and Edwin Tooth, and that Robert and Edwin were John Tooth's nephews. It also identifies the Kent Brewery as the family's enduring legacy. However, none of the supplied evidence states that John Tooth was declared bankrupt.\",\n  \"audit\": [\n    {\n      \"component\": \"John Tooth was declared bankrupt\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"The Kent Brewery was leased to his nephews, brothers Robert and Edwin Tooth\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [38, 153, 33, 148, 77]\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 854,
+      "completion_tokens": 606,
+      "total_tokens": 1460,
+      "cost": 0.00090852,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00090852,
+        "upstream_inference_prompt_cost": 0.00018132,
+        "upstream_inference_completions_cost": 0.0007272
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 422,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Venice",
+    "endpoint_id": "gen-1795528547-7oQw9NYxNuPeFD7I1BuM",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.998,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    38,
+    153,
+    33,
+    148,
+    77
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev02260"
+  },
+  "cache_key_hash": "524876a33043aff595556e962428ab3492a5191e75d796dfe7f3fd4f025eb7b2",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        13,
+        47
+      ],
+      "rationale": "The child assessments indicate that the claim is partially supported by the evidence. Specifically, the subclaims about the Medal of Honor award ([dev02260-gen-0]), the date of actions ([dev02260-gen-4]), and the location of actions ([dev02260-gen-5]) are supported by evidence [13] and [47]. However, the subclaims about the award year ([dev02260-gen-1]), the Medal of Honor being the nation's highest military decoration ([dev02260-gen-2]), and the award being for his actions ([dev02260-gen-3]) are not supported by the provided evidence. Thus, only part of the original claim's factual content is established by the cited evidence.",
+      "audit": [
+        {
+          "component": "He was awarded the Medal of Honor.",
+          "status": "supported",
+          "evidence_ids": [
+            13,
+            47
+          ]
+        },
+        {
+          "component": "The award was in 1997.",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The Medal of Honor is the nation's highest military decoration for valor.",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The award was for his actions.",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "His actions were on December 26, 1944.",
+          "status": "supported",
+          "evidence_ids": [
+            13,
+            47
+          ]
+        },
+        {
+          "component": "His actions were in the vicinity of Sommocolonia, Italy.",
+          "status": "supported",
+          "evidence_ids": [
+            13,
+            47
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [13, 47], \"rationale\": \"The child assessments indicate that the claim is partially supported by the evidence. Specifically, the subclaims about the Medal of Honor award ([dev02260-gen-0]), the date of actions ([dev02260-gen-4]), and the location of actions ([dev02260-gen-5]) are supported by evidence [13] and [47]. However, the subclaims about the award year ([dev02260-gen-1]), the Medal of Honor being the nation's highest military decoration ([dev02260-gen-2]), and the award being for his actions ([dev02260-gen-3]) are not supported by the provided evidence. Thus, only part of the original claim's factual content is established by the cited evidence.\", \"audit\": [{\"component\": \"He was awarded the Medal of Honor.\", \"status\": \"supported\", \"evidence_ids\": [13, 47]}, {\"component\": \"The award was in 1997.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The Medal of Honor is the nation's highest military decoration for valor.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The award was for his actions.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"His actions were on December 26, 1944.\", \"status\": \"supported\", \"evidence_ids\": [13, 47]}, {\"component\": \"His actions were in the vicinity of Sommocolonia, Italy.\", \"status\": \"supported\", \"evidence_ids\": [13, 47]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 676,
+      "completion_tokens": 396,
+      "total_tokens": 1072,
+      "cost": 0.00031686,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00031686,
+        "upstream_inference_prompt_cost": 7.926e-05,
+        "upstream_inference_completions_cost": 0.0002376
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738108-GGQ8HVhnR7szD1CHRDCj",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.723,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            13,
+            47
+          ],
+          "rationale": "The child assessments indicate that the claim is partially supported by the evidence. Specifically, the subclaims about the Medal of Honor award ([dev02260-gen-0]), the date of actions ([dev02260-gen-4]), and the location of actions ([dev02260-gen-5]) are supported by evidence [13] and [47]. However, the subclaims about the award year ([dev02260-gen-1]), the Medal of Honor being the nation's highest military decoration ([dev02260-gen-2]), and the award being for his actions ([dev02260-gen-3]) are not supported by the provided evidence. Thus, only part of the original claim's factual content is established by the cited evidence.",
+          "audit": [
+            {
+              "component": "He was awarded the Medal of Honor.",
+              "status": "supported",
+              "evidence_ids": [
+                13,
+                47
+              ]
+            },
+            {
+              "component": "The award was in 1997.",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "The Medal of Honor is the nation's highest military decoration for valor.",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "The award was for his actions.",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "His actions were on December 26, 1944.",
+              "status": "supported",
+              "evidence_ids": [
+                13,
+                47
+              ]
+            },
+            {
+              "component": "His actions were in the vicinity of Sommocolonia, Italy.",
+              "status": "supported",
+              "evidence_ids": [
+                13,
+                47
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [13, 47], \"rationale\": \"The child assessments indicate that the claim is partially supported by the evidence. Specifically, the subclaims about the Medal of Honor award ([dev02260-gen-0]), the date of actions ([dev02260-gen-4]), and the location of actions ([dev02260-gen-5]) are supported by evidence [13] and [47]. However, the subclaims about the award year ([dev02260-gen-1]), the Medal of Honor being the nation's highest military decoration ([dev02260-gen-2]), and the award being for his actions ([dev02260-gen-3]) are not supported by the provided evidence. Thus, only part of the original claim's factual content is established by the cited evidence.\", \"audit\": [{\"component\": \"He was awarded the Medal of Honor.\", \"status\": \"supported\", \"evidence_ids\": [13, 47]}, {\"component\": \"The award was in 1997.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The Medal of Honor is the nation's highest military decoration for valor.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The award was for his actions.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"His actions were on December 26, 1944.\", \"status\": \"supported\", \"evidence_ids\": [13, 47]}, {\"component\": \"His actions were in the vicinity of Sommocolonia, Italy.\", \"status\": \"supported\", \"evidence_ids\": [13, 47]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 676,
+          "completion_tokens": 396,
+          "total_tokens": 1072,
+          "cost": 0.00031686,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00031686,
+            "upstream_inference_prompt_cost": 7.926e-05,
+            "upstream_inference_completions_cost": 0.0002376
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738108-GGQ8HVhnR7szD1CHRDCj",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.723,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    9,
+    13,
+    20,
+    33,
+    47
+  ]
+}

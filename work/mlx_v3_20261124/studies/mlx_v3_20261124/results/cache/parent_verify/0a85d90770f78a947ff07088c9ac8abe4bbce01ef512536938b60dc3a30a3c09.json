@@ -1,0 +1,153 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev03969"
+  },
+  "cache_key_hash": "0a85d90770f78a947ff07088c9ac8abe4bbce01ef512536938b60dc3a30a3c09",
+  "prediction": null,
+  "success": false,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": false,
+    "errors": [
+      "cited evidence {3969} not in presented set set()"
+    ]
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        3969
+      ],
+      "rationale": "The child subclaim states that the 'CBS Evening News' streams every evening on CBSN, but the provided evidence only confirms a streaming link at 10:30 p.m. (a specific time), not the broader claim of 'every evening.' Thus, the evidence partially supports the claim by establishing a streaming relationship but fails to cover the temporal scope ('every evening').",
+      "audit": [
+        {
+          "component": "Subclaim: 'The \"CBS Evening News\" streams every evening on CBSN.'",
+          "status": "partially_supported",
+          "evidence_ids": [
+            3969
+          ]
+        },
+        {
+          "component": "Evidence scope: Temporal claim ('every evening')",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [3969], \"rationale\": \"The child subclaim states that the 'CBS Evening News' streams every evening on CBSN, but the provided evidence only confirms a streaming link at 10:30 p.m. (a specific time), not the broader claim of 'every evening.' Thus, the evidence partially supports the claim by establishing a streaming relationship but fails to cover the temporal scope ('every evening').\", \"audit\": [{\"component\": \"Subclaim: 'The \\\"CBS Evening News\\\" streams every evening on CBSN.'\", \"status\": \"partially_supported\", \"evidence_ids\": [3969]}, {\"component\": \"Evidence scope: Temporal claim ('every evening')\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 320,
+      "completion_tokens": 182,
+      "total_tokens": 502,
+      "cost": 0.00017292,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00017292,
+        "upstream_inference_prompt_cost": 5.28e-05,
+        "upstream_inference_completions_cost": 0.00012012
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795741326-n3REI7XfIQcMySm6ajk1",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.289,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            3969
+          ],
+          "rationale": "The child subclaim states that the 'CBS Evening News' streams every evening on CBSN, but the provided evidence only confirms a streaming link at 10:30 p.m. (a specific time), not the broader claim of 'every evening.' Thus, the evidence partially supports the claim by establishing a streaming relationship but fails to cover the temporal scope ('every evening').",
+          "audit": [
+            {
+              "component": "Subclaim: 'The \"CBS Evening News\" streams every evening on CBSN.'",
+              "status": "partially_supported",
+              "evidence_ids": [
+                3969
+              ]
+            },
+            {
+              "component": "Evidence scope: Temporal claim ('every evening')",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [3969], \"rationale\": \"The child subclaim states that the 'CBS Evening News' streams every evening on CBSN, but the provided evidence only confirms a streaming link at 10:30 p.m. (a specific time), not the broader claim of 'every evening.' Thus, the evidence partially supports the claim by establishing a streaming relationship but fails to cover the temporal scope ('every evening').\", \"audit\": [{\"component\": \"Subclaim: 'The \\\"CBS Evening News\\\" streams every evening on CBSN.'\", \"status\": \"partially_supported\", \"evidence_ids\": [3969]}, {\"component\": \"Evidence scope: Temporal claim ('every evening')\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 320,
+          "completion_tokens": 182,
+          "total_tokens": 502,
+          "cost": 0.00017292,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00017292,
+            "upstream_inference_prompt_cost": 5.28e-05,
+            "upstream_inference_completions_cost": 0.00012012
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795741326-n3REI7XfIQcMySm6ajk1",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.289,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

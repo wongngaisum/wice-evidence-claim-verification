@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00068"
+  },
+  "cache_key_hash": "f9b601e1387d7c0521c3522edd6ccbc30b6178599aec0522dd90cc6176f5646f",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Additional new operas are currently in the development phase.",
+        "source_span": "Additional new operas are currently in the development phase",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "Additional new operas will receive their premieres in 2018 and beyond.",
+        "source_span": "will receive their premieres in 2018 and beyond",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Additional new operas are currently in the development phase.",
+          "source_span": "Additional new operas are currently in the development phase",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "Additional new operas will receive their premieres in 2018 and beyond.",
+          "source_span": "will receive their premieres in 2018 and beyond",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"Additional new operas are currently in the development phase.\",\n      \"source_span\": \"Additional new operas are currently in the development phase\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"Additional new operas will receive their premieres in 2018 and beyond.\",\n      \"source_span\": \"will receive their premieres in 2018 and beyond\"\n    ,\n    \"entities_resolved\": true\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 111,
+      "completion_tokens": 4203,
+      "total_tokens": 4314,
+      "cost": 0.00211482,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00211482,
+        "upstream_inference_prompt_cost": 1.332e-05,
+        "upstream_inference_completions_cost": 0.0021015
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4602,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795524934-i1R8FoMikgUGrjs58jjZ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 27.311,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

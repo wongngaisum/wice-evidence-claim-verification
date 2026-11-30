@@ -1,0 +1,105 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train48791"
+  },
+  "cache_key_hash": "c040d8bf94fe048c09e19e3ef477c77285fa6e9e97f2224bb6c40c0787e2deb8",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Before his election in 2008, Porter was working as a lecturer at Curtin University.",
+        "source_span": "Before his election in 2008, Porter was working as a lecturer at Curtin University",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "Before his election in 2008, Porter was working as a lecturer at the University of Western Australia.",
+        "source_span": "Before his election in 2008, Porter was working as a lecturer at Curtin University and the University of Western Australia",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "Before his election in 2008, Porter was retaining, part-time, his position as senior prosecutor at the DPP.",
+        "source_span": "Before his election in 2008, Porter was working as a lecturer at Curtin University and the University of Western Australia as well as retaining, part-time, his position as senior prosecutor at the DPP",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Before his election in 2008, Porter was working as a lecturer at Curtin University.",
+          "source_span": "Before his election in 2008, Porter was working as a lecturer at Curtin University",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "Before his election in 2008, Porter was working as a lecturer at the University of Western Australia.",
+          "source_span": "Before his election in 2008, Porter was working as a lecturer at Curtin University and the University of Western Australia",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "Before his election in 2008, Porter was retaining, part-time, his position as senior prosecutor at the DPP.",
+          "source_span": "Before his election in 2008, Porter was working as a lecturer at Curtin University and the University of Western Australia as well as retaining, part-time, his position as senior prosecutor at the DPP",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"Before his election in 2008, Porter was working as a lecturer at Curtin University.\",\n      \"source_span\": \"Before his election in 2008, Porter was working as a lecturer at Curtin University\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"Before his election in 2008, Porter was working as a lecturer at the University of Western Australia.\",\n      \"source_span\": \"Before his election in 2008, Porter was working as a lecturer at Curtin University and the University of Western Australia\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"Before his election in 2008, Porter was retaining, part-time, his position as senior prosecutor at the DPP.\",\n      \"source_span\": \"Before his election in 2008, Porter was working as a lecturer at Curtin University and the University of Western Australia as well as retaining, part-time, his position as senior prosecutor at the DPP\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 130,
+      "completion_tokens": 12793,
+      "total_tokens": 12923,
+      "cost": 0.0089811,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0089811,
+        "upstream_inference_prompt_cost": 2.6e-05,
+        "upstream_inference_completions_cost": 0.0089551
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 12484,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795859791-FheK6XfPjhw8OmsnuNgF",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 52.468,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

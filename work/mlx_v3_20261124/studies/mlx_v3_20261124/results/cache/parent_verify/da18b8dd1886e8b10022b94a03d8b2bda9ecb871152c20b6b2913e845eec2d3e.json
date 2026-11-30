@@ -1,0 +1,134 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_openrouter_dev349",
+    "condition": "J6",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04076"
+  },
+  "cache_key_hash": "da18b8dd1886e8b10022b94a03d8b2bda9ecb871152c20b6b2913e845eec2d3e",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        120,
+        135
+      ],
+      "label": "not_supported",
+      "rationale": "The parent claim requires 2015, second place, and $9 million earnings for the same person. Evidence [120] mentions a second-place ranking with $9.2 million, not $9 million, and does not specify 2015. Evidence [135] refers to ranking second 'last year' with $20 million this year, not 2015 or $9 million. Thus the supplied evidence does not establish the claim."
+    },
+    "raw": "{\n  \"evidence_ids\": [120, 135],\n  \"label\": \"not_supported\",\n  \"rationale\": \"The parent claim requires 2015, second place, and $9 million earnings for the same person. Evidence [120] mentions a second-place ranking with $9.2 million, not $9 million, and does not specify 2015. Evidence [135] refers to ranking second 'last year' with $20 million this year, not 2015 or $9 million. Thus the supplied evidence does not establish the claim.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 733,
+      "completion_tokens": 3941,
+      "total_tokens": 4674,
+      "cost": 0.00270092,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00270092,
+        "upstream_inference_prompt_cost": 0.00013927,
+        "upstream_inference_completions_cost": 0.00256165
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3824,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795732421-fopE9hIIVQw7nAgnVFQw",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 12.469,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            120,
+            135
+          ],
+          "label": "not_supported",
+          "rationale": "The parent claim requires 2015, second place, and $9 million earnings for the same person. Evidence [120] mentions a second-place ranking with $9.2 million, not $9 million, and does not specify 2015. Evidence [135] refers to ranking second 'last year' with $20 million this year, not 2015 or $9 million. Thus the supplied evidence does not establish the claim."
+        },
+        "raw": "{\n  \"evidence_ids\": [120, 135],\n  \"label\": \"not_supported\",\n  \"rationale\": \"The parent claim requires 2015, second place, and $9 million earnings for the same person. Evidence [120] mentions a second-place ranking with $9.2 million, not $9 million, and does not specify 2015. Evidence [135] refers to ranking second 'last year' with $20 million this year, not 2015 or $9 million. Thus the supplied evidence does not establish the claim.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 733,
+          "completion_tokens": 3941,
+          "total_tokens": 4674,
+          "cost": 0.00270092,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00270092,
+            "upstream_inference_prompt_cost": 0.00013927,
+            "upstream_inference_completions_cost": 0.00256165
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3824,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795732421-fopE9hIIVQw7nAgnVFQw",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 12.469,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    108,
+    110,
+    120,
+    128,
+    129,
+    134,
+    135,
+    142
+  ]
+}

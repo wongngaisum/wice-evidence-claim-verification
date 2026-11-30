@@ -1,0 +1,118 @@
+{
+  "cache_key": {
+    "experiment_id": "L3_openrouter_dev349",
+    "condition": "L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01153"
+  },
+  "cache_key_hash": "2b534c0b92a239e3a8f28f86bb478d783ede09f1732916668b19ab64e3b3c29d",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        9,
+        18
+      ],
+      "rationale": "Evidence [9] states that Larysa Kondracki's The Whistleblower received six nominations, and [18] tags it with the Genie Awards, so the six-Genie-nomination part is supported. However, the evidence does not establish that it was her debut feature, that it was released in 2011, that the awards were the 32nd Genie Awards, or that its nominations included Best Picture and Best Director.",
+      "audit": [
+        {
+          "component": "The Whistleblower is Larysa Kondracki's film",
+          "status": "supported",
+          "evidence_ids": [
+            9,
+            18
+          ]
+        },
+        {
+          "component": "received six Genie nominations",
+          "status": "supported",
+          "evidence_ids": [
+            9
+          ]
+        },
+        {
+          "component": "at the 32nd Genie Awards",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "released in 2011",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "debut feature film",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "including Best Picture and Best Director",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [9, 18], \"rationale\": \"Evidence [9] states that Larysa Kondracki's The Whistleblower received six nominations, and [18] tags it with the Genie Awards, so the six-Genie-nomination part is supported. However, the evidence does not establish that it was her debut feature, that it was released in 2011, that the awards were the 32nd Genie Awards, or that its nominations included Best Picture and Best Director.\", \"audit\": [{\"component\": \"The Whistleblower is Larysa Kondracki's film\", \"status\": \"supported\", \"evidence_ids\": [9, 18]}, {\"component\": \"received six Genie nominations\", \"status\": \"supported\", \"evidence_ids\": [9]}, {\"component\": \"at the 32nd Genie Awards\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"released in 2011\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"debut feature film\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"including Best Picture and Best Director\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 761,
+      "completion_tokens": 2488,
+      "total_tokens": 3249,
+      "cost": 0.0032139,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0032139,
+        "upstream_inference_prompt_cost": 0.0002283,
+        "upstream_inference_completions_cost": 0.0029856
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2207,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795532540-fVZBpMpUB2Q4WCEoy0Po",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.914,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    17,
+    18,
+    19,
+    6,
+    7,
+    8,
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+  ]
+}

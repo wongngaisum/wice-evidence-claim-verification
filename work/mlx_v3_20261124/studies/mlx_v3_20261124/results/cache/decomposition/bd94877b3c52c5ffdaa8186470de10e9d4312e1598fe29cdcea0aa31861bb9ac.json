@@ -1,0 +1,81 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00316"
+  },
+  "cache_key_hash": "bd94877b3c52c5ffdaa8186470de10e9d4312e1598fe29cdcea0aa31861bb9ac",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Edward B. Giller was married to his wife for 69 years.",
+        "source_span": "He was married to his wife ... for 69 years",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": false,
+        "context_anchor": "Edward B. Giller"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Edward B. Giller was married to his wife for 69 years.",
+          "source_span": "He was married to his wife ... for 69 years",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": false,
+          "context_anchor": "Edward B. Giller"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"Edward B. Giller was married to his wife for 69 years.\"\n    , \"source_span\": \"He was married to his wife ... for 69 years\"\n    , \"entities_resolved\": true\n    , \"logical_relation\": \"TEMPORAL\"\n    , \"unresolved_reference\": false\n    , \"context_anchor\": \"Edward B. Giller\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 219,
+      "completion_tokens": 7773,
+      "total_tokens": 7992,
+      "cost": 0.00375732,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00375732,
+        "upstream_inference_prompt_cost": 2.628e-05,
+        "upstream_inference_completions_cost": 0.00373104
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7661,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795614466-5CjAG3BGYDfFWhgZ69aZ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 206.366,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

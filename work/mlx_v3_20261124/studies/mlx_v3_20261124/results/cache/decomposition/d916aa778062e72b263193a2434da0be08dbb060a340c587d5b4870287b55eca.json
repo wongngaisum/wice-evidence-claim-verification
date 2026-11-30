@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train37559"
+  },
+  "cache_key_hash": "d916aa778062e72b263193a2434da0be08dbb060a340c587d5b4870287b55eca",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The Royal Mint also attracts tourists to Llantrisant to The Royal Mint Experience and the Royal Mint Museum.",
+        "source_span": "The Royal Mint also attracts tourists to Llantrisant to The Royal Mint Experience and the Royal Mint Museum",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "The Royal Mint Museum runs events and exhibitions around topics of interest.",
+        "source_span": "the Royal Mint Museum which runs events and exhibitions around topics of interest",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The Royal Mint also attracts tourists to Llantrisant to The Royal Mint Experience and the Royal Mint Museum.",
+          "source_span": "The Royal Mint also attracts tourists to Llantrisant to The Royal Mint Experience and the Royal Mint Museum",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "The Royal Mint Museum runs events and exhibitions around topics of interest.",
+          "source_span": "the Royal Mint Museum which runs events and exhibitions around topics of interest",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \t\"1\",\n      \"text\": \"The Royal Mint also attracts tourists to Llantrisant to The Royal Mint Experience and the Royal Mint Museum.\",\n      \"source_span\": \"The Royal Mint also attracts tourists to Llantrisant to The Royal Mint Experience and the Royal Mint Museum\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"The Royal Mint Museum runs events and exhibitions around topics of interest.\",\n      \"source_span\": \"the Royal Mint Museum which runs events and exhibitions around topics of interest\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 119,
+      "completion_tokens": 14790,
+      "total_tokens": 14909,
+      "cost": 0.008886257,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.008886257,
+        "upstream_inference_prompt_cost": 1.2257e-05,
+        "upstream_inference_completions_cost": 0.008874
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 14600,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795859466-IQqy17nS03HUSUPUBs6c",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 65.301,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

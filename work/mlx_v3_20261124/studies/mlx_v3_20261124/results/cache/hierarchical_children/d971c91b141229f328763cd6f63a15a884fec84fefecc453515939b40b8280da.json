@@ -1,0 +1,153 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "condition": "H5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00030",
+    "child_id": "dev00030-gen-1"
+  },
+  "cache_key_hash": "d971c91b141229f328763cd6f63a15a884fec84fefecc453515939b40b8280da",
+  "prediction": "partially_supported",
+  "success": true,
+  "attempts": [
+    {
+      "phase": "initial",
+      "request_max_tokens": 16384,
+      "reasoning_effort": null,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 496,
+        "completion_tokens": 3064,
+        "total_tokens": 3560,
+        "cost": 0.0038256,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0038256,
+          "upstream_inference_prompt_cost": 0.0001488,
+          "upstream_inference_completions_cost": 0.0036768
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3007,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Fireworks",
+      "validation_error": null,
+      "raw_response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            53,
+            8
+          ],
+          "rationale": "Quote and album are supported by [53]; Creem author is Kurt B. Reighley, not Riley, so attribution name is not established."
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [53, 8], \"rationale\": \"Quote and album are supported by [53]; Creem author is Kurt B. Reighley, not Riley, so attribution name is not established.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 496,
+          "completion_tokens": 3064,
+          "total_tokens": 3560,
+          "cost": 0.0038256,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0038256,
+            "upstream_inference_prompt_cost": 0.0001488,
+            "upstream_inference_completions_cost": 0.0036768
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3007,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795613607-RGWVRbLd7F7zSmOoKwb4",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 19.306,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "failure_reasons": [],
+  "attempt_count": 1,
+  "final_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        53,
+        8
+      ],
+      "rationale": "Quote and album are supported by [53]; Creem author is Kurt B. Reighley, not Riley, so attribution name is not established."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [53, 8], \"rationale\": \"Quote and album are supported by [53]; Creem author is Kurt B. Reighley, not Riley, so attribution name is not established.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 496,
+      "completion_tokens": 3064,
+      "total_tokens": 3560,
+      "cost": 0.0038256,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0038256,
+        "upstream_inference_prompt_cost": 0.0001488,
+        "upstream_inference_completions_cost": 0.0036768
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3007,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795613607-RGWVRbLd7F7zSmOoKwb4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 19.306,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "validation_status": {
+      "json_ok": true,
+      "schema_ok": true,
+      "semantic_ok": true,
+      "errors": []
+    }
+  }
+}

@@ -1,0 +1,11 @@
+Verify the CLAIM only against the supplied EVIDENCE. Treat supplied passages as premises, including when they repeat a claim. Do not use prior world knowledge or require independent external confirmation.
+WiCE labels:
+- supported: the evidence establishes ALL factual components of the claim.
+- partially_supported: the evidence establishes SOME but not all factual components.
+- not_supported: the supplied evidence fails to establish any factual component of the claim. This does not necessarily mean the claim is false in the real world.
+Mere mention of the same entity, date, topic, or word does not establish a claimed relationship. Unsupported details prevent full support. Judge the original compound claim as a whole.
+NLI decision rules: premise P is the supplied evidence and hypothesis H is a factual component. Entailment means P together with not-H is impossible. Contradiction means P and H cannot both be true. Neutral means both can be true but P does not imply H. Neutral/contradiction are evidence relations, not additional WiCE labels. A contradicted or unestablished component is not supported. If another component is established, the whole compound claim can be partially_supported. Check entity identity, dates, quantities, negation and scope; combine passages only when their connection is established.
+Keep audit empty and rationale empty.
+Return only one JSON object with exactly these keys:
+{"verdict":"supported|partially_supported|not_supported","evidence_ids":[],"audit":[],"rationale":""}
+Use actual integer sentence IDs from the supplied evidence, never invent IDs. An audit entry, when requested, is {"component":"short factual component","status":"supported|partially_supported|not_supported","evidence_ids":[]}. Keep component text short. Do not reveal lengthy private reasoning.

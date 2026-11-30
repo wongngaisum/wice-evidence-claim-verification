@@ -1,0 +1,153 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev03013"
+  },
+  "cache_key_hash": "c34970bb23a00d96fe10b1f54f9e347b9a4cf177664d2bac2eb04a2ac5c91c86",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        31
+      ],
+      "rationale": "Both child subclaims are directly supported by the provided evidence. The first subclaim ('She began singing at a young age') is supported by the rationale referencing evidence that she 'discovered her voice at a young age,' which aligns with the claim's factual content. The second subclaim ('She learned guitar in her teenage years') is explicitly supported by evidence 31, which directly states she learned guitar in her teenage years. Together, these cover all factual components of the parent claim without omission or contradiction.",
+      "audit": [
+        {
+          "component": "She began singing at a young age.",
+          "status": "supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "She learned guitar in her teenage years.",
+          "status": "supported",
+          "evidence_ids": [
+            31
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [31], \"rationale\": \"Both child subclaims are directly supported by the provided evidence. The first subclaim ('She began singing at a young age') is supported by the rationale referencing evidence that she 'discovered her voice at a young age,' which aligns with the claim's factual content. The second subclaim ('She learned guitar in her teenage years') is explicitly supported by evidence 31, which directly states she learned guitar in her teenage years. Together, these cover all factual components of the parent claim without omission or contradiction.\", \"audit\": [{\"component\": \"She began singing at a young age.\", \"status\": \"supported\", \"evidence_ids\": []}, {\"component\": \"She learned guitar in her teenage years.\", \"status\": \"supported\", \"evidence_ids\": [31]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 340,
+      "completion_tokens": 183,
+      "total_tokens": 523,
+      "cost": 0.000152526,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000152526,
+        "upstream_inference_prompt_cost": 3.1746e-05,
+        "upstream_inference_completions_cost": 0.00012078
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738118-MUbYO8QBm8ULU8rsNnaQ",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 1.531,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            31
+          ],
+          "rationale": "Both child subclaims are directly supported by the provided evidence. The first subclaim ('She began singing at a young age') is supported by the rationale referencing evidence that she 'discovered her voice at a young age,' which aligns with the claim's factual content. The second subclaim ('She learned guitar in her teenage years') is explicitly supported by evidence 31, which directly states she learned guitar in her teenage years. Together, these cover all factual components of the parent claim without omission or contradiction.",
+          "audit": [
+            {
+              "component": "She began singing at a young age.",
+              "status": "supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "She learned guitar in her teenage years.",
+              "status": "supported",
+              "evidence_ids": [
+                31
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"supported\", \"evidence_ids\": [31], \"rationale\": \"Both child subclaims are directly supported by the provided evidence. The first subclaim ('She began singing at a young age') is supported by the rationale referencing evidence that she 'discovered her voice at a young age,' which aligns with the claim's factual content. The second subclaim ('She learned guitar in her teenage years') is explicitly supported by evidence 31, which directly states she learned guitar in her teenage years. Together, these cover all factual components of the parent claim without omission or contradiction.\", \"audit\": [{\"component\": \"She began singing at a young age.\", \"status\": \"supported\", \"evidence_ids\": []}, {\"component\": \"She learned guitar in her teenage years.\", \"status\": \"supported\", \"evidence_ids\": [31]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 340,
+          "completion_tokens": 183,
+          "total_tokens": 523,
+          "cost": 0.000152526,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000152526,
+            "upstream_inference_prompt_cost": 3.1746e-05,
+            "upstream_inference_completions_cost": 0.00012078
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738118-MUbYO8QBm8ULU8rsNnaQ",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 1.531,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    31
+  ]
+}

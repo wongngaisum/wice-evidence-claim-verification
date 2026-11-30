@@ -1,0 +1,110 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00617"
+  },
+  "cache_key_hash": "ceb1d56d754a4be2e51afc0b4892c2b1bc33a885b03cfc4498f3a02554a3381a",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "\"Boss\"",
+        "entities_resolved": false,
+        "id": "subclaim_1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "\"Boss\" is a dance-pop, hip hop and R&B song.",
+        "text": "\"Boss\" is a dance-pop song."
+      },
+      {
+        "context_anchor": "\"Boss\"",
+        "entities_resolved": false,
+        "id": "subclaim_2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "\"Boss\" is a dance-pop, hip hop and R&B song.",
+        "text": "\"Boss\" is a hip hop song."
+      },
+      {
+        "context_anchor": "\"Boss\"",
+        "entities_resolved": false,
+        "id": "subclaim_3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "\"Boss\" is a dance-pop, hip hop and R&B song.",
+        "text": "\"Boss\" is an R&B song."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "\"Boss\"",
+          "entities_resolved": false,
+          "id": "subclaim_1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "\"Boss\" is a dance-pop, hip hop and R&B song.",
+          "text": "\"Boss\" is a dance-pop song."
+        },
+        {
+          "context_anchor": "\"Boss\"",
+          "entities_resolved": false,
+          "id": "subclaim_2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "\"Boss\" is a dance-pop, hip hop and R&B song.",
+          "text": "\"Boss\" is a hip hop song."
+        },
+        {
+          "context_anchor": "\"Boss\"",
+          "entities_resolved": false,
+          "id": "subclaim_3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "\"Boss\" is a dance-pop, hip hop and R&B song.",
+          "text": "\"Boss\" is an R&B song."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"\\\"Boss\\\"\",\n      \"entities_resolved\": false,\n      \"id\":  \"subclaim_1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"\\\"Boss\\\" is a dance-pop, hip hop and R&B song.\",\n      \"text\": \"\\\"Boss\\\" is a dance-pop song.\"\n    },\n    {\n      \"context_anchor\": \"\\\"Boss\\\"\",\n      \"entities_resolved\": false,\n      \"id\": \"subclaim_2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"\\\"Boss\\\" is a dance-pop, hip hop and R&B song.\",\n      \"text\": \"\\\"Boss\\\" is a hip hop song.\"\n    },\n    {\n      \"context_anchor\": \"\\\"Boss\\\"\",\n      \"entities_resolved\": false,\n      \"id\": \"subclaim_3\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"\\\"Boss\\\" is a dance-pop, hip hop and R&B song.\",\n      \"text\": \"\\\"Boss\\\" is an R&B song.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 104,
+      "completion_tokens": 3594,
+      "total_tokens": 3698,
+      "cost": 0.002043102,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002043102,
+        "upstream_inference_prompt_cost": 5.304e-06,
+        "upstream_inference_completions_cost": 0.002037798
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3322,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795581046-et8AW4nE73NxBTw8JYYS",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.056,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

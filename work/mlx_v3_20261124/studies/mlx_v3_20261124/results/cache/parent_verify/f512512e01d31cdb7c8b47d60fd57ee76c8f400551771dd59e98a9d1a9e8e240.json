@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04119"
+  },
+  "cache_key_hash": "f512512e01d31cdb7c8b47d60fd57ee76c8f400551771dd59e98a9d1a9e8e240",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        5,
+        7,
+        17
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence establishes that Michelle Collins launched/joined a daily SiriusXM show and that the show is named \"The Michelle Collins Show,\" but it does not provide the year 2018. Therefore, the claim is only partially supported by the supplied evidence."
+    },
+    "raw": "{\n  \"evidence_ids\": [5, 7, 17],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The evidence establishes that Michelle Collins launched/joined a daily SiriusXM show and that the show is named \\\"The Michelle Collins Show,\\\" but it does not provide the year 2018. Therefore, the claim is only partially supported by the supplied evidence.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 462,
+      "completion_tokens": 471,
+      "total_tokens": 933,
+      "cost": 0.000286395,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000286395,
+        "upstream_inference_prompt_cost": 1.9338e-05,
+        "upstream_inference_completions_cost": 0.000267057
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 387,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733510-BesxJqT04DuBcsH4l0ZG",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.094,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            5,
+            7,
+            17
+          ],
+          "label": "partially_supported",
+          "rationale": "The evidence establishes that Michelle Collins launched/joined a daily SiriusXM show and that the show is named \"The Michelle Collins Show,\" but it does not provide the year 2018. Therefore, the claim is only partially supported by the supplied evidence."
+        },
+        "raw": "{\n  \"evidence_ids\": [5, 7, 17],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The evidence establishes that Michelle Collins launched/joined a daily SiriusXM show and that the show is named \\\"The Michelle Collins Show,\\\" but it does not provide the year 2018. Therefore, the claim is only partially supported by the supplied evidence.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 462,
+          "completion_tokens": 471,
+          "total_tokens": 933,
+          "cost": 0.000286395,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000286395,
+            "upstream_inference_prompt_cost": 1.9338e-05,
+            "upstream_inference_completions_cost": 0.000267057
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 387,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795733510-BesxJqT04DuBcsH4l0ZG",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.094,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    5,
+    7,
+    17
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_L3_openrouter_dev349",
+    "condition": "J3_L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01904"
+  },
+  "cache_key_hash": "9c00378d46dded64294169fa153cd5d7a35f215ffb568ed9b169c7dfb7f9e702",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        76,
+        636,
+        637,
+        641
+      ],
+      "rationale": "The supplied evidence supports only part of the claim: [76] explicitly connects the film's quest/search theme to Alice's Adventures in Wonderland, and [636]-[637] and [641] indicate an Alice in Wonderland theme was discussed and echoed in The Matrix. However, no shown evidence establishes references to the White Rabbit, the Rabbit Hole, mirrors, or Through the Looking-Glass.",
+      "audit": [
+        {
+          "component": "references to the White Rabbit",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "references to the Rabbit Hole",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "references to mirrors",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "references to Lewis Carroll's Alice's Adventures in Wonderland and Through the Looking-Glass",
+          "status": "partially_supported",
+          "evidence_ids": [
+            76,
+            636,
+            637,
+            641
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [76, 636, 637, 641], \"rationale\": \"The supplied evidence supports only part of the claim: [76] explicitly connects the film's quest/search theme to Alice's Adventures in Wonderland, and [636]-[637] and [641] indicate an Alice in Wonderland theme was discussed and echoed in The Matrix. However, no shown evidence establishes references to the White Rabbit, the Rabbit Hole, mirrors, or Through the Looking-Glass.\", \"audit\": [{\"component\": \"references to the White Rabbit\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"references to the Rabbit Hole\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"references to mirrors\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"references to Lewis Carroll's Alice's Adventures in Wonderland and Through the Looking-Glass\", \"status\": \"partially_supported\", \"evidence_ids\": [76, 636, 637, 641]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1000,
+      "completion_tokens": 1239,
+      "total_tokens": 2239,
+      "cost": 0.00142944,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00142944,
+        "upstream_inference_prompt_cost": 0.00024,
+        "upstream_inference_completions_cost": 0.00118944
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1004,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Nebius",
+    "endpoint_id": "gen-1795735000-fI4VJuw2QkXLcCrIDa38",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.778,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            76,
+            636,
+            637,
+            641
+          ],
+          "rationale": "The supplied evidence supports only part of the claim: [76] explicitly connects the film's quest/search theme to Alice's Adventures in Wonderland, and [636]-[637] and [641] indicate an Alice in Wonderland theme was discussed and echoed in The Matrix. However, no shown evidence establishes references to the White Rabbit, the Rabbit Hole, mirrors, or Through the Looking-Glass.",
+          "audit": [
+            {
+              "component": "references to the White Rabbit",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "references to the Rabbit Hole",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "references to mirrors",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "references to Lewis Carroll's Alice's Adventures in Wonderland and Through the Looking-Glass",
+              "status": "partially_supported",
+              "evidence_ids": [
+                76,
+                636,
+                637,
+                641
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [76, 636, 637, 641], \"rationale\": \"The supplied evidence supports only part of the claim: [76] explicitly connects the film's quest/search theme to Alice's Adventures in Wonderland, and [636]-[637] and [641] indicate an Alice in Wonderland theme was discussed and echoed in The Matrix. However, no shown evidence establishes references to the White Rabbit, the Rabbit Hole, mirrors, or Through the Looking-Glass.\", \"audit\": [{\"component\": \"references to the White Rabbit\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"references to the Rabbit Hole\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"references to mirrors\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"references to Lewis Carroll's Alice's Adventures in Wonderland and Through the Looking-Glass\", \"status\": \"partially_supported\", \"evidence_ids\": [76, 636, 637, 641]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 1000,
+          "completion_tokens": 1239,
+          "total_tokens": 2239,
+          "cost": 0.00142944,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00142944,
+            "upstream_inference_prompt_cost": 0.00024,
+            "upstream_inference_completions_cost": 0.00118944
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1004,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Nebius",
+        "endpoint_id": "gen-1795735000-fI4VJuw2QkXLcCrIDa38",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.778,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    635,
+    636,
+    637,
+    75,
+    76,
+    77,
+    202,
+    203,
+    204,
+    78,
+    640,
+    641,
+    642
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train20933"
+  },
+  "cache_key_hash": "4707c0b76c29cf91e8abf1439ccf85808657d58536e9fe33401a3292d2b997cf",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The SAS student body is made up of over 60 nationalities.",
+        "source_span": "The SAS student body is made up of over 60 nationalities",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "2",
+        "text": "Over half of the students of the SAS student body are United States citizens.",
+        "source_span": "over half of the students being United States citizens",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The SAS student body is made up of over 60 nationalities.",
+          "source_span": "The SAS student body is made up of over 60 nationalities",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "2",
+          "text": "Over half of the students of the SAS student body are United States citizens.",
+          "source_span": "over half of the students being United States citizens",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"The SAS student body is made up of over 60 nationalities.\",\n      \"source_span\": \"The SAS student body is made up of over 60 nationalities\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"Over half of the students of the SAS student body are United States citizens.\",\n      \"source_span\": \"over half of the students being United States citizens\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 113,
+      "completion_tokens": 5111,
+      "total_tokens": 5224,
+      "cost": 0.0036003,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0036003,
+        "upstream_inference_prompt_cost": 2.26e-05,
+        "upstream_inference_completions_cost": 0.0035777
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4953,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795858931-cDVJ2LWYC5oelPmxr8hI",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 22.914,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

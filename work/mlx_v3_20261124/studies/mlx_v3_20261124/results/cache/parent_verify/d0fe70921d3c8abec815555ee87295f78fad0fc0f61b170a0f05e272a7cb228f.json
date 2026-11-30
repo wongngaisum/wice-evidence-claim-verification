@@ -1,0 +1,171 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev01021"
+  },
+  "cache_key_hash": "d0fe70921d3c8abec815555ee87295f78fad0fc0f61b170a0f05e272a7cb228f",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        75
+      ],
+      "rationale": "The parent claim asserts three factual components: (1) production by Vinton Studios, (2) use of their claymation technique, and (3) character designs by Michael Brunsfeld. The provided evidence [75] only mentions Will Vinton as the stop-motion director of 'Speed Demon' without linking him to Vinton Studios, claymation production of the commercials, or Michael Brunsfeld's involvement in character design. None of the child subclaims are supported by the cited evidence, as each requires specific attributions (e.g., studio production, technique, or designer) that are absent from the evidence.",
+      "audit": [
+        {
+          "component": "The commercials were produced by Vinton Studios.",
+          "status": "not_supported",
+          "evidence_ids": [
+            75
+          ]
+        },
+        {
+          "component": "The commercials were produced using Vinton Studios' claymation technique.",
+          "status": "not_supported",
+          "evidence_ids": [
+            75
+          ]
+        },
+        {
+          "component": "The commercials had character designs by Michael Brunsfeld.",
+          "status": "not_supported",
+          "evidence_ids": [
+            75
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [75], \"rationale\": \"The parent claim asserts three factual components: (1) production by Vinton Studios, (2) use of their claymation technique, and (3) character designs by Michael Brunsfeld. The provided evidence [75] only mentions Will Vinton as the stop-motion director of 'Speed Demon' without linking him to Vinton Studios, claymation production of the commercials, or Michael Brunsfeld's involvement in character design. None of the child subclaims are supported by the cited evidence, as each requires specific attributions (e.g., studio production, technique, or designer) that are absent from the evidence.\", \"audit\": [{\"component\": \"The commercials were produced by Vinton Studios.\", \"status\": \"not_supported\", \"evidence_ids\": [75]}, {\"component\": \"The commercials were produced using Vinton Studios' claymation technique.\", \"status\": \"not_supported\", \"evidence_ids\": [75]}, {\"component\": \"The commercials had character designs by Michael Brunsfeld.\", \"status\": \"not_supported\", \"evidence_ids\": [75]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 448,
+      "completion_tokens": 256,
+      "total_tokens": 704,
+      "cost": 0.00019866,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00019866,
+        "upstream_inference_prompt_cost": 4.506e-05,
+        "upstream_inference_completions_cost": 0.0001536
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738093-Rbj28V58aNTF4kTO8IYY",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 1.981,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            75
+          ],
+          "rationale": "The parent claim asserts three factual components: (1) production by Vinton Studios, (2) use of their claymation technique, and (3) character designs by Michael Brunsfeld. The provided evidence [75] only mentions Will Vinton as the stop-motion director of 'Speed Demon' without linking him to Vinton Studios, claymation production of the commercials, or Michael Brunsfeld's involvement in character design. None of the child subclaims are supported by the cited evidence, as each requires specific attributions (e.g., studio production, technique, or designer) that are absent from the evidence.",
+          "audit": [
+            {
+              "component": "The commercials were produced by Vinton Studios.",
+              "status": "not_supported",
+              "evidence_ids": [
+                75
+              ]
+            },
+            {
+              "component": "The commercials were produced using Vinton Studios' claymation technique.",
+              "status": "not_supported",
+              "evidence_ids": [
+                75
+              ]
+            },
+            {
+              "component": "The commercials had character designs by Michael Brunsfeld.",
+              "status": "not_supported",
+              "evidence_ids": [
+                75
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [75], \"rationale\": \"The parent claim asserts three factual components: (1) production by Vinton Studios, (2) use of their claymation technique, and (3) character designs by Michael Brunsfeld. The provided evidence [75] only mentions Will Vinton as the stop-motion director of 'Speed Demon' without linking him to Vinton Studios, claymation production of the commercials, or Michael Brunsfeld's involvement in character design. None of the child subclaims are supported by the cited evidence, as each requires specific attributions (e.g., studio production, technique, or designer) that are absent from the evidence.\", \"audit\": [{\"component\": \"The commercials were produced by Vinton Studios.\", \"status\": \"not_supported\", \"evidence_ids\": [75]}, {\"component\": \"The commercials were produced using Vinton Studios' claymation technique.\", \"status\": \"not_supported\", \"evidence_ids\": [75]}, {\"component\": \"The commercials had character designs by Michael Brunsfeld.\", \"status\": \"not_supported\", \"evidence_ids\": [75]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 448,
+          "completion_tokens": 256,
+          "total_tokens": 704,
+          "cost": 0.00019866,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00019866,
+            "upstream_inference_prompt_cost": 4.506e-05,
+            "upstream_inference_completions_cost": 0.0001536
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738093-Rbj28V58aNTF4kTO8IYY",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 1.981,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    75
+  ]
+}

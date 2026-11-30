@@ -1,0 +1,129 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_parent_top5_openrouter_dev349",
+    "condition": "J3_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03207"
+  },
+  "cache_key_hash": "68befd220eac35f8767815af4c8e95684692167301f7d8d2e7fefa44202799f7",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        6
+      ],
+      "rationale": "Evidence [6] directly states that the Blanda Station is an underground plant located approximately 230 meters under ground, which establishes both factual components of the parent claim."
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [6], \"rationale\": \"Evidence [6] directly states that the Blanda Station is an underground plant located approximately 230 meters under ground, which establishes both factual components of the parent claim.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 469,
+      "completion_tokens": 233,
+      "total_tokens": 702,
+      "cost": 0.000245235,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000245235,
+        "upstream_inference_prompt_cost": 9.1455e-05,
+        "upstream_inference_completions_cost": 0.00015378
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 179,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795734181-x0XQus15Vh6287HjZeEY",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 1.49,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            6
+          ],
+          "rationale": "Evidence [6] directly states that the Blanda Station is an underground plant located approximately 230 meters under ground, which establishes both factual components of the parent claim."
+        },
+        "raw": "{\"label\": \"supported\", \"evidence_ids\": [6], \"rationale\": \"Evidence [6] directly states that the Blanda Station is an underground plant located approximately 230 meters under ground, which establishes both factual components of the parent claim.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 469,
+          "completion_tokens": 233,
+          "total_tokens": 702,
+          "cost": 0.000245235,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000245235,
+            "upstream_inference_prompt_cost": 9.1455e-05,
+            "upstream_inference_completions_cost": 0.00015378
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 179,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795734181-x0XQus15Vh6287HjZeEY",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 1.49,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    6,
+    4,
+    20,
+    8,
+    2
+  ]
+}

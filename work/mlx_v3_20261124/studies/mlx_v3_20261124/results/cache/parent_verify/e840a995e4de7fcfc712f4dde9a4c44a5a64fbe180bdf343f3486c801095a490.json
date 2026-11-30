@@ -1,0 +1,93 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02466"
+  },
+  "cache_key_hash": "e840a995e4de7fcfc712f4dde9a4c44a5a64fbe180bdf343f3486c801095a490",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        9,
+        12,
+        13,
+        11
+      ],
+      "rationale": "The evidence supports the Sarah Palin portion: it identifies her as a former Alaska governor and 2008 GOP vice presidential nominee, and says her tweet mentioning Murkowski was widely viewed as a thinly veiled threat to challenge Murkowski in 2022. However, the shown evidence contains no mention of Laura Ingraham or any indication that she is considering a primary challenge to Murkowski. Thus, only part of the claim is established by the supplied evidence.",
+      "audit": [
+        {
+          "component": "Sarah Palin is a former governor and vice presidential nominee considering a primary challenge to Murkowski",
+          "status": "supported",
+          "evidence_ids": [
+            9,
+            12,
+            13,
+            11
+          ]
+        },
+        {
+          "component": "Laura Ingraham is considering a primary challenge to Murkowski",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[9,12,13,11],\"rationale\":\"The evidence supports the Sarah Palin portion: it identifies her as a former Alaska governor and 2008 GOP vice presidential nominee, and says her tweet mentioning Murkowski was widely viewed as a thinly veiled threat to challenge Murkowski in 2022. However, the shown evidence contains no mention of Laura Ingraham or any indication that she is considering a primary challenge to Murkowski. Thus, only part of the claim is established by the supplied evidence.\",\"audit\":[{\"component\":\"Sarah Palin is a former governor and vice presidential nominee considering a primary challenge to Murkowski\",\"status\":\"supported\",\"evidence_ids\":[9,12,13,11]},{\"component\":\"Laura Ingraham is considering a primary challenge to Murkowski\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 532,
+      "completion_tokens": 1142,
+      "total_tokens": 1674,
+      "cost": 0.001454992,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001454992,
+        "upstream_inference_prompt_cost": 8.4592e-05,
+        "upstream_inference_completions_cost": 0.0013704
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 957,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795538241-FmIb3BweWEkkfD8l5lwe",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.86,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    9,
+    12,
+    13,
+    11,
+    0
+  ]
+}

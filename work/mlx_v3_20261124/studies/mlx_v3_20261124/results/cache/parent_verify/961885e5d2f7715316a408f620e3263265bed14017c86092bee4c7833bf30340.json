@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_citations_openrouter_dev349",
+    "condition": "J6_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03946"
+  },
+  "cache_key_hash": "961885e5d2f7715316a408f620e3263265bed14017c86092bee4c7833bf30340",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        100,
+        108,
+        109
+      ],
+      "rationale": "Evidence [100] confirms that The New Face of Asian Pacific America was co-published with AsianWeek, but it dates this to 1998 and does not mention a spring 2003 partnership with UCLA’s Asian American studies department. Evidence [109] supports that the book drew heavily on U.S. 2000 Census data, and [108] supports the main title/subject, but the subtitle is not established. Thus some, but not all, factual components of the parent claim are supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[100,108,109],\"rationale\":\"Evidence [100] confirms that The New Face of Asian Pacific America was co-published with AsianWeek, but it dates this to 1998 and does not mention a spring 2003 partnership with UCLA’s Asian American studies department. Evidence [109] supports that the book drew heavily on U.S. 2000 Census data, and [108] supports the main title/subject, but the subtitle is not established. Thus some, but not all, factual components of the parent claim are supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 637,
+      "completion_tokens": 817,
+      "total_tokens": 1454,
+      "cost": 0.00112151,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00112151,
+        "upstream_inference_prompt_cost": 0.00016562,
+        "upstream_inference_completions_cost": 0.00095589
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 692,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Makora",
+    "endpoint_id": "gen-1795733730-JtoMTNesDfFwilSFbRYn",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.82,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            100,
+            108,
+            109
+          ],
+          "rationale": "Evidence [100] confirms that The New Face of Asian Pacific America was co-published with AsianWeek, but it dates this to 1998 and does not mention a spring 2003 partnership with UCLA’s Asian American studies department. Evidence [109] supports that the book drew heavily on U.S. 2000 Census data, and [108] supports the main title/subject, but the subtitle is not established. Thus some, but not all, factual components of the parent claim are supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[100,108,109],\"rationale\":\"Evidence [100] confirms that The New Face of Asian Pacific America was co-published with AsianWeek, but it dates this to 1998 and does not mention a spring 2003 partnership with UCLA’s Asian American studies department. Evidence [109] supports that the book drew heavily on U.S. 2000 Census data, and [108] supports the main title/subject, but the subtitle is not established. Thus some, but not all, factual components of the parent claim are supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 637,
+          "completion_tokens": 817,
+          "total_tokens": 1454,
+          "cost": 0.00112151,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00112151,
+            "upstream_inference_prompt_cost": 0.00016562,
+            "upstream_inference_completions_cost": 0.00095589
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 692,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Makora",
+        "endpoint_id": "gen-1795733730-JtoMTNesDfFwilSFbRYn",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.82,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    100,
+    108,
+    109
+  ]
+}

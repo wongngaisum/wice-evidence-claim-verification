@@ -1,0 +1,98 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03013"
+  },
+  "cache_key_hash": "676a6d92998dbb33081b30413b1d916885111d491013fd214c9df03155fe4955",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Jaira Burns began singing at a young age.",
+        "source_span": "She began singing at a young age",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false,
+        "context_anchor": "Jaira Burns"
+      },
+      {
+        "id": "2",
+        "text": "Jaira Burns learned guitar in her teenage years.",
+        "source_span": "learned guitar in her teenage years",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false,
+        "context_anchor": "Jaira Burns"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Jaira Burns began singing at a young age.",
+          "source_span": "She began singing at a young age",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false,
+          "context_anchor": "Jaira Burns"
+        },
+        {
+          "id": "2",
+          "text": "Jaira Burns learned guitar in her teenage years.",
+          "source_span": "learned guitar in her teenage years",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false,
+          "context_anchor": "Jaira Burns"
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"1\", \"text\": \"Jaira Burns began singing at a young age.\", \"source_span\": \"She began singing at a young age\", \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\", \"unresolved_reference\": false, \"context_anchor\": \"Jaira Burns\" }, { \"id\": \"2\", \"text\": \"Jaira Burns learned guitar in her teenage years.\", \"source_span\": \"learned guitar in her teenage years\", \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\", \"unresolved_reference\": false, \"context_anchor\": \"Jaira Burns\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 154,
+      "completion_tokens": 2392,
+      "total_tokens": 2546,
+      "cost": 0.001451062,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001451062,
+        "upstream_inference_prompt_cost": 1.5862e-05,
+        "upstream_inference_completions_cost": 0.0014352
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2235,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795623180-LBsqfaelQqriVRKusSmZ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.313,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

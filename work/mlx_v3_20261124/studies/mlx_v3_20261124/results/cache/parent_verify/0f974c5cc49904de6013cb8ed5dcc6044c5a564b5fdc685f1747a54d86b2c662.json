@@ -1,0 +1,75 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02670"
+  },
+  "cache_key_hash": "0f974c5cc49904de6013cb8ed5dcc6044c5a564b5fdc685f1747a54d86b2c662",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        30,
+        31,
+        29
+      ],
+      "rationale": "Evidence [30] supports high speed, and [31] supports tight maneuvering reminiscent of a fighter jet, but [31] attributes that impression to observers, not controllers. [29] shows controllers noticed a fast-moving unauthorized craft, but not that they initially thought it was a military fighter. Thus some factual elements are supported, but the full claim is not."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [30, 31, 29], \"rationale\": \"Evidence [30] supports high speed, and [31] supports tight maneuvering reminiscent of a fighter jet, but [31] attributes that impression to observers, not controllers. [29] shows controllers noticed a fast-moving unauthorized craft, but not that they initially thought it was a military fighter. Thus some factual elements are supported, but the full claim is not.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 350,
+      "completion_tokens": 948,
+      "total_tokens": 1298,
+      "cost": 0.00049704,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00049704,
+        "upstream_inference_prompt_cost": 4.2e-05,
+        "upstream_inference_completions_cost": 0.00045504
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 845,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795538417-e9gYm7v8Uk2ZSNEyqnx1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.917,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    30,
+    31,
+    27,
+    29,
+    63
+  ]
+}

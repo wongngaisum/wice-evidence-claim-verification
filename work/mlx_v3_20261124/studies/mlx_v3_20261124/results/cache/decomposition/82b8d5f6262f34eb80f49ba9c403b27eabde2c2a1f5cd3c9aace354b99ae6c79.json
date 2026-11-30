@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02178"
+  },
+  "cache_key_hash": "82b8d5f6262f34eb80f49ba9c403b27eabde2c2a1f5cd3c9aace354b99ae6c79",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "They were towed back to England by the AA.",
+        "source_span": "towed back to England by the AA",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "The towing back to England by the AA was by their own account.",
+        "source_span": "by their own account",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "They were towed back to England by the AA.",
+          "source_span": "towed back to England by the AA",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "The towing back to England by the AA was by their own account.",
+          "source_span": "by their own account",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"They were towed back to England by the AA.\",\n      \"source_span\": \"towed back to England by the AA\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"The towing back to England by the AA was by their own account.\",\n      \"source_span\": \"by their own account\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 105,
+      "completion_tokens": 13246,
+      "total_tokens": 13351,
+      "cost": 0.00637068,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00637068,
+        "upstream_inference_prompt_cost": 1.26e-05,
+        "upstream_inference_completions_cost": 0.00635808
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 13096,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795588397-EK0xU1QoTL00ti58Sv8D",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 67.616,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

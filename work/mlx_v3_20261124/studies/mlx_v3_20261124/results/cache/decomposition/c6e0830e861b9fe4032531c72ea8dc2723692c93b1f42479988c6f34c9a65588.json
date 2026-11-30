@@ -1,0 +1,117 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03832"
+  },
+  "cache_key_hash": "c6e0830e861b9fe4032531c72ea8dc2723692c93b1f42479988c6f34c9a65588",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "Jan Stuart returned to the Freer and Sackler Galleries in 2014.",
+        "source_span": "In 2014 she returned to the Freer and Sackler Galleries",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "Jan Stuart"
+      },
+      {
+        "id": "c2",
+        "text": "At the time referred to as \"currently\" in the parent claim (exact as-of date not specified), Jan Stuart is the Melvin R. Seiden Curator of Chinese Art at the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C.",
+        "source_span": "where she is currently the Melvin R. Seiden Curator of Chinese Art at the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C.",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": true,
+        "context_anchor": "Jan Stuart"
+      },
+      {
+        "id": "c3",
+        "text": "The Freer and Sackler Galleries are the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C.",
+        "source_span": "Freer and Sackler Galleries, where she is currently ... at the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C.",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "Freer and Sackler Galleries"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "Jan Stuart returned to the Freer and Sackler Galleries in 2014.",
+          "source_span": "In 2014 she returned to the Freer and Sackler Galleries",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "Jan Stuart"
+        },
+        {
+          "id": "c2",
+          "text": "At the time referred to as \"currently\" in the parent claim (exact as-of date not specified), Jan Stuart is the Melvin R. Seiden Curator of Chinese Art at the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C.",
+          "source_span": "where she is currently the Melvin R. Seiden Curator of Chinese Art at the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C.",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": true,
+          "context_anchor": "Jan Stuart"
+        },
+        {
+          "id": "c3",
+          "text": "The Freer and Sackler Galleries are the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C.",
+          "source_span": "Freer and Sackler Galleries, where she is currently ... at the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C.",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "Freer and Sackler Galleries"
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"c1\", \"text\": \"Jan Stuart returned to the Freer and Sackler Galleries in 2014.\", \"source_span\": \"In 2014 she returned to the Freer and Sackler Galleries\", \"entities_resolved\": true, \"logical_relation\": \"SINGLE\", \"unresolved_reference\": false, \"context_anchor\": \"Jan Stuart\" }, { \"id\": \"c2\", \"text\": \"At the time referred to as \\\"currently\\\" in the parent claim (exact as-of date not specified), Jan Stuart is the Melvin R. Seiden Curator of Chinese Art at the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C.\", \"source_span\": \"where she is currently the Melvin R. Seiden Curator of Chinese Art at the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C.\", \"entities_resolved\": true, \"logical_relation\": \"SINGLE\", \"unresolved_reference\": true, \"context_anchor\": \"Jan Stuart\" }, { \"id\": \"c3\", \"text\": \"The Freer and Sackler Galleries are the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C.\", \"source_span\": \"Freer and Sackler Galleries, where she is currently ... at the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C.\", \"entities_resolved\": true, \"logical_relation\": \"SINGLE\", \"unresolved_reference\": false, \"context_anchor\": \"Freer and Sackler Galleries\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 340,
+      "completion_tokens": 6793,
+      "total_tokens": 7133,
+      "cost": 0.00454968,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00454968,
+        "upstream_inference_prompt_cost": 6.63e-05,
+        "upstream_inference_completions_cost": 0.00448338
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6426,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795541069-jzxwEMOFBMXRW8xJZXFw",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 30.342,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

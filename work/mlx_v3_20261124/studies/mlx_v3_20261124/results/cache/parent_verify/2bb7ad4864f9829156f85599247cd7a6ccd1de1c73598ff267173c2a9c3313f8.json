@@ -1,0 +1,96 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04093"
+  },
+  "cache_key_hash": "2bb7ad4864f9829156f85599247cd7a6ccd1de1c73598ff267173c2a9c3313f8",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "A second student accused Daniels of sexual assault",
+          "evidence_ids": [
+            10
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "Brought civil lawsuits against both Daniels and the University of Michigan",
+          "evidence_ids": [
+            10
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "in October 2018",
+          "evidence_ids": [
+            10
+          ],
+          "status": "partially_supported"
+        }
+      ],
+      "evidence_ids": [
+        10
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [10] supports that a second accusation followed in October, made by Andrew Lipian, a University of Michigan student, who sued Daniels and the school over an alleged sexual assault. However, the evidence does not establish the year 2018 for that October event. Thus the claim is partially supported."
+    },
+    "raw": "{\"audit\":[{\"component\":\"A second student accused Daniels of sexual assault\",\"evidence_ids\":[10],\"status\":\"supported\"},{\"component\":\"Brought civil lawsuits against both Daniels and the University of Michigan\",\"evidence_ids\":[10],\"status\":\"supported\"},{\"component\":\"in October 2018\",\"evidence_ids\":[10],\"status\":\"partially_supported\"}],\"evidence_ids\":[10],\"label\":\"partially_supported\",\"rationale\":\"Evidence [10] supports that a second accusation followed in October, made by Andrew Lipian, a University of Michigan student, who sued Daniels and the school over an alleged sexual assault. However, the evidence does not establish the year 2018 for that October event. Thus the claim is partially supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 572,
+      "completion_tokens": 1242,
+      "total_tokens": 1814,
+      "cost": 0.000831,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000831,
+        "upstream_inference_prompt_cost": 8.58e-05,
+        "upstream_inference_completions_cost": 0.0007452
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1092,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Novita",
+    "endpoint_id": "gen-1795539967-qclHJMFTTR4yiXeMVAy8",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.587,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    10,
+    15,
+    9,
+    11,
+    8
+  ]
+}

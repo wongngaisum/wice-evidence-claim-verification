@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02825"
+  },
+  "cache_key_hash": "35eee8a47ea4d304de46919a7d437c5f8304e8fd40c4750a8d3c61f864c80436",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        15,
+        16
+      ],
+      "rationale": "Evidence 16 establishes that the special was executive produced by Coppola, Glazer, Roman Coppola, and Tony Hernandez. However, evidence 15 only lists Paul Shaffer as part of the cast and does not establish that he was the special's musical director or onscreen accompanist. Thus, some but not all factual components of the parent claim are supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [15, 16],\n  \"rationale\": \"Evidence 16 establishes that the special was executive produced by Coppola, Glazer, Roman Coppola, and Tony Hernandez. However, evidence 15 only lists Paul Shaffer as part of the cast and does not establish that he was the special's musical director or onscreen accompanist. Thus, some but not all factual components of the parent claim are supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 674,
+      "completion_tokens": 348,
+      "total_tokens": 1022,
+      "cost": 0.0006198,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006198,
+        "upstream_inference_prompt_cost": 0.0002022,
+        "upstream_inference_completions_cost": 0.0004176
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 244,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Together",
+    "endpoint_id": "gen-1795733388-TF8mjNxNroCREHMxh6M4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 1.131,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            15,
+            16
+          ],
+          "rationale": "Evidence 16 establishes that the special was executive produced by Coppola, Glazer, Roman Coppola, and Tony Hernandez. However, evidence 15 only lists Paul Shaffer as part of the cast and does not establish that he was the special's musical director or onscreen accompanist. Thus, some but not all factual components of the parent claim are supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [15, 16],\n  \"rationale\": \"Evidence 16 establishes that the special was executive produced by Coppola, Glazer, Roman Coppola, and Tony Hernandez. However, evidence 15 only lists Paul Shaffer as part of the cast and does not establish that he was the special's musical director or onscreen accompanist. Thus, some but not all factual components of the parent claim are supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 674,
+          "completion_tokens": 348,
+          "total_tokens": 1022,
+          "cost": 0.0006198,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0006198,
+            "upstream_inference_prompt_cost": 0.0002022,
+            "upstream_inference_completions_cost": 0.0004176
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 244,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Together",
+        "endpoint_id": "gen-1795733388-TF8mjNxNroCREHMxh6M4",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 1.131,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    15,
+    16
+  ]
+}

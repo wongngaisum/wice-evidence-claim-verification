@@ -1,0 +1,157 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_mistral_openrouter_dev349",
+    "condition": "J5_child_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01665"
+  },
+  "cache_key_hash": "87740a446672eae21a8189ce08e7ce818bbbf7433ba609b5ae48a78d2e9fe989",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        5
+      ],
+      "rationale": "The cited evidence [5] supports that Inez joined the band for the West Coast and Japanese tour, but the 2003 date is not fully established by the shown evidence. Therefore the parent claim is only partially supported.",
+      "audit": [
+        {
+          "component": "Inez joined the band again for their West Coast and Japanese tour",
+          "status": "supported",
+          "evidence_ids": [
+            5
+          ]
+        },
+        {
+          "component": "The West Coast and Japanese tour was in 2003",
+          "status": "partially_supported",
+          "evidence_ids": [
+            5
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[5],\"rationale\":\"The cited evidence [5] supports that Inez joined the band for the West Coast and Japanese tour, but the 2003 date is not fully established by the shown evidence. Therefore the parent claim is only partially supported.\",\"audit\":[{\"component\":\"Inez joined the band again for their West Coast and Japanese tour\",\"status\":\"supported\",\"evidence_ids\":[5]},{\"component\":\"The West Coast and Japanese tour was in 2003\",\"status\":\"partially_supported\",\"evidence_ids\":[5]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 570,
+      "completion_tokens": 2447,
+      "total_tokens": 3017,
+      "cost": 0.001514598,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001514598,
+        "upstream_inference_prompt_cost": 4.6398e-05,
+        "upstream_inference_completions_cost": 0.0014682
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2325,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795739981-d3yi5WwN9jd4Ua04D6Xv",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.309,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            5
+          ],
+          "rationale": "The cited evidence [5] supports that Inez joined the band for the West Coast and Japanese tour, but the 2003 date is not fully established by the shown evidence. Therefore the parent claim is only partially supported.",
+          "audit": [
+            {
+              "component": "Inez joined the band again for their West Coast and Japanese tour",
+              "status": "supported",
+              "evidence_ids": [
+                5
+              ]
+            },
+            {
+              "component": "The West Coast and Japanese tour was in 2003",
+              "status": "partially_supported",
+              "evidence_ids": [
+                5
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[5],\"rationale\":\"The cited evidence [5] supports that Inez joined the band for the West Coast and Japanese tour, but the 2003 date is not fully established by the shown evidence. Therefore the parent claim is only partially supported.\",\"audit\":[{\"component\":\"Inez joined the band again for their West Coast and Japanese tour\",\"status\":\"supported\",\"evidence_ids\":[5]},{\"component\":\"The West Coast and Japanese tour was in 2003\",\"status\":\"partially_supported\",\"evidence_ids\":[5]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 570,
+          "completion_tokens": 2447,
+          "total_tokens": 3017,
+          "cost": 0.001514598,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 266,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001514598,
+            "upstream_inference_prompt_cost": 4.6398e-05,
+            "upstream_inference_completions_cost": 0.0014682
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2325,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795739981-d3yi5WwN9jd4Ua04D6Xv",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 14.309,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    5
+  ]
+}

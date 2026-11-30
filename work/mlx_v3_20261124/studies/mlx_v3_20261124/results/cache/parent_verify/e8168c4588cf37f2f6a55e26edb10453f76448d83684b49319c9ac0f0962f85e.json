@@ -1,0 +1,153 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev02066"
+  },
+  "cache_key_hash": "e8168c4588cf37f2f6a55e26edb10453f76448d83684b49319c9ac0f0962f85e",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        12
+      ],
+      "rationale": "The child subclaims decompose the parent claim into two components: (1) the date of Reading's announcement (12 July) and (2) the transfer details (permanent move to Millwall). The first subclaim is labeled 'partially_supported' because the evidence confirms Böðvarsson's departure and transfer to Millwall but does not explicitly state the date (12 July). The second subclaim is fully supported by evidence 12, which confirms the permanent transfer from Reading to Millwall. Since the parent claim requires both the date and the transfer details to be fully supported, the overall label is 'partially_supported' due to the missing date confirmation in the evidence.",
+      "audit": [
+        {
+          "component": "On 12 July, Reading announced that Jón Daði Böðvarsson had left the club.",
+          "status": "partially_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Jón Daði Böðvarsson had left the club to join Millwall on a permanent transfer.",
+          "status": "supported",
+          "evidence_ids": [
+            12
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [12], \"rationale\": \"The child subclaims decompose the parent claim into two components: (1) the date of Reading's announcement (12 July) and (2) the transfer details (permanent move to Millwall). The first subclaim is labeled 'partially_supported' because the evidence confirms Böðvarsson's departure and transfer to Millwall but does not explicitly state the date (12 July). The second subclaim is fully supported by evidence 12, which confirms the permanent transfer from Reading to Millwall. Since the parent claim requires both the date and the transfer details to be fully supported, the overall label is 'partially_supported' due to the missing date confirmation in the evidence.\", \"audit\": [{\"component\": \"On 12 July, Reading announced that Jón Daði Böðvarsson had left the club.\", \"status\": \"partially_supported\", \"evidence_ids\": []}, {\"component\": \"Jón Daði Böðvarsson had left the club to join Millwall on a permanent transfer.\", \"status\": \"supported\", \"evidence_ids\": [12]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 397,
+      "completion_tokens": 255,
+      "total_tokens": 652,
+      "cost": 0.000207075,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 180,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000207075,
+        "upstream_inference_prompt_cost": 3.8775e-05,
+        "upstream_inference_completions_cost": 0.0001683
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738105-HayQiAnGFeOmRrWYcGPU",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 1.864,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            12
+          ],
+          "rationale": "The child subclaims decompose the parent claim into two components: (1) the date of Reading's announcement (12 July) and (2) the transfer details (permanent move to Millwall). The first subclaim is labeled 'partially_supported' because the evidence confirms Böðvarsson's departure and transfer to Millwall but does not explicitly state the date (12 July). The second subclaim is fully supported by evidence 12, which confirms the permanent transfer from Reading to Millwall. Since the parent claim requires both the date and the transfer details to be fully supported, the overall label is 'partially_supported' due to the missing date confirmation in the evidence.",
+          "audit": [
+            {
+              "component": "On 12 July, Reading announced that Jón Daði Böðvarsson had left the club.",
+              "status": "partially_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "Jón Daði Böðvarsson had left the club to join Millwall on a permanent transfer.",
+              "status": "supported",
+              "evidence_ids": [
+                12
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [12], \"rationale\": \"The child subclaims decompose the parent claim into two components: (1) the date of Reading's announcement (12 July) and (2) the transfer details (permanent move to Millwall). The first subclaim is labeled 'partially_supported' because the evidence confirms Böðvarsson's departure and transfer to Millwall but does not explicitly state the date (12 July). The second subclaim is fully supported by evidence 12, which confirms the permanent transfer from Reading to Millwall. Since the parent claim requires both the date and the transfer details to be fully supported, the overall label is 'partially_supported' due to the missing date confirmation in the evidence.\", \"audit\": [{\"component\": \"On 12 July, Reading announced that Jón Daði Böðvarsson had left the club.\", \"status\": \"partially_supported\", \"evidence_ids\": []}, {\"component\": \"Jón Daði Böðvarsson had left the club to join Millwall on a permanent transfer.\", \"status\": \"supported\", \"evidence_ids\": [12]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 397,
+          "completion_tokens": 255,
+          "total_tokens": 652,
+          "cost": 0.000207075,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 180,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000207075,
+            "upstream_inference_prompt_cost": 3.8775e-05,
+            "upstream_inference_completions_cost": 0.0001683
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738105-HayQiAnGFeOmRrWYcGPU",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 1.864,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    12
+  ]
+}

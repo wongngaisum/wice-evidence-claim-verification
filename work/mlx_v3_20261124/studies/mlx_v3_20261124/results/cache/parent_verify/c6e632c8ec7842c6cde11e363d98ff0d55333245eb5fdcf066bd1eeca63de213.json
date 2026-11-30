@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03672"
+  },
+  "cache_key_hash": "c6e632c8ec7842c6cde11e363d98ff0d55333245eb5fdcf066bd1eeca63de213",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        10,
+        14,
+        155,
+        257
+      ],
+      "rationale": "Evidence supports New York Studio School attendance in 1966–67 and study with Resnick, Matter, Vicente, but lacks any support for Skowhegan School or Rockefeller Fellowship.",
+      "audit": [
+        {
+          "component": "Skowhegan School of Painting and Sculpture in 1966",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "New York Studio School attendance in 1966–1967",
+          "status": "supported",
+          "evidence_ids": [
+            10,
+            257
+          ]
+        },
+        {
+          "component": "Studied with Milton Resnick, Mercedes Matter, Esteban Vicente",
+          "status": "supported",
+          "evidence_ids": [
+            14,
+            155
+          ]
+        },
+        {
+          "component": "Rockefeller Foundation Fellowship in 1967",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[10,14,155,257],\"rationale\":\"Evidence supports New York Studio School attendance in 1966–67 and study with Resnick, Matter, Vicente, but lacks any support for Skowhegan School or Rockefeller Fellowship.\",\"audit\":[{\"component\":\"Skowhegan School of Painting and Sculpture in 1966\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"New York Studio School attendance in 1966–1967\",\"status\":\"supported\",\"evidence_ids\":[10,257]},{\"component\":\"Studied with Milton Resnick, Mercedes Matter, Esteban Vicente\",\"status\":\"supported\",\"evidence_ids\":[14,155]},{\"component\":\"Rockefeller Foundation Fellowship in 1967\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 964,
+      "completion_tokens": 2187,
+      "total_tokens": 3151,
+      "cost": 0.002763584,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002763584,
+        "upstream_inference_prompt_cost": 0.000139184,
+        "upstream_inference_completions_cost": 0.0026244
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2015,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795538774-zaNtaBGYVJCvsIdjdRgu",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.471,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    14,
+    10,
+    257,
+    7,
+    155
+  ]
+}

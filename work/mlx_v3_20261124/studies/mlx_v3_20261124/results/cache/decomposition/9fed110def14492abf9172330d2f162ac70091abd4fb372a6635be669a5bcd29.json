@@ -1,0 +1,98 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01786"
+  },
+  "cache_key_hash": "9fed110def14492abf9172330d2f162ac70091abd4fb372a6635be669a5bcd29",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Wisconsin's right-to-work law signed by Scott Walker on March 9, 2015 applied to private employee unions.",
+        "source_span": "The law applied to private employee unions",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false,
+        "context_anchor": "Context audit: 'The law' resolved to Wisconsin's right-to-work law signed by Scott Walker on March 9, 2015; 'public' is elliptical for 'public employee unions'; 'as well as' signals conjunction."
+      },
+      {
+        "id": "2",
+        "text": "Wisconsin's right-to-work law signed by Scott Walker on March 9, 2015 applied to public employee unions.",
+        "source_span": "as well as public",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false,
+        "context_anchor": "Same law as subclaim 1; 'public' resolved to 'public employee unions' from parallel structure with 'private employee unions'."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Wisconsin's right-to-work law signed by Scott Walker on March 9, 2015 applied to private employee unions.",
+          "source_span": "The law applied to private employee unions",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false,
+          "context_anchor": "Context audit: 'The law' resolved to Wisconsin's right-to-work law signed by Scott Walker on March 9, 2015; 'public' is elliptical for 'public employee unions'; 'as well as' signals conjunction."
+        },
+        {
+          "id": "2",
+          "text": "Wisconsin's right-to-work law signed by Scott Walker on March 9, 2015 applied to public employee unions.",
+          "source_span": "as well as public",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false,
+          "context_anchor": "Same law as subclaim 1; 'public' resolved to 'public employee unions' from parallel structure with 'private employee unions'."
+        }
+      ]
+    },
+    "raw": "{\"subclaims\":[{\"id\":\"1\",\"text\":\"Wisconsin's right-to-work law signed by Scott Walker on March 9, 2015 applied to private employee unions.\",\"source_span\":\"The law applied to private employee unions\",\"entities_resolved\":true,\"logical_relation\":\"CONJUNCTION\",\"unresolved_reference\":false,\"context_anchor\":\"Context audit: 'The law' resolved to Wisconsin's right-to-work law signed by Scott Walker on March 9, 2015; 'public' is elliptical for 'public employee unions'; 'as well as' signals conjunction.\"},{\"id\":\"2\",\"text\":\"Wisconsin's right-to-work law signed by Scott Walker on March 9, 2015 applied to public employee unions.\",\"source_span\":\"as well as public\",\"entities_resolved\":true,\"logical_relation\":\"CONJUNCTION\",\"unresolved_reference\":false,\"context_anchor\":\"Same law as subclaim 1; 'public' resolved to 'public employee unions' from parallel structure with 'private employee unions'.\"}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 520,
+      "completion_tokens": 5753,
+      "total_tokens": 6273,
+      "cost": 0.003508338,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 146,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003508338,
+        "upstream_inference_prompt_cost": 5.6538e-05,
+        "upstream_inference_completions_cost": 0.0034518
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5529,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795534813-WLRIH8HgSY5acVKHaXSg",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 39.459,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

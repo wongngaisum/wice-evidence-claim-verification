@@ -1,0 +1,187 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_parent_top5_openrouter_dev349",
+    "condition": "J6_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02304"
+  },
+  "cache_key_hash": "9fa3326f7a2c3a8b053da425b7ea838feaacb9c7a75a97415748fd1244c9eecf",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        30,
+        21,
+        27,
+        18,
+        23
+      ],
+      "rationale": "The supplied evidence establishes that Nazir Razak is the inaugural chair of the ASEAN RBC and that the World Economic Forum launched/will launch the ASEAN Regional Business Council. However, it does not establish the October 2016 appointment date, nor does it establish that the council aims to champion initiatives calling for trust and co-operation between the public and private sectors in the region. The child rationale claiming support for the trust/co-operation component relies on an evidence item not present in the supplied parent evidence set, so that component cannot be credited here. Thus some, but not all, factual content of the parent claim is supported.",
+      "audit": [
+        {
+          "component": "Nazir was appointed as the inaugural chair of the World Economic Forum's ASEAN Regional Business Council",
+          "status": "partially_supported",
+          "evidence_ids": [
+            30,
+            21
+          ]
+        },
+        {
+          "component": "The appointment occurred in October 2016",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The ASEAN Regional Business Council aims to champion initiatives",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The initiatives call for trust and co-operation between the public and private sectors in the region",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[30,21,27,18,23],\"rationale\":\"The supplied evidence establishes that Nazir Razak is the inaugural chair of the ASEAN RBC and that the World Economic Forum launched/will launch the ASEAN Regional Business Council. However, it does not establish the October 2016 appointment date, nor does it establish that the council aims to champion initiatives calling for trust and co-operation between the public and private sectors in the region. The child rationale claiming support for the trust/co-operation component relies on an evidence item not present in the supplied parent evidence set, so that component cannot be credited here. Thus some, but not all, factual content of the parent claim is supported.\",\"audit\":[{\"component\":\"Nazir was appointed as the inaugural chair of the World Economic Forum's ASEAN Regional Business Council\",\"status\":\"partially_supported\",\"evidence_ids\":[30,21]},{\"component\":\"The appointment occurred in October 2016\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"The ASEAN Regional Business Council aims to champion initiatives\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"The initiatives call for trust and co-operation between the public and private sectors in the region\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 814,
+      "completion_tokens": 1603,
+      "total_tokens": 2417,
+      "cost": 0.001044798,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001044798,
+        "upstream_inference_prompt_cost": 8.2998e-05,
+        "upstream_inference_completions_cost": 0.0009618
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1334,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795734510-zTQn3mhdeV1m9TDLI4x8",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.749,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            30,
+            21,
+            27,
+            18,
+            23
+          ],
+          "rationale": "The supplied evidence establishes that Nazir Razak is the inaugural chair of the ASEAN RBC and that the World Economic Forum launched/will launch the ASEAN Regional Business Council. However, it does not establish the October 2016 appointment date, nor does it establish that the council aims to champion initiatives calling for trust and co-operation between the public and private sectors in the region. The child rationale claiming support for the trust/co-operation component relies on an evidence item not present in the supplied parent evidence set, so that component cannot be credited here. Thus some, but not all, factual content of the parent claim is supported.",
+          "audit": [
+            {
+              "component": "Nazir was appointed as the inaugural chair of the World Economic Forum's ASEAN Regional Business Council",
+              "status": "partially_supported",
+              "evidence_ids": [
+                30,
+                21
+              ]
+            },
+            {
+              "component": "The appointment occurred in October 2016",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "The ASEAN Regional Business Council aims to champion initiatives",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "The initiatives call for trust and co-operation between the public and private sectors in the region",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[30,21,27,18,23],\"rationale\":\"The supplied evidence establishes that Nazir Razak is the inaugural chair of the ASEAN RBC and that the World Economic Forum launched/will launch the ASEAN Regional Business Council. However, it does not establish the October 2016 appointment date, nor does it establish that the council aims to champion initiatives calling for trust and co-operation between the public and private sectors in the region. The child rationale claiming support for the trust/co-operation component relies on an evidence item not present in the supplied parent evidence set, so that component cannot be credited here. Thus some, but not all, factual content of the parent claim is supported.\",\"audit\":[{\"component\":\"Nazir was appointed as the inaugural chair of the World Economic Forum's ASEAN Regional Business Council\",\"status\":\"partially_supported\",\"evidence_ids\":[30,21]},{\"component\":\"The appointment occurred in October 2016\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"The ASEAN Regional Business Council aims to champion initiatives\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"The initiatives call for trust and co-operation between the public and private sectors in the region\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 814,
+          "completion_tokens": 1603,
+          "total_tokens": 2417,
+          "cost": 0.001044798,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 266,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001044798,
+            "upstream_inference_prompt_cost": 8.2998e-05,
+            "upstream_inference_completions_cost": 0.0009618
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1334,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795734510-zTQn3mhdeV1m9TDLI4x8",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 8.749,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    30,
+    21,
+    27,
+    18,
+    23
+  ]
+}

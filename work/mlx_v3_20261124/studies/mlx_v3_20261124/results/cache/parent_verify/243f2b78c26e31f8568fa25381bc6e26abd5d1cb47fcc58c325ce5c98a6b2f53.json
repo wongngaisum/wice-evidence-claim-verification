@@ -1,0 +1,75 @@
+{
+  "cache_key_hash": "243f2b78c26e31f8568fa25381bc6e26abd5d1cb47fcc58c325ce5c98a6b2f53",
+  "cache_key": {
+    "experiment_id": "J8_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J8_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02041"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        33,
+        34
+      ],
+      "rationale": "Evidence [33] establishes that each team may have only three players enter the midfield area on draws, not that only three players total are allowed. Evidence [34] supports that remaining players must stay behind the restraining line until possession is established. Thus the claim is only partially supported because the 'only 3 players' wording omits the per-team scope."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[33,34],\"rationale\":\"Evidence [33] establishes that each team may have only three players enter the midfield area on draws, not that only three players total are allowed. Evidence [34] supports that remaining players must stay behind the restraining line until possession is established. Thus the claim is only partially supported because the 'only 3 players' wording omits the per-team scope.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 493,
+      "completion_tokens": 1507,
+      "total_tokens": 2000,
+      "cost": 0.001090755,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001090755,
+        "upstream_inference_prompt_cost": 9.6135e-05,
+        "upstream_inference_completions_cost": 0.00099462
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1415,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795734770-JyIPKFpUpyGN2dyyQSAq",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.466,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    33,
+    34,
+    19,
+    36,
+    20
+  ]
+}

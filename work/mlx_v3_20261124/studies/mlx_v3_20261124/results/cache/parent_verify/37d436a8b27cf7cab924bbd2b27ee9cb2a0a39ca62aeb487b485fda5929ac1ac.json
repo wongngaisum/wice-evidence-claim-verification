@@ -1,0 +1,99 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03748"
+  },
+  "cache_key_hash": "37d436a8b27cf7cab924bbd2b27ee9cb2a0a39ca62aeb487b485fda5929ac1ac",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "referent",
+          "evidence_ids": [
+            55,
+            43,
+            61,
+            63
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "third-cousin relationship to Prince Harry and Prince William",
+          "evidence_ids": [
+            63,
+            27
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "Duke of Cambridge / Duke of Sussex titles",
+          "evidence_ids": [],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        63,
+        27
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence 63 directly states she is Prince Harry and Prince William's third cousin; 27 corroborates. The Duke of Cambridge and Duke of Sussex titles are not established by the supplied evidence."
+    },
+    "raw": "{\n  \"audit\": [\n    {\n      \"component\": \"referent\",\n      \"evidence_ids\": [55, 43, 61, 63],\n      \"status\": \"supported\"\n    },\n    {\n      \"component\": \"third-cousin relationship to Prince Harry and Prince William\",\n      \"evidence_ids\": [63, 27],\n      \"status\": \"supported\"\n    },\n    {\n      \"component\": \"Duke of Cambridge / Duke of Sussex titles\",\n      \"evidence_ids\": [],\n      \"status\": \"not_supported\"\n    }\n  ],\n  \"evidence_ids\": [63, 27],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence 63 directly states she is Prince Harry and Prince William's third cousin; 27 corroborates. The Duke of Cambridge and Duke of Sussex titles are not established by the supplied evidence.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 685,
+      "completion_tokens": 7103,
+      "total_tokens": 7788,
+      "cost": 0.00404544,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00404544,
+        "upstream_inference_prompt_cost": 1.8039e-05,
+        "upstream_inference_completions_cost": 0.004027401
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6917,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795538822-lPZfeisGYYW29OEXjPQf",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 30.791,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    63,
+    27,
+    55,
+    61,
+    43
+  ]
+}

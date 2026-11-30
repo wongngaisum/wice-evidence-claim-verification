@@ -1,0 +1,84 @@
+{
+  "cache_key": {
+    "experiment_id": "L3_openrouter_dev349",
+    "condition": "L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01180"
+  },
+  "cache_key_hash": "bcdbe18b994f9eca951299bad05689d0f14d3525435898a404acb82354cbada6",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        6,
+        7,
+        9,
+        11
+      ],
+      "rationale": "The evidence establishes that STM's 747 replaced La Québécoise's Aérobus shuttle between the bus station and the airport and provides a direct downtown–airport link, but it does not fully establish 'Groupe La Québécoise' or 'former Montreal central bus station'."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [6, 7, 9, 11], \"rationale\": \"The evidence establishes that STM's 747 replaced La Québécoise's Aérobus shuttle between the bus station and the airport and provides a direct downtown–airport link, but it does not fully establish 'Groupe La Québécoise' or 'former Montreal central bus station'.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 675,
+      "completion_tokens": 2344,
+      "total_tokens": 3019,
+      "cost": 0.001253,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001253,
+        "upstream_inference_prompt_cost": 8.1e-05,
+        "upstream_inference_completions_cost": 0.001172
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2369,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795532550-zBC1Gnn12qsGcGmsYBDY",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.592,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    6,
+    7,
+    8,
+    10,
+    11,
+    12,
+    199,
+    200,
+    201,
+    9,
+    55,
+    56,
+    57
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00956"
+  },
+  "cache_key_hash": "ad155bba747ed33de237381ac4373b33075da991fa5a22f498238bc25eef0488",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "He died after complications.",
+        "source_span": "He died after complications",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": true
+      },
+      {
+        "id": "2",
+        "text": "The complications were from a surgery.",
+        "source_span": "complications from a surgery",
+        "entities_resolved": true,
+        "logical_relation": "CAUSAL"
+      },
+      {
+        "id": "3",
+        "text": "The surgery was at a hospital in Calgary, Alberta.",
+        "source_span": "a surgery at a hospital in Calgary, Alberta",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "4",
+        "text": "He died on May 7, 2018.",
+        "source_span": "on May 7, 2018",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": true
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "He died after complications.",
+          "source_span": "He died after complications",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": true
+        },
+        {
+          "id": "2",
+          "text": "The complications were from a surgery.",
+          "source_span": "complications from a surgery",
+          "entities_resolved": true,
+          "logical_relation": "CAUSAL"
+        },
+        {
+          "id": "3",
+          "text": "The surgery was at a hospital in Calgary, Alberta.",
+          "source_span": "a surgery at a hospital in Calgary, Alberta",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "4",
+          "text": "He died on May 7, 2018.",
+          "source_span": "on May 7, 2018",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": true
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"He died after complications.\",\n      \"source_span\": \"He died after complications\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"TEMPORAL\",\n      \"unresolved_reference\": true\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"The complications were from a surgery.\",\n      \"source_span\": \"complications from a surgery\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CAUSAL\"\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"The surgery was at a hospital in Calgary, Alberta.\",\n      \"source_span\": \"a surgery at a hospital in Calgary, Alberta\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"4\",\n      \"text\": \"He died on May 7, 2018.\",\n      \"source_span\": \"on May 7, 2018\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": true\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 314,
+      "completion_tokens": 11605,
+      "total_tokens": 11919,
+      "cost": 0.0140202,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0140202,
+        "upstream_inference_prompt_cost": 9.42e-05,
+        "upstream_inference_completions_cost": 0.013926
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 11337,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795582743-q6eqCj8H9UIGHOMRVBA0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 35.715,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

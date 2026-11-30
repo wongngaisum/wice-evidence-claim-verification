@@ -1,0 +1,129 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_confirmation200",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train24698"
+  },
+  "cache_key_hash": "58e816a0da4ae9e8bab74e0f29923e3038ab84a37fbcb16ab41189bd79ad571e",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        29
+      ],
+      "label": "supported",
+      "rationale": "Evidence [29] states that in 1921, at the State Premiers Conference, it was decided that Australia would officially observe Anzac Day on 25 April each year."
+    },
+    "raw": "{ \"evidence_ids\": [29], \"label\": \"supported\" , \"rationale\": \"Evidence [29] states that in 1921, at the State Premiers Conference, it was decided that Australia would officially observe Anzac Day on 25 April each year.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 379,
+      "completion_tokens": 265,
+      "total_tokens": 644,
+      "cost": 0.000221476,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000221476,
+        "upstream_inference_prompt_cost": 4.9226e-05,
+        "upstream_inference_completions_cost": 0.00017225
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 207,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795857938-DicdQglTSjpwQnjbWUEj",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 1.507,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            29
+          ],
+          "label": "supported",
+          "rationale": "Evidence [29] states that in 1921, at the State Premiers Conference, it was decided that Australia would officially observe Anzac Day on 25 April each year."
+        },
+        "raw": "{ \"evidence_ids\": [29], \"label\": \"supported\" , \"rationale\": \"Evidence [29] states that in 1921, at the State Premiers Conference, it was decided that Australia would officially observe Anzac Day on 25 April each year.\" }",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 379,
+          "completion_tokens": 265,
+          "total_tokens": 644,
+          "cost": 0.000221476,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000221476,
+            "upstream_inference_prompt_cost": 4.9226e-05,
+            "upstream_inference_completions_cost": 0.00017225
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 207,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795857938-DicdQglTSjpwQnjbWUEj",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 1.507,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    29,
+    20,
+    19,
+    18,
+    0
+  ]
+}

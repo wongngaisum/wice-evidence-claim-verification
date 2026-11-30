@@ -1,0 +1,176 @@
+{
+  "cache_key": {
+    "experiment_id": "L4_openrouter_dev349",
+    "condition": "L4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02064"
+  },
+  "cache_key_hash": "53ca0679a45ff4d66d4eb88bf408870f270bfcb309785c68c7b6a7f06d17901f",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        64,
+        65,
+        68,
+        72
+      ],
+      "rationale": "The evidence discusses research on medieval charters and library catalogues and identifies Richard Sharpe in a Magna Carta context, but it does not state that he is general editor of the \"Corpus of British Medieval Library Catalogues\" or editor of a forthcoming edition of King Henry I's charters.",
+      "audit": [
+        {
+          "component": "general editor of the \"Corpus of British Medieval Library Catalogues\"",
+          "status": "not_supported",
+          "evidence_ids": [
+            65
+          ]
+        },
+        {
+          "component": "editor of a forthcoming edition of the charters of King Henry I of England",
+          "status": "not_supported",
+          "evidence_ids": [
+            64,
+            68,
+            72
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"not_supported\",\"evidence_ids\":[64,65,68,72],\"rationale\":\"The evidence discusses research on medieval charters and library catalogues and identifies Richard Sharpe in a Magna Carta context, but it does not state that he is general editor of the \\\"Corpus of British Medieval Library Catalogues\\\" or editor of a forthcoming edition of King Henry I's charters.\",\"audit\":[{\"component\":\"general editor of the \\\"Corpus of British Medieval Library Catalogues\\\"\",\"status\":\"not_supported\",\"evidence_ids\":[65]},{\"component\":\"editor of a forthcoming edition of the charters of King Henry I of England\",\"status\":\"not_supported\",\"evidence_ids\":[64,68,72]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 763,
+      "completion_tokens": 974,
+      "total_tokens": 1737,
+      "cost": 0.001322436,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001322436,
+        "upstream_inference_prompt_cost": 0.000153636,
+        "upstream_inference_completions_cost": 0.0011688
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 822,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795579444-AMCPC45Q6aAvAHqK4XCj",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.034,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            64,
+            65,
+            68,
+            72
+          ],
+          "rationale": "The evidence discusses research on medieval charters and library catalogues and identifies Richard Sharpe in a Magna Carta context, but it does not state that he is general editor of the \"Corpus of British Medieval Library Catalogues\" or editor of a forthcoming edition of King Henry I's charters.",
+          "audit": [
+            {
+              "component": "general editor of the \"Corpus of British Medieval Library Catalogues\"",
+              "status": "not_supported",
+              "evidence_ids": [
+                65
+              ]
+            },
+            {
+              "component": "editor of a forthcoming edition of the charters of King Henry I of England",
+              "status": "not_supported",
+              "evidence_ids": [
+                64,
+                68,
+                72
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\":\"not_supported\",\"evidence_ids\":[64,65,68,72],\"rationale\":\"The evidence discusses research on medieval charters and library catalogues and identifies Richard Sharpe in a Magna Carta context, but it does not state that he is general editor of the \\\"Corpus of British Medieval Library Catalogues\\\" or editor of a forthcoming edition of King Henry I's charters.\",\"audit\":[{\"component\":\"general editor of the \\\"Corpus of British Medieval Library Catalogues\\\"\",\"status\":\"not_supported\",\"evidence_ids\":[65]},{\"component\":\"editor of a forthcoming edition of the charters of King Henry I of England\",\"status\":\"not_supported\",\"evidence_ids\":[64,68,72]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 763,
+          "completion_tokens": 974,
+          "total_tokens": 1737,
+          "cost": 0.001322436,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001322436,
+            "upstream_inference_prompt_cost": 0.000153636,
+            "upstream_inference_completions_cost": 0.0011688
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 822,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Parasail",
+        "endpoint_id": "gen-1795579444-AMCPC45Q6aAvAHqK4XCj",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 4.034,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73
+  ]
+}

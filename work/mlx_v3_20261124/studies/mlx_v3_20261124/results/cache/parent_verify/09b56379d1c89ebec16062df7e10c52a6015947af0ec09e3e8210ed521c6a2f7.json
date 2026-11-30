@@ -1,0 +1,177 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev02139"
+  },
+  "cache_key_hash": "09b56379d1c89ebec16062df7e10c52a6015947af0ec09e3e8210ed521c6a2f7",
+  "prediction": null,
+  "success": false,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": false,
+    "errors": [
+      "cited evidence {1, 2, 3} not in presented set set()"
+    ]
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "rationale": "The parent claim contains three factual components: (1) the winner advances to play in Indianapolis on November 20, (2) the opponent is the Butler Bulldogs, and (3) the opponent is both 15th-ranked and 15th-seeded. The child assessments show that evidence supports the Indianapolis location and November 20 date (dev02139-gen-0), but fails to support the Butler Bulldogs as the opponent (dev02139-gen-1 and dev02139-gen-2). Since only one of the three components is supported by the evidence, the parent claim is only partially supported.",
+      "audit": [
+        {
+          "component": "Winner advances to play in Indianapolis on November 20",
+          "status": "supported",
+          "evidence_ids": [
+            1
+          ]
+        },
+        {
+          "component": "Opponent is the Butler Bulldogs",
+          "status": "not_supported",
+          "evidence_ids": [
+            2
+          ]
+        },
+        {
+          "component": "Opponent is 15th-ranked and 15th-seeded",
+          "status": "not_supported",
+          "evidence_ids": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [1, 2, 3], \"rationale\": \"The parent claim contains three factual components: (1) the winner advances to play in Indianapolis on November 20, (2) the opponent is the Butler Bulldogs, and (3) the opponent is both 15th-ranked and 15th-seeded. The child assessments show that evidence supports the Indianapolis location and November 20 date (dev02139-gen-0), but fails to support the Butler Bulldogs as the opponent (dev02139-gen-1 and dev02139-gen-2). Since only one of the three components is supported by the evidence, the parent claim is only partially supported.\", \"audit\": [{\"component\": \"Winner advances to play in Indianapolis on November 20\", \"status\": \"supported\", \"evidence_ids\": [1]}, {\"component\": \"Opponent is the Butler Bulldogs\", \"status\": \"not_supported\", \"evidence_ids\": [2]}, {\"component\": \"Opponent is 15th-ranked and 15th-seeded\", \"status\": \"not_supported\", \"evidence_ids\": [2, 3]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 429,
+      "completion_tokens": 269,
+      "total_tokens": 698,
+      "cost": 0.000223971,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000223971,
+        "upstream_inference_prompt_cost": 4.6431e-05,
+        "upstream_inference_completions_cost": 0.00017754
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795741319-NzwDY5LrAFGonTZYwS4s",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 1.994,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            1,
+            2,
+            3
+          ],
+          "rationale": "The parent claim contains three factual components: (1) the winner advances to play in Indianapolis on November 20, (2) the opponent is the Butler Bulldogs, and (3) the opponent is both 15th-ranked and 15th-seeded. The child assessments show that evidence supports the Indianapolis location and November 20 date (dev02139-gen-0), but fails to support the Butler Bulldogs as the opponent (dev02139-gen-1 and dev02139-gen-2). Since only one of the three components is supported by the evidence, the parent claim is only partially supported.",
+          "audit": [
+            {
+              "component": "Winner advances to play in Indianapolis on November 20",
+              "status": "supported",
+              "evidence_ids": [
+                1
+              ]
+            },
+            {
+              "component": "Opponent is the Butler Bulldogs",
+              "status": "not_supported",
+              "evidence_ids": [
+                2
+              ]
+            },
+            {
+              "component": "Opponent is 15th-ranked and 15th-seeded",
+              "status": "not_supported",
+              "evidence_ids": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [1, 2, 3], \"rationale\": \"The parent claim contains three factual components: (1) the winner advances to play in Indianapolis on November 20, (2) the opponent is the Butler Bulldogs, and (3) the opponent is both 15th-ranked and 15th-seeded. The child assessments show that evidence supports the Indianapolis location and November 20 date (dev02139-gen-0), but fails to support the Butler Bulldogs as the opponent (dev02139-gen-1 and dev02139-gen-2). Since only one of the three components is supported by the evidence, the parent claim is only partially supported.\", \"audit\": [{\"component\": \"Winner advances to play in Indianapolis on November 20\", \"status\": \"supported\", \"evidence_ids\": [1]}, {\"component\": \"Opponent is the Butler Bulldogs\", \"status\": \"not_supported\", \"evidence_ids\": [2]}, {\"component\": \"Opponent is 15th-ranked and 15th-seeded\", \"status\": \"not_supported\", \"evidence_ids\": [2, 3]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 429,
+          "completion_tokens": 269,
+          "total_tokens": 698,
+          "cost": 0.000223971,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000223971,
+            "upstream_inference_prompt_cost": 4.6431e-05,
+            "upstream_inference_completions_cost": 0.00017754
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795741319-NzwDY5LrAFGonTZYwS4s",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 1.994,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

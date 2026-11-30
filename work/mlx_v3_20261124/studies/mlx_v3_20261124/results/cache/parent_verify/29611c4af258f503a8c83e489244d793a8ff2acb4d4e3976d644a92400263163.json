@@ -1,0 +1,75 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03946"
+  },
+  "cache_key_hash": "29611c4af258f503a8c83e489244d793a8ff2acb4d4e3976d644a92400263163",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        100,
+        57,
+        44
+      ],
+      "rationale": "Evidence [100] supports that The New Face of Asian Pacific America was co-published with AsianWeek, but it gives 1998 rather than spring 2003. Evidence [57] and [44] mention UCLA Asian American Studies Center/Department but do not establish a partnership with AsianWeek or a 2000 U.S. Census focus."
+    },
+    "raw": "{ \"label\": \"partially_supported\"  \n, \"evidence_ids\": [100, 57, 44]  \n, \"rationale\": \"Evidence [100] supports that The New Face of Asian Pacific America was co-published with AsianWeek, but it gives 1998 rather than spring 2003. Evidence [57] and [44] mention UCLA Asian American Studies Center/Department but do not establish a partnership with AsianWeek or a 2000 U.S. Census focus.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 349,
+      "completion_tokens": 1511,
+      "total_tokens": 1860,
+      "cost": 0.00076716,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00076716,
+        "upstream_inference_prompt_cost": 4.188e-05,
+        "upstream_inference_completions_cost": 0.00072528
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1406,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795526747-l8YuZAdT00lkoErBBTzW",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.91,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    100,
+    108,
+    57,
+    134,
+    44
+  ]
+}

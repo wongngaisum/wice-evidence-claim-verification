@@ -1,0 +1,87 @@
+{
+  "cache_key": {
+    "experiment_id": "L3_openrouter_dev349",
+    "condition": "L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02657"
+  },
+  "cache_key_hash": "79ca7fadbdeec05e2369ccd13288dd76e3552dae575529f197def3590f469b94",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        62,
+        76,
+        61,
+        109,
+        103
+      ],
+      "rationale": "Evidence supports hiking/trails, camping, fishing, and possibly canoeing, but does not establish paddleboat rentals or picnicking."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [62, 76, 61, 109, 103] , \"rationale\": \"Evidence supports hiking/trails, camping, fishing, and possibly canoeing, but does not establish paddleboat rentals or picnicking.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 521,
+      "completion_tokens": 575,
+      "total_tokens": 1096,
+      "cost": 0.0008463,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0008463,
+        "upstream_inference_prompt_cost": 0.0001563,
+        "upstream_inference_completions_cost": 0.00069
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 510,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Together",
+    "endpoint_id": "gen-1795534209-uYo7edM39BzGuVehDYD5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.087,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    102,
+    103,
+    104,
+    61,
+    62,
+    63,
+    133,
+    134,
+    135,
+    109,
+    110,
+    111,
+    74,
+    75,
+    76
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J8_union_child_citations_openrouter_dev349",
+    "condition": "J8_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03604"
+  },
+  "cache_key_hash": "30ad259bf5f33f4a2389cc5670de98719970533256612d6f368d14416d7543ff",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        29,
+        37
+      ],
+      "rationale": "Evidence 37 establishes that the sale of half the Artists' Rep building was still in progress, and evidence 29 establishes that the mortgage and $560,000 in overdue vendor, line-of-credit, and credit-card bills were paid off. However, the supplied evidence does not establish that Rodriguez held the stated Artist Director and interim Managing Director roles, nor that Rodriguez decided to use the funds for those payments. Thus some but not all factual components of the parent claim are supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [29, 37],\n  \"rationale\": \"Evidence 37 establishes that the sale of half the Artists' Rep building was still in progress, and evidence 29 establishes that the mortgage and $560,000 in overdue vendor, line-of-credit, and credit-card bills were paid off. However, the supplied evidence does not establish that Rodriguez held the stated Artist Director and interim Managing Director roles, nor that Rodriguez decided to use the funds for those payments. Thus some but not all factual components of the parent claim are supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 698,
+      "completion_tokens": 1218,
+      "total_tokens": 1916,
+      "cost": 0.000802694,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000802694,
+        "upstream_inference_prompt_cost": 7.1894e-05,
+        "upstream_inference_completions_cost": 0.0007308
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1091,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795733881-QSUGAyEq94GcPov9UHRg",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.268,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            29,
+            37
+          ],
+          "rationale": "Evidence 37 establishes that the sale of half the Artists' Rep building was still in progress, and evidence 29 establishes that the mortgage and $560,000 in overdue vendor, line-of-credit, and credit-card bills were paid off. However, the supplied evidence does not establish that Rodriguez held the stated Artist Director and interim Managing Director roles, nor that Rodriguez decided to use the funds for those payments. Thus some but not all factual components of the parent claim are supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [29, 37],\n  \"rationale\": \"Evidence 37 establishes that the sale of half the Artists' Rep building was still in progress, and evidence 29 establishes that the mortgage and $560,000 in overdue vendor, line-of-credit, and credit-card bills were paid off. However, the supplied evidence does not establish that Rodriguez held the stated Artist Director and interim Managing Director roles, nor that Rodriguez decided to use the funds for those payments. Thus some but not all factual components of the parent claim are supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 698,
+          "completion_tokens": 1218,
+          "total_tokens": 1916,
+          "cost": 0.000802694,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000802694,
+            "upstream_inference_prompt_cost": 7.1894e-05,
+            "upstream_inference_completions_cost": 0.0007308
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1091,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795733881-QSUGAyEq94GcPov9UHRg",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 7.268,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    29,
+    37
+  ]
+}

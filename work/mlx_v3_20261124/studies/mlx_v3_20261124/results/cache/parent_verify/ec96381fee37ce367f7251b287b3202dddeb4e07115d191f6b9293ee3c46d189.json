@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_qwen_openrouter_dev349",
+    "condition": "J5_judge_qwen",
+    "model": "qwen/qwen3.8-flash",
+    "parent_id": "dev02203"
+  },
+  "cache_key_hash": "ec96381fee37ce367f7251b287b3202dddeb4e07115d191f6b9293ee3c46d189",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        42,
+        45
+      ],
+      "rationale": "The decomposition preserves all original factual components. Child 1 is justified as partially supported: the evidence establishes a 2018 MLS appearance/debut context but not the exact August 4, 2018 date. Child 2 is not supported because the cited evidence reflects a 0-2 Real Salt Lake/LAFC result rather than a 2-1 loss and does not establish a start. Child 3 is not supported because [42] reports 25 saves, not 8. Child 4 is not supported because [42] and [45] do not establish that he allowed 2 goals. Therefore some, but not all, factual content is supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [42, 45],\n  \"rationale\": \"The decomposition preserves all original factual components. Child 1 is justified as partially supported: the evidence establishes a 2018 MLS appearance/debut context but not the exact August 4, 2018 date. Child 2 is not supported because the cited evidence reflects a 0-2 Real Salt Lake/LAFC result rather than a 2-1 loss and does not establish a start. Child 3 is not supported because [42] reports 25 saves, not 8. Child 4 is not supported because [42] and [45] do not establish that he allowed 2 goals. Therefore some, but not all, factual content is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 568,
+      "completion_tokens": 6279,
+      "total_tokens": 6847,
+      "cost": 0.00303633,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00303633,
+        "upstream_inference_prompt_cost": 8.52e-05,
+        "upstream_inference_completions_cost": 0.00295113
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6098,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Alibaba",
+    "endpoint_id": "gen-1795737654-hLcEnmOP9juuFsQggHjS",
+    "model": "qwen/qwen3.8-flash",
+    "latency_s": 51.925,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            42,
+            45
+          ],
+          "rationale": "The decomposition preserves all original factual components. Child 1 is justified as partially supported: the evidence establishes a 2018 MLS appearance/debut context but not the exact August 4, 2018 date. Child 2 is not supported because the cited evidence reflects a 0-2 Real Salt Lake/LAFC result rather than a 2-1 loss and does not establish a start. Child 3 is not supported because [42] reports 25 saves, not 8. Child 4 is not supported because [42] and [45] do not establish that he allowed 2 goals. Therefore some, but not all, factual content is supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [42, 45],\n  \"rationale\": \"The decomposition preserves all original factual components. Child 1 is justified as partially supported: the evidence establishes a 2018 MLS appearance/debut context but not the exact August 4, 2018 date. Child 2 is not supported because the cited evidence reflects a 0-2 Real Salt Lake/LAFC result rather than a 2-1 loss and does not establish a start. Child 3 is not supported because [42] reports 25 saves, not 8. Child 4 is not supported because [42] and [45] do not establish that he allowed 2 goals. Therefore some, but not all, factual content is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 568,
+          "completion_tokens": 6279,
+          "total_tokens": 6847,
+          "cost": 0.00303633,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00303633,
+            "upstream_inference_prompt_cost": 8.52e-05,
+            "upstream_inference_completions_cost": 0.00295113
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 6098,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Alibaba",
+        "endpoint_id": "gen-1795737654-hLcEnmOP9juuFsQggHjS",
+        "model": "qwen/qwen3.8-flash",
+        "latency_s": 51.925,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    42,
+    45
+  ]
+}

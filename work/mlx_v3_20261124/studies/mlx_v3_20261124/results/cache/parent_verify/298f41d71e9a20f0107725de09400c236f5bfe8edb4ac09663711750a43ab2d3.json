@@ -1,0 +1,143 @@
+{
+  "cache_key": {
+    "experiment_id": "J1_openrouter_dev349",
+    "condition": "J1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04390"
+  },
+  "cache_key_hash": "298f41d71e9a20f0107725de09400c236f5bfe8edb4ac09663711750a43ab2d3",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The parent claim has two factual components: Maestro Tung retired in 1996, and Eiji Oue served as music director from 1997 to 2003. The child decomposition preserves these components. The second component is supported by the child assessment, but the first component is not_supported, and no integer evidence IDs are provided to establish Tung's 1996 retirement. Therefore, the supplied evidence establishes only part of the parent claim. Absence of support in the retrieved subset is not treated as contradiction.",
+      "audit": [
+        {
+          "component": "Maestro Tung retired in 1996.",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Eiji Oue served as music director from 1997 to 2003.",
+          "status": "supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[],\"rationale\":\"The parent claim has two factual components: Maestro Tung retired in 1996, and Eiji Oue served as music director from 1997 to 2003. The child decomposition preserves these components. The second component is supported by the child assessment, but the first component is not_supported, and no integer evidence IDs are provided to establish Tung's 1996 retirement. Therefore, the supplied evidence establishes only part of the parent claim. Absence of support in the retrieved subset is not treated as contradiction.\",\"audit\":[{\"component\":\"Maestro Tung retired in 1996.\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"Eiji Oue served as music director from 1997 to 2003.\",\"status\":\"supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 625,
+      "completion_tokens": 677,
+      "total_tokens": 1302,
+      "cost": 0.000156263484,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000156263484,
+        "upstream_inference_prompt_cost": 1.8967884e-05,
+        "upstream_inference_completions_cost": 0.0001372956
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 498,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Baidu",
+    "endpoint_id": "gen-1795707090-s3PoQeoZg8MHBjEN5MHb",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.652,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The parent claim has two factual components: Maestro Tung retired in 1996, and Eiji Oue served as music director from 1997 to 2003. The child decomposition preserves these components. The second component is supported by the child assessment, but the first component is not_supported, and no integer evidence IDs are provided to establish Tung's 1996 retirement. Therefore, the supplied evidence establishes only part of the parent claim. Absence of support in the retrieved subset is not treated as contradiction.",
+          "audit": [
+            {
+              "component": "Maestro Tung retired in 1996.",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "Eiji Oue served as music director from 1997 to 2003.",
+              "status": "supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[],\"rationale\":\"The parent claim has two factual components: Maestro Tung retired in 1996, and Eiji Oue served as music director from 1997 to 2003. The child decomposition preserves these components. The second component is supported by the child assessment, but the first component is not_supported, and no integer evidence IDs are provided to establish Tung's 1996 retirement. Therefore, the supplied evidence establishes only part of the parent claim. Absence of support in the retrieved subset is not treated as contradiction.\",\"audit\":[{\"component\":\"Maestro Tung retired in 1996.\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"Eiji Oue served as music director from 1997 to 2003.\",\"status\":\"supported\",\"evidence_ids\":[]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 625,
+          "completion_tokens": 677,
+          "total_tokens": 1302,
+          "cost": 0.000156263484,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000156263484,
+            "upstream_inference_prompt_cost": 1.8967884e-05,
+            "upstream_inference_completions_cost": 0.0001372956
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 498,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Baidu",
+        "endpoint_id": "gen-1795707090-s3PoQeoZg8MHBjEN5MHb",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 4.652,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

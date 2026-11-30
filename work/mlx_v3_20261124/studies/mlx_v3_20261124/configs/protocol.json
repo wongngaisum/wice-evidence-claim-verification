@@ -1,0 +1,164 @@
+{
+  "version": "mlx-v3-20261124",
+  "title": "From Claims to Verdicts: Hierarchical WiCE Verification (v3 extension)",
+  "v2_lineage": "outputs/CS388_FactVerification_Project/studies/mlx_v2_20261109",
+  "v2_preserved": [
+    "five-family MLX ensemble",
+    "349-parent Dev",
+    "200-parent Train confirmation",
+    "D1/D2 retrieval rankings"
+  ],
+  "primary_api_model": "openai/gpt-5.1",
+  "optional_models": [
+    "openai/gpt-5-mini",
+    "deepseek/deepseek-v4.1-flash"
+  ],
+  "generation": {
+    "temperature": 0.0,
+    "max_output_tokens": 512,
+    "max_output_tokens_openrouter": 4096,
+    "max_output_tokens_decomposition": 16384,
+    "max_input_tokens": 8192,
+    "retries": 0,
+    "http_timeout_s": 180,
+    "http_retries": 3,
+    "http_retry_backoff_s": 5,
+    "structured_output": "openrouter_json_schema_strict",
+    "record_validation_failures": true,
+    "silent_repair_retries": false,
+    "notes": "deepseek-v4.1-flash may use most of a 512 cap on reasoning tokens; use max_output_tokens_openrouter for API runs",
+    "hierarchical_deepseek": {
+      "initial_max_tokens": 16384,
+      "truncation_retry_max_tokens": 32768,
+      "reasoning_effort": null,
+      "note": "H1/H2/H3 child verify; raised for DeepSeek reasoning+JSON in one max_tokens budget"
+    },
+    "parent_deepseek": {
+      "initial_max_tokens": 16384,
+      "truncation_retry_max_tokens": 32768,
+      "parse_retries": 2,
+      "reasoning_effort": null,
+      "applies_to": ["P1", "P2", "P3", "P4", "L1", "L2", "L3", "L4", "L5"]
+    },
+    "decomposition_deepseek": {
+      "initial_max_tokens": 16384,
+      "truncation_retry_max_tokens": 32768,
+      "reasoning_effort": null,
+      "applies_to": ["C1", "C2", "H4", "H5", "D2H"]
+    }
+  },
+  "retrieval": {
+    "backend": "hybrid_RRF",
+    "rrf_constant": 60,
+    "k_parent": 5,
+    "k_child": 5,
+    "sentence_chars": 900,
+    "chunk_size": 10,
+    "chunk_overlap": 2,
+    "neighbor_width": 1
+  },
+  "experiments": {
+    "P": {
+      "description": "Direct parent-level verification (API baseline)",
+      "conditions": {
+        "P1": "definitions_only",
+        "P2": "definitions_plus_few_shot",
+        "P3": "definitions_plus_component_audit",
+        "P4": "few_shot_plus_audit_plus_rationale"
+      },
+      "unit": "parent",
+      "status": "not_executed"
+    },
+    "H": {
+      "description": "Hierarchical subclaim verification + deterministic aggregation",
+      "conditions": {
+        "H1": {
+          "decomposition": "gold_children",
+          "evidence": "parent_top5",
+          "aggregation": "wice_deterministic"
+        },
+        "H2": {
+          "decomposition": "gold_children",
+          "evidence": "child_top5",
+          "aggregation": "wice_deterministic"
+        },
+        "H3": {
+          "decomposition": "gold_children",
+          "evidence": "oracle_positive_only",
+          "aggregation": "wice_deterministic"
+        },
+        "H4": {
+          "decomposition": "llm_children",
+          "evidence": "child_top5",
+          "aggregation": "wice_deterministic"
+        },
+        "H5": {
+          "decomposition": "llm_children_context",
+          "evidence": "child_top5",
+          "aggregation": "wice_deterministic"
+        }
+      },
+      "status": "not_executed"
+    },
+    "D2-R": {
+      "description": "Decomposition-based retrieval only; joint parent verdict (v2 D2 semantics)",
+      "rename_from": "v2_D2",
+      "status": "completed_in_v2_only"
+    },
+    "D2-H": {
+      "description": "Decomposition-based hierarchical verification",
+      "status": "not_executed"
+    },
+    "Ctx": {
+      "description": "Claim-side context audit and context-aware decomposition",
+      "conditions": {
+        "C1": "claim_only",
+        "C2": "claim_plus_metadata_plus_context_audit"
+      },
+      "status": "not_executed"
+    },
+    "L": {
+      "description": "Long-document evidence access",
+      "conditions": {
+        "L1": "full_pool",
+        "L2": "top5",
+        "L3": "top5_neighbors",
+        "L4": "retrieved_chunks",
+        "L5": "oracle_chunks_positive_only"
+      },
+      "status": "not_executed"
+    }
+  },
+  "aggregation": {
+    "primary": "wice_deterministic",
+    "optional_probability": "not_executed",
+    "optional_llm_second_stage": "not_executed"
+  },
+  "few_shot_policy": {
+    "source_split": "train",
+    "exclude_splits": [
+      "dev",
+      "confirmation"
+    ],
+    "balanced_labels": true,
+    "parent_examples_separate_from_child": true
+  },
+  "metrics": {
+    "parent_primary": [
+      "accuracy",
+      "macro_f1",
+      "per_class_prf",
+      "confusion_matrix"
+    ],
+    "child_where_gold_aligned": [
+      "macro_f1"
+    ],
+    "retrieval": [
+      "recall_at_k",
+      "hit_at_k",
+      "miss_at_k",
+      "complete_set_miss_at_k"
+    ],
+    "bootstrap": "parent_level_only"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train13926"
+  },
+  "cache_key_hash": "aa49e030348a2abf9396a944fcdbada6e2804a8a8978d98a8ac2eb499d93485b",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Score Entertainment created the \"Yu Yu Hakusho Trading Card Game\".",
+        "source_span": "Score Entertainment created the \"Yu Yu Hakusho Trading Card Game\"",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "2",
+        "text": "The \"Yu Yu Hakusho Trading Card Game\" was for release in the United States.",
+        "source_span": "the \"Yu Yu Hakusho Trading Card Game\" for release in the United States",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Score Entertainment created the \"Yu Yu Hakusho Trading Card Game\".",
+          "source_span": "Score Entertainment created the \"Yu Yu Hakusho Trading Card Game\"",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "2",
+          "text": "The \"Yu Yu Hakusho Trading Card Game\" was for release in the United States.",
+          "source_span": "the \"Yu Yu Hakusho Trading Card Game\" for release in the United States",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"Score Entertainment created the \\\"Yu Yu Hakusho Trading Card Game\\\".\",\n      \"source_span\": \"Score Entertainment created the \\\"Yu Yu Hakusho Trading Card Game\\\"\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"The \\\"Yu Yu Hakusho Trading Card Game\\\" was for release in the United States.\",\n      \"source_span\": \"the \\\"Yu Yu Hakusho Trading Card Game\\\" for release in the United States\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"SINGLE\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 109,
+      "completion_tokens": 5559,
+      "total_tokens": 5668,
+      "cost": 0.003690195,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003690195,
+        "upstream_inference_prompt_cost": 2.1255e-05,
+        "upstream_inference_completions_cost": 0.00366894
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5378,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795858640-c6OCYxSwSPinVx2jd6pX",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 22.836,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

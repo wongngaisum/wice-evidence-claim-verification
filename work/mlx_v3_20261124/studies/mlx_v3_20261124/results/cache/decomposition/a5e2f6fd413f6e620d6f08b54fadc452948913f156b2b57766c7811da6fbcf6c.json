@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01455"
+  },
+  "cache_key_hash": "a5e2f6fd413f6e620d6f08b54fadc452948913f156b2b57766c7811da6fbcf6c",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The specially created music score is by Serge Besset.",
+        "source_span": "The specially created music score, by Serge Besset",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "2",
+        "text": "The specially created music score is based on \"La Follia\".",
+        "source_span": "The specially created music score, by Serge Besset, is based on \"La Follia\"",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "3",
+        "text": "\"La Follia\" is by Arcangelo Corelli.",
+        "source_span": "\"La Follia\" by Arcangelo Corelli",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The specially created music score is by Serge Besset.",
+          "source_span": "The specially created music score, by Serge Besset",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "2",
+          "text": "The specially created music score is based on \"La Follia\".",
+          "source_span": "The specially created music score, by Serge Besset, is based on \"La Follia\"",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "3",
+          "text": "\"La Follia\" is by Arcangelo Corelli.",
+          "source_span": "\"La Follia\" by Arcangelo Corelli",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"The specially created music score is by Serge Besset.\",\n      \"source_span\": \"The specially created music score, by Serge Besset\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"The specially created music score is based on \\\"La Follia\\\".\",\n      \"source_span\": \"The specially created music score, by Serge Besset, is based on \\\"La Follia\\\"\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"\\\"La Follia\\\" is by Arcangelo Corelli.\",\n      \"source_span\": \"\\\"La Follia\\\" by Arcangelo Corelli\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"SINGLE\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 114,
+      "completion_tokens": 11135,
+      "total_tokens": 11249,
+      "cost": 0.00737133,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00737133,
+        "upstream_inference_prompt_cost": 2.223e-05,
+        "upstream_inference_completions_cost": 0.0073491
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 10886,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795671122-XJ52pwRVA8UzkstnuC8t",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 41.456,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

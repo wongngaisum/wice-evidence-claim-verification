@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train19980"
+  },
+  "cache_key_hash": "90e15b12f9c0dc04d51853f74be63a653890e6a41f0f2a9e8ad0c1b610a34608",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The \"Ghaznavi\" took its first spaceflight on 26 May 2002.",
+        "source_span": "The \"Ghaznavi\" took its first spaceflight on 26 May 2002",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "The \"Ghaznavi\" took its first spaceflight at the height of the military standoff between India and Pakistan.",
+        "source_span": "The \"Ghaznavi\" took its first spaceflight on 26 May 2002, at the height of the military standoff between India and Pakistan.",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The \"Ghaznavi\" took its first spaceflight on 26 May 2002.",
+          "source_span": "The \"Ghaznavi\" took its first spaceflight on 26 May 2002",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "The \"Ghaznavi\" took its first spaceflight at the height of the military standoff between India and Pakistan.",
+          "source_span": "The \"Ghaznavi\" took its first spaceflight on 26 May 2002, at the height of the military standoff between India and Pakistan.",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"The \\\"Ghaznavi\\\" took its first spaceflight on 26 May 2002.\",\n      \"source_span\": \"The \\\"Ghaznavi\\\" took its first spaceflight on 26 May 2002\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"The \\\"Ghaznavi\\\" took its first spaceflight at the height of the military standoff between India and Pakistan.\",\n      \"source_span\": \"The \\\"Ghaznavi\\\" took its first spaceflight on 26 May 2002, at the height of the military standoff between India and Pakistan.\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 121,
+      "completion_tokens": 8421,
+      "total_tokens": 8542,
+      "cost": 0.0059189,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0059189,
+        "upstream_inference_prompt_cost": 2.42e-05,
+        "upstream_inference_completions_cost": 0.0058947
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8219,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795858881-lqoCtMSZYujz6FWEbIBm",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 36.869,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

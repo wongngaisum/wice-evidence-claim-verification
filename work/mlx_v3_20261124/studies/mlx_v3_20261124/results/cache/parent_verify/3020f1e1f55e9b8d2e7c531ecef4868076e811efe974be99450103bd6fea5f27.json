@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J2_openrouter_dev349",
+    "condition": "J2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03613"
+  },
+  "cache_key_hash": "3020f1e1f55e9b8d2e7c531ecef4868076e811efe974be99450103bd6fea5f27",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        51
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [51] supports the bicycle epiphany, hearing \"Heartbreak Hotel\" from a nearby house, and the song triggering his rock 'n roll interest. However, it does not establish the \"early 1956\" timing or that the recording was specifically Elvis Presley's. Thus some but not all factual components of the parent claim are supported."
+    },
+    "raw": "{\"evidence_ids\": [51], \"label\": \"partially_supported\", \"rationale\": \"Evidence [51] supports the bicycle epiphany, hearing \\\"Heartbreak Hotel\\\" from a nearby house, and the song triggering his rock 'n roll interest. However, it does not establish the \\\"early 1956\\\" timing or that the recording was specifically Elvis Presley's. Thus some but not all factual components of the parent claim are supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 532,
+      "completion_tokens": 717,
+      "total_tokens": 1249,
+      "cost": 0.000429447,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000429447,
+        "upstream_inference_prompt_cost": 2.2908e-05,
+        "upstream_inference_completions_cost": 0.000406539
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 623,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795707394-hUBa2jufUmJjSek9R4EM",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.551,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            51
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [51] supports the bicycle epiphany, hearing \"Heartbreak Hotel\" from a nearby house, and the song triggering his rock 'n roll interest. However, it does not establish the \"early 1956\" timing or that the recording was specifically Elvis Presley's. Thus some but not all factual components of the parent claim are supported."
+        },
+        "raw": "{\"evidence_ids\": [51], \"label\": \"partially_supported\", \"rationale\": \"Evidence [51] supports the bicycle epiphany, hearing \\\"Heartbreak Hotel\\\" from a nearby house, and the song triggering his rock 'n roll interest. However, it does not establish the \\\"early 1956\\\" timing or that the recording was specifically Elvis Presley's. Thus some but not all factual components of the parent claim are supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 532,
+          "completion_tokens": 717,
+          "total_tokens": 1249,
+          "cost": 0.000429447,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000429447,
+            "upstream_inference_prompt_cost": 2.2908e-05,
+            "upstream_inference_completions_cost": 0.000406539
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 623,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795707394-hUBa2jufUmJjSek9R4EM",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.551,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    51
+  ]
+}

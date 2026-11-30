@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01543"
+  },
+  "cache_key_hash": "68909f81c493d39aca7aa3c88df187822afee948ff17502ed6ccff25eb296707",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "SC1",
+        "text": "In the context of capital punishment in the United States, direct appeals are normally limited to just one.",
+        "source_span": "While direct appeals are normally limited to just one",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "SC2",
+        "text": "In the context of capital punishment in the United States, direct appeals automatically stay the execution of the death sentence.",
+        "source_span": "and automatically stay the execution of the death sentence",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "SC3",
+        "text": "In the context of capital punishment in the United States, Section 1983 lawsuits (lawsuits under 42 U.S.C. § 1983) are unlimited.",
+        "source_span": "Section 1983 lawsuits are unlimited",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "SC4",
+        "text": "In the context of capital punishment in the United States, a petitioner in a Section 1983 lawsuit will be granted a stay of execution of the death sentence only if the court considering the stay request believes that petitioner has a likelihood of success on the merits.",
+        "source_span": "but the petitioner will be granted a stay of execution only if the court believes he has a likelihood of success on the merits",
+        "entities_resolved": true,
+        "logical_relation": "CONDITIONAL"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "SC1",
+          "text": "In the context of capital punishment in the United States, direct appeals are normally limited to just one.",
+          "source_span": "While direct appeals are normally limited to just one",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "SC2",
+          "text": "In the context of capital punishment in the United States, direct appeals automatically stay the execution of the death sentence.",
+          "source_span": "and automatically stay the execution of the death sentence",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "SC3",
+          "text": "In the context of capital punishment in the United States, Section 1983 lawsuits (lawsuits under 42 U.S.C. § 1983) are unlimited.",
+          "source_span": "Section 1983 lawsuits are unlimited",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "SC4",
+          "text": "In the context of capital punishment in the United States, a petitioner in a Section 1983 lawsuit will be granted a stay of execution of the death sentence only if the court considering the stay request believes that petitioner has a likelihood of success on the merits.",
+          "source_span": "but the petitioner will be granted a stay of execution only if the court believes he has a likelihood of success on the merits",
+          "entities_resolved": true,
+          "logical_relation": "CONDITIONAL"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"SC1\",\n      \"text\": \"In the context of capital punishment in the United States, direct appeals are normally limited to just one.\"\n    ,\n      \"source_span\": \"While direct appeals are normally limited to just one\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"SC2\",\n      \"text\": \"In the context of capital punishment in the United States, direct appeals automatically stay the execution of the death sentence.\"\n    ,\n      \"source_span\": \"and automatically stay the execution of the death sentence\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"SC3\",\n      \"text\": \"In the context of capital punishment in the United States, Section 1983 lawsuits (lawsuits under 42 U.S.C. § 1983) are unlimited.\"\n    ,\n      \"source_span\": \"Section 1983 lawsuits are unlimited\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"SC4\",\n      \"text\": \"In the context of capital punishment in the United States, a petitioner in a Section 1983 lawsuit will be granted a stay of execution of the death sentence only if the court considering the stay request believes that petitioner has a likelihood of success on the merits.\"\n    ,\n      \"source_span\": \"but the petitioner will be granted a stay of execution only if the court believes he has a likelihood of success on the merits\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"CONDITIONAL\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 267,
+      "completion_tokens": 6623,
+      "total_tokens": 6890,
+      "cost": 0.00321108,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00321108,
+        "upstream_inference_prompt_cost": 3.204e-05,
+        "upstream_inference_completions_cost": 0.00317904
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6220,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795534194-UCUNkL36nz3fWL2dvY8y",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 50.422,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

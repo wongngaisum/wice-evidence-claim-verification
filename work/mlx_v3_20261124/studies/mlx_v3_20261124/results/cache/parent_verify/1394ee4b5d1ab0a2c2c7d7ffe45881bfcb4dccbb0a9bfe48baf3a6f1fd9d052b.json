@@ -1,0 +1,88 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01929"
+  },
+  "cache_key_hash": "1394ee4b5d1ab0a2c2c7d7ffe45881bfcb4dccbb0a9bfe48baf3a6f1fd9d052b",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [],
+      "rationale": "The retrieved evidence discusses Finland, baby boxes, and life in Finland; it contains no information about Amoc, hip hop, rapping, Inari Sami, or Inari.",
+      "audit": [
+        {
+          "component": "Amoc is a hip hop artist",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Amoc is noted for rapping in Inari Sami",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Inari Sami is a Sami language from the area of Inari",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"not_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The retrieved evidence discusses Finland, baby boxes, and life in Finland; it contains no information about Amoc, hip hop, rapping, Inari Sami, or Inari.\",\n  \"audit\": [\n    {\n      \"component\": \"Amoc is a hip hop artist\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"Amoc is noted for rapping in Inari Sami\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"Inari Sami is a Sami language from the area of Inari\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 278,
+      "completion_tokens": 1982,
+      "total_tokens": 2260,
+      "cost": 0.00098472,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00098472,
+        "upstream_inference_prompt_cost": 3.336e-05,
+        "upstream_inference_completions_cost": 0.00095136
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1803,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795532987-GtIhmRhAVA9BUEuiYbHN",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.108,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    44,
+    8,
+    4,
+    19,
+    7
+  ]
+}

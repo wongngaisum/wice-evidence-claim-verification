@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03186"
+  },
+  "cache_key_hash": "cef20141f40ced810035b3a3fcec5b006ba6d641aa0494e3a9176fdf87f61b8e",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "In his first ever appearance at Wimbledon",
+        "entities_resolved": true,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "In his first ever appearance at Wimbledon",
+        "text": "It was Shapovalov's first ever appearance at Wimbledon."
+      },
+      {
+        "context_anchor": "Shapovalov won his first round match by defeating Jeremy Chardy",
+        "entities_resolved": true,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Shapovalov won his first round match by defeating Jeremy Chardy",
+        "text": "Shapovalov won his first round match by defeating Jeremy Chardy."
+      },
+      {
+        "context_anchor": "lost to Benoit Paire in the next round after taking the first set 6–0",
+        "entities_resolved": true,
+        "id": "sc3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "lost to Benoit Paire in the next round after taking the first set 6–0",
+        "text": "Shapovalov lost to Benoit Paire in the next round after taking the first set 6–0."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "In his first ever appearance at Wimbledon",
+          "entities_resolved": true,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "In his first ever appearance at Wimbledon",
+          "text": "It was Shapovalov's first ever appearance at Wimbledon."
+        },
+        {
+          "context_anchor": "Shapovalov won his first round match by defeating Jeremy Chardy",
+          "entities_resolved": true,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Shapovalov won his first round match by defeating Jeremy Chardy",
+          "text": "Shapovalov won his first round match by defeating Jeremy Chardy."
+        },
+        {
+          "context_anchor": "lost to Benoit Paire in the next round after taking the first set 6–0",
+          "entities_resolved": true,
+          "id": "sc3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "lost to Benoit Paire in the next round after taking the first set 6–0",
+          "text": "Shapovalov lost to Benoit Paire in the next round after taking the first set 6–0."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"In his first ever appearance at Wimbledon\",\n      \"entities_resolved\": true,\n      \"id\":  \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"In his first ever appearance at Wimbledon\",\n      \"text\": \"It was Shapovalov's first ever appearance at Wimbledon.\"\n    },\n    {\n      \"context_anchor\": \"Shapovalov won his first round match by defeating Jeremy Chardy\",\n      \"entities_resolved\": true,\n      \"id\":  \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"Shapovalov won his first round match by defeating Jeremy Chardy\",\n      \"text\": \"Shapovalov won his first round match by defeating Jeremy Chardy.\"\n    },\n    {\n      \"context_anchor\": \"lost to Benoit Paire in the next round after taking the first set 6–0\",\n      \"entities_resolved\": true,\n      \"id\":  \"sc3\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"lost to Benoit Paire in the next round after taking the first set 6–0\",\n      \"text\": \"Shapovalov lost to Benoit Paire in the next round after taking the first set 6–0.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 132,
+      "completion_tokens": 12885,
+      "total_tokens": 13017,
+      "cost": 0.007312527,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.007312527,
+        "upstream_inference_prompt_cost": 6.732e-06,
+        "upstream_inference_completions_cost": 0.007305795
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 12567,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795680430-2MzvaoU3vQoa6aqq0ON1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 57.332,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

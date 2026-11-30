@@ -1,0 +1,113 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00831"
+  },
+  "cache_key_hash": "da1873b6e552eb074c9bedcdf39f9af4ea64c67f2924341dd8e2a28e2628491e",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        4,
+        7
+      ],
+      "rationale": "Evidence shows Russians encircled by Tahrir al-Sham and Su-25 sorties plus helicopter extraction, but not September 2017, a Ministry of Defence video, or two Su-25s.",
+      "audit": [
+        {
+          "component": "Date September 2017",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Russian Ministry of Defence released a video",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Video showed two Su-25s",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Su-25s helped rescue Russian troops",
+          "status": "partially_supported",
+          "evidence_ids": [
+            7
+          ]
+        },
+        {
+          "component": "Russian troops were encircled by Tahrir al-Sham militants",
+          "status": "supported",
+          "evidence_ids": [
+            4
+          ]
+        },
+        {
+          "component": "Rescue/extraction of encircled Russian troops",
+          "status": "supported",
+          "evidence_ids": [
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[4,7],\"rationale\":\"Evidence shows Russians encircled by Tahrir al-Sham and Su-25 sorties plus helicopter extraction, but not September 2017, a Ministry of Defence video, or two Su-25s.\",\"audit\":[{\"component\":\"Date September 2017\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"Russian Ministry of Defence released a video\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"Video showed two Su-25s\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"Su-25s helped rescue Russian troops\",\"status\":\"partially_supported\",\"evidence_ids\":[7]},{\"component\":\"Russian troops were encircled by Tahrir al-Sham militants\",\"status\":\"supported\",\"evidence_ids\":[4]},{\"component\":\"Rescue/extraction of encircled Russian troops\",\"status\":\"supported\",\"evidence_ids\":[4,7]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 625,
+      "completion_tokens": 1612,
+      "total_tokens": 2237,
+      "cost": 0.0021219,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0021219,
+        "upstream_inference_prompt_cost": 0.0001875,
+        "upstream_inference_completions_cost": 0.0019344
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1409,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795532066-lpRExBufu2X9E8qX3goc",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.89,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    7,
+    4,
+    13,
+    44,
+    55
+  ]
+}

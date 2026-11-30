@@ -1,0 +1,75 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01774"
+  },
+  "cache_key_hash": "1ce64759b8d38f083a4d55892954bf8295c4232b787d3331eaaf06e0da68b6cf",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        108,
+        109,
+        125
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [108] and [125] establish that the short film \"Leading with Intensity\" was made with an all-female cast and crew, and [109] indicates Chastain featured in it. However, the evidence does not establish that she led the \"Lead Like a Woman\" initiative, nor does it provide the 2019 year."
+    },
+    "raw": "{ \"evidence_ids\": [108, 109, 125], \"label\": \"partially_supported\", \"rationale\": \"Evidence [108] and [125] establish that the short film \\\"Leading with Intensity\\\" was made with an all-female cast and crew, and [109] indicates Chastain featured in it. However, the evidence does not establish that she led the \\\"Lead Like a Woman\\\" initiative, nor does it provide the 2019 year.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 402,
+      "completion_tokens": 1058,
+      "total_tokens": 1460,
+      "cost": 0.000741296,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000741296,
+        "upstream_inference_prompt_cost": 5.3596e-05,
+        "upstream_inference_completions_cost": 0.0006877
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 958,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795524869-uAt35ETEGaxL3TzoM0NX",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.244,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    108,
+    125,
+    131,
+    109,
+    130
+  ]
+}

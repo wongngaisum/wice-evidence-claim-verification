@@ -1,0 +1,117 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02358"
+  },
+  "cache_key_hash": "2d9689cd48f6acf4164dac7c87f420b37aeb2d3cbf5229503229955aa2326d95",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The name change is the official renaming of Thomas More College to Thomas More University.",
+        "source_span": "the name change",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false,
+        "context_anchor": "Thomas More College was officially renamed to Thomas More University on October 1, 2018."
+      },
+      {
+        "id": "2",
+        "text": "The name change from Thomas More College to Thomas More University has a full implementation phase.",
+        "source_span": "Full implementation of the name change",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": true,
+        "context_anchor": "Context does not define what constitutes 'full implementation' (e.g., legal, branding, signage, athletics, etc.)."
+      },
+      {
+        "id": "3",
+        "text": "The full implementation phase of the name change from Thomas More College to Thomas More University is taking place during the 2018–19 academic year.",
+        "source_span": "is taking place during the 2018–19 academic year",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": true,
+        "context_anchor": "Context gives July 2018 and October 1, 2018, but does not state that full implementation extended through the 2018–19 academic year."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The name change is the official renaming of Thomas More College to Thomas More University.",
+          "source_span": "the name change",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false,
+          "context_anchor": "Thomas More College was officially renamed to Thomas More University on October 1, 2018."
+        },
+        {
+          "id": "2",
+          "text": "The name change from Thomas More College to Thomas More University has a full implementation phase.",
+          "source_span": "Full implementation of the name change",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": true,
+          "context_anchor": "Context does not define what constitutes 'full implementation' (e.g., legal, branding, signage, athletics, etc.)."
+        },
+        {
+          "id": "3",
+          "text": "The full implementation phase of the name change from Thomas More College to Thomas More University is taking place during the 2018–19 academic year.",
+          "source_span": "is taking place during the 2018–19 academic year",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": true,
+          "context_anchor": "Context gives July 2018 and October 1, 2018, but does not state that full implementation extended through the 2018–19 academic year."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"The name change is the official renaming of Thomas More College to Thomas More University.\",\n      \"source_span\": \"the name change\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"unresolved_reference\": false,\n      \"context_anchor\": \"Thomas More College was officially renamed to Thomas More University on October 1, 2018.\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"The name change from Thomas More College to Thomas More University has a full implementation phase.\",\n      \"source_span\": \"Full implementation of the name change\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"Context does not define what constitutes 'full implementation' (e.g., legal, branding, signage, athletics, etc.).\"\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"The full implementation phase of the name change from Thomas More College to Thomas More University is taking place during the 2018–19 academic year.\",\n      \"source_span\": \"is taking place during the 2018–19 academic year\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"Context gives July 2018 and October 1, 2018, but does not state that full implementation extended through the 2018–19 academic year.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 184,
+      "completion_tokens": 9809,
+      "total_tokens": 9993,
+      "cost": 0.00650982,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00650982,
+        "upstream_inference_prompt_cost": 3.588e-05,
+        "upstream_inference_completions_cost": 0.00647394
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9441,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795621177-XnJ6lA2UlHoBRVYUrLzB",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 35.245,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

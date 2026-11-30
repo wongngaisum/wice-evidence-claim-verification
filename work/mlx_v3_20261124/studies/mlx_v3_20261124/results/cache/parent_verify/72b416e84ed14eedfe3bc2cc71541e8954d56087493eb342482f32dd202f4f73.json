@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04519"
+  },
+  "cache_key_hash": "72b416e84ed14eedfe3bc2cc71541e8954d56087493eb342482f32dd202f4f73",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        11,
+        12
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence establishes that Genealogy members were granted Armenian citizenship and received Armenian passports from President Serzh Sargsyan, but it does not establish the 28 April 2015 date or the claimed sequence of becoming citizens after receiving passports."
+    },
+    "raw": "{\"evidence_ids\": [11, 12], \"label\": \"partially_supported\", \"rationale\": \"Evidence establishes that Genealogy members were granted Armenian citizenship and received Armenian passports from President Serzh Sargsyan, but it does not establish the 28 April 2015 date or the claimed sequence of becoming citizens after receiving passports.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 723,
+      "completion_tokens": 1073,
+      "total_tokens": 1796,
+      "cost": 0.000628368,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000628368,
+        "upstream_inference_prompt_cost": 1.9977e-05,
+        "upstream_inference_completions_cost": 0.000608391
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1001,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795531181-ikgfGyaBhPxqyo1EuHt6",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.418,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    12,
+    11,
+    4,
+    5,
+    13
+  ]
+}

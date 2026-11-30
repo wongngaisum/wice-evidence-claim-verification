@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train24051"
+  },
+  "cache_key_hash": "a754af6d6456c80f10b5fa2aa8c7cadbce6ff6c7643dfbb801aac3ad07eb60f7",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "He also stated that he was interested in collaborating with Tame Impala and King Krule.",
+        "source_span": "He also stated that he was interested in collaborating with Tame Impala and King Krule",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "He also stated that he wanted to record the album in Bora Bora.",
+        "source_span": "He also stated that he was interested in collaborating with Tame Impala and King Krule and wanted to record the album in Bora Bora.",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "He also stated that he was interested in collaborating with Tame Impala and King Krule.",
+          "source_span": "He also stated that he was interested in collaborating with Tame Impala and King Krule",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "He also stated that he wanted to record the album in Bora Bora.",
+          "source_span": "He also stated that he was interested in collaborating with Tame Impala and King Krule and wanted to record the album in Bora Bora.",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"He also stated that he was interested in collaborating with Tame Impala and King Krule.\",\n      \"source_span\": \"He also stated that he was interested in collaborating with Tame Impala and King Krule\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"He also stated that he wanted to record the album in Bora Bora.\",\n      \"source_span\": \"He also stated that he was interested in collaborating with Tame Impala and King Krule and wanted to record the album in Bora Bora.\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 118,
+      "completion_tokens": 9784,
+      "total_tokens": 9902,
+      "cost": 0.00648045,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00648045,
+        "upstream_inference_prompt_cost": 2.301e-05,
+        "upstream_inference_completions_cost": 0.00645744
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9590,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795859036-rMd6VmrgYiDELBCs1Xed",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 34.493,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

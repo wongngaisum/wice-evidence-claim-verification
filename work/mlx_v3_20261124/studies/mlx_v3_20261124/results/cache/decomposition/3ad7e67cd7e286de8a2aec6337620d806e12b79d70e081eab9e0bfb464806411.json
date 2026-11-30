@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00315"
+  },
+  "cache_key_hash": "3ad7e67cd7e286de8a2aec6337620d806e12b79d70e081eab9e0bfb464806411",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "Finishing each lap extends the game timer.",
+        "text": "Finishing each lap extends the game timer.",
+        "source_span": "Finishing each lap extends the game timer",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "In most arcade-style racing games, finishing each lap extends the game timer.",
+        "text": "In most arcade-style racing games, finishing each lap extends the game timer.",
+        "source_span": "like in most arcade-style racing games",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "Finishing each lap extends the game timer.",
+          "text": "Finishing each lap extends the game timer.",
+          "source_span": "Finishing each lap extends the game timer",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "In most arcade-style racing games, finishing each lap extends the game timer.",
+          "text": "In most arcade-style racing games, finishing each lap extends the game timer.",
+          "source_span": "like in most arcade-style racing games",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"Finishing each lap extends the game timer.\",\n      \"text\": \"Finishing each lap extends the game timer.\",\n      \"source_span\": \"Finishing each lap extends the game timer\"\n    ,\n      \"entities_resolved\": false\n    , \"logical_relation\": \"CONJUNCTION\" },\n    {\n      \"id\": \"In most arcade-style racing games, finishing each lap extends the game timer.\",\n      \"text\": \"In most arcade-style racing games, finishing each lap extends the game timer.\",\n      \"source_span\": \"like in most arcade-style racing games\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 105,
+      "completion_tokens": 7838,
+      "total_tokens": 7943,
+      "cost": 0.004713615,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004713615,
+        "upstream_inference_prompt_cost": 1.0815e-05,
+        "upstream_inference_completions_cost": 0.0047028
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7671,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795525729-t2cFa85kla0dLPBzvgXa",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 44.79,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

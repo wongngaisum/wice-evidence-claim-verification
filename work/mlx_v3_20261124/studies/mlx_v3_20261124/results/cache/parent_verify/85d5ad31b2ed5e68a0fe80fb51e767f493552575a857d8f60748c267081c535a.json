@@ -1,0 +1,143 @@
+{
+  "cache_key": {
+    "experiment_id": "B0_openrouter_dev349",
+    "condition": "B0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01552"
+  },
+  "cache_key_hash": "85d5ad31b2ed5e68a0fe80fb51e767f493552575a857d8f60748c267081c535a",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [],
+      "rationale": "No source was supplied, so the cited source cannot be inspected. Based only on the claim text and prior knowledge, the claim appears to confuse or misstate known facts, and there is no reliable basis to predict that the unseen source would establish the stated replacement."
+    },
+    "raw": "{\"label\":\"not_supported\",\"evidence_ids\":[],\"rationale\":\"No source was supplied, so the cited source cannot be inspected. Based only on the claim text and prior knowledge, the claim appears to confuse or misstate known facts, and there is no reliable basis to predict that the unseen source would establish the stated replacement.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 205,
+      "completion_tokens": 26284,
+      "total_tokens": 26489,
+      "cost": 0.01841676,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.01841676,
+        "upstream_inference_prompt_cost": 1.796e-05,
+        "upstream_inference_completions_cost": 0.0183988
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 26214,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795885687-Uw41GjRkgTLCs0CSUUuk",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 449.584,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 2
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 69.964,
+        "validation_error": "empty message content (finish_reason=length, reasoning_tokens=16384)",
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "truncation_retry",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [],
+          "rationale": "No source was supplied, so the cited source cannot be inspected. Based only on the claim text and prior knowledge, the claim appears to confuse or misstate known facts, and there is no reliable basis to predict that the unseen source would establish the stated replacement."
+        },
+        "raw": "{\"label\":\"not_supported\",\"evidence_ids\":[],\"rationale\":\"No source was supplied, so the cited source cannot be inspected. Based only on the claim text and prior knowledge, the claim appears to confuse or misstate known facts, and there is no reliable basis to predict that the unseen source would establish the stated replacement.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 205,
+          "completion_tokens": 26284,
+          "total_tokens": 26489,
+          "cost": 0.01841676,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.01841676,
+            "upstream_inference_prompt_cost": 1.796e-05,
+            "upstream_inference_completions_cost": 0.0183988
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 26214,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Ionstream",
+        "endpoint_id": "gen-1795885687-Uw41GjRkgTLCs0CSUUuk",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 449.584,
+        "validation_error": null,
+        "request_max_tokens": 32768,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 2,
+  "evidence_ids_presented": []
+}

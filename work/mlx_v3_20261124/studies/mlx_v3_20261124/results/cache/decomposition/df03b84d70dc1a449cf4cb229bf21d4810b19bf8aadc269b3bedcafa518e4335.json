@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03583"
+  },
+  "cache_key_hash": "df03b84d70dc1a449cf4cb229bf21d4810b19bf8aadc269b3bedcafa518e4335",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Peter Kay is British.",
+        "source_span": "British comedian Peter Kay",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "Peter Kay is a comedian.",
+        "source_span": "British comedian Peter Kay",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "During the Live 8 concert at Hyde Park, Peter Kay was introducing the band The Who.",
+        "source_span": "During the Hyde Park concert, British comedian Peter Kay ... while he was introducing The Who.",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL"
+      },
+      {
+        "id": "4",
+        "text": "During the Live 8 concert at Hyde Park, Peter Kay jokingly introduced the group the Spice Girls.",
+        "source_span": "During the Hyde Park concert, British comedian Peter Kay jokingly introduced the Spice Girls",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "5",
+        "text": "Peter Kay's joking introduction of the Spice Girls occurred while he was introducing the band The Who at the Live 8 concert at Hyde Park.",
+        "source_span": "jokingly introduced the Spice Girls while he was introducing The Who",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Peter Kay is British.",
+          "source_span": "British comedian Peter Kay",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "Peter Kay is a comedian.",
+          "source_span": "British comedian Peter Kay",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "During the Live 8 concert at Hyde Park, Peter Kay was introducing the band The Who.",
+          "source_span": "During the Hyde Park concert, British comedian Peter Kay ... while he was introducing The Who.",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL"
+        },
+        {
+          "id": "4",
+          "text": "During the Live 8 concert at Hyde Park, Peter Kay jokingly introduced the group the Spice Girls.",
+          "source_span": "During the Hyde Park concert, British comedian Peter Kay jokingly introduced the Spice Girls",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "5",
+          "text": "Peter Kay's joking introduction of the Spice Girls occurred while he was introducing the band The Who at the Live 8 concert at Hyde Park.",
+          "source_span": "jokingly introduced the Spice Girls while he was introducing The Who",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"Peter Kay is British.\"\n    ,\n      \"source_span\": \"British comedian Peter Kay\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"Peter Kay is a comedian.\"\n    ,\n      \"source_span\": \"British comedian Peter Kay\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"During the Live 8 concert at Hyde Park, Peter Kay was introducing the band The Who.\"\n    ,\n      \"source_span\": \"During the Hyde Park concert, British comedian Peter Kay ... while he was introducing The Who.\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"TEMPORAL\"\n    },\n    {\n      \"id\": \"4\",\n      \"text\": \"During the Live 8 concert at Hyde Park, Peter Kay jokingly introduced the group the Spice Girls.\"\n    ,\n      \"source_span\": \"During the Hyde Park concert, British comedian Peter Kay jokingly introduced the Spice Girls\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"5\",\n      \"text\": \"Peter Kay's joking introduction of the Spice Girls occurred while he was introducing the band The Who at the Live 8 concert at Hyde Park.\"\n    ,\n      \"source_span\": \"jokingly introduced the Spice Girls while he was introducing The Who\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"TEMPORAL\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 315,
+      "completion_tokens": 5975,
+      "total_tokens": 6290,
+      "cost": 0.0029058,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0029058,
+        "upstream_inference_prompt_cost": 3.78e-05,
+        "upstream_inference_completions_cost": 0.002868
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5573,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795624862-ciTi7hqJTWMKdYLD8MDg",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 32.037,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

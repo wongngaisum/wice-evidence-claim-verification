@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_citations_openrouter_dev349",
+    "condition": "J6_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03632"
+  },
+  "cache_key_hash": "53fd986393463727932621921b6519ed3efc00b0dd2f5dd6abc946be8b5bc2d7",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        10,
+        12,
+        13
+      ],
+      "label": "partially_supported",
+      "rationale": "The claim is only partially supported. Evidence [13] establishes that PECOS stands for the Center for Predictive Engineering and Computational Sciences. However, the evidence does not establish that he was appointed deputy director of PECOS in 2009: [12] says he is Deputy Director of ICES, while [13] says he is Director of PECOS. Evidence [10] only says he joined the University of Texas at Austin faculty in 2005 and does not establish the 2009 appointment or that PECOS is at UT."
+    },
+    "raw": "{\"evidence_ids\": [10, 12, 13], \"label\": \"partially_supported\", \"rationale\": \"The claim is only partially supported. Evidence [13] establishes that PECOS stands for the Center for Predictive Engineering and Computational Sciences. However, the evidence does not establish that he was appointed deputy director of PECOS in 2009: [12] says he is Deputy Director of ICES, while [13] says he is Director of PECOS. Evidence [10] only says he joined the University of Texas at Austin faculty in 2005 and does not establish the 2009 appointment or that PECOS is at UT.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 553,
+      "completion_tokens": 1056,
+      "total_tokens": 1609,
+      "cost": 0.000622731,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000622731,
+        "upstream_inference_prompt_cost": 2.3979e-05,
+        "upstream_inference_completions_cost": 0.000598752
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 916,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733712-wc2aFUZ7hQrDoKOjSEKM",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.567,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            10,
+            12,
+            13
+          ],
+          "label": "partially_supported",
+          "rationale": "The claim is only partially supported. Evidence [13] establishes that PECOS stands for the Center for Predictive Engineering and Computational Sciences. However, the evidence does not establish that he was appointed deputy director of PECOS in 2009: [12] says he is Deputy Director of ICES, while [13] says he is Director of PECOS. Evidence [10] only says he joined the University of Texas at Austin faculty in 2005 and does not establish the 2009 appointment or that PECOS is at UT."
+        },
+        "raw": "{\"evidence_ids\": [10, 12, 13], \"label\": \"partially_supported\", \"rationale\": \"The claim is only partially supported. Evidence [13] establishes that PECOS stands for the Center for Predictive Engineering and Computational Sciences. However, the evidence does not establish that he was appointed deputy director of PECOS in 2009: [12] says he is Deputy Director of ICES, while [13] says he is Director of PECOS. Evidence [10] only says he joined the University of Texas at Austin faculty in 2005 and does not establish the 2009 appointment or that PECOS is at UT.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 553,
+          "completion_tokens": 1056,
+          "total_tokens": 1609,
+          "cost": 0.000622731,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000622731,
+            "upstream_inference_prompt_cost": 2.3979e-05,
+            "upstream_inference_completions_cost": 0.000598752
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 916,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795733712-wc2aFUZ7hQrDoKOjSEKM",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.567,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    10,
+    12,
+    13
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02039"
+  },
+  "cache_key_hash": "60aff98a08efb0f0eb4a04c90295c6ddbfd5b6f69cb7e16bd395866b54d19335",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "She plays Liz in \"Ray & Liz\".",
+        "text": "She plays Liz in \"Ray & Liz\".",
+        "source_span": "She plays Liz in the 2019 film \"Ray & Liz\"",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "\"Ray & Liz\" is a 2019 film.",
+        "text": "\"Ray & Liz\" is a 2019 film.",
+        "source_span": "the 2019 film \"Ray & Liz\"",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "\"Ray & Liz\" is directed by Richard Billingham.",
+        "text": "\"Ray & Liz\" is directed by Richard Billingham.",
+        "source_span": "the 2019 film \"Ray & Liz\", directed by Richard Billingham",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "She plays Liz in \"Ray & Liz\".",
+          "text": "She plays Liz in \"Ray & Liz\".",
+          "source_span": "She plays Liz in the 2019 film \"Ray & Liz\"",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "\"Ray & Liz\" is a 2019 film.",
+          "text": "\"Ray & Liz\" is a 2019 film.",
+          "source_span": "the 2019 film \"Ray & Liz\"",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "\"Ray & Liz\" is directed by Richard Billingham.",
+          "text": "\"Ray & Liz\" is directed by Richard Billingham.",
+          "source_span": "the 2019 film \"Ray & Liz\", directed by Richard Billingham",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"She plays Liz in \\\"Ray & Liz\\\".\",\n      \"text\": \"She plays Liz in \\\"Ray & Liz\\\".\",\n      \"source_span\": \"She plays Liz in the 2019 film \\\"Ray & Liz\\\"\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\":  \"\\\"Ray & Liz\\\" is a 2019 film.\",\n      \"text\": \"\\\"Ray & Liz\\\" is a 2019 film.\",\n      \"source_span\": \"the 2019 film \\\"Ray & Liz\\\"\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\":  \"\\\"Ray & Liz\\\" is directed by Richard Billingham.\",\n      \"text\": \"\\\"Ray & Liz\\\" is directed by Richard Billingham.\",\n      \"source_span\": \"the 2019 film \\\"Ray & Liz\\\", directed by Richard Billingham\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"SINGLE\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 109,
+      "completion_tokens": 11052,
+      "total_tokens": 11161,
+      "cost": 0.007315575,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.007315575,
+        "upstream_inference_prompt_cost": 2.1255e-05,
+        "upstream_inference_completions_cost": 0.00729432
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 10787,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795579319-3WlfOhzHuXePzpwQlX5Z",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 39.392,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

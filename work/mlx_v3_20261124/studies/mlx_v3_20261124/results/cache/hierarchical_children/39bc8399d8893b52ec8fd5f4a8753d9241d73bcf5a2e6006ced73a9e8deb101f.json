@@ -1,0 +1,181 @@
+{
+  "cache_key": {
+    "experiment_id": "H1_openrouter_dev349",
+    "condition": "H1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03920",
+    "child_id": "dev03920-0"
+  },
+  "cache_key_hash": "39bc8399d8893b52ec8fd5f4a8753d9241d73bcf5a2e6006ced73a9e8deb101f",
+  "prediction": "supported",
+  "success": true,
+  "attempts": [
+    {
+      "phase": "initial",
+      "request_max_tokens": 4096,
+      "reasoning_effort": null,
+      "finish_reason": "error",
+      "usage": {},
+      "provider": null,
+      "validation_error": "empty message content (finish_reason=length, reasoning_tokens=4096)",
+      "raw_response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 19.423,
+        "validation_error": "empty message content (finish_reason=length, reasoning_tokens=4096)",
+        "request_max_tokens": 4096,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "truncation_retry",
+      "request_max_tokens": 8192,
+      "reasoning_effort": null,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 381,
+        "completion_tokens": 6867,
+        "total_tokens": 7248,
+        "cost": 0.0083547,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0083547,
+          "upstream_inference_prompt_cost": 0.0001143,
+          "upstream_inference_completions_cost": 0.0082404
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 7712,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Modal",
+      "validation_error": null,
+      "raw_response": {
+        "parsed": {
+          "evidence_ids": [
+            171
+          ],
+          "label": "supported",
+          "rationale": "Evidence lists Australia as part of Glossopteris's known range, implying fossil discoveries there."
+        },
+        "raw": "{\"evidence_ids\": [171], \"label\": \"supported\", \"rationale\": \"Evidence lists Australia as part of Glossopteris's known range, implying fossil discoveries there.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 381,
+          "completion_tokens": 6867,
+          "total_tokens": 7248,
+          "cost": 0.0083547,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0083547,
+            "upstream_inference_prompt_cost": 0.0001143,
+            "upstream_inference_completions_cost": 0.0082404
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 7712,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Modal",
+        "endpoint_id": "gen-1795526259-xzlDiaJr5zE2Nbh7mjgB",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 24.757,
+        "validation_error": null,
+        "request_max_tokens": 8192,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "failure_reasons": [],
+  "attempt_count": 2,
+  "final_response": {
+    "parsed": {
+      "evidence_ids": [
+        171
+      ],
+      "label": "supported",
+      "rationale": "Evidence lists Australia as part of Glossopteris's known range, implying fossil discoveries there."
+    },
+    "raw": "{\"evidence_ids\": [171], \"label\": \"supported\", \"rationale\": \"Evidence lists Australia as part of Glossopteris's known range, implying fossil discoveries there.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 381,
+      "completion_tokens": 6867,
+      "total_tokens": 7248,
+      "cost": 0.0083547,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0083547,
+        "upstream_inference_prompt_cost": 0.0001143,
+        "upstream_inference_completions_cost": 0.0082404
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7712,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Modal",
+    "endpoint_id": "gen-1795526259-xzlDiaJr5zE2Nbh7mjgB",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 24.757,
+    "validation_error": null,
+    "request_max_tokens": 8192,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "validation_status": {
+      "json_ok": true,
+      "schema_ok": true,
+      "semantic_ok": true,
+      "errors": []
+    }
+  }
+}

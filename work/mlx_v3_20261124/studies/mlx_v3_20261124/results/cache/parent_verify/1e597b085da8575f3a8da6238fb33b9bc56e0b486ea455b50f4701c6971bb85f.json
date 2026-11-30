@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_mistral_openrouter_dev349",
+    "condition": "J5_child_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00030"
+  },
+  "cache_key_hash": "1e597b085da8575f3a8da6238fb33b9bc56e0b486ea455b50f4701c6971bb85f",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        53
+      ],
+      "rationale": "Evidence [53] directly quotes Creem-attributed Kurt B. Riley stating the songwriting was \"done a great disservice by ill-fitting arrangements.\" This establishes both the attribution and the critical content in the parent claim; the separate child label not_supported for \"critical of the album\" is too narrow because the quoted criticism itself supports that characterization."
+    },
+    "raw": "{\"label\":\"supported\",\"evidence_ids\":[53],\"rationale\":\"Evidence [53] directly quotes Creem-attributed Kurt B. Riley stating the songwriting was \\\"done a great disservice by ill-fitting arrangements.\\\" This establishes both the attribution and the critical content in the parent claim; the separate child label not_supported for \\\"critical of the album\\\" is too narrow because the quoted criticism itself supports that characterization.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 398,
+      "completion_tokens": 1089,
+      "total_tokens": 1487,
+      "cost": 0.00081886,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00081886,
+        "upstream_inference_prompt_cost": 5.656e-05,
+        "upstream_inference_completions_cost": 0.0007623
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1002,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795739926-35GSVA8RTVPlPkX6bham",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.252,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            53
+          ],
+          "rationale": "Evidence [53] directly quotes Creem-attributed Kurt B. Riley stating the songwriting was \"done a great disservice by ill-fitting arrangements.\" This establishes both the attribution and the critical content in the parent claim; the separate child label not_supported for \"critical of the album\" is too narrow because the quoted criticism itself supports that characterization."
+        },
+        "raw": "{\"label\":\"supported\",\"evidence_ids\":[53],\"rationale\":\"Evidence [53] directly quotes Creem-attributed Kurt B. Riley stating the songwriting was \\\"done a great disservice by ill-fitting arrangements.\\\" This establishes both the attribution and the critical content in the parent claim; the separate child label not_supported for \\\"critical of the album\\\" is too narrow because the quoted criticism itself supports that characterization.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 398,
+          "completion_tokens": 1089,
+          "total_tokens": 1487,
+          "cost": 0.00081886,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00081886,
+            "upstream_inference_prompt_cost": 5.656e-05,
+            "upstream_inference_completions_cost": 0.0007623
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1002,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Ionstream",
+        "endpoint_id": "gen-1795739926-35GSVA8RTVPlPkX6bham",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.252,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    53
+  ]
+}

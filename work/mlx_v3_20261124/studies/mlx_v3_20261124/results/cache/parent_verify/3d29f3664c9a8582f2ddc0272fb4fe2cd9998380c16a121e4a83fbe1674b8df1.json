@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_scope_openrouter_dev349",
+    "condition": "J5_prompt_scope",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03946"
+  },
+  "cache_key_hash": "3d29f3664c9a8582f2ddc0272fb4fe2cd9998380c16a121e4a83fbe1674b8df1",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        100,
+        108
+      ],
+      "label": "partially_supported",
+      "rationale": "The decomposition preserves the main factual components. Child 1 supports the 2000 U.S. Census focus, and child 2 partially supports the title: [100] and [108] confirm the main title but not the full subtitle. Child 0 most affects the verdict because the claimed spring 2003 AsianWeek–UCLA Asian American studies co-publication partnership is not supported; [100] indicates a 1998 co-publication rather than the claimed 2003 UCLA partnership. Thus some but not all factual content is established."
+    },
+    "raw": "{\n  \"evidence_ids\": [100, 108],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The decomposition preserves the main factual components. Child 1 supports the 2000 U.S. Census focus, and child 2 partially supports the title: [100] and [108] confirm the main title but not the full subtitle. Child 0 most affects the verdict because the claimed spring 2003 AsianWeek–UCLA Asian American studies co-publication partnership is not supported; [100] indicates a 1998 co-publication rather than the claimed 2003 UCLA partnership. Thus some but not all factual content is established.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 558,
+      "completion_tokens": 1276,
+      "total_tokens": 1834,
+      "cost": 0.000912636,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000912636,
+        "upstream_inference_prompt_cost": 8.3236e-05,
+        "upstream_inference_completions_cost": 0.0008294
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1137,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795738671-Yld2B6TrqVGbPPuTOcpF",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.779,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            100,
+            108
+          ],
+          "label": "partially_supported",
+          "rationale": "The decomposition preserves the main factual components. Child 1 supports the 2000 U.S. Census focus, and child 2 partially supports the title: [100] and [108] confirm the main title but not the full subtitle. Child 0 most affects the verdict because the claimed spring 2003 AsianWeek–UCLA Asian American studies co-publication partnership is not supported; [100] indicates a 1998 co-publication rather than the claimed 2003 UCLA partnership. Thus some but not all factual content is established."
+        },
+        "raw": "{\n  \"evidence_ids\": [100, 108],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The decomposition preserves the main factual components. Child 1 supports the 2000 U.S. Census focus, and child 2 partially supports the title: [100] and [108] confirm the main title but not the full subtitle. Child 0 most affects the verdict because the claimed spring 2003 AsianWeek–UCLA Asian American studies co-publication partnership is not supported; [100] indicates a 1998 co-publication rather than the claimed 2003 UCLA partnership. Thus some but not all factual content is established.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 558,
+          "completion_tokens": 1276,
+          "total_tokens": 1834,
+          "cost": 0.000912636,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000912636,
+            "upstream_inference_prompt_cost": 8.3236e-05,
+            "upstream_inference_completions_cost": 0.0008294
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1137,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795738671-Yld2B6TrqVGbPPuTOcpF",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.779,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    100,
+    108
+  ]
+}

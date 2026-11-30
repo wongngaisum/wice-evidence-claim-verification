@@ -1,0 +1,138 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_openrouter_dev349",
+    "condition": "J6",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01861"
+  },
+  "cache_key_hash": "07a9186be223c9869896fe88e42349bf3fc113a806884a82152ab7fac39a4550",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        4,
+        0,
+        3,
+        10
+      ],
+      "label": "partially_supported",
+      "rationale": "The date range in [4] (August 25 - April 1, 2018) supports an August opening, inferable as August 2017. However, the title evidence [0]/[3] gives the exhibition title as 'Edward and Josephine Hopper from the Permanent Collection,' not 'The Hoppers,' and [10] does not explicitly establish that the exhibition is of the specific 'these works.' Thus some factual content is supported, but not all."
+    },
+    "raw": "{\n  \"evidence_ids\": [4, 0, 3, 10],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The date range in [4] (August 25 - April 1, 2018) supports an August opening, inferable as August 2017. However, the title evidence [0]/[3] gives the exhibition title as 'Edward and Josephine Hopper from the Permanent Collection,' not 'The Hoppers,' and [10] does not explicitly establish that the exhibition is of the specific 'these works.' Thus some factual content is supported, but not all.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 709,
+      "completion_tokens": 6524,
+      "total_tokens": 7233,
+      "cost": 0.003731043,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003731043,
+        "upstream_inference_prompt_cost": 3.1935e-05,
+        "upstream_inference_completions_cost": 0.003699108
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6391,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795732280-86DIWQGib5X5SuMbpSGi",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 21.361,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            4,
+            0,
+            3,
+            10
+          ],
+          "label": "partially_supported",
+          "rationale": "The date range in [4] (August 25 - April 1, 2018) supports an August opening, inferable as August 2017. However, the title evidence [0]/[3] gives the exhibition title as 'Edward and Josephine Hopper from the Permanent Collection,' not 'The Hoppers,' and [10] does not explicitly establish that the exhibition is of the specific 'these works.' Thus some factual content is supported, but not all."
+        },
+        "raw": "{\n  \"evidence_ids\": [4, 0, 3, 10],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The date range in [4] (August 25 - April 1, 2018) supports an August opening, inferable as August 2017. However, the title evidence [0]/[3] gives the exhibition title as 'Edward and Josephine Hopper from the Permanent Collection,' not 'The Hoppers,' and [10] does not explicitly establish that the exhibition is of the specific 'these works.' Thus some factual content is supported, but not all.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 709,
+          "completion_tokens": 6524,
+          "total_tokens": 7233,
+          "cost": 0.003731043,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.003731043,
+            "upstream_inference_prompt_cost": 3.1935e-05,
+            "upstream_inference_completions_cost": 0.003699108
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 6391,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795732280-86DIWQGib5X5SuMbpSGi",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 21.361,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    0,
+    3,
+    4,
+    9,
+    10,
+    13,
+    18,
+    22
+  ]
+}

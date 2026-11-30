@@ -1,0 +1,145 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04285"
+  },
+  "cache_key_hash": "2b296192509078c8db641a56575c9a0df9d9ca403ad89bd4c0bccee4ab0a415a",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "sc1",
+        "text": "In BioShock 2: Minerva's Den, the Gravity Well plasmid allows the player to throw an artificial black hole anywhere within a certain range.",
+        "source_span": "It allows the player to throw an artificial black hole anywhere within a certain range",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "context_anchor": "BioShock 2: Minerva's Den, Gameplay; context identifies 'It' as the Gravity Well plasmid."
+      },
+      {
+        "id": "sc2",
+        "text": "In BioShock 2: Minerva's Den, small items will be sucked into the artificial black hole until the black hole dies.",
+        "source_span": "small items and NPCs will be sucked in until the black hole dies",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "context_anchor": "BioShock 2: Minerva's Den, Gameplay; 'in which' refers to the artificial black hole."
+      },
+      {
+        "id": "sc3",
+        "text": "In BioShock 2: Minerva's Den, NPCs (non-playable characters) will be sucked into the artificial black hole until the black hole dies.",
+        "source_span": "small items and NPCs will be sucked in until the black hole dies",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "context_anchor": "BioShock 2: Minerva's Den, Gameplay; NPCs defined in context as non-playable characters."
+      },
+      {
+        "id": "sc4",
+        "text": "In BioShock 2: Minerva's Den, the artificial black hole dies.",
+        "source_span": "until the black hole dies",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "context_anchor": "BioShock 2: Minerva's Den, Gameplay; 'the black hole' refers to the artificial black hole."
+      },
+      {
+        "id": "sc5",
+        "text": "In BioShock 2: Minerva's Den, when the artificial black hole dies, it expels the matter.",
+        "source_span": "and expels the matter",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": true,
+        "context_anchor": "BioShock 2: Minerva's Den, Gameplay; 'the matter' has no explicit antecedent in the claim."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "sc1",
+          "text": "In BioShock 2: Minerva's Den, the Gravity Well plasmid allows the player to throw an artificial black hole anywhere within a certain range.",
+          "source_span": "It allows the player to throw an artificial black hole anywhere within a certain range",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "context_anchor": "BioShock 2: Minerva's Den, Gameplay; context identifies 'It' as the Gravity Well plasmid."
+        },
+        {
+          "id": "sc2",
+          "text": "In BioShock 2: Minerva's Den, small items will be sucked into the artificial black hole until the black hole dies.",
+          "source_span": "small items and NPCs will be sucked in until the black hole dies",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "context_anchor": "BioShock 2: Minerva's Den, Gameplay; 'in which' refers to the artificial black hole."
+        },
+        {
+          "id": "sc3",
+          "text": "In BioShock 2: Minerva's Den, NPCs (non-playable characters) will be sucked into the artificial black hole until the black hole dies.",
+          "source_span": "small items and NPCs will be sucked in until the black hole dies",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "context_anchor": "BioShock 2: Minerva's Den, Gameplay; NPCs defined in context as non-playable characters."
+        },
+        {
+          "id": "sc4",
+          "text": "In BioShock 2: Minerva's Den, the artificial black hole dies.",
+          "source_span": "until the black hole dies",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "context_anchor": "BioShock 2: Minerva's Den, Gameplay; 'the black hole' refers to the artificial black hole."
+        },
+        {
+          "id": "sc5",
+          "text": "In BioShock 2: Minerva's Den, when the artificial black hole dies, it expels the matter.",
+          "source_span": "and expels the matter",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": true,
+          "context_anchor": "BioShock 2: Minerva's Den, Gameplay; 'the matter' has no explicit antecedent in the claim."
+        }
+      ]
+    },
+    "raw": "{\"subclaims\": [{\"id\": \"sc1\", \"text\": \"In BioShock 2: Minerva's Den, the Gravity Well plasmid allows the player to throw an artificial black hole anywhere within a certain range.\", \"source_span\": \"It allows the player to throw an artificial black hole anywhere within a certain range\", \"entities_resolved\": true, \"logical_relation\": \"SINGLE\", \"context_anchor\": \"BioShock 2: Minerva's Den, Gameplay; context identifies 'It' as the Gravity Well plasmid.\"}, {\"id\": \"sc2\", \"text\": \"In BioShock 2: Minerva's Den, small items will be sucked into the artificial black hole until the black hole dies.\", \"source_span\": \"small items and NPCs will be sucked in until the black hole dies\", \"entities_resolved\": true, \"logical_relation\": \"TEMPORAL\", \"context_anchor\": \"BioShock 2: Minerva's Den, Gameplay; 'in which' refers to the artificial black hole.\"}, {\"id\": \"sc3\", \"text\": \"In BioShock 2: Minerva's Den, NPCs (non-playable characters) will be sucked into the artificial black hole until the black hole dies.\", \"source_span\": \"small items and NPCs will be sucked in until the black hole dies\", \"entities_resolved\": true, \"logical_relation\": \"TEMPORAL\", \"context_anchor\": \"BioShock 2: Minerva's Den, Gameplay; NPCs defined in context as non-playable characters.\"}, {\"id\": \"sc4\", \"text\": \"In BioShock 2: Minerva's Den, the artificial black hole dies.\", \"source_span\": \"until the black hole dies\", \"entities_resolved\": true, \"logical_relation\": \"TEMPORAL\", \"context_anchor\": \"BioShock 2: Minerva's Den, Gameplay; 'the black hole' refers to the artificial black hole.\"}, {\"id\": \"sc5\", \"text\": \"In BioShock 2: Minerva's Den, when the artificial black hole dies, it expels the matter.\", \"source_span\": \"and expels the matter\", \"entities_resolved\": false, \"logical_relation\": \"TEMPORAL\", \"unresolved_reference\": true, \"context_anchor\": \"BioShock 2: Minerva's Den, Gameplay; 'the matter' has no explicit antecedent in the claim.\"}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 577,
+      "completion_tokens": 6398,
+      "total_tokens": 6975,
+      "cost": 0.00628056,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00628056,
+        "upstream_inference_prompt_cost": 0.00013848,
+        "upstream_inference_completions_cost": 0.00614208
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5851,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Nebius",
+    "endpoint_id": "gen-1795575536-cVUsuei8nfORpaK8gL7K",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 25.473,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

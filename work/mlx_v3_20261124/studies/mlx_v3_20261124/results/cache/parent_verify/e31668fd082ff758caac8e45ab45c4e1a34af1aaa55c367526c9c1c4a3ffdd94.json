@@ -1,0 +1,134 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_citations_openrouter_dev349",
+    "condition": "J6_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03784"
+  },
+  "cache_key_hash": "e31668fd082ff758caac8e45ab45c4e1a34af1aaa55c367526c9c1c4a3ffdd94",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        7,
+        14,
+        25,
+        56
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence 7 and 56 establish the 1954 Supreme Court case Brown v. Board of Education, and evidence 14 identifies Topeka, Kansas. Evidence 7 and 25 establish that the Court ruled racial segregation in public schools unconstitutional and that 'separate but equal' has no place in public education. However, the supplied evidence does not explicitly state that the Court declared all public schools in the country must desegregate; it supports the unconstitutionality of segregation rather than an express nationwide desegregation mandate. Thus the first component is supported, but the second is only partially supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [7, 14, 25, 56],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence 7 and 56 establish the 1954 Supreme Court case Brown v. Board of Education, and evidence 14 identifies Topeka, Kansas. Evidence 7 and 25 establish that the Court ruled racial segregation in public schools unconstitutional and that 'separate but equal' has no place in public education. However, the supplied evidence does not explicitly state that the Court declared all public schools in the country must desegregate; it supports the unconstitutionality of segregation rather than an express nationwide desegregation mandate. Thus the first component is supported, but the second is only partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 624,
+      "completion_tokens": 2081,
+      "total_tokens": 2705,
+      "cost": 0.001448426,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001448426,
+        "upstream_inference_prompt_cost": 9.5776e-05,
+        "upstream_inference_completions_cost": 0.00135265
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1925,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733720-oCqGrq6UIm8Dy2faOZsw",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.074,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            7,
+            14,
+            25,
+            56
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence 7 and 56 establish the 1954 Supreme Court case Brown v. Board of Education, and evidence 14 identifies Topeka, Kansas. Evidence 7 and 25 establish that the Court ruled racial segregation in public schools unconstitutional and that 'separate but equal' has no place in public education. However, the supplied evidence does not explicitly state that the Court declared all public schools in the country must desegregate; it supports the unconstitutionality of segregation rather than an express nationwide desegregation mandate. Thus the first component is supported, but the second is only partially supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [7, 14, 25, 56],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence 7 and 56 establish the 1954 Supreme Court case Brown v. Board of Education, and evidence 14 identifies Topeka, Kansas. Evidence 7 and 25 establish that the Court ruled racial segregation in public schools unconstitutional and that 'separate but equal' has no place in public education. However, the supplied evidence does not explicitly state that the Court declared all public schools in the country must desegregate; it supports the unconstitutionality of segregation rather than an express nationwide desegregation mandate. Thus the first component is supported, but the second is only partially supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 624,
+          "completion_tokens": 2081,
+          "total_tokens": 2705,
+          "cost": 0.001448426,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001448426,
+            "upstream_inference_prompt_cost": 9.5776e-05,
+            "upstream_inference_completions_cost": 0.00135265
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1925,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795733720-oCqGrq6UIm8Dy2faOZsw",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 8.074,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    7,
+    14,
+    25,
+    56
+  ]
+}

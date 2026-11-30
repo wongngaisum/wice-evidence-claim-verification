@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_vote_qwen_mistral_openrouter_dev349",
+    "condition": "J5_child_vote_qwen_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02319"
+  },
+  "cache_key_hash": "832ad5316e916181cacde37d1f8ae5c1e85169ea14886464776b11855805e773",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        6,
+        8,
+        11
+      ],
+      "label": "supported",
+      "rationale": "The parent claim's components are established: evidence [6] supports that the run included U.S. and Canadian gigs, and [8] supports that it kicked off in August and ran through October, with the article context placing it in 2007; [11] corroborates U.S. dates. The child label partially_supported for Canada appears to treat the subclaim as exclusive to Canada, but the parent claim only requires Canadian gigs as part of the run, which is supported. Thus the full parent claim is supported."
+    },
+    "raw": "{\"evidence_ids\": [6, 8, 11], \"label\": \"supported\", \"rationale\": \"The parent claim's components are established: evidence [6] supports that the run included U.S. and Canadian gigs, and [8] supports that it kicked off in August and ran through October, with the article context placing it in 2007; [11] corroborates U.S. dates. The child label partially_supported for Canada appears to treat the subclaim as exclusive to Canada, but the parent claim only requires Canadian gigs as part of the run, which is supported. Thus the full parent claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 745,
+      "completion_tokens": 1496,
+      "total_tokens": 2241,
+      "cost": 0.001457577,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001457577,
+        "upstream_inference_prompt_cost": 0.000111177,
+        "upstream_inference_completions_cost": 0.0013464
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1361,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "DigitalOcean",
+    "endpoint_id": "gen-1795740355-MuIb9a8F4NVA3WMtnjGL",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.143,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            6,
+            8,
+            11
+          ],
+          "label": "supported",
+          "rationale": "The parent claim's components are established: evidence [6] supports that the run included U.S. and Canadian gigs, and [8] supports that it kicked off in August and ran through October, with the article context placing it in 2007; [11] corroborates U.S. dates. The child label partially_supported for Canada appears to treat the subclaim as exclusive to Canada, but the parent claim only requires Canadian gigs as part of the run, which is supported. Thus the full parent claim is supported."
+        },
+        "raw": "{\"evidence_ids\": [6, 8, 11], \"label\": \"supported\", \"rationale\": \"The parent claim's components are established: evidence [6] supports that the run included U.S. and Canadian gigs, and [8] supports that it kicked off in August and ran through October, with the article context placing it in 2007; [11] corroborates U.S. dates. The child label partially_supported for Canada appears to treat the subclaim as exclusive to Canada, but the parent claim only requires Canadian gigs as part of the run, which is supported. Thus the full parent claim is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 745,
+          "completion_tokens": 1496,
+          "total_tokens": 2241,
+          "cost": 0.001457577,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001457577,
+            "upstream_inference_prompt_cost": 0.000111177,
+            "upstream_inference_completions_cost": 0.0013464
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1361,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "DigitalOcean",
+        "endpoint_id": "gen-1795740355-MuIb9a8F4NVA3WMtnjGL",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.143,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    6,
+    8,
+    11
+  ]
+}

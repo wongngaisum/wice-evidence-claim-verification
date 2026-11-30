@@ -1,0 +1,143 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_L3_openrouter_dev349",
+    "condition": "J6_L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03910"
+  },
+  "cache_key_hash": "1ec44fd20b212b7d70e2f776c3c0a570f9d306abcdce8fa0b28b4f1838dbed7a",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        224,
+        225,
+        11
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [224] shows a board composed of locally elected officials from nine Bay Area counties, and [225] shows a board that adopts regulations for air pollution control. Evidence [11] identifies ABAG as a regional planning agency. However, the evidence does not establish that the counties themselves elect these boards, so only part of the claim is supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [224, 225, 11],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [224] shows a board composed of locally elected officials from nine Bay Area counties, and [225] shows a board that adopts regulations for air pollution control. Evidence [11] identifies ABAG as a regional planning agency. However, the evidence does not establish that the counties themselves elect these boards, so only part of the claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 635,
+      "completion_tokens": 1758,
+      "total_tokens": 2393,
+      "cost": 0.001240566,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001240566,
+        "upstream_inference_prompt_cost": 9.7866e-05,
+        "upstream_inference_completions_cost": 0.0011427
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1655,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795735546-dBNBM7uJgQSOidv7yhy8",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.147,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            224,
+            225,
+            11
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [224] shows a board composed of locally elected officials from nine Bay Area counties, and [225] shows a board that adopts regulations for air pollution control. Evidence [11] identifies ABAG as a regional planning agency. However, the evidence does not establish that the counties themselves elect these boards, so only part of the claim is supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [224, 225, 11],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [224] shows a board composed of locally elected officials from nine Bay Area counties, and [225] shows a board that adopts regulations for air pollution control. Evidence [11] identifies ABAG as a regional planning agency. However, the evidence does not establish that the counties themselves elect these boards, so only part of the claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 635,
+          "completion_tokens": 1758,
+          "total_tokens": 2393,
+          "cost": 0.001240566,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001240566,
+            "upstream_inference_prompt_cost": 9.7866e-05,
+            "upstream_inference_completions_cost": 0.0011427
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1655,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795735546-dBNBM7uJgQSOidv7yhy8",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 9.147,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    17,
+    18,
+    19,
+    224,
+    225,
+    226,
+    10,
+    11,
+    12,
+    138,
+    139,
+    140,
+    142,
+    143,
+    144
+  ]
+}

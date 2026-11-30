@@ -1,0 +1,75 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02905"
+  },
+  "cache_key_hash": "f47eab5b05fa35d23b490fea6df07c3450eca5141004b31d67a773c2e0379085",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        131,
+        132,
+        133
+      ],
+      "rationale": "Evidence supports replacement, laser scans, and 673 panels, but [133] states 91 shapes, not 93. Therefore partially_supported."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [131, 132, 133], \"rationale\": \"Evidence supports replacement, laser scans, and 673 panels, but [133] states 91 shapes, not 93. Therefore partially_supported.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 807,
+      "completion_tokens": 1432,
+      "total_tokens": 2239,
+      "cost": 0.001004181,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001004181,
+        "upstream_inference_prompt_cost": 5.9061e-05,
+        "upstream_inference_completions_cost": 0.00094512
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1371,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795538223-VWH624ztM3e1NEkgIG7R",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.079,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    133,
+    131,
+    132,
+    139,
+    137
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02879"
+  },
+  "cache_key_hash": "1d56093429bc151028cf7ad3c72c193d37594409975ebb5adb28aa827e3f4909",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        26
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [26] establishes that the temperature was of the nuclear spin system, but it does not establish the contrastive claim that this was not the overall average thermodynamic temperature for all possible degrees of freedom."
+    },
+    "raw": "{\"evidence_ids\":[26],\"label\":\"partially_supported\",\"rationale\":\"Evidence [26] establishes that the temperature was of the nuclear spin system, but it does not establish the contrastive claim that this was not the overall average thermodynamic temperature for all possible degrees of freedom.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 398,
+      "completion_tokens": 1522,
+      "total_tokens": 1920,
+      "cost": 0.00145935,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00145935,
+        "upstream_inference_prompt_cost": 8.955e-05,
+        "upstream_inference_completions_cost": 0.0013698
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1463,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "DigitalOcean",
+    "endpoint_id": "gen-1795525768-XF7XOSAoiWoOqluaDLBx",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.305,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    39,
+    27,
+    26,
+    29,
+    31
+  ]
+}

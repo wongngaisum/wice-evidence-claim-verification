@@ -1,0 +1,163 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev00877"
+  },
+  "cache_key_hash": "f4beb374b57cd1bf5bc1eb88a89e50c3e3d4091fafac3ce4fa7fd42f3da5ff1b",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        39,
+        26
+      ],
+      "rationale": "The child assessments indicate partial support for the parent claim. Evidence ID 39 confirms Bruzon won the 6th Ibero-American Championship in Bilbao, and the event timing aligns with November 2015, but there is no explicit evidence that he finished 'clear first' (i.e., with a decisive margin). Evidence ID 26 mentions a 'Latin-American Title' for the second time, which partially supports the claim of winning the tournament for the second time but does not explicitly confirm it refers to the same event (6th Iberoamerican championship in Bilbao). Thus, while some factual components are supported, others (e.g., 'clear first' finish and explicit second-time win confirmation) lack direct evidence.",
+      "audit": [
+        {
+          "component": "In November 2015 he finished clear first in the 6th Iberoamerican championship in Bilbao.",
+          "status": "partially_supported",
+          "evidence_ids": [
+            39
+          ]
+        },
+        {
+          "component": "He won the 6th Iberoamerican championship in Bilbao for the second time.",
+          "status": "partially_supported",
+          "evidence_ids": [
+            26,
+            39
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [39, 26], \"rationale\": \"The child assessments indicate partial support for the parent claim. Evidence ID 39 confirms Bruzon won the 6th Ibero-American Championship in Bilbao, and the event timing aligns with November 2015, but there is no explicit evidence that he finished 'clear first' (i.e., with a decisive margin). Evidence ID 26 mentions a 'Latin-American Title' for the second time, which partially supports the claim of winning the tournament for the second time but does not explicitly confirm it refers to the same event (6th Iberoamerican championship in Bilbao). Thus, while some factual components are supported, others (e.g., 'clear first' finish and explicit second-time win confirmation) lack direct evidence.\", \"audit\": [{\"component\": \"In November 2015 he finished clear first in the 6th Iberoamerican championship in Bilbao.\", \"status\": \"partially_supported\", \"evidence_ids\": [39]}, {\"component\": \"He won the 6th Iberoamerican championship in Bilbao for the second time.\", \"status\": \"partially_supported\", \"evidence_ids\": [26, 39]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 425,
+      "completion_tokens": 273,
+      "total_tokens": 698,
+      "cost": 0.00020541,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00020541,
+        "upstream_inference_prompt_cost": 4.161e-05,
+        "upstream_inference_completions_cost": 0.0001638
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738092-FRhwVQgF8iJEMFdg8oQc",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.038,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            39,
+            26
+          ],
+          "rationale": "The child assessments indicate partial support for the parent claim. Evidence ID 39 confirms Bruzon won the 6th Ibero-American Championship in Bilbao, and the event timing aligns with November 2015, but there is no explicit evidence that he finished 'clear first' (i.e., with a decisive margin). Evidence ID 26 mentions a 'Latin-American Title' for the second time, which partially supports the claim of winning the tournament for the second time but does not explicitly confirm it refers to the same event (6th Iberoamerican championship in Bilbao). Thus, while some factual components are supported, others (e.g., 'clear first' finish and explicit second-time win confirmation) lack direct evidence.",
+          "audit": [
+            {
+              "component": "In November 2015 he finished clear first in the 6th Iberoamerican championship in Bilbao.",
+              "status": "partially_supported",
+              "evidence_ids": [
+                39
+              ]
+            },
+            {
+              "component": "He won the 6th Iberoamerican championship in Bilbao for the second time.",
+              "status": "partially_supported",
+              "evidence_ids": [
+                26,
+                39
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [39, 26], \"rationale\": \"The child assessments indicate partial support for the parent claim. Evidence ID 39 confirms Bruzon won the 6th Ibero-American Championship in Bilbao, and the event timing aligns with November 2015, but there is no explicit evidence that he finished 'clear first' (i.e., with a decisive margin). Evidence ID 26 mentions a 'Latin-American Title' for the second time, which partially supports the claim of winning the tournament for the second time but does not explicitly confirm it refers to the same event (6th Iberoamerican championship in Bilbao). Thus, while some factual components are supported, others (e.g., 'clear first' finish and explicit second-time win confirmation) lack direct evidence.\", \"audit\": [{\"component\": \"In November 2015 he finished clear first in the 6th Iberoamerican championship in Bilbao.\", \"status\": \"partially_supported\", \"evidence_ids\": [39]}, {\"component\": \"He won the 6th Iberoamerican championship in Bilbao for the second time.\", \"status\": \"partially_supported\", \"evidence_ids\": [26, 39]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 425,
+          "completion_tokens": 273,
+          "total_tokens": 698,
+          "cost": 0.00020541,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00020541,
+            "upstream_inference_prompt_cost": 4.161e-05,
+            "upstream_inference_completions_cost": 0.0001638
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738092-FRhwVQgF8iJEMFdg8oQc",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.038,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    12,
+    26,
+    39
+  ]
+}

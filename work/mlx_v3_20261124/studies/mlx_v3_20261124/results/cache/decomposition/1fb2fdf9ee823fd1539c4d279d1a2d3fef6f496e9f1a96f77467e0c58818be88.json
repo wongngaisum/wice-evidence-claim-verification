@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train22584"
+  },
+  "cache_key_hash": "1fb2fdf9ee823fd1539c4d279d1a2d3fef6f496e9f1a96f77467e0c58818be88",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "ISIL carried out a counterattack on 2 May in the axis between Palmyra silos and Talilah crossroads.",
+        "source_span": "ISIL carried out a counterattack on 2 May in the axis between Palmyra silos and Talilah crossroads",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "2",
+        "text": "Amaq claimed the group had captured several outposts.",
+        "source_span": "Amaq claiming the group had captured several outposts",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "3",
+        "text": "Amaq claimed the group had killed 11 soldiers.",
+        "source_span": "Amaq claiming the group had captured several outposts and had killed 11 soldiers",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "ISIL carried out a counterattack on 2 May in the axis between Palmyra silos and Talilah crossroads.",
+          "source_span": "ISIL carried out a counterattack on 2 May in the axis between Palmyra silos and Talilah crossroads",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "2",
+          "text": "Amaq claimed the group had captured several outposts.",
+          "source_span": "Amaq claiming the group had captured several outposts",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "3",
+          "text": "Amaq claimed the group had killed 11 soldiers.",
+          "source_span": "Amaq claiming the group had captured several outposts and had killed 11 soldiers",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        }
+      ]
+    },
+    "raw": "{\"subclaims\":[{\"id\": \"1\", \"text\": \"ISIL carried out a counterattack on 2 May in the axis between Palmyra silos and Talilah crossroads.\", \"source_span\": \"ISIL carried out a counterattack on 2 May in the axis between Palmyra silos and Talilah crossroads\" , \"entities_resolved\": false, \"logical_relation\": \"SINGLE\"}\n\n, {\"id\": \"2\", \"text\": \"Amaq claimed the group had captured several outposts.\", \"source_span\": \"Amaq claiming the group had captured several outposts\" , \"entities_resolved\": false, \"logical_relation\": \"SINGLE\"}\n\n, {\"id\": \"3\", \"text\": \"Amaq claimed the group had killed 11 soldiers.\", \"source_span\": \"Amaq claiming the group had captured several outposts and had killed 11 soldiers\" , \"entities_resolved\": false, \"logical_relation\": \"SINGLE\"}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 132,
+      "completion_tokens": 9472,
+      "total_tokens": 9604,
+      "cost": 0.005696796,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005696796,
+        "upstream_inference_prompt_cost": 1.3596e-05,
+        "upstream_inference_completions_cost": 0.0056832
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9250,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795859024-3XvNJ1ORuIhYOg0Radnz",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 47.062,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

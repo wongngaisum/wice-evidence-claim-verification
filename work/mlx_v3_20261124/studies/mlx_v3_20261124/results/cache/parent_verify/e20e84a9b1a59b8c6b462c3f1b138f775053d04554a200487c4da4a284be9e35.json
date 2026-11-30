@@ -1,0 +1,99 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02187"
+  },
+  "cache_key_hash": "e20e84a9b1a59b8c6b462c3f1b138f775053d04554a200487c4da4a284be9e35",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        11,
+        10
+      ],
+      "rationale": "Evidence [11] and [10] show the Flames honored/retired Iginla's No. 12, but the date, right-wing tenure, and captaincy are not established by the supplied evidence.",
+      "audit": [
+        {
+          "component": "Flames retired Jarome Iginla's No. 12",
+          "status": "supported",
+          "evidence_ids": [
+            11,
+            10
+          ]
+        },
+        {
+          "component": "Retirement occurred on March 2, 2019",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Iginla played right wing for the Flames from 1996 to 2013",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Iginla served as the Flames' captain from 2003 to 2013",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [11, 10], \"rationale\": \"Evidence [11] and [10] show the Flames honored/retired Iginla's No. 12, but the date, right-wing tenure, and captaincy are not established by the supplied evidence.\", \"audit\": [ { \"component\": \"Flames retired Jarome Iginla's No. 12\", \"status\": \"supported\", \"evidence_ids\": [11, 10] }, { \"component\": \"Retirement occurred on March 2, 2019\", \"status\": \"not_supported\", \"evidence_ids\": [] }, { \"component\": \"Iginla played right wing for the Flames from 1996 to 2013\", \"status\": \"not_supported\", \"evidence_ids\": [] }, { \"component\": \"Iginla served as the Flames' captain from 2003 to 2013\", \"status\": \"not_supported\", \"evidence_ids\": [] } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 446,
+      "completion_tokens": 1716,
+      "total_tokens": 2162,
+      "cost": 0.0008772,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0008772,
+        "upstream_inference_prompt_cost": 5.352e-05,
+        "upstream_inference_completions_cost": 0.00082368
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1495,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795533220-UmbBSeBXpEvZvutDYPfz",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 12.513,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    11,
+    48,
+    10,
+    57,
+    63
+  ]
+}

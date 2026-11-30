@@ -1,0 +1,153 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev02195"
+  },
+  "cache_key_hash": "81ecc30f6303b8b61ccbbd3aa2dcf27d9d32208e4e7fe680a8159cabb4867c5a",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        121
+      ],
+      "rationale": "The child subclaim 'Hudgens was included in \"Forbes\" richest list in early 2007' is partially supported by the evidence. Evidence [121] confirms that Hudgens was included on a list, but it does not explicitly establish that the list was the 'Forbes' richest list or that it occurred in early 2007. The temporal ('early 2007') and source ('Forbes richest list') details are not fully verified by the cited evidence.",
+      "audit": [
+        {
+          "component": "Hudgens was included in \"Forbes\" richest list in early 2007",
+          "status": "partially_supported",
+          "evidence_ids": [
+            121
+          ]
+        },
+        {
+          "component": "The \"Forbes\" article noted that she was included in \"Young Hollywood's Top Earning-Stars\"",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [121], \"rationale\": \"The child subclaim 'Hudgens was included in \\\"Forbes\\\" richest list in early 2007' is partially supported by the evidence. Evidence [121] confirms that Hudgens was included on a list, but it does not explicitly establish that the list was the 'Forbes' richest list or that it occurred in early 2007. The temporal ('early 2007') and source ('Forbes richest list') details are not fully verified by the cited evidence.\", \"audit\": [{\"component\": \"Hudgens was included in \\\"Forbes\\\" richest list in early 2007\", \"status\": \"partially_supported\", \"evidence_ids\": [121]}, {\"component\": \"The \\\"Forbes\\\" article noted that she was included in \\\"Young Hollywood's Top Earning-Stars\\\"\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 342,
+      "completion_tokens": 225,
+      "total_tokens": 567,
+      "cost": 0.00016416,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00016416,
+        "upstream_inference_prompt_cost": 2.916e-05,
+        "upstream_inference_completions_cost": 0.000135
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738106-KezYziBAQsuacOWgd5sS",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 1.854,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            121
+          ],
+          "rationale": "The child subclaim 'Hudgens was included in \"Forbes\" richest list in early 2007' is partially supported by the evidence. Evidence [121] confirms that Hudgens was included on a list, but it does not explicitly establish that the list was the 'Forbes' richest list or that it occurred in early 2007. The temporal ('early 2007') and source ('Forbes richest list') details are not fully verified by the cited evidence.",
+          "audit": [
+            {
+              "component": "Hudgens was included in \"Forbes\" richest list in early 2007",
+              "status": "partially_supported",
+              "evidence_ids": [
+                121
+              ]
+            },
+            {
+              "component": "The \"Forbes\" article noted that she was included in \"Young Hollywood's Top Earning-Stars\"",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [121], \"rationale\": \"The child subclaim 'Hudgens was included in \\\"Forbes\\\" richest list in early 2007' is partially supported by the evidence. Evidence [121] confirms that Hudgens was included on a list, but it does not explicitly establish that the list was the 'Forbes' richest list or that it occurred in early 2007. The temporal ('early 2007') and source ('Forbes richest list') details are not fully verified by the cited evidence.\", \"audit\": [{\"component\": \"Hudgens was included in \\\"Forbes\\\" richest list in early 2007\", \"status\": \"partially_supported\", \"evidence_ids\": [121]}, {\"component\": \"The \\\"Forbes\\\" article noted that she was included in \\\"Young Hollywood's Top Earning-Stars\\\"\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 342,
+          "completion_tokens": 225,
+          "total_tokens": 567,
+          "cost": 0.00016416,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00016416,
+            "upstream_inference_prompt_cost": 2.916e-05,
+            "upstream_inference_completions_cost": 0.000135
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738106-KezYziBAQsuacOWgd5sS",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 1.854,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    121
+  ]
+}

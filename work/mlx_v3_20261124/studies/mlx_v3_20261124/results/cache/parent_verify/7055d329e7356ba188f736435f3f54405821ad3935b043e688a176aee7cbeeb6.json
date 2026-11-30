@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J1_openrouter_dev349",
+    "condition": "J1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04446"
+  },
+  "cache_key_hash": "7055d329e7356ba188f736435f3f54405821ad3935b043e688a176aee7cbeeb6",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [],
+      "label": "partially_supported",
+      "rationale": "The parent claim has two factual components: (1) MyHeritage launched its genetic testing service in 2016, and (2) the service allows users to collect samples via cheek swabs. The first component is only partially supported, and the second is not supported by the shown evidence. Therefore, some but not all of the parent claim is established. No evidence IDs were provided in the input to cite."
+    },
+    "raw": "{\"evidence_ids\": [], \"label\": \"partially_supported\", \"rationale\": \"The parent claim has two factual components: (1) MyHeritage launched its genetic testing service in 2016, and (2) the service allows users to collect samples via cheek swabs. The first component is only partially supported, and the second is not supported by the shown evidence. Therefore, some but not all of the parent claim is established. No evidence IDs were provided in the input to cite.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 327,
+      "completion_tokens": 1280,
+      "total_tokens": 1607,
+      "cost": 0.000738213,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000738213,
+        "upstream_inference_prompt_cost": 1.2453e-05,
+        "upstream_inference_completions_cost": 0.00072576
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1176,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795707095-KFuQ79SPHXL6AqqkX6K5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.112,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [],
+          "label": "partially_supported",
+          "rationale": "The parent claim has two factual components: (1) MyHeritage launched its genetic testing service in 2016, and (2) the service allows users to collect samples via cheek swabs. The first component is only partially supported, and the second is not supported by the shown evidence. Therefore, some but not all of the parent claim is established. No evidence IDs were provided in the input to cite."
+        },
+        "raw": "{\"evidence_ids\": [], \"label\": \"partially_supported\", \"rationale\": \"The parent claim has two factual components: (1) MyHeritage launched its genetic testing service in 2016, and (2) the service allows users to collect samples via cheek swabs. The first component is only partially supported, and the second is not supported by the shown evidence. Therefore, some but not all of the parent claim is established. No evidence IDs were provided in the input to cite.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 327,
+          "completion_tokens": 1280,
+          "total_tokens": 1607,
+          "cost": 0.000738213,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000738213,
+            "upstream_inference_prompt_cost": 1.2453e-05,
+            "upstream_inference_completions_cost": 0.00072576
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1176,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795707095-KFuQ79SPHXL6AqqkX6K5",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 7.112,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

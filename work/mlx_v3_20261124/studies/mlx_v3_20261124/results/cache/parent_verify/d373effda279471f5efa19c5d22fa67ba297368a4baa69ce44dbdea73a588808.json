@@ -1,0 +1,137 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_parent_top5_openrouter_dev349",
+    "condition": "J6_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00388"
+  },
+  "cache_key_hash": "d373effda279471f5efa19c5d22fa67ba297368a4baa69ce44dbdea73a588808",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        0,
+        1,
+        2,
+        48,
+        15
+      ],
+      "rationale": "The supplied parent evidence only contains metadata and a heading for London Box Office; it does not mention the person, 'Mind The Gap', chief theatre reviewer, or chief critic. The child rationales rely on evidence [49], which is not included in the parent evidence, so the parent claim is not established by the supplied evidence."
+    },
+    "raw": "{\n  \"label\": \"not_supported\",\n  \"evidence_ids\": [0, 1, 2, 48, 15],\n  \"rationale\": \"The supplied parent evidence only contains metadata and a heading for London Box Office; it does not mention the person, 'Mind The Gap', chief theatre reviewer, or chief critic. The child rationales rely on evidence [49], which is not included in the parent evidence, so the parent claim is not established by the supplied evidence.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 494,
+      "completion_tokens": 6199,
+      "total_tokens": 6693,
+      "cost": 0.00418767,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00418767,
+        "upstream_inference_prompt_cost": 9.633e-05,
+        "upstream_inference_completions_cost": 0.00409134
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6094,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795734385-zIlLFgeOsAABWwtf0nqZ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 22.209,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            0,
+            1,
+            2,
+            48,
+            15
+          ],
+          "rationale": "The supplied parent evidence only contains metadata and a heading for London Box Office; it does not mention the person, 'Mind The Gap', chief theatre reviewer, or chief critic. The child rationales rely on evidence [49], which is not included in the parent evidence, so the parent claim is not established by the supplied evidence."
+        },
+        "raw": "{\n  \"label\": \"not_supported\",\n  \"evidence_ids\": [0, 1, 2, 48, 15],\n  \"rationale\": \"The supplied parent evidence only contains metadata and a heading for London Box Office; it does not mention the person, 'Mind The Gap', chief theatre reviewer, or chief critic. The child rationales rely on evidence [49], which is not included in the parent evidence, so the parent claim is not established by the supplied evidence.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 494,
+          "completion_tokens": 6199,
+          "total_tokens": 6693,
+          "cost": 0.00418767,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00418767,
+            "upstream_inference_prompt_cost": 9.633e-05,
+            "upstream_inference_completions_cost": 0.00409134
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 6094,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795734385-zIlLFgeOsAABWwtf0nqZ",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 22.209,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    0,
+    1,
+    2,
+    48,
+    15
+  ]
+}

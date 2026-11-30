@@ -1,0 +1,143 @@
+{
+  "cache_key": {
+    "experiment_id": "B0_openrouter_dev349",
+    "condition": "B0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03008"
+  },
+  "cache_key_hash": "fb8d169d28b0ebf8cf0fdaf37a8b32e6b923b5cf92028e7842baf5263770ff5b",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [],
+      "label": "supported",
+      "rationale": "No source was supplied, so this prediction is based on prior knowledge. The claim's release date, labels, and BMG association align with known release information for Mass Appeal Vol. 1, suggesting the cited source would establish all factual components."
+    },
+    "raw": "{\n  \"evidence_ids\": [],\n  \"label\": \"supported\",\n  \"rationale\": \"No source was supplied, so this prediction is based on prior knowledge. The claim's release date, labels, and BMG association align with known release information for Mass Appeal Vol. 1, suggesting the cited source would establish all factual components.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 215,
+      "completion_tokens": 8475,
+      "total_tokens": 8690,
+      "cost": 0.005526816,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005526816,
+        "upstream_inference_prompt_cost": 1.8066e-05,
+        "upstream_inference_completions_cost": 0.00550875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8404,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795885999-TIF1dsOyFukbLDGBirhs",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 35.336,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 2
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 93.148,
+        "validation_error": "empty message content (finish_reason=length, reasoning_tokens=16384)",
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "truncation_retry",
+      "response": {
+        "parsed": {
+          "evidence_ids": [],
+          "label": "supported",
+          "rationale": "No source was supplied, so this prediction is based on prior knowledge. The claim's release date, labels, and BMG association align with known release information for Mass Appeal Vol. 1, suggesting the cited source would establish all factual components."
+        },
+        "raw": "{\n  \"evidence_ids\": [],\n  \"label\": \"supported\",\n  \"rationale\": \"No source was supplied, so this prediction is based on prior knowledge. The claim's release date, labels, and BMG association align with known release information for Mass Appeal Vol. 1, suggesting the cited source would establish all factual components.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 215,
+          "completion_tokens": 8475,
+          "total_tokens": 8690,
+          "cost": 0.005526816,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.005526816,
+            "upstream_inference_prompt_cost": 1.8066e-05,
+            "upstream_inference_completions_cost": 0.00550875
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 8404,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795885999-TIF1dsOyFukbLDGBirhs",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 35.336,
+        "validation_error": null,
+        "request_max_tokens": 32768,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 2,
+  "evidence_ids_presented": []
+}

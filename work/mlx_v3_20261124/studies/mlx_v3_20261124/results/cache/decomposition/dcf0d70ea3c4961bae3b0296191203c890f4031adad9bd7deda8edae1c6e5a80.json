@@ -1,0 +1,118 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train29381"
+  },
+  "cache_key_hash": "dcf0d70ea3c4961bae3b0296191203c890f4031adad9bd7deda8edae1c6e5a80",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The film received mainly positive reviews.",
+        "source_span": "The film received mainly positive reviews",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "2",
+        "text": "Rotten Tomatoes reported an approval rating of 89%.",
+        "source_span": "Rotten Tomatoes reporting an approval rating of 89%",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "3",
+        "text": "An approval rating of 89% was based on 9 surveyed critics.",
+        "source_span": "an approval rating of 89% based on 9 surveyed critics",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "4",
+        "text": "Rotten Tomatoes reported an average rating of 6.5 out of 10.",
+        "source_span": "Rotten Tomatoes reporting an approval rating of 89% based on 9 surveyed critics, and an average rating of 6.5 out of 10",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The film received mainly positive reviews.",
+          "source_span": "The film received mainly positive reviews",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "2",
+          "text": "Rotten Tomatoes reported an approval rating of 89%.",
+          "source_span": "Rotten Tomatoes reporting an approval rating of 89%",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "3",
+          "text": "An approval rating of 89% was based on 9 surveyed critics.",
+          "source_span": "an approval rating of 89% based on 9 surveyed critics",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "4",
+          "text": "Rotten Tomatoes reported an average rating of 6.5 out of 10.",
+          "source_span": "Rotten Tomatoes reporting an approval rating of 89% based on 9 surveyed critics, and an average rating of 6.5 out of 10",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"The film received mainly positive reviews.\",\n      \"source_span\": \"The film received mainly positive reviews\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"Rotten Tomatoes reported an approval rating of 89%.\",\n      \"source_span\": \"Rotten Tomatoes reporting an approval rating of 89%\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"An approval rating of 89% was based on 9 surveyed critics.\",\n      \"source_span\": \"an approval rating of 89% based on 9 surveyed critics\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\":  \"4\",\n      \"text\": \"Rotten Tomatoes reported an average rating of 6.5 out of 10.\",\n      \"source_span\": \"Rotten Tomatoes reporting an approval rating of 89% based on 9 surveyed critics, and an average rating of 6.5 out of 10\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"SINGLE\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 128,
+      "completion_tokens": 8450,
+      "total_tokens": 8578,
+      "cost": 0.00542336,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00542336,
+        "upstream_inference_prompt_cost": 1.536e-05,
+        "upstream_inference_completions_cost": 0.005408
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8125,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795859220-SPKGkrsH3dWazGz5Xlrj",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 37.348,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

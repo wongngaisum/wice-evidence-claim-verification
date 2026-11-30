@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J2_openrouter_dev349",
+    "condition": "J2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01883"
+  },
+  "cache_key_hash": "0312bc4ceeb741e21cec178625047a17a0db31fcc318c3d6abbd28f9f0ab5bd7",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        5
+      ],
+      "label": "not_supported",
+      "rationale": "Evidence [5] only states that bands cover tracks from Iron Maiden's career. It does not establish that this specific band covered the song \"Iron Maiden\" for the Kerrang! tribute album Maiden Heaven: A Tribute to Iron Maiden the same year, nor that the song \"Iron Maiden\" is originally by the band Iron Maiden. Thus the shown evidence fails to establish the parent claim."
+    },
+    "raw": "{\n  \"evidence_ids\": [5],\n  \"label\": \"not_supported\",\n  \"rationale\": \"Evidence [5] only states that bands cover tracks from Iron Maiden's career. It does not establish that this specific band covered the song \\\"Iron Maiden\\\" for the Kerrang! tribute album Maiden Heaven: A Tribute to Iron Maiden the same year, nor that the song \\\"Iron Maiden\\\" is originally by the band Iron Maiden. Thus the shown evidence fails to establish the parent claim.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 445,
+      "completion_tokens": 8194,
+      "total_tokens": 8639,
+      "cost": 0.007474725,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.007474725,
+        "upstream_inference_prompt_cost": 0.000100125,
+        "upstream_inference_completions_cost": 0.0073746
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8083,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "DigitalOcean",
+    "endpoint_id": "gen-1795707249-39Noq3hK9bkg3X3m3pdr",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 34.514,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            5
+          ],
+          "label": "not_supported",
+          "rationale": "Evidence [5] only states that bands cover tracks from Iron Maiden's career. It does not establish that this specific band covered the song \"Iron Maiden\" for the Kerrang! tribute album Maiden Heaven: A Tribute to Iron Maiden the same year, nor that the song \"Iron Maiden\" is originally by the band Iron Maiden. Thus the shown evidence fails to establish the parent claim."
+        },
+        "raw": "{\n  \"evidence_ids\": [5],\n  \"label\": \"not_supported\",\n  \"rationale\": \"Evidence [5] only states that bands cover tracks from Iron Maiden's career. It does not establish that this specific band covered the song \\\"Iron Maiden\\\" for the Kerrang! tribute album Maiden Heaven: A Tribute to Iron Maiden the same year, nor that the song \\\"Iron Maiden\\\" is originally by the band Iron Maiden. Thus the shown evidence fails to establish the parent claim.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 445,
+          "completion_tokens": 8194,
+          "total_tokens": 8639,
+          "cost": 0.007474725,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.007474725,
+            "upstream_inference_prompt_cost": 0.000100125,
+            "upstream_inference_completions_cost": 0.0073746
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 8083,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "DigitalOcean",
+        "endpoint_id": "gen-1795707249-39Noq3hK9bkg3X3m3pdr",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 34.514,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    5
+  ]
+}

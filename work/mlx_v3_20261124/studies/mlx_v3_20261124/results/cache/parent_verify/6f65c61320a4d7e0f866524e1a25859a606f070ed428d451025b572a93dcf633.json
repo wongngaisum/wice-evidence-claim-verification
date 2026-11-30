@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_confirmation200",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train12194"
+  },
+  "cache_key_hash": "6f65c61320a4d7e0f866524e1a25859a606f070ed428d451025b572a93dcf633",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        291,
+        297
+      ],
+      "rationale": "Evidence establishes a 2001 default on $14 billion of bonds and loans by a Widjaja-owned company identified as Asia Pulp & Paper, but does not establish Sinar Mas subsidiary status, standstill, interest-payment stoppage, or largest-default-in-Asian-market-history claims."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [291, 297], \"rationale\": \"Evidence establishes a 2001 default on $14 billion of bonds and loans by a Widjaja-owned company identified as Asia Pulp & Paper, but does not establish Sinar Mas subsidiary status, standstill, interest-payment stoppage, or largest-default-in-Asian-market-history claims.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 356,
+      "completion_tokens": 801,
+      "total_tokens": 1157,
+      "cost": 0.00059808,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00059808,
+        "upstream_inference_prompt_cost": 6.942e-05,
+        "upstream_inference_completions_cost": 0.00052866
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 713,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795857880-yruOQpnX4sQieKNrd85L",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.419,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            291,
+            297
+          ],
+          "rationale": "Evidence establishes a 2001 default on $14 billion of bonds and loans by a Widjaja-owned company identified as Asia Pulp & Paper, but does not establish Sinar Mas subsidiary status, standstill, interest-payment stoppage, or largest-default-in-Asian-market-history claims."
+        },
+        "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [291, 297], \"rationale\": \"Evidence establishes a 2001 default on $14 billion of bonds and loans by a Widjaja-owned company identified as Asia Pulp & Paper, but does not establish Sinar Mas subsidiary status, standstill, interest-payment stoppage, or largest-default-in-Asian-market-history claims.\" }",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 356,
+          "completion_tokens": 801,
+          "total_tokens": 1157,
+          "cost": 0.00059808,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00059808,
+            "upstream_inference_prompt_cost": 6.942e-05,
+            "upstream_inference_completions_cost": 0.00052866
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 713,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795857880-yruOQpnX4sQieKNrd85L",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.419,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    297,
+    291,
+    295,
+    290,
+    1
+  ]
+}

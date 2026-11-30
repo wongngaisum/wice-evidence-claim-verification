@@ -1,0 +1,117 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00520"
+  },
+  "cache_key_hash": "f675fe77d977b2196b6b14dce4ec161bc0c41d1b5fcd6d0872d2406f2c487e31",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "sc1",
+        "text": "Maxime Lagacé was reassigned to the Chicago Wolves on December 10 [year unresolved].",
+        "source_span": "On December 10, Lagacé was reassigned to the Chicago Wolves",
+        "entities_resolved": true,
+        "logical_relation": "DISJUNCTION",
+        "unresolved_reference": true,
+        "context_anchor": "Lagacé resolved to Maxime Lagacé via CLAIM_TITLE; year for December 10 not explicitly stated in parent claim, though surrounding context is set in 2017."
+      },
+      {
+        "id": "sc2",
+        "text": "Marc-André Fleury returned from injured reserve.",
+        "source_span": "following Marc-André Fleury's return from the injured reserve",
+        "entities_resolved": true,
+        "logical_relation": "DISJUNCTION",
+        "unresolved_reference": false,
+        "context_anchor": "Team/IR designation not stated in parent claim; context associates Fleury with the Vegas Golden Knights, but this is not added to the subclaim."
+      },
+      {
+        "id": "sc3",
+        "text": "Maxime Lagacé's reassignment to the Chicago Wolves occurred after Marc-André Fleury's return from injured reserve.",
+        "source_span": "following Marc-André Fleury's return from the injured reserve",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": false,
+        "context_anchor": "\"following\" is treated as a temporal relation, not causation; no exact interval is specified."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "sc1",
+          "text": "Maxime Lagacé was reassigned to the Chicago Wolves on December 10 [year unresolved].",
+          "source_span": "On December 10, Lagacé was reassigned to the Chicago Wolves",
+          "entities_resolved": true,
+          "logical_relation": "DISJUNCTION",
+          "unresolved_reference": true,
+          "context_anchor": "Lagacé resolved to Maxime Lagacé via CLAIM_TITLE; year for December 10 not explicitly stated in parent claim, though surrounding context is set in 2017."
+        },
+        {
+          "id": "sc2",
+          "text": "Marc-André Fleury returned from injured reserve.",
+          "source_span": "following Marc-André Fleury's return from the injured reserve",
+          "entities_resolved": true,
+          "logical_relation": "DISJUNCTION",
+          "unresolved_reference": false,
+          "context_anchor": "Team/IR designation not stated in parent claim; context associates Fleury with the Vegas Golden Knights, but this is not added to the subclaim."
+        },
+        {
+          "id": "sc3",
+          "text": "Maxime Lagacé's reassignment to the Chicago Wolves occurred after Marc-André Fleury's return from injured reserve.",
+          "source_span": "following Marc-André Fleury's return from the injured reserve",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": false,
+          "context_anchor": "\"following\" is treated as a temporal relation, not causation; no exact interval is specified."
+        }
+      ]
+    },
+    "raw": "{\n\"subclaims\": [\n    {\n      \"id\":  \"sc1\",\n      \"text\":  \"Maxime Lagacé was reassigned to the Chicago Wolves on December 10 [year unresolved].\",\n      \"source_span\":  \"On December 10, Lagacé was reassigned to the Chicago Wolves\",\n      \"entities_resolved\":  true,\n      \"logical_relation\":  \"DISJUNCTION\",\n      \"unresolved_reference\":  true,\n      \"context_anchor\":  \"Lagacé resolved to Maxime Lagacé via CLAIM_TITLE; year for December 10 not explicitly stated in parent claim, though surrounding context is set in 2017.\"\n    },\n    {\n      \"id\":  \"sc2\",\n      \"text\":  \"Marc-André Fleury returned from injured reserve.\",\n      \"source_span\":  \"following Marc-André Fleury\\u0027s return from the injured reserve\",\n      \"entities_resolved\":  true,\n      \"logical_relation\":  \"DISJUNCTION\",\n      \"unresolved_reference\":  false,\n      \"context_anchor\":  \"Team/IR designation not stated in parent claim; context associates Fleury with the Vegas Golden Knights, but this is not added to the subclaim.\"\n    },\n    {\n      \"id\":  \"sc3\",\n      \"text\":  \"Maxime Lagacé\\u0027s reassignment to the Chicago Wolves occurred after Marc-André Fleury\\u0027s return from injured reserve.\",\n      \"source_span\":  \"following Marc-André Fleury\\u0027s return from the injured reserve\",\n      \"entities_resolved\":  true,\n      \"logical_relation\":  \"TEMPORAL\",\n      \"unresolved_reference\":  false,\n      \"context_anchor\":  \"\\\"following\\\" is treated as a temporal relation, not causation; no exact interval is specified.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 475,
+      "completion_tokens": 6979,
+      "total_tokens": 7454,
+      "cost": 0.00452356,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00452356,
+        "upstream_inference_prompt_cost": 5.7e-05,
+        "upstream_inference_completions_cost": 0.00446656
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6554,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795614999-TsaNWOgWYX6ogrvuamZ6",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 44.667,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

@@ -1,0 +1,41 @@
+{
+  "raw_claim_fields": {
+    "split": "dev",
+    "parent_count": 349,
+    "subclaim_count": 949,
+    "parent_meta_keys": [
+      "claim_context",
+      "claim_section",
+      "claim_title",
+      "id"
+    ],
+    "parents_with_nonempty_claim_context": 309,
+    "gold_children_per_parent": {
+      "min": 1,
+      "max": 6,
+      "mean": 2.72
+    }
+  },
+  "train_subclaims_for_few_shot": {
+    "split": "train",
+    "parent_count": 1260,
+    "subclaim_count": 3470,
+    "parent_meta_keys": [
+      "claim_context",
+      "claim_section",
+      "claim_title",
+      "id"
+    ],
+    "parents_with_nonempty_claim_context": 1068,
+    "gold_children_per_parent": {
+      "min": 2,
+      "max": 6,
+      "mean": 2.75
+    }
+  },
+  "v2_common_dev_present": false,
+  "notes": [
+    "v2 common_dev.jsonl omits meta.claim_title/section/context",
+    "v3 does not overwrite v2 results under docs/v2_lineage.txt"
+  ]
+}

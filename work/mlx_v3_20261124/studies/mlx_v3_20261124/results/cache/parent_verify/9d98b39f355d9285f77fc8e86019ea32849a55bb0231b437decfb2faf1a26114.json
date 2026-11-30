@@ -1,0 +1,179 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_off_openrouter_confirmation200",
+    "condition": "L2_off",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train26107"
+  },
+  "cache_key_hash": "9d98b39f355d9285f77fc8e86019ea32849a55bb0231b437decfb2faf1a26114",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        19,
+        20
+      ],
+      "rationale": "Evidence [19] establishes the August 1863 commission as Second Lieutenant, and evidence [20] establishes the special-order discharge by General Meade after forty-three months of service. Together they support all factual content of the claim.",
+      "audit": [
+        {
+          "component": "Commissioned as Second Lieutenant in August 1863",
+          "status": "supported",
+          "evidence_ids": [
+            19
+          ]
+        },
+        {
+          "component": "Discharged by special order from General George Meade",
+          "status": "supported",
+          "evidence_ids": [
+            20
+          ]
+        },
+        {
+          "component": "Served a total of 43 months",
+          "status": "supported",
+          "evidence_ids": [
+            20
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [19, 20], \"rationale\": \"Evidence [19] establishes the August 1863 commission as Second Lieutenant, and evidence [20] establishes the special-order discharge by General Meade after forty-three months of service. Together they support all factual content of the claim.\", \"audit\": [{\"component\": \"Commissioned as Second Lieutenant in August 1863\", \"status\": \"supported\", \"evidence_ids\": [19]}, {\"component\": \"Discharged by special order from General George Meade\", \"status\": \"supported\", \"evidence_ids\": [20]}, {\"component\": \"Served a total of 43 months\", \"status\": \"supported\", \"evidence_ids\": [20]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 577,
+      "completion_tokens": 159,
+      "total_tokens": 736,
+      "cost": 0.0003639,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003639,
+        "upstream_inference_prompt_cost": 0.0001731,
+        "upstream_inference_completions_cost": 0.0001908
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795864100-HX9OvWAWzHpzxrxBtKvV",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 0.784,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": "none",
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "reasoning",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            19,
+            20
+          ],
+          "rationale": "Evidence [19] establishes the August 1863 commission as Second Lieutenant, and evidence [20] establishes the special-order discharge by General Meade after forty-three months of service. Together they support all factual content of the claim.",
+          "audit": [
+            {
+              "component": "Commissioned as Second Lieutenant in August 1863",
+              "status": "supported",
+              "evidence_ids": [
+                19
+              ]
+            },
+            {
+              "component": "Discharged by special order from General George Meade",
+              "status": "supported",
+              "evidence_ids": [
+                20
+              ]
+            },
+            {
+              "component": "Served a total of 43 months",
+              "status": "supported",
+              "evidence_ids": [
+                20
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"supported\", \"evidence_ids\": [19, 20], \"rationale\": \"Evidence [19] establishes the August 1863 commission as Second Lieutenant, and evidence [20] establishes the special-order discharge by General Meade after forty-three months of service. Together they support all factual content of the claim.\", \"audit\": [{\"component\": \"Commissioned as Second Lieutenant in August 1863\", \"status\": \"supported\", \"evidence_ids\": [19]}, {\"component\": \"Discharged by special order from General George Meade\", \"status\": \"supported\", \"evidence_ids\": [20]}, {\"component\": \"Served a total of 43 months\", \"status\": \"supported\", \"evidence_ids\": [20]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 577,
+          "completion_tokens": 159,
+          "total_tokens": 736,
+          "cost": 0.0003639,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0003639,
+            "upstream_inference_prompt_cost": 0.0001731,
+            "upstream_inference_completions_cost": 0.0001908
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Parasail",
+        "endpoint_id": "gen-1795864100-HX9OvWAWzHpzxrxBtKvV",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 0.784,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": "none",
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "reasoning",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    20,
+    19,
+    11,
+    17,
+    12
+  ]
+}

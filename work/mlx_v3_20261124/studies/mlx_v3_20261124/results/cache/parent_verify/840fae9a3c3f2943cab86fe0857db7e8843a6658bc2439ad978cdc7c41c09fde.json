@@ -1,0 +1,159 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev03439"
+  },
+  "cache_key_hash": "840fae9a3c3f2943cab86fe0857db7e8843a6658bc2439ad978cdc7c41c09fde",
+  "prediction": null,
+  "success": false,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": false,
+    "errors": [
+      "cited evidence {1, 2} not in presented set set()"
+    ]
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "rationale": "The parent claim states the entity is based at 'Hamamatsu Air Base in Shizuoka Prefecture.' The child assessments indicate that evidence confirms the entity is in Hamamatsu, Shizuoka (supporting the location), but neither child explicitly confirms the specific base name 'Hamamatsu Air Base.' The first child is partially supported because it confirms the base's location (Hamamatsu, Shizuoka) without naming the base itself, while the second child is not supported because it fails to explicitly link 'Hamamatsu Air Base' to Shizuoka Prefecture. Together, the evidence does not fully establish the parent claim, but it does support the core factual components (location in Hamamatsu, Shizuoka).",
+      "audit": [
+        {
+          "component": "It is based at Hamamatsu Air Base.",
+          "status": "partially_supported",
+          "evidence_ids": [
+            1
+          ]
+        },
+        {
+          "component": "Hamamatsu Air Base is in Shizuoka Prefecture.",
+          "status": "not_supported",
+          "evidence_ids": [
+            2
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [1, 2], \"rationale\": \"The parent claim states the entity is based at 'Hamamatsu Air Base in Shizuoka Prefecture.' The child assessments indicate that evidence confirms the entity is in Hamamatsu, Shizuoka (supporting the location), but neither child explicitly confirms the specific base name 'Hamamatsu Air Base.' The first child is partially supported because it confirms the base's location (Hamamatsu, Shizuoka) without naming the base itself, while the second child is not supported because it fails to explicitly link 'Hamamatsu Air Base' to Shizuoka Prefecture. Together, the evidence does not fully establish the parent claim, but it does support the core factual components (location in Hamamatsu, Shizuoka).\", \"audit\": [{\"component\": \"It is based at Hamamatsu Air Base.\", \"status\": \"partially_supported\", \"evidence_ids\": [1]}, {\"component\": \"Hamamatsu Air Base is in Shizuoka Prefecture.\", \"status\": \"not_supported\", \"evidence_ids\": [2]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 359,
+      "completion_tokens": 242,
+      "total_tokens": 601,
+      "cost": 0.00017691,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00017691,
+        "upstream_inference_prompt_cost": 3.171e-05,
+        "upstream_inference_completions_cost": 0.0001452
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795741324-Gpm6NTMz592jCHN2o643",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.689,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            1,
+            2
+          ],
+          "rationale": "The parent claim states the entity is based at 'Hamamatsu Air Base in Shizuoka Prefecture.' The child assessments indicate that evidence confirms the entity is in Hamamatsu, Shizuoka (supporting the location), but neither child explicitly confirms the specific base name 'Hamamatsu Air Base.' The first child is partially supported because it confirms the base's location (Hamamatsu, Shizuoka) without naming the base itself, while the second child is not supported because it fails to explicitly link 'Hamamatsu Air Base' to Shizuoka Prefecture. Together, the evidence does not fully establish the parent claim, but it does support the core factual components (location in Hamamatsu, Shizuoka).",
+          "audit": [
+            {
+              "component": "It is based at Hamamatsu Air Base.",
+              "status": "partially_supported",
+              "evidence_ids": [
+                1
+              ]
+            },
+            {
+              "component": "Hamamatsu Air Base is in Shizuoka Prefecture.",
+              "status": "not_supported",
+              "evidence_ids": [
+                2
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [1, 2], \"rationale\": \"The parent claim states the entity is based at 'Hamamatsu Air Base in Shizuoka Prefecture.' The child assessments indicate that evidence confirms the entity is in Hamamatsu, Shizuoka (supporting the location), but neither child explicitly confirms the specific base name 'Hamamatsu Air Base.' The first child is partially supported because it confirms the base's location (Hamamatsu, Shizuoka) without naming the base itself, while the second child is not supported because it fails to explicitly link 'Hamamatsu Air Base' to Shizuoka Prefecture. Together, the evidence does not fully establish the parent claim, but it does support the core factual components (location in Hamamatsu, Shizuoka).\", \"audit\": [{\"component\": \"It is based at Hamamatsu Air Base.\", \"status\": \"partially_supported\", \"evidence_ids\": [1]}, {\"component\": \"Hamamatsu Air Base is in Shizuoka Prefecture.\", \"status\": \"not_supported\", \"evidence_ids\": [2]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 359,
+          "completion_tokens": 242,
+          "total_tokens": 601,
+          "cost": 0.00017691,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00017691,
+            "upstream_inference_prompt_cost": 3.171e-05,
+            "upstream_inference_completions_cost": 0.0001452
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795741324-Gpm6NTMz592jCHN2o643",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.689,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J4_openrouter_dev349",
+    "condition": "J4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04326"
+  },
+  "cache_key_hash": "0e77caed465a710aed0ec16b8d33256b775ed61aa600f066e5962087e25792a3",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The decomposition preserves the parent claim's factual components: the January 2019 Jordan move to restore official relations with Iraq, the claim that those relations were damaged under Saddam's government, and the claim that they lacked interests. Child 0 is partially supported, while children 1 and 2 are not supported. Therefore, some but not all factual content of the parent claim is established. No integer evidence IDs were provided in the input to cite."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[],\"rationale\":\"The decomposition preserves the parent claim's factual components: the January 2019 Jordan move to restore official relations with Iraq, the claim that those relations were damaged under Saddam's government, and the claim that they lacked interests. Child 0 is partially supported, while children 1 and 2 are not supported. Therefore, some but not all factual content of the parent claim is established. No integer evidence IDs were provided in the input to cite.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 370,
+      "completion_tokens": 1169,
+      "total_tokens": 1539,
+      "cost": 0.00060552,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00060552,
+        "upstream_inference_prompt_cost": 4.44e-05,
+        "upstream_inference_completions_cost": 0.00056112
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1061,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795706483-vfLCBPncONRlKP79KrLH",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.271,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The decomposition preserves the parent claim's factual components: the January 2019 Jordan move to restore official relations with Iraq, the claim that those relations were damaged under Saddam's government, and the claim that they lacked interests. Child 0 is partially supported, while children 1 and 2 are not supported. Therefore, some but not all factual content of the parent claim is established. No integer evidence IDs were provided in the input to cite."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[],\"rationale\":\"The decomposition preserves the parent claim's factual components: the January 2019 Jordan move to restore official relations with Iraq, the claim that those relations were damaged under Saddam's government, and the claim that they lacked interests. Child 0 is partially supported, while children 1 and 2 are not supported. Therefore, some but not all factual content of the parent claim is established. No integer evidence IDs were provided in the input to cite.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 370,
+          "completion_tokens": 1169,
+          "total_tokens": 1539,
+          "cost": 0.00060552,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00060552,
+            "upstream_inference_prompt_cost": 4.44e-05,
+            "upstream_inference_completions_cost": 0.00056112
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1061,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "River",
+        "endpoint_id": "gen-1795706483-vfLCBPncONRlKP79KrLH",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 8.271,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

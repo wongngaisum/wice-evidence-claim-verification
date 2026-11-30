@@ -1,0 +1,99 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00782"
+  },
+  "cache_key_hash": "bcd2d65952327a8e856c5540fcc76076f56b616a0d7fab41e7355e5392cd0cba",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "Gilbert Gauthe was jailed for violating the Texas sex offender registration law at a time later than the events described in the Gilbert Gauthe case section.",
+        "source_span": "Gauthe was later jailed for violating the Texas sex offender registration law",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": false,
+        "context_anchor": "Context audit: 'Gauthe' resolves to Gilbert Gauthe. 'Later' is anchored to the events in the Gilbert Gauthe case section (1974–1985 and subsequent settlements); exact reference point not specified. 'Texas sex offender registration law' is a specific law but not further identified in context."
+      },
+      {
+        "id": "c2",
+        "text": "Gilbert Gauthe was released in April 2010.",
+        "source_span": "and released in April 2010",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false,
+        "context_anchor": "Release is from the jailing for violating the Texas sex offender registration law, as implied by the preceding clause. Date 'April 2010' is explicit."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "Gilbert Gauthe was jailed for violating the Texas sex offender registration law at a time later than the events described in the Gilbert Gauthe case section.",
+          "source_span": "Gauthe was later jailed for violating the Texas sex offender registration law",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": false,
+          "context_anchor": "Context audit: 'Gauthe' resolves to Gilbert Gauthe. 'Later' is anchored to the events in the Gilbert Gauthe case section (1974–1985 and subsequent settlements); exact reference point not specified. 'Texas sex offender registration law' is a specific law but not further identified in context."
+        },
+        {
+          "id": "c2",
+          "text": "Gilbert Gauthe was released in April 2010.",
+          "source_span": "and released in April 2010",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false,
+          "context_anchor": "Release is from the jailing for violating the Texas sex offender registration law, as implied by the preceding clause. Date 'April 2010' is explicit."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"c1\",\n      \"text\": \"Gilbert Gauthe was jailed for violating the Texas sex offender registration law at a time later than the events described in the Gilbert Gauthe case section.\",\n      \"source_span\": \"Gauthe was later jailed for violating the Texas sex offender registration law\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"TEMPORAL\",\n      \"unresolved_reference\": false,\n      \"context_anchor\": \"Context audit: 'Gauthe' resolves to Gilbert Gauthe. 'Later' is anchored to the events in the Gilbert Gauthe case section (1974–1985 and subsequent settlements); exact reference point not specified. 'Texas sex offender registration law' is a specific law but not further identified in context.\"\n    },\n    {\n      \"id\": \"c2\",\n      \"text\": \"Gilbert Gauthe was released in April 2010.\",\n      \"source_span\": \"and released in April 2010\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"unresolved_reference\": false,\n      \"context_anchor\": \"Release is from the jailing for violating the Texas sex offender registration law, as implied by the preceding clause. Date 'April 2010' is explicit.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 505,
+      "completion_tokens": 7721,
+      "total_tokens": 8226,
+      "cost": 0.009341692,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.009341692,
+        "upstream_inference_prompt_cost": 7.6492e-05,
+        "upstream_inference_completions_cost": 0.0092652
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7427,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795532747-8p7WMvtQgTACK7zBaH7F",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 28.118,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

@@ -1,0 +1,95 @@
+{
+  "cache_key_hash": "ddc415395bacca6815dd2c91a69f981d1069441fa9b9eac5360ec8a68fd18a65",
+  "cache_key": {
+    "experiment_id": "J5_openrouter_dev349",
+    "condition": "J5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01323"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        20,
+        4
+      ],
+      "rationale": "The parent claim has three factual components: born in New York, raised in New York, and Chinese descent. Evidence [20] establishes that the interviewee was born and raised in the Empire State (New York), and evidence [4] identifies the speaker as James Chen, supporting the birth and upbringing components. However, no shown evidence establishes that Chen is of Chinese descent. Therefore, the claim is only partially supported by the supplied evidence.",
+      "audit": [
+        {
+          "component": "Chen was born in New York",
+          "status": "supported",
+          "evidence_ids": [
+            20,
+            4
+          ]
+        },
+        {
+          "component": "Chen was raised in New York",
+          "status": "supported",
+          "evidence_ids": [
+            20,
+            4
+          ]
+        },
+        {
+          "component": "Chen is of Chinese descent",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[20,4],\"rationale\":\"The parent claim has three factual components: born in New York, raised in New York, and Chinese descent. Evidence [20] establishes that the interviewee was born and raised in the Empire State (New York), and evidence [4] identifies the speaker as James Chen, supporting the birth and upbringing components. However, no shown evidence establishes that Chen is of Chinese descent. Therefore, the claim is only partially supported by the supplied evidence.\",\"audit\":[{\"component\":\"Chen was born in New York\",\"status\":\"supported\",\"evidence_ids\":[20,4]},{\"component\":\"Chen was raised in New York\",\"status\":\"supported\",\"evidence_ids\":[20,4]},{\"component\":\"Chen is of Chinese descent\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 611,
+      "completion_tokens": 621,
+      "total_tokens": 1232,
+      "cost": 0.000853492,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000853492,
+        "upstream_inference_prompt_cost": 0.000108292,
+        "upstream_inference_completions_cost": 0.0007452
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 446,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795706561-pI4iNqO5uVlsxADnN2Hz",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.04,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    4,
+    20
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_qwen_openrouter_dev349",
+    "condition": "J5_judge_qwen",
+    "model": "qwen/qwen3.8-flash",
+    "parent_id": "dev00217"
+  },
+  "cache_key_hash": "ed8b64ec3243a7dddc46e09c2bdf5a518079e0f723fe0f06361d6b135278b9df",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "rationale": "The decomposition preserves the main factual components, but the evidence supports only fragments of the parent claim. It establishes a16z's involvement in a Series B round [7] and later/new-round involvement by Glynn Capital and Sound Ventures [9][10], and it indicates that other named investors such as 8VC/Formation8 and Thrive Capital are not tied to the Series B round [7][8]. However, the retrieved evidence does not establish that the additional $25 million round was Series B, occurred in October 2015, or included the full set of named additional and new investors as a single round. Thus the parent claim is partially supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [7, 8, 9, 10],\n  \"rationale\": \"The decomposition preserves the main factual components, but the evidence supports only fragments of the parent claim. It establishes a16z's involvement in a Series B round [7] and later/new-round involvement by Glynn Capital and Sound Ventures [9][10], and it indicates that other named investors such as 8VC/Formation8 and Thrive Capital are not tied to the Series B round [7][8]. However, the retrieved evidence does not establish that the additional $25 million round was Series B, occurred in October 2015, or included the full set of named additional and new investors as a single round. Thus the parent claim is partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 891,
+      "completion_tokens": 4445,
+      "total_tokens": 5336,
+      "cost": 0.0022228,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0022228,
+        "upstream_inference_prompt_cost": 0.00013365,
+        "upstream_inference_completions_cost": 0.00208915
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4264,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Alibaba",
+    "endpoint_id": "gen-1795737463-QU8UcER9ALeAHltA3zBs",
+    "model": "qwen/qwen3.8-flash",
+    "latency_s": 38.117,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "rationale": "The decomposition preserves the main factual components, but the evidence supports only fragments of the parent claim. It establishes a16z's involvement in a Series B round [7] and later/new-round involvement by Glynn Capital and Sound Ventures [9][10], and it indicates that other named investors such as 8VC/Formation8 and Thrive Capital are not tied to the Series B round [7][8]. However, the retrieved evidence does not establish that the additional $25 million round was Series B, occurred in October 2015, or included the full set of named additional and new investors as a single round. Thus the parent claim is partially supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [7, 8, 9, 10],\n  \"rationale\": \"The decomposition preserves the main factual components, but the evidence supports only fragments of the parent claim. It establishes a16z's involvement in a Series B round [7] and later/new-round involvement by Glynn Capital and Sound Ventures [9][10], and it indicates that other named investors such as 8VC/Formation8 and Thrive Capital are not tied to the Series B round [7][8]. However, the retrieved evidence does not establish that the additional $25 million round was Series B, occurred in October 2015, or included the full set of named additional and new investors as a single round. Thus the parent claim is partially supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 891,
+          "completion_tokens": 4445,
+          "total_tokens": 5336,
+          "cost": 0.0022228,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0022228,
+            "upstream_inference_prompt_cost": 0.00013365,
+            "upstream_inference_completions_cost": 0.00208915
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 4264,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Alibaba",
+        "endpoint_id": "gen-1795737463-QU8UcER9ALeAHltA3zBs",
+        "model": "qwen/qwen3.8-flash",
+        "latency_s": 38.117,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    7,
+    8,
+    9,
+    10
+  ]
+}

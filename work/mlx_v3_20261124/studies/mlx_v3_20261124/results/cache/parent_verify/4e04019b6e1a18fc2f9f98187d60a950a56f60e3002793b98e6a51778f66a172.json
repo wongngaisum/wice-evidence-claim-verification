@@ -1,0 +1,171 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev04093"
+  },
+  "cache_key_hash": "4e04019b6e1a18fc2f9f98187d60a950a56f60e3002793b98e6a51778f66a172",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        10
+      ],
+      "rationale": "The child subclaims correctly identify that a second student (Andrew Lipian) accused Daniels of sexual assault and brought lawsuits against both Daniels and the University of Michigan in October. However, the evidence does not explicitly confirm the year 2018 or the plural nature of the civil lawsuits (e.g., whether multiple lawsuits were filed). The temporal ('October 2018') and plural ('civil lawsuits') components of the parent claim lack full support in the provided evidence.",
+      "audit": [
+        {
+          "component": "A second student accused Daniels of sexual assault.",
+          "status": "supported",
+          "evidence_ids": [
+            10
+          ]
+        },
+        {
+          "component": "A second student brought civil lawsuits against Daniels in October 2018.",
+          "status": "partially_supported",
+          "evidence_ids": [
+            10
+          ]
+        },
+        {
+          "component": "A second student brought civil lawsuits against the University of Michigan in October 2018.",
+          "status": "partially_supported",
+          "evidence_ids": [
+            10
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [10], \"rationale\": \"The child subclaims correctly identify that a second student (Andrew Lipian) accused Daniels of sexual assault and brought lawsuits against both Daniels and the University of Michigan in October. However, the evidence does not explicitly confirm the year 2018 or the plural nature of the civil lawsuits (e.g., whether multiple lawsuits were filed). The temporal ('October 2018') and plural ('civil lawsuits') components of the parent claim lack full support in the provided evidence.\", \"audit\": [{\"component\": \"A second student accused Daniels of sexual assault.\", \"status\": \"supported\", \"evidence_ids\": [10]}, {\"component\": \"A second student brought civil lawsuits against Daniels in October 2018.\", \"status\": \"partially_supported\", \"evidence_ids\": [10]}, {\"component\": \"A second student brought civil lawsuits against the University of Michigan in October 2018.\", \"status\": \"partially_supported\", \"evidence_ids\": [10]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 477,
+      "completion_tokens": 241,
+      "total_tokens": 718,
+      "cost": 0.00019401,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00019401,
+        "upstream_inference_prompt_cost": 4.941e-05,
+        "upstream_inference_completions_cost": 0.0001446
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738135-0rBq60FkNSQv6YBCbXSK",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 1.818,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            10
+          ],
+          "rationale": "The child subclaims correctly identify that a second student (Andrew Lipian) accused Daniels of sexual assault and brought lawsuits against both Daniels and the University of Michigan in October. However, the evidence does not explicitly confirm the year 2018 or the plural nature of the civil lawsuits (e.g., whether multiple lawsuits were filed). The temporal ('October 2018') and plural ('civil lawsuits') components of the parent claim lack full support in the provided evidence.",
+          "audit": [
+            {
+              "component": "A second student accused Daniels of sexual assault.",
+              "status": "supported",
+              "evidence_ids": [
+                10
+              ]
+            },
+            {
+              "component": "A second student brought civil lawsuits against Daniels in October 2018.",
+              "status": "partially_supported",
+              "evidence_ids": [
+                10
+              ]
+            },
+            {
+              "component": "A second student brought civil lawsuits against the University of Michigan in October 2018.",
+              "status": "partially_supported",
+              "evidence_ids": [
+                10
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [10], \"rationale\": \"The child subclaims correctly identify that a second student (Andrew Lipian) accused Daniels of sexual assault and brought lawsuits against both Daniels and the University of Michigan in October. However, the evidence does not explicitly confirm the year 2018 or the plural nature of the civil lawsuits (e.g., whether multiple lawsuits were filed). The temporal ('October 2018') and plural ('civil lawsuits') components of the parent claim lack full support in the provided evidence.\", \"audit\": [{\"component\": \"A second student accused Daniels of sexual assault.\", \"status\": \"supported\", \"evidence_ids\": [10]}, {\"component\": \"A second student brought civil lawsuits against Daniels in October 2018.\", \"status\": \"partially_supported\", \"evidence_ids\": [10]}, {\"component\": \"A second student brought civil lawsuits against the University of Michigan in October 2018.\", \"status\": \"partially_supported\", \"evidence_ids\": [10]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 477,
+          "completion_tokens": 241,
+          "total_tokens": 718,
+          "cost": 0.00019401,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00019401,
+            "upstream_inference_prompt_cost": 4.941e-05,
+            "upstream_inference_completions_cost": 0.0001446
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738135-0rBq60FkNSQv6YBCbXSK",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 1.818,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    10
+  ]
+}

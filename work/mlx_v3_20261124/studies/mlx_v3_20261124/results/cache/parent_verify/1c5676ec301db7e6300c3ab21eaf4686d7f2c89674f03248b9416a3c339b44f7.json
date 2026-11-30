@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_confirmation200",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train38461"
+  },
+  "cache_key_hash": "1c5676ec301db7e6300c3ab21eaf4686d7f2c89674f03248b9416a3c339b44f7",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        13,
+        11
+      ],
+      "rationale": "Evidence shows Koplewicz founded/led the Child Mind Institute in 2009, but does not establish that this occurred after leaving NYU."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [13, 11] \n  , \"rationale\": \"Evidence shows Koplewicz founded/led the Child Mind Institute in 2009, but does not establish that this occurred after leaving NYU.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 293,
+      "completion_tokens": 684,
+      "total_tokens": 977,
+      "cost": 0.00037716,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00037716,
+        "upstream_inference_prompt_cost": 3.516e-05,
+        "upstream_inference_completions_cost": 0.000342
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 692,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795858035-PlP9QPnFm1mA5WfBcPta",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.186,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            13,
+            11
+          ],
+          "rationale": "Evidence shows Koplewicz founded/led the Child Mind Institute in 2009, but does not establish that this occurred after leaving NYU."
+        },
+        "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [13, 11] \n  , \"rationale\": \"Evidence shows Koplewicz founded/led the Child Mind Institute in 2009, but does not establish that this occurred after leaving NYU.\" }",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 293,
+          "completion_tokens": 684,
+          "total_tokens": 977,
+          "cost": 0.00037716,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00037716,
+            "upstream_inference_prompt_cost": 3.516e-05,
+            "upstream_inference_completions_cost": 0.000342
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 692,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Relace",
+        "endpoint_id": "gen-1795858035-PlP9QPnFm1mA5WfBcPta",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 4.186,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    13,
+    2,
+    11,
+    5,
+    0
+  ]
+}

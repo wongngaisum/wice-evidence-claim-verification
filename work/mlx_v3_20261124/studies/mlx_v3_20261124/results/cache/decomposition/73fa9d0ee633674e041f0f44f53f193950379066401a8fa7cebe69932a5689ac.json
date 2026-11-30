@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03439"
+  },
+  "cache_key_hash": "73fa9d0ee633674e041f0f44f53f193950379066401a8fa7cebe69932a5689ac",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "The 32nd Training Squadron of the Japan Air Self-Defense Force (JASDF) is based at Hamamatsu Air Base.",
+        "source_span": "It is based at Hamamatsu Air Base",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "c2",
+        "text": "Hamamatsu Air Base is located in Shizuoka Prefecture.",
+        "source_span": "Hamamatsu Air Base in Shizuoka Prefecture",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "The 32nd Training Squadron of the Japan Air Self-Defense Force (JASDF) is based at Hamamatsu Air Base.",
+          "source_span": "It is based at Hamamatsu Air Base",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "c2",
+          "text": "Hamamatsu Air Base is located in Shizuoka Prefecture.",
+          "source_span": "Hamamatsu Air Base in Shizuoka Prefecture",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"c1\", \"text\": \"The 32nd Training Squadron of the Japan Air Self-Defense Force (JASDF) is based at Hamamatsu Air Base.\" , \"source_span\": \"It is based at Hamamatsu Air Base\" , \"entities_resolved\": true, \"logical_relation\": \"SINGLE\" }, { \"id\": \"c2\", \"text\": \"Hamamatsu Air Base is located in Shizuoka Prefecture.\" , \"source_span\": \"Hamamatsu Air Base in Shizuoka Prefecture\" , \"entities_resolved\": true, \"logical_relation\": \"SINGLE\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 194,
+      "completion_tokens": 2758,
+      "total_tokens": 2952,
+      "cost": 0.00185811,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00185811,
+        "upstream_inference_prompt_cost": 3.783e-05,
+        "upstream_inference_completions_cost": 0.00182028
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2604,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795539865-OHXsmjDEaD2BDvKEF1Ey",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 12.855,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

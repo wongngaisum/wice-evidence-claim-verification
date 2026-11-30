@@ -1,0 +1,75 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04385"
+  },
+  "cache_key_hash": "a7e634e3a85deb477a51bed9dcd2772092f730668831642054bde33dfc2cd73b",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        30,
+        17,
+        18
+      ],
+      "rationale": "[30] supports that the Canadian nickel costs less than its face value to produce and distribute. However, [17] and [18] mention plated steel technology but do not explicitly establish that the Canadian nickel is primarily made of steel, and the evidence does not clearly establish the claim as of 2013."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [30, 17, 18], \"rationale\": \"[30] supports that the Canadian nickel costs less than its face value to produce and distribute. However, [17] and [18] mention plated steel technology but do not explicitly establish that the Canadian nickel is primarily made of steel, and the evidence does not clearly establish the claim as of 2013.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 361,
+      "completion_tokens": 1448,
+      "total_tokens": 1809,
+      "cost": 0.0010858,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0010858,
+        "upstream_inference_prompt_cost": 7.22e-05,
+        "upstream_inference_completions_cost": 0.0010136
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1355,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795527199-um5bNGugmodNCv8czLqV",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.613,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    30,
+    17,
+    25,
+    18,
+    5
+  ]
+}

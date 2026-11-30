@@ -1,0 +1,151 @@
+{
+  "cache_key": {
+    "experiment_id": "H2_openrouter_dev349",
+    "condition": "H2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02905",
+    "child_id": "dev02905-1"
+  },
+  "cache_key_hash": "82ed612935536f86de9012ec99e8c1f92e0b35826f9ee2c78e146f3ec2c48b05",
+  "prediction": "supported",
+  "success": true,
+  "attempts": [
+    {
+      "phase": "initial",
+      "request_max_tokens": 4096,
+      "reasoning_effort": null,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 362,
+        "completion_tokens": 2729,
+        "total_tokens": 3091,
+        "cost": 0.001674686,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.001674686,
+          "upstream_inference_prompt_cost": 3.7286e-05,
+          "upstream_inference_completions_cost": 0.0016374
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2679,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "InferenceNet",
+      "validation_error": null,
+      "raw_response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            132
+          ],
+          "rationale": "Evidence 132 reports two laser scans of the dome, i.e. the band shell, so it supports the subclaim."
+        },
+        "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [132],\n  \"rationale\": \"Evidence 132 reports two laser scans of the dome, i.e. the band shell, so it supports the subclaim.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 362,
+          "completion_tokens": 2729,
+          "total_tokens": 3091,
+          "cost": 0.001674686,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001674686,
+            "upstream_inference_prompt_cost": 3.7286e-05,
+            "upstream_inference_completions_cost": 0.0016374
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2679,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795526367-tVPEI2w4SzaaU7OxRu0R",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 17.431,
+        "validation_error": null,
+        "request_max_tokens": 4096,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "failure_reasons": [],
+  "attempt_count": 1,
+  "final_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        132
+      ],
+      "rationale": "Evidence 132 reports two laser scans of the dome, i.e. the band shell, so it supports the subclaim."
+    },
+    "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [132],\n  \"rationale\": \"Evidence 132 reports two laser scans of the dome, i.e. the band shell, so it supports the subclaim.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 362,
+      "completion_tokens": 2729,
+      "total_tokens": 3091,
+      "cost": 0.001674686,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001674686,
+        "upstream_inference_prompt_cost": 3.7286e-05,
+        "upstream_inference_completions_cost": 0.0016374
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2679,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795526367-tVPEI2w4SzaaU7OxRu0R",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 17.431,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "validation_status": {
+      "json_ok": true,
+      "schema_ok": true,
+      "semantic_ok": true,
+      "errors": []
+    }
+  }
+}

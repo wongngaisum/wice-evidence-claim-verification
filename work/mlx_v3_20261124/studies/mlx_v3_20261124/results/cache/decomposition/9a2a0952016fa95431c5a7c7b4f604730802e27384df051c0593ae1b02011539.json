@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03640"
+  },
+  "cache_key_hash": "9a2a0952016fa95431c5a7c7b4f604730802e27384df051c0593ae1b02011539",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "The PKK released video footage.",
+        "source_span": "The PKK later released video footage",
+        "entities_resolved": true,
+        "logical_relation": "DISJUNCTION"
+      },
+      {
+        "id": "c2",
+        "text": "The video footage released by the PKK was released later than the 13 May 2016 shootdown of the Turkish Army Bell AH-1W SuperCobra attack helicopter.",
+        "source_span": "later released",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL"
+      },
+      {
+        "id": "c3",
+        "text": "The video footage released by the PKK showed a rocket being fired.",
+        "source_span": "of the rocket being fired",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "c4",
+        "text": "The video footage released by the PKK showed a rocket striking the Turkish Army Bell AH-1W SuperCobra attack helicopter shot down on 13 May 2016.",
+        "source_span": "and striking the helicopter",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "c5",
+        "text": "The rocket shown being fired in the video footage and the rocket shown striking the helicopter in the video footage are the same rocket.",
+        "source_span": "the rocket being fired and striking",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "The PKK released video footage.",
+          "source_span": "The PKK later released video footage",
+          "entities_resolved": true,
+          "logical_relation": "DISJUNCTION"
+        },
+        {
+          "id": "c2",
+          "text": "The video footage released by the PKK was released later than the 13 May 2016 shootdown of the Turkish Army Bell AH-1W SuperCobra attack helicopter.",
+          "source_span": "later released",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL"
+        },
+        {
+          "id": "c3",
+          "text": "The video footage released by the PKK showed a rocket being fired.",
+          "source_span": "of the rocket being fired",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "c4",
+          "text": "The video footage released by the PKK showed a rocket striking the Turkish Army Bell AH-1W SuperCobra attack helicopter shot down on 13 May 2016.",
+          "source_span": "and striking the helicopter",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "c5",
+          "text": "The rocket shown being fired in the video footage and the rocket shown striking the helicopter in the video footage are the same rocket.",
+          "source_span": "the rocket being fired and striking",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"c1\", \"text\": \"The PKK released video footage.\", \"source_span\": \"The PKK later released video footage\", \"entities_resolved\": true, \"logical_relation\": \"DISJUNCTION\" }, { \"id\": \"c2\", \"text\": \"The video footage released by the PKK was released later than the 13 May 2016 shootdown of the Turkish Army Bell AH-1W SuperCobra attack helicopter.\", \"source_span\": \"later released\", \"entities_resolved\": false, \"logical_relation\": \"TEMPORAL\" }, { \"id\": \"c3\", \"text\": \"The video footage released by the PKK showed a rocket being fired.\", \"source_span\": \"of the rocket being fired\", \"entities_resolved\": false, \"logical_relation\": \"CONJUNCTION\" }, { \"id\": \"c4\", \"text\": \"The video footage released by the PKK showed a rocket striking the Turkish Army Bell AH-1W SuperCobra attack helicopter shot down on 13 May 2016.\", \"source_span\": \"and striking the helicopter\", \"entities_resolved\": false, \"logical_relation\": \"CONJUNCTION\" }, { \"id\": \"c5\", \"text\": \"The rocket shown being fired in the video footage and the rocket shown striking the helicopter in the video footage are the same rocket.\", \"source_span\": \"the rocket being fired and striking\", \"entities_resolved\": false, \"logical_relation\": \"CONJUNCTION\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 241,
+      "completion_tokens": 7974,
+      "total_tokens": 8215,
+      "cost": 0.004809223,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004809223,
+        "upstream_inference_prompt_cost": 2.4823e-05,
+        "upstream_inference_completions_cost": 0.0047844
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7624,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795625120-OQ8f1HzEs2BDPZZlvtst",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 42.121,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

@@ -1,0 +1,109 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01180"
+  },
+  "cache_key_hash": "906fa537e6ef5eda51a2ab0a60b2717bcaabda77b4fd37cc1d23436469b56c3e",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "STM 747 Shuttle Bus",
+          "evidence_ids": [
+            7,
+            9
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "Replaced La Québécoise's Aérobus",
+          "evidence_ids": [
+            11
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "Aérobus was privately operated by Groupe La Québécoise",
+          "evidence_ids": [
+            11,
+            200
+          ],
+          "status": "not_supported"
+        },
+        {
+          "component": "Direct connection between former Montreal central bus station and airport",
+          "evidence_ids": [
+            9,
+            11
+          ],
+          "status": "partially_supported"
+        }
+      ],
+      "evidence_ids": [
+        7,
+        9,
+        11,
+        200
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence shows STM 747 replaced La Québécoise's Aérobus between bus station and airport, but not \"Groupe,\" \"privately operated,\" or \"former Montreal central bus station.\""
+    },
+    "raw": "{\n  \"audit\": [\n    {\n      \"component\": \"STM 747 Shuttle Bus\",\n      \"evidence_ids\": [7, 9],\n      \"status\": \"supported\"\n    },\n    {\n      \"component\": \"Replaced La Québécoise's Aérobus\",\n      \"evidence_ids\": [11],\n      \"status\": \"supported\"\n    },\n    {\n      \"component\": \"Aérobus was privately operated by Groupe La Québécoise\",\n      \"evidence_ids\": [11, 200],\n      \"status\": \"not_supported\"\n    },\n    {\n      \"component\": \"Direct connection between former Montreal central bus station and airport\",\n      \"evidence_ids\": [9, 11],\n      \"status\": \"partially_supported\"\n    }\n  ],\n  \"evidence_ids\": [7, 9, 11, 200],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence shows STM 747 replaced La Québécoise's Aérobus between bus station and airport, but not \\\"Groupe,\\\" \\\"privately operated,\\\" or \\\"former Montreal central bus station.\\\"\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 448,
+      "completion_tokens": 1493,
+      "total_tokens": 1941,
+      "cost": 0.001032786,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001032786,
+        "upstream_inference_prompt_cost": 6.2336e-05,
+        "upstream_inference_completions_cost": 0.00097045
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1241,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795532311-Bs5gL8ByZrmMBETGnhJj",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.211,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    7,
+    11,
+    200,
+    9,
+    56
+  ]
+}

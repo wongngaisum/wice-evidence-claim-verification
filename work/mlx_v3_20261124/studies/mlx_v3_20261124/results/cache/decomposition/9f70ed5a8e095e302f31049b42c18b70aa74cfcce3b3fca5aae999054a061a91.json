@@ -1,0 +1,77 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03269"
+  },
+  "cache_key_hash": "9f70ed5a8e095e302f31049b42c18b70aa74cfcce3b3fca5aae999054a061a91",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "He died at Dundrige.",
+        "text": "He died at Dundrige.",
+        "source_span": "He died at Dundrige",
+        "entities_resolved": false,
+        "logical_relation": "DISJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "He died at Dundrige.",
+          "text": "He died at Dundrige.",
+          "source_span": "He died at Dundrige",
+          "entities_resolved": false,
+          "logical_relation": "DISJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"He died at Dundrige.\",\n      \"text\": \"He died at Dundrige.\",\n      \"source_span\": \"He died at Dundrige\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"DISJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 110,
+      "completion_tokens": 13992,
+      "total_tokens": 14102,
+      "cost": 0.00925617,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00925617,
+        "upstream_inference_prompt_cost": 2.145e-05,
+        "upstream_inference_completions_cost": 0.00923472
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 13905,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795680849-XqxgEKxMhhaxkauINKvW",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 60.337,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

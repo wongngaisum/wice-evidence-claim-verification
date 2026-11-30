@@ -1,0 +1,102 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00710"
+  },
+  "cache_key_hash": "3faa86f07ca61f09fff31de8584a0942ed50182bfda3e03e2edd5716bc9bb176",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        21,
+        26
+      ],
+      "rationale": "[21] confirms a Fulham professional contract but dates it 2018, not 2017; [26] shows national-team involvement. No evidence supports a second 2018 contract offer.",
+      "audit": [
+        {
+          "component": "Ben Davis was a national footballer",
+          "status": "supported",
+          "evidence_ids": [
+            26
+          ]
+        },
+        {
+          "component": "Ben Davis signed a professional contract with Fulham FC",
+          "status": "supported",
+          "evidence_ids": [
+            21
+          ]
+        },
+        {
+          "component": "The contract signing was in 2017",
+          "status": "not_supported",
+          "evidence_ids": [
+            21
+          ]
+        },
+        {
+          "component": "Ben Davis was offered a second professional contract in 2018",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [21, 26],\n  \"rationale\": \"[21] confirms a Fulham professional contract but dates it 2018, not 2017; [26] shows national-team involvement. No evidence supports a second 2018 contract offer.\",\n  \"audit\": [\n    {\"component\": \"Ben Davis was a national footballer\", \"status\": \"supported\", \"evidence_ids\": [26]},\n    {\"component\": \"Ben Davis signed a professional contract with Fulham FC\", \"status\": \"supported\", \"evidence_ids\": [21]},\n    {\"component\": \"The contract signing was in 2017\", \"status\": \"not_supported\", \"evidence_ids\": [21]},\n    {\"component\": \"Ben Davis was offered a second professional contract in 2018\", \"status\": \"not_supported\", \"evidence_ids\": []}\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 396,
+      "completion_tokens": 4806,
+      "total_tokens": 5202,
+      "cost": 0.002924388,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002924388,
+        "upstream_inference_prompt_cost": 4.0788e-05,
+        "upstream_inference_completions_cost": 0.0028836
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4609,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795531949-GHoG4Wa6r2uv1EjFONog",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 34.346,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    21,
+    20,
+    0,
+    16,
+    26
+  ]
+}

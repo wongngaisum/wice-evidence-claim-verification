@@ -1,0 +1,94 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03027"
+  },
+  "cache_key_hash": "0897077a88c159f0fcfb9c012e27e29c05f9f291f9e583ffbcb0b33242e6fedd",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "The executions have been scheduled for December 2019.",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "The executions have been scheduled for December 2019",
+        "text": "The executions have been scheduled for December 2019."
+      },
+      {
+        "context_anchor": "The executions have been scheduled for January 2020.",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "and January 2020",
+        "text": "The executions have been scheduled for January 2020."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "The executions have been scheduled for December 2019.",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "The executions have been scheduled for December 2019",
+          "text": "The executions have been scheduled for December 2019."
+        },
+        {
+          "context_anchor": "The executions have been scheduled for January 2020.",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "and January 2020",
+          "text": "The executions have been scheduled for January 2020."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"The executions have been scheduled for December 2019.\",\n      \"entities_resolved\": false,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"The executions have been scheduled for December 2019\"\n    ,\n      \"text\": \"The executions have been scheduled for December 2019.\"\n    },\n    {\n      \"context_anchor\": \"The executions have been scheduled for January 2020.\",\n      \"entities_resolved\": false,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"and January 2020\",\n      \"text\": \"The executions have been scheduled for January 2020.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 104,
+      "completion_tokens": 4629,
+      "total_tokens": 4733,
+      "cost": 0.00302861,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00302861,
+        "upstream_inference_prompt_cost": 1.976e-05,
+        "upstream_inference_completions_cost": 0.00300885
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4444,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795679816-4Cx3fzWAQaZmPeoOsbXc",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 18.416,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

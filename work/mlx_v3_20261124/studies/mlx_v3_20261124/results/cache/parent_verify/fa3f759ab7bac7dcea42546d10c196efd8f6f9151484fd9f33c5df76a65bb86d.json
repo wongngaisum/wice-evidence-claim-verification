@@ -1,0 +1,150 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_L3_openrouter_dev349",
+    "condition": "J3_L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03481"
+  },
+  "cache_key_hash": "fa3f759ab7bac7dcea42546d10c196efd8f6f9151484fd9f33c5df76a65bb86d",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        4,
+        5,
+        15,
+        3,
+        6,
+        10,
+        22
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [4] places the item in 2006; [5] describes a special re-recording of Metallica's 'Master of Puppets' for Kerrang!'s anniversary; [15] lists TRIVIUM - 'Master Of Puppets'; [3] links Trivium to the 'Remastered' tribute CD; [6] and [10] tie the CD/tribute album to Kerrang!. However, the shown evidence does not establish the exact full release title 'Remastered: Metallica's Master of Puppets Revisited' (only 'Remastered' and the Master of Puppets tribute are shown). Thus the claim is partially supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [4, 5, 15, 3, 6, 10, 22],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [4] places the item in 2006; [5] describes a special re-recording of Metallica's 'Master of Puppets' for Kerrang!'s anniversary; [15] lists TRIVIUM - 'Master Of Puppets'; [3] links Trivium to the 'Remastered' tribute CD; [6] and [10] tie the CD/tribute album to Kerrang!. However, the shown evidence does not establish the exact full release title 'Remastered: Metallica's Master of Puppets Revisited' (only 'Remastered' and the Master of Puppets tribute are shown). Thus the claim is partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 782,
+      "completion_tokens": 2432,
+      "total_tokens": 3214,
+      "cost": 0.00236475,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00236475,
+        "upstream_inference_prompt_cost": 0.00017595,
+        "upstream_inference_completions_cost": 0.0021888
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2248,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "DigitalOcean",
+    "endpoint_id": "gen-1795735157-M8vNVY4AZusfyK5oNuQw",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.978,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            4,
+            5,
+            15,
+            3,
+            6,
+            10,
+            22
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [4] places the item in 2006; [5] describes a special re-recording of Metallica's 'Master of Puppets' for Kerrang!'s anniversary; [15] lists TRIVIUM - 'Master Of Puppets'; [3] links Trivium to the 'Remastered' tribute CD; [6] and [10] tie the CD/tribute album to Kerrang!. However, the shown evidence does not establish the exact full release title 'Remastered: Metallica's Master of Puppets Revisited' (only 'Remastered' and the Master of Puppets tribute are shown). Thus the claim is partially supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [4, 5, 15, 3, 6, 10, 22],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [4] places the item in 2006; [5] describes a special re-recording of Metallica's 'Master of Puppets' for Kerrang!'s anniversary; [15] lists TRIVIUM - 'Master Of Puppets'; [3] links Trivium to the 'Remastered' tribute CD; [6] and [10] tie the CD/tribute album to Kerrang!. However, the shown evidence does not establish the exact full release title 'Remastered: Metallica's Master of Puppets Revisited' (only 'Remastered' and the Master of Puppets tribute are shown). Thus the claim is partially supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 782,
+          "completion_tokens": 2432,
+          "total_tokens": 3214,
+          "cost": 0.00236475,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00236475,
+            "upstream_inference_prompt_cost": 0.00017595,
+            "upstream_inference_completions_cost": 0.0021888
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2248,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "DigitalOcean",
+        "endpoint_id": "gen-1795735157-M8vNVY4AZusfyK5oNuQw",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.978,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    4,
+    5,
+    6,
+    14,
+    15,
+    16,
+    9,
+    10,
+    11,
+    2,
+    3,
+    21,
+    22,
+    23
+  ]
+}

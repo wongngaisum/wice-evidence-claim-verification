@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01863"
+  },
+  "cache_key_hash": "db6b6f2507752b137f591dc8b8f8707c01dc2cc3f023558ec4c09baea737a700",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        20,
+        21,
+        95,
+        31
+      ],
+      "rationale": "Evidence supports the pay gap and $2M Time's Up donation, but not “She” speaking out, the 2017 year, or an explicit greater-awareness statement.",
+      "audit": [
+        {
+          "component": "She spoke out in support of Michelle Williams",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Williams received lesser pay than Mark Wahlberg for All the Money in the World",
+          "status": "supported",
+          "evidence_ids": [
+            20,
+            21,
+            95
+          ]
+        },
+        {
+          "component": "The film was 2017",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Williams said the pay gap led to greater awareness",
+          "status": "partially_supported",
+          "evidence_ids": [
+            31
+          ]
+        },
+        {
+          "component": "$2 million donation to Time's Up Legal Defense Fund",
+          "status": "supported",
+          "evidence_ids": [
+            31
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[20,21,95,31],\"rationale\":\"Evidence supports the pay gap and $2M Time's Up donation, but not “She” speaking out, the 2017 year, or an explicit greater-awareness statement.\",\"audit\":[{\"component\":\"She spoke out in support of Michelle Williams\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"Williams received lesser pay than Mark Wahlberg for All the Money in the World\",\"status\":\"supported\",\"evidence_ids\":[20,21,95]},{\"component\":\"The film was 2017\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"Williams said the pay gap led to greater awareness\",\"status\":\"partially_supported\",\"evidence_ids\":[31]},{\"component\":\"$2 million donation to Time's Up Legal Defense Fund\",\"status\":\"supported\",\"evidence_ids\":[31]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 454,
+      "completion_tokens": 2088,
+      "total_tokens": 2542,
+      "cost": 0.00146661,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00146661,
+        "upstream_inference_prompt_cost": 8.853e-05,
+        "upstream_inference_completions_cost": 0.00137808
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1900,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795532840-5WoZXFO1WFwZwGcYphIR",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.995,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    20,
+    23,
+    95,
+    21,
+    31
+  ]
+}

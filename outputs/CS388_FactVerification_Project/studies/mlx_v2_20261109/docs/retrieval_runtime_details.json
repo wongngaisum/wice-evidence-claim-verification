@@ -1,0 +1,25 @@
+{
+  "embedding_repo": "BAAI/bge-small-en-v1.5",
+  "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "device": "cpu",
+  "max_seq_length": 512,
+  "pooling": {
+    "word_embedding_dimension": 384,
+    "pooling_mode_cls_token": true,
+    "pooling_mode_mean_tokens": false,
+    "pooling_mode_max_tokens": false,
+    "pooling_mode_mean_sqrt_len_tokens": false
+  },
+  "query_prefix": "Represent this sentence for searching relevant passages: ",
+  "passage_prefix": "none",
+  "normalization": "L2-normalize query and sentence embeddings; exact dot product equals cosine",
+  "ranking_ties": "ascending original zero-based sentence ID",
+  "bm25_tokenization": "lowercase ASCII letters/digits, regex [a-z0-9]+; empty sentence receives __empty__ token",
+  "bm25_parameters": {
+    "k1": 1.5,
+    "b": 0.75
+  },
+  "hybrid": "RRF of full BM25 and dense rankings, 1-based ranks and constant60; not entailment probabilities",
+  "D2": "Per-generated-query hybrid rankings are again fused by RRF60, top5 distinct IDs in the same parent pool",
+  "notes": "The CUDA/PyTorch versions in the original embedding checkpoint metadata describe its producer environment, not the local inference backend. Main LLM inference uses MLX GPU; embeddings use local CPU."
+}

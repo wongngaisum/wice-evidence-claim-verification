@@ -1,0 +1,109 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00588"
+  },
+  "cache_key_hash": "1dbcfd1dc14d4a42867706d2dac58485613bdda072988a241604ee2e5f3e359f",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        61,
+        42,
+        49,
+        41
+      ],
+      "rationale": "The evidence establishes that Rahab is a Biblical/Talmudic sea monster and that the Hebrew Language Academy selected Rahab as the Hebrew name for Neptune, prevailing over Tarshish. However, it does not establish the specific year 2009, that the sea monster is mentioned in the Book of Psalms, or that the existing Latin term 'Neptun' (נפטון) is commonly used.",
+      "audit": [
+        {
+          "component": "Rahab is from a Biblical sea monster",
+          "status": "partially_supported",
+          "evidence_ids": [
+            61
+          ]
+        },
+        {
+          "component": "Rahab was selected by the Academy of the Hebrew Language as the name for Neptune",
+          "status": "supported",
+          "evidence_ids": [
+            42,
+            49,
+            41
+          ]
+        },
+        {
+          "component": "The selection occurred in a vote in 2009",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The sea monster is mentioned in the Book of Psalms",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The existing Latin term 'Neptun' (נפטון) is commonly used",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [61, 42, 49, 41], \"rationale\": \"The evidence establishes that Rahab is a Biblical/Talmudic sea monster and that the Hebrew Language Academy selected Rahab as the Hebrew name for Neptune, prevailing over Tarshish. However, it does not establish the specific year 2009, that the sea monster is mentioned in the Book of Psalms, or that the existing Latin term 'Neptun' (נפטון) is commonly used.\", \"audit\": [{\"component\": \"Rahab is from a Biblical sea monster\", \"status\": \"partially_supported\", \"evidence_ids\": [61]}, {\"component\": \"Rahab was selected by the Academy of the Hebrew Language as the name for Neptune\", \"status\": \"supported\", \"evidence_ids\": [42, 49, 41]}, {\"component\": \"The selection occurred in a vote in 2009\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The sea monster is mentioned in the Book of Psalms\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The existing Latin term 'Neptun' (נפטון) is commonly used\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 924,
+      "completion_tokens": 1049,
+      "total_tokens": 1973,
+      "cost": 0.000680682,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 594,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000680682,
+        "upstream_inference_prompt_cost": 5.1282e-05,
+        "upstream_inference_completions_cost": 0.0006294
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 764,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795527840-iNkHbUMqj3lgahaO5Qft",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.336,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    61,
+    42,
+    49,
+    112,
+    41
+  ]
+}

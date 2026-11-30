@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train13615"
+  },
+  "cache_key_hash": "e5a5216f405f05fcad7b44bb308b1e708eb3a71bdbb308149f4b25de0e7cfffa",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Images were required to be censored",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "CONDITIONAL",
+        "source_span": "Images were required to be censored",
+        "text": "Images were required to be censored."
+      },
+      {
+        "context_anchor": "as part of a group exhibition",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "as part of a group exhibition",
+        "text": "The censoring occurred as part of a group exhibition."
+      },
+      {
+        "context_anchor": "a group exhibition at The Sydney Fringe",
+        "entities_resolved": false,
+        "id": "sc3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "a group exhibition at The Sydney Fringe",
+        "text": "The group exhibition was at The Sydney Fringe."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Images were required to be censored",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "CONDITIONAL",
+          "source_span": "Images were required to be censored",
+          "text": "Images were required to be censored."
+        },
+        {
+          "context_anchor": "as part of a group exhibition",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "as part of a group exhibition",
+          "text": "The censoring occurred as part of a group exhibition."
+        },
+        {
+          "context_anchor": "a group exhibition at The Sydney Fringe",
+          "entities_resolved": false,
+          "id": "sc3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "a group exhibition at The Sydney Fringe",
+          "text": "The group exhibition was at The Sydney Fringe."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Images were required to be censored\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc1\",\n      \"logical_relation\": \"CONDITIONAL\",\n      \"source_span\": \"Images were required to be censored\",\n      \"text\": \"Images were required to be censored.\"\n    },\n    {\n      \"context_anchor\": \"as part of a group exhibition\",\n      \"entities_resolved\": false,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"as part of a group exhibition\",\n      \"text\": \"The censoring occurred as part of a group exhibition.\"\n    },\n    {\n      \"context_anchor\": \"a group exhibition at The Sydney Fringe\",\n      \"entities_resolved\": false,\n      \"id\": \"sc3\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"a group exhibition at The Sydney Fringe\",\n      \"text\": \"The group exhibition was at The Sydney Fringe.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 107,
+      "completion_tokens": 9447,
+      "total_tokens": 9554,
+      "cost": 0.005361906,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005361906,
+        "upstream_inference_prompt_cost": 5.457e-06,
+        "upstream_inference_completions_cost": 0.005356449
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9199,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795858618-p1xpQmIqYnJpN1L3sy1T",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 27.268,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

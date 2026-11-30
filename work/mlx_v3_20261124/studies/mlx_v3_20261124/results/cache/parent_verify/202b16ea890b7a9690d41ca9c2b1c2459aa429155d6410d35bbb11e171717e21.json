@@ -1,0 +1,184 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_L3_openrouter_dev349",
+    "condition": "J3_L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04007"
+  },
+  "cache_key_hash": "202b16ea890b7a9690d41ca9c2b1c2459aa429155d6410d35bbb11e171717e21",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        61
+      ],
+      "rationale": "Evidence [61] establishes that Eric Ly received a B.S. in symbolic systems, which supports the degree component of the parent claim. However, the evidence does not mention graduating with distinction, the year 1991, or membership in the Phi Beta Kappa Society, so those factual components remain unsupported.",
+      "audit": [
+        {
+          "component": "Ly graduated with distinction in 1991",
+          "status": "not_supported",
+          "evidence_ids": [
+            61
+          ]
+        },
+        {
+          "component": "Ly graduated with a Bachelor of Science in Symbolic Systems",
+          "status": "supported",
+          "evidence_ids": [
+            61
+          ]
+        },
+        {
+          "component": "Ly graduated as a member of the Phi Beta Kappa Society",
+          "status": "not_supported",
+          "evidence_ids": [
+            61
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [61], \"rationale\": \"Evidence [61] establishes that Eric Ly received a B.S. in symbolic systems, which supports the degree component of the parent claim. However, the evidence does not mention graduating with distinction, the year 1991, or membership in the Phi Beta Kappa Society, so those factual components remain unsupported.\", \"audit\": [{\"component\": \"Ly graduated with distinction in 1991\", \"status\": \"not_supported\", \"evidence_ids\": [61]}, {\"component\": \"Ly graduated with a Bachelor of Science in Symbolic Systems\", \"status\": \"supported\", \"evidence_ids\": [61]}, {\"component\": \"Ly graduated as a member of the Phi Beta Kappa Society\", \"status\": \"not_supported\", \"evidence_ids\": [61]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1039,
+      "completion_tokens": 598,
+      "total_tokens": 1637,
+      "cost": 0.00082344,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00082344,
+        "upstream_inference_prompt_cost": 0.00024936,
+        "upstream_inference_completions_cost": 0.00057408
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 416,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Nebius",
+    "endpoint_id": "gen-1795735228-aRtZkF1rjKrsXPVBAdzA",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.085,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            61
+          ],
+          "rationale": "Evidence [61] establishes that Eric Ly received a B.S. in symbolic systems, which supports the degree component of the parent claim. However, the evidence does not mention graduating with distinction, the year 1991, or membership in the Phi Beta Kappa Society, so those factual components remain unsupported.",
+          "audit": [
+            {
+              "component": "Ly graduated with distinction in 1991",
+              "status": "not_supported",
+              "evidence_ids": [
+                61
+              ]
+            },
+            {
+              "component": "Ly graduated with a Bachelor of Science in Symbolic Systems",
+              "status": "supported",
+              "evidence_ids": [
+                61
+              ]
+            },
+            {
+              "component": "Ly graduated as a member of the Phi Beta Kappa Society",
+              "status": "not_supported",
+              "evidence_ids": [
+                61
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [61], \"rationale\": \"Evidence [61] establishes that Eric Ly received a B.S. in symbolic systems, which supports the degree component of the parent claim. However, the evidence does not mention graduating with distinction, the year 1991, or membership in the Phi Beta Kappa Society, so those factual components remain unsupported.\", \"audit\": [{\"component\": \"Ly graduated with distinction in 1991\", \"status\": \"not_supported\", \"evidence_ids\": [61]}, {\"component\": \"Ly graduated with a Bachelor of Science in Symbolic Systems\", \"status\": \"supported\", \"evidence_ids\": [61]}, {\"component\": \"Ly graduated as a member of the Phi Beta Kappa Society\", \"status\": \"not_supported\", \"evidence_ids\": [61]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 1039,
+          "completion_tokens": 598,
+          "total_tokens": 1637,
+          "cost": 0.00082344,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00082344,
+            "upstream_inference_prompt_cost": 0.00024936,
+            "upstream_inference_completions_cost": 0.00057408
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 416,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Nebius",
+        "endpoint_id": "gen-1795735228-aRtZkF1rjKrsXPVBAdzA",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.085,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    60,
+    61,
+    62,
+    74,
+    75,
+    76,
+    57,
+    58,
+    59,
+    55,
+    56,
+    68,
+    69,
+    70
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_confirmation200",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train13935"
+  },
+  "cache_key_hash": "7048d3c908be4a415b9de4ef2f10572c93f8f90abb4839b1123915ed3e40a301",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        9,
+        14
+      ],
+      "rationale": "Evidence [9] states that five Democratic senators introduced a resolution decrying the Israeli annexation idea, and [14] identifies the Democratic senators and notes Durbin as deputy minority leader, consistent with the Democratic Party being the opposition/minority party."
+    },
+    "raw": "{ \"label\": \"supported\", \"evidence_ids\": [9, 14], \"rationale\": \"Evidence [9] states that five Democratic senators introduced a resolution decrying the Israeli annexation idea, and [14] identifies the Democratic senators and notes Durbin as deputy minority leader, consistent with the Democratic Party being the opposition/minority party.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 387,
+      "completion_tokens": 1244,
+      "total_tokens": 1631,
+      "cost": 0.000896505,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000896505,
+        "upstream_inference_prompt_cost": 7.5465e-05,
+        "upstream_inference_completions_cost": 0.00082104
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1167,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795857897-kZXgPeGfUiY6Ix8BOH9s",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.188,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            9,
+            14
+          ],
+          "rationale": "Evidence [9] states that five Democratic senators introduced a resolution decrying the Israeli annexation idea, and [14] identifies the Democratic senators and notes Durbin as deputy minority leader, consistent with the Democratic Party being the opposition/minority party."
+        },
+        "raw": "{ \"label\": \"supported\", \"evidence_ids\": [9, 14], \"rationale\": \"Evidence [9] states that five Democratic senators introduced a resolution decrying the Israeli annexation idea, and [14] identifies the Democratic senators and notes Durbin as deputy minority leader, consistent with the Democratic Party being the opposition/minority party.\" }",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 387,
+          "completion_tokens": 1244,
+          "total_tokens": 1631,
+          "cost": 0.000896505,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000896505,
+            "upstream_inference_prompt_cost": 7.5465e-05,
+            "upstream_inference_completions_cost": 0.00082104
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1167,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795857897-kZXgPeGfUiY6Ix8BOH9s",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.188,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    9,
+    3,
+    1,
+    0,
+    14
+  ]
+}

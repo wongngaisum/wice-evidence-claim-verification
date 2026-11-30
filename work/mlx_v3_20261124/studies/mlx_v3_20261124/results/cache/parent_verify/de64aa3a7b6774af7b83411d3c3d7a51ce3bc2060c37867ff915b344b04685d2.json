@@ -1,0 +1,85 @@
+{
+  "cache_key": {
+    "experiment_id": "L3_openrouter_dev349",
+    "condition": "L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03756"
+  },
+  "cache_key_hash": "de64aa3a7b6774af7b83411d3c3d7a51ce3bc2060c37867ff915b344b04685d2",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        9,
+        12,
+        10,
+        14
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence supports that coal plants are disproportionately located in low-income communities and communities of color, and that coal air emissions are linked to health harms. However, it does not establish that an increase in coal usage would greatly increase air pollution."
+    },
+    "raw": "{\"evidence_ids\":[9,12,10,14],\"label\":\"partially_supported\",\"rationale\":\"The evidence supports that coal plants are disproportionately located in low-income communities and communities of color, and that coal air emissions are linked to health harms. However, it does not establish that an increase in coal usage would greatly increase air pollution.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 517,
+      "completion_tokens": 853,
+      "total_tokens": 1370,
+      "cost": 0.000884025,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000884025,
+        "upstream_inference_prompt_cost": 0.000116325,
+        "upstream_inference_completions_cost": 0.0007677
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 781,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "DigitalOcean",
+    "endpoint_id": "gen-1795535497-5r2TZkkaQICyrIO6TDnp",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.633,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    11,
+    12,
+    13,
+    8,
+    9,
+    10,
+    33,
+    34,
+    35,
+    3,
+    4,
+    5,
+    14,
+    15
+  ]
+}

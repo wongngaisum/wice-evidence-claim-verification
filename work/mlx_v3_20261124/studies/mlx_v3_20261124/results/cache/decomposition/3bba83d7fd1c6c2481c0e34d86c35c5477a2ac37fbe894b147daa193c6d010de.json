@@ -1,0 +1,91 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01694"
+  },
+  "cache_key_hash": "3bba83d7fd1c6c2481c0e34d86c35c5477a2ac37fbe894b147daa193c6d010de",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "SC1",
+        "text": "For any two distinct individual Hurricane Heat events in the Spartan Race Hurricane Heat endurance event category, the obstacles of the first event are not identical to the obstacles of the second event.",
+        "source_span": "Each Hurricane Heat event is unique to the others in terms of obstacles and location.",
+        "entities_resolved": true,
+        "logical_relation": "DISJUNCTION"
+      },
+      {
+        "id": "SC2",
+        "text": "For any two distinct individual Hurricane Heat events in the Spartan Race Hurricane Heat endurance event category, the location of the first event is not identical to the location of the second event.",
+        "source_span": "Each Hurricane Heat event is unique to the others in terms of obstacles and location.",
+        "entities_resolved": true,
+        "logical_relation": "DISJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "SC1",
+          "text": "For any two distinct individual Hurricane Heat events in the Spartan Race Hurricane Heat endurance event category, the obstacles of the first event are not identical to the obstacles of the second event.",
+          "source_span": "Each Hurricane Heat event is unique to the others in terms of obstacles and location.",
+          "entities_resolved": true,
+          "logical_relation": "DISJUNCTION"
+        },
+        {
+          "id": "SC2",
+          "text": "For any two distinct individual Hurricane Heat events in the Spartan Race Hurricane Heat endurance event category, the location of the first event is not identical to the location of the second event.",
+          "source_span": "Each Hurricane Heat event is unique to the others in terms of obstacles and location.",
+          "entities_resolved": true,
+          "logical_relation": "DISJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"SC1\",\n      \"text\": \"For any two distinct individual Hurricane Heat events in the Spartan Race Hurricane Heat endurance event category, the obstacles of the first event are not identical to the obstacles of the second event.\",\n      \"source_span\": \"Each Hurricane Heat event is unique to the others in terms of obstacles and location.\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"DISJUNCTION\"\n    },\n    {\n      \"id\": \"SC2\",\n      \"text\": \"For any two distinct individual Hurricane Heat events in the Spartan Race Hurricane Heat endurance event category, the location of the first event is not identical to the location of the second event.\",\n      \"source_span\": \"Each Hurricane Heat event is unique to the others in terms of obstacles and location.\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"DISJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 230,
+      "completion_tokens": 3284,
+      "total_tokens": 3514,
+      "cost": 0.00501225,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00501225,
+        "upstream_inference_prompt_cost": 8.625e-05,
+        "upstream_inference_completions_cost": 0.004926
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3077,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Together",
+    "endpoint_id": "gen-1795534643-xobvOGLiUpjVHOGH5M5R",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 12.618,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

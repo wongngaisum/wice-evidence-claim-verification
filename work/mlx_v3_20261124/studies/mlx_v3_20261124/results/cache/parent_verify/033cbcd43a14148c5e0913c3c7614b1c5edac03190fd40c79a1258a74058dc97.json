@@ -1,0 +1,117 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_dev349",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01868"
+  },
+  "cache_key_hash": "033cbcd43a14148c5e0913c3c7614b1c5edac03190fd40c79a1258a74058dc97",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        0,
+        81,
+        82,
+        91,
+        102
+      ],
+      "rationale": "The evidence establishes that Real Salt Lake won the 2009 MLS Cup, defeating the Los Angeles Galaxy 1-1 and then winning on penalties after 120 minutes. However, the evidence does not mention Mathis, his 11 years in Major League Soccer, or Mathis scoring the first penalty kick goal. Thus, only part of the claim is supported by the supplied evidence.",
+      "audit": [
+        {
+          "component": "Real Salt Lake won the MLS Cup in 2009",
+          "status": "supported",
+          "evidence_ids": [
+            0,
+            81,
+            82,
+            91,
+            102
+          ]
+        },
+        {
+          "component": "Real Salt Lake defeated the Los Angeles Galaxy in a 1-1 draw decided by penalties",
+          "status": "supported",
+          "evidence_ids": [
+            81,
+            82,
+            91
+          ]
+        },
+        {
+          "component": "The match went to penalties after overtime/120 minutes",
+          "status": "supported",
+          "evidence_ids": [
+            82,
+            91
+          ]
+        },
+        {
+          "component": "Mathis won the MLS Cup with Real Salt Lake after 11 years in Major League Soccer",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Mathis scored the first penalty kick goal",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[0,81,82,91,102],\"rationale\":\"The evidence establishes that Real Salt Lake won the 2009 MLS Cup, defeating the Los Angeles Galaxy 1-1 and then winning on penalties after 120 minutes. However, the evidence does not mention Mathis, his 11 years in Major League Soccer, or Mathis scoring the first penalty kick goal. Thus, only part of the claim is supported by the supplied evidence.\",\"audit\":[{\"component\":\"Real Salt Lake won the MLS Cup in 2009\",\"status\":\"supported\",\"evidence_ids\":[0,81,82,91,102]},{\"component\":\"Real Salt Lake defeated the Los Angeles Galaxy in a 1-1 draw decided by penalties\",\"status\":\"supported\",\"evidence_ids\":[81,82,91]},{\"component\":\"The match went to penalties after overtime/120 minutes\",\"status\":\"supported\",\"evidence_ids\":[82,91]},{\"component\":\"Mathis won the MLS Cup with Real Salt Lake after 11 years in Major League Soccer\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"Mathis scored the first penalty kick goal\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 632,
+      "completion_tokens": 1041,
+      "total_tokens": 1673,
+      "cost": 0.00136392,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00136392,
+        "upstream_inference_prompt_cost": 0.00011472,
+        "upstream_inference_completions_cost": 0.0012492
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 786,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Venice",
+    "endpoint_id": "gen-1795528905-cbSoNfqLVGYCAW09m3cV",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.708,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    81,
+    82,
+    102,
+    0,
+    91
+  ]
+}

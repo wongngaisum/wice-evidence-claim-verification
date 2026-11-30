@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J8_union_child_citations_openrouter_dev349",
+    "condition": "J8_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03583"
+  },
+  "cache_key_hash": "c4605af975aaef75cf0deb3a633bc446902ace6bb86483f493249fec5bfb3038",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        59,
+        128,
+        129
+      ],
+      "rationale": "The evidence supports some components: [128] identifies Peter Kay, [129] indicates a comedian introduced \"the Spice Girls! No.\" (possibly jokingly), and [59] establishes a Hyde Park concert. However, no supplied evidence establishes that Peter Kay is British, that he was introducing The Who, or that the Spice Girls introduction occurred while he was introducing The Who at Hyde Park. Thus only part of the parent claim is supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [59, 128, 129],\n  \"rationale\": \"The evidence supports some components: [128] identifies Peter Kay, [129] indicates a comedian introduced \\\"the Spice Girls! No.\\\" (possibly jokingly), and [59] establishes a Hyde Park concert. However, no supplied evidence establishes that Peter Kay is British, that he was introducing The Who, or that the Spice Girls introduction occurred while he was introducing The Who at Hyde Park. Thus only part of the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 520,
+      "completion_tokens": 2105,
+      "total_tokens": 2625,
+      "cost": 0.0010728,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0010728,
+        "upstream_inference_prompt_cost": 6.24e-05,
+        "upstream_inference_completions_cost": 0.0010104
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1979,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795733880-pnSDYJIoPO0VoR3rwhLH",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.98,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            59,
+            128,
+            129
+          ],
+          "rationale": "The evidence supports some components: [128] identifies Peter Kay, [129] indicates a comedian introduced \"the Spice Girls! No.\" (possibly jokingly), and [59] establishes a Hyde Park concert. However, no supplied evidence establishes that Peter Kay is British, that he was introducing The Who, or that the Spice Girls introduction occurred while he was introducing The Who at Hyde Park. Thus only part of the parent claim is supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [59, 128, 129],\n  \"rationale\": \"The evidence supports some components: [128] identifies Peter Kay, [129] indicates a comedian introduced \\\"the Spice Girls! No.\\\" (possibly jokingly), and [59] establishes a Hyde Park concert. However, no supplied evidence establishes that Peter Kay is British, that he was introducing The Who, or that the Spice Girls introduction occurred while he was introducing The Who at Hyde Park. Thus only part of the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 520,
+          "completion_tokens": 2105,
+          "total_tokens": 2625,
+          "cost": 0.0010728,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0010728,
+            "upstream_inference_prompt_cost": 6.24e-05,
+            "upstream_inference_completions_cost": 0.0010104
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1979,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "River",
+        "endpoint_id": "gen-1795733880-pnSDYJIoPO0VoR3rwhLH",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 11.98,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    59,
+    128,
+    129
+  ]
+}

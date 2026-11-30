@@ -1,0 +1,73 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03925"
+  },
+  "cache_key_hash": "45f1b4a66ba6a9e6c9d7a1a65a06e5638f7ce0b15caef8e9b00e0ed17f27cc55",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        11
+      ],
+      "rationale": "Evidence [11] supports that Riverside Military Academy earned its seventh consecutive President's Trophy at the Atlanta Veterans' Day Parade, but it does not establish that this occurred in 2016."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [11], \"rationale\": \"Evidence [11] supports that Riverside Military Academy earned its seventh consecutive President's Trophy at the Atlanta Veterans' Day Parade, but it does not establish that this occurred in 2016.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 305,
+      "completion_tokens": 432,
+      "total_tokens": 737,
+      "cost": 0.000290615,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000290615,
+        "upstream_inference_prompt_cost": 3.1415e-05,
+        "upstream_inference_completions_cost": 0.0002592
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 369,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795526744-z2o7VgzoxFU8JRDWGCmx",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.253,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    11,
+    1,
+    7,
+    8,
+    14
+  ]
+}

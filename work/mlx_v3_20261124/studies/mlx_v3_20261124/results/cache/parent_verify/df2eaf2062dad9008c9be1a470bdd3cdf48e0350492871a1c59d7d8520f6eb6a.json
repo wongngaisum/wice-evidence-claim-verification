@@ -1,0 +1,91 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02252"
+  },
+  "cache_key_hash": "df2eaf2062dad9008c9be1a470bdd3cdf48e0350492871a1c59d7d8520f6eb6a",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "The expedition found several new strains of extremophile microorganisms in the lake's waters",
+          "evidence_ids": [
+            14,
+            22
+          ],
+          "status": "not_supported"
+        },
+        {
+          "component": "Including a chemolithotroph that metabolises hydrogen",
+          "evidence_ids": [
+            22
+          ],
+          "status": "supported"
+        }
+      ],
+      "evidence_ids": [
+        14,
+        22
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [22] establishes one hydrogen-eating chemolithotroph gathered beneath Lake Untersee ice, but not several new strains in the lake's waters. [14] only confirms expedition context."
+    },
+    "raw": "{\n  \"audit\": [\n    {\n      \"component\": \"The expedition found several new strains of extremophile microorganisms in the lake's waters\",\n      \"evidence_ids\": [14, 22],\n      \"status\": \"not_supported\"\n    },\n    {\n      \"component\": \"Including a chemolithotroph that metabolises hydrogen\",\n      \"evidence_ids\": [22],\n      \"status\": \"supported\"\n    }\n  ],\n  \"evidence_ids\": [14, 22],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [22] establishes one hydrogen-eating chemolithotroph gathered beneath Lake Untersee ice, but not several new strains in the lake's waters. [14] only confirms expedition context.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 354,
+      "completion_tokens": 1158,
+      "total_tokens": 1512,
+      "cost": 0.00112185,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00112185,
+        "upstream_inference_prompt_cost": 7.965e-05,
+        "upstream_inference_completions_cost": 0.0010422
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1000,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "DigitalOcean",
+    "endpoint_id": "gen-1795533355-VN7QQilDrj5mcX3DpJtS",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.589,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    22,
+    58,
+    14,
+    5,
+    30
+  ]
+}

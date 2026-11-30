@@ -1,0 +1,94 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01786"
+  },
+  "cache_key_hash": "a05402eef78a11a38a9ecf9e4961514bb7374e2574272c053d02b936c00ea0af",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "The law applied to private employee unions as well as public.",
+        "entities_resolved": true,
+        "id": "subclaim_1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "The law applied to private employee unions as well as public.",
+        "text": "The right-to-work law signed by Scott Walker on March 9, 2015, making Wisconsin a right-to-work state, applied to private employee unions."
+      },
+      {
+        "context_anchor": "The law applied to private employee unions as well as public.",
+        "entities_resolved": false,
+        "id": "subclaim_2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "The law applied to private employee unions as well as public.",
+        "text": "The right-to-work law signed by Scott Walker on March 9, 2015, making Wisconsin a right-to-work state, applied to public [UNRESOLVED: the parent claim does not specify the noun after 'public'; context does not resolve whether this means public employee unions, public employees, or public sector unions]."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "The law applied to private employee unions as well as public.",
+          "entities_resolved": true,
+          "id": "subclaim_1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "The law applied to private employee unions as well as public.",
+          "text": "The right-to-work law signed by Scott Walker on March 9, 2015, making Wisconsin a right-to-work state, applied to private employee unions."
+        },
+        {
+          "context_anchor": "The law applied to private employee unions as well as public.",
+          "entities_resolved": false,
+          "id": "subclaim_2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "The law applied to private employee unions as well as public.",
+          "text": "The right-to-work law signed by Scott Walker on March 9, 2015, making Wisconsin a right-to-work state, applied to public [UNRESOLVED: the parent claim does not specify the noun after 'public'; context does not resolve whether this means public employee unions, public employees, or public sector unions]."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"The law applied to private employee unions as well as public.\",\n      \"entities_resolved\": true,\n      \"id\": \"subclaim_1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"The law applied to private employee unions as well as public.\",\n      \"text\": \"The right-to-work law signed by Scott Walker on March 9, 2015, making Wisconsin a right-to-work state, applied to private employee unions.\"\n    },\n    {\n      \"context_anchor\": \"The law applied to private employee unions as well as public.\",\n      \"entities_resolved\": false,\n      \"id\": \"subclaim_2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"The law applied to private employee unions as well as public.\",\n      \"text\": \"The right-to-work law signed by Scott Walker on March 9, 2015, making Wisconsin a right-to-work state, applied to public [UNRESOLVED: the parent claim does not specify the noun after 'public'; context does not resolve whether this means public employee unions, public employees, or public sector unions].\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 317,
+      "completion_tokens": 2965,
+      "total_tokens": 3282,
+      "cost": 0.001697322,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001697322,
+        "upstream_inference_prompt_cost": 1.6167e-05,
+        "upstream_inference_completions_cost": 0.001681155
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2691,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795619020-6o3YfRPJVRnl31f9Ig52",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.27,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

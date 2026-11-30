@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_parent_top5_openrouter_dev349",
+    "condition": "J3_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02262"
+  },
+  "cache_key_hash": "8952f2e43b751fa699efe2bcbcf67708cf71c5b0fd93d4bd501cec7303739f2f",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        41,
+        36,
+        46
+      ],
+      "rationale": "Evidence [41] confirms Live Facelift was being released on vinyl for the first time, and [36] links Alice in Chains to an exclusive vinyl release for Record Store Day Black Friday, with [46] giving the Black Friday date as November 25. However, the supplied evidence does not establish the year 2016 or that Live Facelift is a home video, so the full parent claim is only partially supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [41, 36, 46],\n  \"rationale\": \"Evidence [41] confirms Live Facelift was being released on vinyl for the first time, and [36] links Alice in Chains to an exclusive vinyl release for Record Store Day Black Friday, with [46] giving the Black Friday date as November 25. However, the supplied evidence does not establish the year 2016 or that Live Facelift is a home video, so the full parent claim is only partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 564,
+      "completion_tokens": 1201,
+      "total_tokens": 1765,
+      "cost": 0.000778692,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000778692,
+        "upstream_inference_prompt_cost": 5.8092e-05,
+        "upstream_inference_completions_cost": 0.0007206
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1080,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795734108-UdhKiBQSBLHL2ckviYKP",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.224,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            41,
+            36,
+            46
+          ],
+          "rationale": "Evidence [41] confirms Live Facelift was being released on vinyl for the first time, and [36] links Alice in Chains to an exclusive vinyl release for Record Store Day Black Friday, with [46] giving the Black Friday date as November 25. However, the supplied evidence does not establish the year 2016 or that Live Facelift is a home video, so the full parent claim is only partially supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [41, 36, 46],\n  \"rationale\": \"Evidence [41] confirms Live Facelift was being released on vinyl for the first time, and [36] links Alice in Chains to an exclusive vinyl release for Record Store Day Black Friday, with [46] giving the Black Friday date as November 25. However, the supplied evidence does not establish the year 2016 or that Live Facelift is a home video, so the full parent claim is only partially supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 564,
+          "completion_tokens": 1201,
+          "total_tokens": 1765,
+          "cost": 0.000778692,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000778692,
+            "upstream_inference_prompt_cost": 5.8092e-05,
+            "upstream_inference_completions_cost": 0.0007206
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1080,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795734108-UdhKiBQSBLHL2ckviYKP",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 7.224,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    46,
+    41,
+    36,
+    35,
+    43
+  ]
+}

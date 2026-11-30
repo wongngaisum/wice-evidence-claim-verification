@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03329"
+  },
+  "cache_key_hash": "bd341d81dba5ba6d93e1b5e0ca624e7df98179312c07a3b7505e5650a4f7a2c3",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        37,
+        82,
+        91
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence establishes that Tim Hetherington was killed in 2011 while on assignment in Libya and was in Misrata during a war, but it does not explicitly establish that he was covering the front lines or that Misrata was besieged."
+    },
+    "raw": "{\"evidence_ids\": [37, 82, 91], \"label\": \"partially_supported\"\t\t, \"rationale\": \"The evidence establishes that Tim Hetherington was killed in 2011 while on assignment in Libya and was in Misrata during a war, but it does not explicitly establish that he was covering the front lines or that Misrata was besieged.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 792,
+      "completion_tokens": 971,
+      "total_tokens": 1763,
+      "cost": 0.000690494,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000690494,
+        "upstream_inference_prompt_cost": 5.9344e-05,
+        "upstream_inference_completions_cost": 0.00063115
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 890,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795575536-ABltQIHhUyAn0Yd4LEP7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.859,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "evidence_ids_presented": [
+    37,
+    82,
+    69,
+    125,
+    91
+  ],
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            37,
+            82,
+            91
+          ],
+          "label": "partially_supported",
+          "rationale": "The evidence establishes that Tim Hetherington was killed in 2011 while on assignment in Libya and was in Misrata during a war, but it does not explicitly establish that he was covering the front lines or that Misrata was besieged."
+        },
+        "raw": "{\"evidence_ids\": [37, 82, 91], \"label\": \"partially_supported\"\t\t, \"rationale\": \"The evidence establishes that Tim Hetherington was killed in 2011 while on assignment in Libya and was in Misrata during a war, but it does not explicitly establish that he was covering the front lines or that Misrata was besieged.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 792,
+          "completion_tokens": 971,
+          "total_tokens": 1763,
+          "cost": 0.000690494,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 512,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000690494,
+            "upstream_inference_prompt_cost": 5.9344e-05,
+            "upstream_inference_completions_cost": 0.00063115
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 890,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795575536-ABltQIHhUyAn0Yd4LEP7",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 8.859,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1
+}

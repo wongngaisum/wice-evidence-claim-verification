@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_parent_top5_openrouter_dev349",
+    "condition": "J6_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02638"
+  },
+  "cache_key_hash": "0133b3b8dc5c0c492b01bb2565f08b28f7b467beeb080fb2ce86b8efd6a8e1a1",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        207,
+        210,
+        212
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence shows the Washington Health Benefit Exchange board voted to raise the CEO's salary by 13% and that all board members in attendance voted in favor except one, supporting the salary-increase and single-dissent components. However, the supplied evidence does not identify 'she' as a member/voter or establish the November 2013 date, so the full parent claim is not established."
+    },
+    "raw": "{\n  \"evidence_ids\": [207, 210, 212],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence shows the Washington Health Benefit Exchange board voted to raise the CEO's salary by 13% and that all board members in attendance voted in favor except one, supporting the salary-increase and single-dissent components. However, the supplied evidence does not identify 'she' as a member/voter or establish the November 2013 date, so the full parent claim is not established.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 616,
+      "completion_tokens": 2169,
+      "total_tokens": 2785,
+      "cost": 0.001248567,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 384,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001248567,
+        "upstream_inference_prompt_cost": 1.8744e-05,
+        "upstream_inference_completions_cost": 0.001229823
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2059,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795734527-6UipDeCg6CzuqecBR3Ah",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.926,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            207,
+            210,
+            212
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence shows the Washington Health Benefit Exchange board voted to raise the CEO's salary by 13% and that all board members in attendance voted in favor except one, supporting the salary-increase and single-dissent components. However, the supplied evidence does not identify 'she' as a member/voter or establish the November 2013 date, so the full parent claim is not established."
+        },
+        "raw": "{\n  \"evidence_ids\": [207, 210, 212],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence shows the Washington Health Benefit Exchange board voted to raise the CEO's salary by 13% and that all board members in attendance voted in favor except one, supporting the salary-increase and single-dissent components. However, the supplied evidence does not identify 'she' as a member/voter or establish the November 2013 date, so the full parent claim is not established.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 616,
+          "completion_tokens": 2169,
+          "total_tokens": 2785,
+          "cost": 0.001248567,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 384,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001248567,
+            "upstream_inference_prompt_cost": 1.8744e-05,
+            "upstream_inference_completions_cost": 0.001229823
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2059,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795734527-6UipDeCg6CzuqecBR3Ah",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 8.926,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    210,
+    207,
+    212,
+    205,
+    229
+  ]
+}

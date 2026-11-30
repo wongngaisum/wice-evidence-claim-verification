@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04292"
+  },
+  "cache_key_hash": "d7d69536f0916dd68d22acd8105afc2937353d44b1f9e440f2c2bcbf3c9a274b",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        30,
+        28
+      ],
+      "rationale": "Evidence identifies Tom Wolfe's \"The Right Stuff\" and a 1979 date, supporting publication. It does not establish that it was a less sanitized version of anyone's story.",
+      "audit": [
+        {
+          "component": "Tom Wolfe published \"The Right Stuff\"",
+          "status": "supported",
+          "evidence_ids": [
+            30
+          ]
+        },
+        {
+          "component": "Publication occurred in 1979",
+          "status": "supported",
+          "evidence_ids": [
+            28
+          ]
+        },
+        {
+          "component": "It was a less sanitized version of their story",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[30,28],\"rationale\":\"Evidence identifies Tom Wolfe's \\\"The Right Stuff\\\" and a 1979 date, supporting publication. It does not establish that it was a less sanitized version of anyone's story.\",\"audit\":[{\"component\":\"Tom Wolfe published \\\"The Right Stuff\\\"\",\"status\":\"supported\",\"evidence_ids\":[30]},{\"component\":\"Publication occurred in 1979\",\"status\":\"supported\",\"evidence_ids\":[28]},{\"component\":\"It was a less sanitized version of their story\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 477,
+      "completion_tokens": 659,
+      "total_tokens": 1136,
+      "cost": 0.000431082,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 244,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000431082,
+        "upstream_inference_prompt_cost": 3.5682e-05,
+        "upstream_inference_completions_cost": 0.0003954
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 532,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795535710-KQQkzNeK1eAM1uDxKPU5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.957,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    30,
+    51,
+    64,
+    80,
+    28
+  ]
+}

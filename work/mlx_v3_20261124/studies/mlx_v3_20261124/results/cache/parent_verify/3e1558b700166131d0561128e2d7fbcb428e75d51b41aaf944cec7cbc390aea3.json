@@ -1,0 +1,94 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04285"
+  },
+  "cache_key_hash": "3e1558b700166131d0561128e2d7fbcb428e75d51b41aaf944cec7cbc390aea3",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [],
+      "rationale": "Evidence describes general black-hole physics only. It does not mention a player-thrown artificial black hole, range, NPCs/items, or death/expelling matter; [23][27] even say material cannot escape.",
+      "audit": [
+        {
+          "component": "Player can throw an artificial black hole anywhere within a certain range",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Small items and NPCs will be sucked in",
+          "status": "not_supported",
+          "evidence_ids": [
+            23,
+            24
+          ]
+        },
+        {
+          "component": "Black hole dies and expels the matter",
+          "status": "not_supported",
+          "evidence_ids": [
+            23,
+            27
+          ]
+        }
+      ]
+    },
+    "raw": "{ \"label\": \"not_supported\", \"evidence_ids\": [], \"rationale\": \"Evidence describes general black-hole physics only. It does not mention a player-thrown artificial black hole, range, NPCs/items, or death/expelling matter; [23][27] even say material cannot escape.\", \"audit\": [ { \"component\": \"Player can throw an artificial black hole anywhere within a certain range\", \"status\": \"not_supported\", \"evidence_ids\": [] }, { \"component\": \"Small items and NPCs will be sucked in\", \"status\": \"not_supported\", \"evidence_ids\": [23, 24] }, { \"component\": \"Black hole dies and expels the matter\", \"status\": \"not_supported\", \"evidence_ids\": [23, 27] } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 328,
+      "completion_tokens": 4397,
+      "total_tokens": 4725,
+      "cost": 0.002671984,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002671984,
+        "upstream_inference_prompt_cost": 3.3784e-05,
+        "upstream_inference_completions_cost": 0.0026382
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4225,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795535681-pHxyTUfxk7WNPkoafeaf",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 28.482,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    23,
+    21,
+    24,
+    27,
+    22
+  ]
+}

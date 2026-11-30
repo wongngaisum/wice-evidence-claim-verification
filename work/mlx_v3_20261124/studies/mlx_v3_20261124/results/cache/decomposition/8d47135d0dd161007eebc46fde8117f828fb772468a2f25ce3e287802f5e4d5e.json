@@ -1,0 +1,116 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02300"
+  },
+  "cache_key_hash": "8d47135d0dd161007eebc46fde8117f828fb772468a2f25ce3e287802f5e4d5e",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "sc1",
+        "text": "Mel Robbins received a J.D. degree.",
+        "source_span": "She received a J.D. degree",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "Mel Robbins"
+      },
+      {
+        "id": "sc2",
+        "text": "Mel Robbins received a J.D. degree from Boston College Law School.",
+        "source_span": "from Boston College Law School",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "Mel Robbins"
+      },
+      {
+        "id": "sc3",
+        "text": "Mel Robbins received a J.D. degree in 1994.",
+        "source_span": "in 1994",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "Mel Robbins"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "sc1",
+          "text": "Mel Robbins received a J.D. degree.",
+          "source_span": "She received a J.D. degree",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "Mel Robbins"
+        },
+        {
+          "id": "sc2",
+          "text": "Mel Robbins received a J.D. degree from Boston College Law School.",
+          "source_span": "from Boston College Law School",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "Mel Robbins"
+        },
+        {
+          "id": "sc3",
+          "text": "Mel Robbins received a J.D. degree in 1994.",
+          "source_span": "in 1994",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "Mel Robbins"
+        }
+      ]
+    },
+    "raw": "{\"subclaims\": [{\"id\": \"sc1\", \"text\": \"Mel Robbins received a J.D. degree.\", \"source_span\": \"She received a J.D. degree\", \"entities_resolved\": true, \"logical_relation\": \"SINGLE\", \"unresolved_reference\": false, \"context_anchor\": \"Mel Robbins\"}, {\"id\": \"sc2\", \"text\": \"Mel Robbins received a J.D. degree from Boston College Law School.\", \"source_span\": \"from Boston College Law School\", \"entities_resolved\": true, \"logical_relation\": \"SINGLE\", \"unresolved_reference\": false, \"context_anchor\": \"Mel Robbins\"}, {\"id\": \"sc3\", \"text\": \"Mel Robbins received a J.D. degree in 1994.\", \"source_span\": \"in 1994\", \"entities_resolved\": true, \"logical_relation\": \"SINGLE\", \"unresolved_reference\": false, \"context_anchor\": \"Mel Robbins\"}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 386,
+      "completion_tokens": 4926,
+      "total_tokens": 5312,
+      "cost": 0.0048216,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0048216,
+        "upstream_inference_prompt_cost": 9.264e-05,
+        "upstream_inference_completions_cost": 0.00472896
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4704,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Nebius",
+    "endpoint_id": "gen-1795621083-4emR6kXAKGmAFy2AkhXv",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 19.844,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

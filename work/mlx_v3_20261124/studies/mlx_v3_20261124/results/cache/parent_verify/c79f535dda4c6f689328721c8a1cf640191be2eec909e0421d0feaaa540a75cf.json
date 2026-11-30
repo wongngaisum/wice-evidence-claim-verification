@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02529"
+  },
+  "cache_key_hash": "c79f535dda4c6f689328721c8a1cf640191be2eec909e0421d0feaaa540a75cf",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "40 million players participated in online qualifiers for the World Cup",
+          "evidence_ids": [
+            16
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "Spots were for the solo and duos World Cup",
+          "evidence_ids": [
+            14
+          ],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        16,
+        14
+      ],
+      "label": "partially_supported",
+      "rationale": "[16] supports 40 million in World Cup qualifiers, but evidence does not establish solo and duos spots. Therefore partially_supported."
+    },
+    "raw": "{ \"audit\": [ { \"component\": \"40 million players participated in online qualifiers for the World Cup\", \"evidence_ids\": [16], \"status\": \"supported\" }, { \"component\": \"Spots were for the solo and duos World Cup\", \"evidence_ids\": [14], \"status\": \"not_supported\" } ], \"evidence_ids\": [16, 14], \"label\": \"partially_supported\", \"rationale\": \"[16] supports 40 million in World Cup qualifiers, but evidence does not establish solo and duos spots. Therefore partially_supported.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 772,
+      "completion_tokens": 751,
+      "total_tokens": 1523,
+      "cost": 0.000736704,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000736704,
+        "upstream_inference_prompt_cost": 6.0804e-05,
+        "upstream_inference_completions_cost": 0.0006759
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 623,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "DigitalOcean",
+    "endpoint_id": "gen-1795537903-f3fQAgsU0Zlt1tsVF3C5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.857,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    16,
+    4,
+    0,
+    14,
+    15
+  ]
+}

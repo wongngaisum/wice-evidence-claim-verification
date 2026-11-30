@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "B0_openrouter_dev349",
+    "condition": "B0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03055"
+  },
+  "cache_key_hash": "e57f971cb4de9b8aa2cde5dc70ff4afc9df6f629ecca84db678715aab6034b38",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [],
+      "rationale": "No source was supplied, so this prediction is based only on the claim text and prior knowledge. The claim's distinctive wording appears to match a descriptive statement about the group's history and members, so the unseen cited source would likely establish all factual components."
+    },
+    "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"No source was supplied, so this prediction is based only on the claim text and prior knowledge. The claim's distinctive wording appears to match a descriptive statement about the group's history and members, so the unseen cited source would likely establish all factual components.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 231,
+      "completion_tokens": 1914,
+      "total_tokens": 2145,
+      "cost": 0.001172193,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001172193,
+        "upstream_inference_prompt_cost": 2.3793e-05,
+        "upstream_inference_completions_cost": 0.0011484
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1841,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795885968-yECmUmYtxvVchHxRCfoU",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.352,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [],
+          "rationale": "No source was supplied, so this prediction is based only on the claim text and prior knowledge. The claim's distinctive wording appears to match a descriptive statement about the group's history and members, so the unseen cited source would likely establish all factual components."
+        },
+        "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"No source was supplied, so this prediction is based only on the claim text and prior knowledge. The claim's distinctive wording appears to match a descriptive statement about the group's history and members, so the unseen cited source would likely establish all factual components.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 231,
+          "completion_tokens": 1914,
+          "total_tokens": 2145,
+          "cost": 0.001172193,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001172193,
+            "upstream_inference_prompt_cost": 2.3793e-05,
+            "upstream_inference_completions_cost": 0.0011484
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1841,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795885968-yECmUmYtxvVchHxRCfoU",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 11.352,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

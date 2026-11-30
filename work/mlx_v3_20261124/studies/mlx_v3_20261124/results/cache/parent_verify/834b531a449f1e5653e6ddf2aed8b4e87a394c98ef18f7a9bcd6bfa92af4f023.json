@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03784"
+  },
+  "cache_key_hash": "834b531a449f1e5653e6ddf2aed8b4e87a394c98ef18f7a9bcd6bfa92af4f023",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        7,
+        56
+      ],
+      "rationale": "Evidence [7] establishes that the 1954 Supreme Court case Brown v. Board of Education ruled racial segregation in public schools unconstitutional, which supports the claim that public schools must desegregate. Evidence [56] corroborates the 1954 date. The child decomposition covers both the 1954 ruling and the desegregation declaration, so the parent claim is supported."
+    },
+    "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [7, 56],\n  \"rationale\": \"Evidence [7] establishes that the 1954 Supreme Court case Brown v. Board of Education ruled racial segregation in public schools unconstitutional, which supports the claim that public schools must desegregate. Evidence [56] corroborates the 1954 date. The child decomposition covers both the 1954 ruling and the desegregation declaration, so the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 492,
+      "completion_tokens": 2598,
+      "total_tokens": 3090,
+      "cost": 0.00189396,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00189396,
+        "upstream_inference_prompt_cost": 7.536e-05,
+        "upstream_inference_completions_cost": 0.0018186
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2495,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795733467-px7TP1psm9HsolbmSDgr",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 13.65,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            7,
+            56
+          ],
+          "rationale": "Evidence [7] establishes that the 1954 Supreme Court case Brown v. Board of Education ruled racial segregation in public schools unconstitutional, which supports the claim that public schools must desegregate. Evidence [56] corroborates the 1954 date. The child decomposition covers both the 1954 ruling and the desegregation declaration, so the parent claim is supported."
+        },
+        "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [7, 56],\n  \"rationale\": \"Evidence [7] establishes that the 1954 Supreme Court case Brown v. Board of Education ruled racial segregation in public schools unconstitutional, which supports the claim that public schools must desegregate. Evidence [56] corroborates the 1954 date. The child decomposition covers both the 1954 ruling and the desegregation declaration, so the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 492,
+          "completion_tokens": 2598,
+          "total_tokens": 3090,
+          "cost": 0.00189396,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00189396,
+            "upstream_inference_prompt_cost": 7.536e-05,
+            "upstream_inference_completions_cost": 0.0018186
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2495,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Ionstream",
+        "endpoint_id": "gen-1795733467-px7TP1psm9HsolbmSDgr",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 13.65,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    7,
+    56
+  ]
+}

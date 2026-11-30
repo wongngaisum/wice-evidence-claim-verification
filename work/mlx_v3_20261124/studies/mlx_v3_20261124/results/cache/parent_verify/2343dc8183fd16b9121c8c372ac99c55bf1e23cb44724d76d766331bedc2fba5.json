@@ -1,0 +1,76 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02112"
+  },
+  "cache_key_hash": "2343dc8183fd16b9121c8c372ac99c55bf1e23cb44724d76d766331bedc2fba5",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        37,
+        38,
+        41,
+        34
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence supports that Van Roost was the first Belgian player, male or female, to reach the Top 10 and did so in 1998, while Henin and Clijsters debuted in the Top 10 in 2001. However, the evidence does not establish that Van Roost’s 1998 achievement occurred after Clijsters and Henin turned professional."
+    },
+    "raw": "{ \"evidence_ids\": [37, 38, 41, 34], \"label\": \"partially_supported\", \"rationale\": \"The evidence supports that Van Roost was the first Belgian player, male or female, to reach the Top 10 and did so in 1998, while Henin and Clijsters debuted in the Top 10 in 2001. However, the evidence does not establish that Van Roost’s 1998 achievement occurred after Clijsters and Henin turned professional.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 516,
+      "completion_tokens": 2348,
+      "total_tokens": 2864,
+      "cost": 0.001601456,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001601456,
+        "upstream_inference_prompt_cost": 7.5256e-05,
+        "upstream_inference_completions_cost": 0.0015262
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2238,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795537744-OnqmlVqUWdDCvGgoDHNJ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 12.539,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    37,
+    38,
+    41,
+    43,
+    34
+  ]
+}

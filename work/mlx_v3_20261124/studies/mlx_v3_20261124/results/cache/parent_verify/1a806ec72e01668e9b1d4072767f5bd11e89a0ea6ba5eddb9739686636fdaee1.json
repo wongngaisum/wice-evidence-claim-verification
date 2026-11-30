@@ -1,0 +1,126 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04076"
+  },
+  "cache_key_hash": "1a806ec72e01668e9b1d4072767f5bd11e89a0ea6ba5eddb9739686636fdaee1",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        120
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [120] establishes that Kate Moss came in second with earnings of $9.2 million, so the second-place component is supported. However, it does not establish the year 2015 or earnings of $9 million (it states $9.2 million). Therefore only part of the claim is supported."
+    },
+    "raw": "{\"evidence_ids\": [120], \"label\": \"partially_supported\", \"rationale\": \"Evidence [120] establishes that Kate Moss came in second with earnings of $9.2 million, so the second-place component is supported. However, it does not establish the year 2015 or earnings of $9 million (it states $9.2 million). Therefore only part of the claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 440,
+      "completion_tokens": 6206,
+      "total_tokens": 6646,
+      "cost": 0.004094716,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004094716,
+        "upstream_inference_prompt_cost": 6.0816e-05,
+        "upstream_inference_completions_cost": 0.0040339
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6120,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733501-CN36zWGtXhKv4JVbPWn2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 20.772,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            120
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [120] establishes that Kate Moss came in second with earnings of $9.2 million, so the second-place component is supported. However, it does not establish the year 2015 or earnings of $9 million (it states $9.2 million). Therefore only part of the claim is supported."
+        },
+        "raw": "{\"evidence_ids\": [120], \"label\": \"partially_supported\", \"rationale\": \"Evidence [120] establishes that Kate Moss came in second with earnings of $9.2 million, so the second-place component is supported. However, it does not establish the year 2015 or earnings of $9 million (it states $9.2 million). Therefore only part of the claim is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 440,
+          "completion_tokens": 6206,
+          "total_tokens": 6646,
+          "cost": 0.004094716,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.004094716,
+            "upstream_inference_prompt_cost": 6.0816e-05,
+            "upstream_inference_completions_cost": 0.0040339
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 6120,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795733501-CN36zWGtXhKv4JVbPWn2",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 20.772,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    120,
+    135
+  ]
+}

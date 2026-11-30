@@ -1,0 +1,105 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03008"
+  },
+  "cache_key_hash": "0b8f62e032ec002fb4aec41c6681503b630eb790e50e05a2fc4c7a92201e2fbe",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "It was released on October 27, 2014.",
+        "source_span": "It was released on October 27, 2014",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL"
+      },
+      {
+        "id": "2",
+        "text": "It was released by Stereotypes Music and Mass Appeal.",
+        "source_span": "by Stereotypes Music and Mass Appeal",
+        "entities_resolved": false,
+        "logical_relation": "CAUSAL"
+      },
+      {
+        "id": "3",
+        "text": "It was released in association with BMG Rights Management.",
+        "source_span": "in association with BMG Rights Management",
+        "entities_resolved": false,
+        "logical_relation": "CAUSAL"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "It was released on October 27, 2014.",
+          "source_span": "It was released on October 27, 2014",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL"
+        },
+        {
+          "id": "2",
+          "text": "It was released by Stereotypes Music and Mass Appeal.",
+          "source_span": "by Stereotypes Music and Mass Appeal",
+          "entities_resolved": false,
+          "logical_relation": "CAUSAL"
+        },
+        {
+          "id": "3",
+          "text": "It was released in association with BMG Rights Management.",
+          "source_span": "in association with BMG Rights Management",
+          "entities_resolved": false,
+          "logical_relation": "CAUSAL"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"It was released on October 27, 2014.\",\n      \"source_span\": \"It was released on October 27, 2014\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"TEMPORAL\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"It was released by Stereotypes Music and Mass Appeal.\",\n      \"source_span\": \"by Stereotypes Music and Mass Appeal\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CAUSAL\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"It was released in association with BMG Rights Management.\",\n      \"source_span\": \"in association with BMG Rights Management\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CAUSAL\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 116,
+      "completion_tokens": 7130,
+      "total_tokens": 7246,
+      "cost": 0.00472842,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00472842,
+        "upstream_inference_prompt_cost": 2.262e-05,
+        "upstream_inference_completions_cost": 0.0047058
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6910,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795583199-K1GJc8MUyc11eMTwJ5xb",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 26.305,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

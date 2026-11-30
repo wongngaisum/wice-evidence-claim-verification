@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_off_openrouter_confirmation200",
+    "condition": "L2_off",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train26587"
+  },
+  "cache_key_hash": "c03f762fe70d8e391a0e88f031a13f4743f779261bd5c93df240cee3f18255a8",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        51
+      ],
+      "rationale": "Evidence [51] establishes that Newry City Ladies FC entered Division 4, but the shown evidence does not establish that they were founded in 2011 or that they were founded as part of Newry City F.C."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [51]\n  ,\n  \"rationale\": \"Evidence [51] establishes that Newry City Ladies FC entered Division 4, but the shown evidence does not establish that they were founded in 2011 or that they were founded as part of Newry City F.C.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 233,
+      "completion_tokens": 74,
+      "total_tokens": 307,
+      "cost": 6.8399e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 6.8399e-05,
+        "upstream_inference_prompt_cost": 2.3999e-05,
+        "upstream_inference_completions_cost": 4.44e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795864101-9uJ83ZWpAA6Hecrq27sY",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 0.759,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": "none",
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "reasoning",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            51
+          ],
+          "rationale": "Evidence [51] establishes that Newry City Ladies FC entered Division 4, but the shown evidence does not establish that they were founded in 2011 or that they were founded as part of Newry City F.C."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [51]\n  ,\n  \"rationale\": \"Evidence [51] establishes that Newry City Ladies FC entered Division 4, but the shown evidence does not establish that they were founded in 2011 or that they were founded as part of Newry City F.C.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 233,
+          "completion_tokens": 74,
+          "total_tokens": 307,
+          "cost": 6.8399e-05,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 6.8399e-05,
+            "upstream_inference_prompt_cost": 2.3999e-05,
+            "upstream_inference_completions_cost": 4.44e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795864101-9uJ83ZWpAA6Hecrq27sY",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 0.759,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": "none",
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "reasoning",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    104,
+    51,
+    77,
+    74,
+    101
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00520"
+  },
+  "cache_key_hash": "bb4b99b96b713119e4f26685ce4a9eb64c1667d53e258b547a106f766ef7f1f3",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        7,
+        16
+      ],
+      "rationale": "Evidence confirms Lagacé was assigned to Chicago to make room for Fleury, who was activated from IR, but no evidence gives the December 10 date or names Chicago Wolves.",
+      "audit": [
+        {
+          "component": "Lagacé reassigned to Chicago",
+          "status": "supported",
+          "evidence_ids": [
+            16
+          ]
+        },
+        {
+          "component": "following Fleury's return from injured reserve",
+          "status": "supported",
+          "evidence_ids": [
+            7,
+            16
+          ]
+        },
+        {
+          "component": "December 10 date",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Chicago Wolves name",
+          "status": "partially_supported",
+          "evidence_ids": [
+            16
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[7,16],\"rationale\":\"Evidence confirms Lagacé was assigned to Chicago to make room for Fleury, who was activated from IR, but no evidence gives the December 10 date or names Chicago Wolves.\",\"audit\":[{\"component\":\"Lagacé reassigned to Chicago\",\"status\":\"supported\",\"evidence_ids\":[16]},{\"component\":\"following Fleury's return from injured reserve\",\"status\":\"supported\",\"evidence_ids\":[7,16]},{\"component\":\"December 10 date\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"Chicago Wolves name\",\"status\":\"partially_supported\",\"evidence_ids\":[16]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 918,
+      "completion_tokens": 1109,
+      "total_tokens": 2027,
+      "cost": 0.001531192,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001531192,
+        "upstream_inference_prompt_cost": 0.000200392,
+        "upstream_inference_completions_cost": 0.0013308
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 966,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795536460-j1QzKo8UJmHZl4BegzxK",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.646,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    7,
+    16,
+    4,
+    3,
+    8
+  ]
+}

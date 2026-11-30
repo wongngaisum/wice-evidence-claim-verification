@@ -1,0 +1,135 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01627"
+  },
+  "cache_key_hash": "30378c4ec5bb63e2bf9f3f10534861e77807232151373c75ea60dc759480895a",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "In the United States, the Silent Generation was comparatively small.",
+        "source_span": "In the United States, the generation was comparatively small",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": true,
+        "context_anchor": "CLAIM_TITLE: Silent Generation"
+      },
+      {
+        "id": "2",
+        "text": "The financial insecurity of the 1930s caused people to have fewer children.",
+        "source_span": "the financial insecurity of the 1930s ... caused people to have fewer children",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": true,
+        "context_anchor": "CLAIM_CONTEXT: financial insecurity of the 1930s"
+      },
+      {
+        "id": "3",
+        "text": "The war in the early 1940s caused people to have fewer children.",
+        "source_span": "the war in the early 1940s caused people to have fewer children",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": true,
+        "context_anchor": "CLAIM_CONTEXT: war in the early 1940s"
+      },
+      {
+        "id": "4",
+        "text": "The fewer children caused by the financial insecurity of the 1930s and the war in the early 1940s caused the Silent Generation in the United States to be comparatively small.",
+        "source_span": "the generation was comparatively small because the financial insecurity of the 1930s and the war in the early 1940s caused people to have fewer children",
+        "entities_resolved": true,
+        "logical_relation": "CAUSAL",
+        "unresolved_reference": true,
+        "context_anchor": "CLAIM_TITLE: Silent Generation"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "In the United States, the Silent Generation was comparatively small.",
+          "source_span": "In the United States, the generation was comparatively small",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": true,
+          "context_anchor": "CLAIM_TITLE: Silent Generation"
+        },
+        {
+          "id": "2",
+          "text": "The financial insecurity of the 1930s caused people to have fewer children.",
+          "source_span": "the financial insecurity of the 1930s ... caused people to have fewer children",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": true,
+          "context_anchor": "CLAIM_CONTEXT: financial insecurity of the 1930s"
+        },
+        {
+          "id": "3",
+          "text": "The war in the early 1940s caused people to have fewer children.",
+          "source_span": "the war in the early 1940s caused people to have fewer children",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": true,
+          "context_anchor": "CLAIM_CONTEXT: war in the early 1940s"
+        },
+        {
+          "id": "4",
+          "text": "The fewer children caused by the financial insecurity of the 1930s and the war in the early 1940s caused the Silent Generation in the United States to be comparatively small.",
+          "source_span": "the generation was comparatively small because the financial insecurity of the 1930s and the war in the early 1940s caused people to have fewer children",
+          "entities_resolved": true,
+          "logical_relation": "CAUSAL",
+          "unresolved_reference": true,
+          "context_anchor": "CLAIM_TITLE: Silent Generation"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"In the United States, the Silent Generation was comparatively small.\",\n      \"source_span\": \"In the United States, the generation was comparatively small\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"CLAIM_TITLE: Silent Generation\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"The financial insecurity of the 1930s caused people to have fewer children.\",\n      \"source_span\": \"the financial insecurity of the 1930s ... caused people to have fewer children\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"CLAIM_CONTEXT: financial insecurity of the 1930s\"\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"The war in the early 1940s caused people to have fewer children.\",\n      \"source_span\": \"the war in the early 1940s caused people to have fewer children\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"CLAIM_CONTEXT: war in the early 1940s\"\n    },\n    {\n      \"id\": \"4\",\n      \"text\": \"The fewer children caused by the financial insecurity of the 1930s and the war in the early 1940s caused the Silent Generation in the United States to be comparatively small.\",\n      \"source_span\": \"the generation was comparatively small because the financial insecurity of the 1930s and the war in the early 1940s caused people to have fewer children\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CAUSAL\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"CLAIM_TITLE: Silent Generation\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 288,
+      "completion_tokens": 7576,
+      "total_tokens": 7864,
+      "cost": 0.00367104,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00367104,
+        "upstream_inference_prompt_cost": 3.456e-05,
+        "upstream_inference_completions_cost": 0.00363648
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7120,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795534415-tBVQFQETz5SqUqyHvtAZ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 51.5,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

@@ -1,0 +1,415 @@
+{
+  "parent_id": "dev02908",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "prompt": "Decompose the original claim into a minimal set of independently verifiable statements that together preserve its entire meaning. Work from the claim alone. Never add facts. In each subclaim's text, keep the original relation explicit, including its arguments, direction, polarity, modality, attribution and scope. A relation tag alone is insufficient.\nFor a causal statement, retain the asserted link from cause to effect in one statement. Separate statements that its endpoints occurred do not cover the causal assertion. For temporal statements, keep the events and their ordering, duration, or date anchor together. Do not infer a date that the claim leaves unspecified. For conditionals, retain the antecedent and consequent together and preserve distinctions such as \"if\", \"only if\", and \"unless\". Do not assert either side as an unconditional fact. Preserve disjunctions and negation as written. Do not invent any causal, temporal or conditional link in a claim that lacks it.\nSplit independent facts where useful. If splitting would weaken or change a relation, keep the linked clause intact, even if the result is one unit. Give each unit a logical_relation tag and a verbatim, contiguous source_span from the parent. Recheck that the units jointly cover the original claim before returning JSON.\n\nCLAIM: The pattern of encephalization started with \"Homo habilis\" which at approximately 600 cm (37 cu in) had a brain slightly larger than chimpanzees, and continued with \"Homo erectus\" (800–1,100 cm (49–67 cu in)), and reached a maximum in Neanderthals with an average size of  1,200–1,900 cm (73–116 cu in), larger even than \"Homo sapiens\" (but less encephalized).",
+  "response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The pattern of encephalization started with \"Homo habilis\".",
+          "source_span": "The pattern of encephalization started with \"Homo habilis\"",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL",
+          "context_anchor": "started with"
+        },
+        {
+          "id": "2",
+          "text": "\"Homo habilis\" at approximately 600 cm (37 cu in) had a brain slightly larger than chimpanzees.",
+          "source_span": "\"Homo habilis\" which at approximately 600 cm (37 cu in) had a brain slightly larger than chimpanzees",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL",
+          "context_anchor": "which at approximately"
+        },
+        {
+          "id": "3",
+          "text": "The pattern of encephalization continued with \"Homo erectus\" (800–1,100 cm (49–67 cu in)).",
+          "source_span": "and continued with \"Homo erectus\" (800–1,100 cm (49–67 cu in))",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL",
+          "context_anchor": "continued with"
+        },
+        {
+          "id": "4",
+          "text": "The pattern of encephalization reached a maximum in Neanderthals with an average size of  1,200–1,900 cm (73–116 cu in).",
+          "source_span": "and reached a maximum in Neanderthals with an average size of  1,200–1,900 cm (73–116 cu in)",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL",
+          "context_anchor": "reached a maximum"
+        },
+        {
+          "id": "5",
+          "text": "Neanderthals were larger even than \"Homo sapiens\" (but less encephalized).",
+          "source_span": "larger even than \"Homo sapiens\" (but less encephalized)",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL",
+          "context_anchor": "larger even than"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"The pattern of encephalization started with \\\"Homo habilis\\\".\",\n      \"source_span\": \"The pattern of encephalization started with \\\"Homo habilis\\\"\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"TEMPORAL\",\n      \"context_anchor\":  \"started with\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"\\\"Homo habilis\\\" at approximately 600 cm (37 cu in) had a brain slightly larger than chimpanzees.\",\n      \"source_span\": \"\\\"Homo habilis\\\" which at approximately 600 cm (37 cu in) had a brain slightly larger than chimpanzees\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"TEMPORAL\",\n      \"context_anchor\":  \"which at approximately\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"The pattern of encephalization continued with \\\"Homo erectus\\\" (800–1,100 cm (49–67 cu in)).\",\n      \"source_span\": \"and continued with \\\"Homo erectus\\\" (800–1,100 cm (49–67 cu in))\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"TEMPORAL\",\n      \"context_anchor\":  \"continued with\"\n    },\n    {\n      \"id\":  \"4\",\n      \"text\": \"The pattern of encephalization reached a maximum in Neanderthals with an average size of  1,200–1,900 cm (73–116 cu in).\",\n      \"source_span\": \"and reached a maximum in Neanderthals with an average size of  1,200–1,900 cm (73–116 cu in)\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"TEMPORAL\",\n      \"context_anchor\":  \"reached a maximum\"\n    },\n    {\n      \"id\":  \"5\",\n      \"text\": \"Neanderthals were larger even than \\\"Homo sapiens\\\" (but less encephalized).\",\n      \"source_span\": \"larger even than \\\"Homo sapiens\\\" (but less encephalized)\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"TEMPORAL\",\n      \"context_anchor\":  \"larger even than\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 395,
+      "completion_tokens": 9360,
+      "total_tokens": 9755,
+      "cost": 0.014188125,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.014188125,
+        "upstream_inference_prompt_cost": 0.000148125,
+        "upstream_inference_completions_cost": 0.01404
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8803,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Together",
+    "endpoint_id": "gen-1795763976-vJsgJ70SiQPsEzYiJLJR",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 25.583,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "hierarchical_call_log": [
+      {
+        "phase": "initial",
+        "response": {
+          "parsed": null,
+          "raw": null,
+          "finish_reason": "error",
+          "usage": {},
+          "provider": null,
+          "endpoint_id": null,
+          "model": "deepseek/deepseek-v4.1-flash",
+          "latency_s": 90.264,
+          "validation_error": "empty message content (finish_reason=length, reasoning_tokens=16384)",
+          "request_max_tokens": 16384,
+          "reasoning_effort": null,
+          "request_body_keys": [
+            "max_tokens",
+            "messages",
+            "model",
+            "provider",
+            "response_format",
+            "temperature"
+          ]
+        }
+      },
+      {
+        "phase": "truncation_retry",
+        "response": {
+          "parsed": {
+            "subclaims": [
+              {
+                "id": "1",
+                "text": "The pattern of encephalization started with \"Homo habilis\".",
+                "source_span": "The pattern of encephalization started with \"Homo habilis\"",
+                "entities_resolved": false,
+                "logical_relation": "TEMPORAL",
+                "context_anchor": "started with"
+              },
+              {
+                "id": "2",
+                "text": "\"Homo habilis\" at approximately 600 cm (37 cu in) had a brain slightly larger than chimpanzees.",
+                "source_span": "\"Homo habilis\" which at approximately 600 cm (37 cu in) had a brain slightly larger than chimpanzees",
+                "entities_resolved": false,
+                "logical_relation": "TEMPORAL",
+                "context_anchor": "which at approximately"
+              },
+              {
+                "id": "3",
+                "text": "The pattern of encephalization continued with \"Homo erectus\" (800–1,100 cm (49–67 cu in)).",
+                "source_span": "and continued with \"Homo erectus\" (800–1,100 cm (49–67 cu in))",
+                "entities_resolved": false,
+                "logical_relation": "TEMPORAL",
+                "context_anchor": "continued with"
+              },
+              {
+                "id": "4",
+                "text": "The pattern of encephalization reached a maximum in Neanderthals with an average size of  1,200–1,900 cm (73–116 cu in).",
+                "source_span": "and reached a maximum in Neanderthals with an average size of  1,200–1,900 cm (73–116 cu in)",
+                "entities_resolved": false,
+                "logical_relation": "TEMPORAL",
+                "context_anchor": "reached a maximum"
+              },
+              {
+                "id": "5",
+                "text": "Neanderthals were larger even than \"Homo sapiens\" (but less encephalized).",
+                "source_span": "larger even than \"Homo sapiens\" (but less encephalized)",
+                "entities_resolved": false,
+                "logical_relation": "TEMPORAL",
+                "context_anchor": "larger even than"
+              }
+            ]
+          },
+          "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"The pattern of encephalization started with \\\"Homo habilis\\\".\",\n      \"source_span\": \"The pattern of encephalization started with \\\"Homo habilis\\\"\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"TEMPORAL\",\n      \"context_anchor\":  \"started with\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"\\\"Homo habilis\\\" at approximately 600 cm (37 cu in) had a brain slightly larger than chimpanzees.\",\n      \"source_span\": \"\\\"Homo habilis\\\" which at approximately 600 cm (37 cu in) had a brain slightly larger than chimpanzees\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"TEMPORAL\",\n      \"context_anchor\":  \"which at approximately\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"The pattern of encephalization continued with \\\"Homo erectus\\\" (800–1,100 cm (49–67 cu in)).\",\n      \"source_span\": \"and continued with \\\"Homo erectus\\\" (800–1,100 cm (49–67 cu in))\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"TEMPORAL\",\n      \"context_anchor\":  \"continued with\"\n    },\n    {\n      \"id\":  \"4\",\n      \"text\": \"The pattern of encephalization reached a maximum in Neanderthals with an average size of  1,200–1,900 cm (73–116 cu in).\",\n      \"source_span\": \"and reached a maximum in Neanderthals with an average size of  1,200–1,900 cm (73–116 cu in)\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"TEMPORAL\",\n      \"context_anchor\":  \"reached a maximum\"\n    },\n    {\n      \"id\":  \"5\",\n      \"text\": \"Neanderthals were larger even than \\\"Homo sapiens\\\" (but less encephalized).\",\n      \"source_span\": \"larger even than \\\"Homo sapiens\\\" (but less encephalized)\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"TEMPORAL\",\n      \"context_anchor\":  \"larger even than\"\n    }\n  ]\n}",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 395,
+            "completion_tokens": 9360,
+            "total_tokens": 9755,
+            "cost": 0.014188125,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": 0.014188125,
+              "upstream_inference_prompt_cost": 0.000148125,
+              "upstream_inference_completions_cost": 0.01404
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 8803,
+              "image_tokens": 0,
+              "audio_tokens": 0
+            }
+          },
+          "provider": "Together",
+          "endpoint_id": "gen-1795763976-vJsgJ70SiQPsEzYiJLJR",
+          "model": "deepseek/deepseek-v4.1-flash",
+          "latency_s": 25.583,
+          "validation_error": null,
+          "request_max_tokens": 32768,
+          "reasoning_effort": null,
+          "request_body_keys": [
+            "max_tokens",
+            "messages",
+            "model",
+            "provider",
+            "response_format",
+            "temperature"
+          ]
+        }
+      }
+    ],
+    "attempt_count": 2
+  },
+  "previous_attempts": [
+    {
+      "parsed": {
+        "subclaims": [
+          {
+            "id": "SC1",
+            "text": "The pattern of encephalization started with Homo habilis, continued with Homo erectus, and reached a maximum in Neanderthals.",
+            "source_span": "The pattern of encephalization started with \"Homo habilis\" which at approximately 600 cm (37 cu in) had a brain slightly larger than chimpanzees, and continued with \"Homo erectus\" (800–1,100 cm (49–67 cu in)), and reached a maximum in Neanderthals with an average size of  1,200–1,900 cm (73–116 cu in), larger even than \"Homo sapiens\" (but less encephalized).",
+            "entities_resolved": true,
+            "logical_relation": "TEMPORAL",
+            "unresolved_reference": false
+          },
+          {
+            "id": "SC2",
+            "text": "Homo habilis at approximately 600 cm (37 cu in) had a brain slightly larger than chimpanzees.",
+            "source_span": "which at approximately 600 cm (37 cu in) had a brain slightly larger than chimpanzees",
+            "entities_resolved": true,
+            "logical_relation": "SINGLE",
+            "unresolved_reference": false
+          },
+          {
+            "id": "SC3",
+            "text": "Homo erectus had a brain size of 800–1,100 cm (49–67 cu in).",
+            "source_span": "(800–1,100 cm (49–67 cu in))",
+            "entities_resolved": true,
+            "logical_relation": "SINGLE",
+            "unresolved_reference": false
+          },
+          {
+            "id": "SC4",
+            "text": "Neanderthals had an average brain size of 1,200–1,900 cm (73–116 cu in).",
+            "source_span": "with an average size of  1,200–1,900 cm (73–116 cu in)",
+            "entities_resolved": true,
+            "logical_relation": "SINGLE",
+            "unresolved_reference": false
+          },
+          {
+            "id": "SC5",
+            "text": "Neanderthals' average brain size was larger even than Homo sapiens, but Neanderthals were less encephalized (than Homo sapiens).",
+            "source_span": "larger even than \"Homo sapiens\" (but less encephalized)",
+            "entities_resolved": true,
+            "logical_relation": "CONJUNCTION",
+            "unresolved_reference": false
+          }
+        ]
+      },
+      "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"SC1\",\n      \"text\": \"The pattern of encephalization started with Homo habilis, continued with Homo erectus, and reached a maximum in Neanderthals.\",\n      \"source_span\": \"The pattern of encephalization started with \\\"Homo habilis\\\" which at approximately 600 cm (37 cu in) had a brain slightly larger than chimpanzees, and continued with \\\"Homo erectus\\\" (800–1,100 cm (49–67 cu in)), and reached a maximum in Neanderthals with an average size of  1,200–1,900 cm (73–116 cu in), larger even than \\\"Homo sapiens\\\" (but less encephalized).\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"TEMPORAL\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"id\": \"SC2\",\n      \"text\": \"Homo habilis at approximately 600 cm (37 cu in) had a brain slightly larger than chimpanzees.\",\n      \"source_span\": \"which at approximately 600 cm (37 cu in) had a brain slightly larger than chimpanzees\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"id\": \"SC3\",\n      \"text\": \"Homo erectus had a brain size of 800–1,100 cm (49–67 cu in).\",\n      \"source_span\": \"(800–1,100 cm (49–67 cu in))\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"id\": \"SC4\",\n      \"text\": \"Neanderthals had an average brain size of 1,200–1,900 cm (73–116 cu in).\",\n      \"source_span\": \"with an average size of  1,200–1,900 cm (73–116 cu in)\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"id\": \"SC5\",\n      \"text\": \"Neanderthals' average brain size was larger even than Homo sapiens, but Neanderthals were less encephalized (than Homo sapiens).\",\n      \"source_span\": \"larger even than \\\"Homo sapiens\\\" (but less encephalized)\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"unresolved_reference\": false\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 598,
+        "completion_tokens": 12529,
+        "total_tokens": 13127,
+        "cost": 0.015101304,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 384,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.015101304,
+          "upstream_inference_prompt_cost": 6.6504e-05,
+          "upstream_inference_completions_cost": 0.0150348
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 11942,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Parasail",
+      "endpoint_id": "gen-1795763447-PWA7Dsym5ioUMpNuMV55",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "latency_s": 42.489,
+      "validation_error": null,
+      "request_max_tokens": 32768,
+      "reasoning_effort": null,
+      "request_body_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "provider",
+        "response_format",
+        "temperature"
+      ],
+      "hierarchical_call_log": [
+        {
+          "phase": "initial",
+          "response": {
+            "parsed": null,
+            "raw": null,
+            "finish_reason": "error",
+            "usage": {},
+            "provider": null,
+            "endpoint_id": null,
+            "model": "deepseek/deepseek-v4.1-flash",
+            "latency_s": 91.062,
+            "validation_error": "empty message content (finish_reason=length, reasoning_tokens=16991)",
+            "request_max_tokens": 16384,
+            "reasoning_effort": null,
+            "request_body_keys": [
+              "max_tokens",
+              "messages",
+              "model",
+              "provider",
+              "response_format",
+              "temperature"
+            ]
+          }
+        },
+        {
+          "phase": "truncation_retry",
+          "response": {
+            "parsed": {
+              "subclaims": [
+                {
+                  "id": "SC1",
+                  "text": "The pattern of encephalization started with Homo habilis, continued with Homo erectus, and reached a maximum in Neanderthals.",
+                  "source_span": "The pattern of encephalization started with \"Homo habilis\" which at approximately 600 cm (37 cu in) had a brain slightly larger than chimpanzees, and continued with \"Homo erectus\" (800–1,100 cm (49–67 cu in)), and reached a maximum in Neanderthals with an average size of  1,200–1,900 cm (73–116 cu in), larger even than \"Homo sapiens\" (but less encephalized).",
+                  "entities_resolved": true,
+                  "logical_relation": "TEMPORAL",
+                  "unresolved_reference": false
+                },
+                {
+                  "id": "SC2",
+                  "text": "Homo habilis at approximately 600 cm (37 cu in) had a brain slightly larger than chimpanzees.",
+                  "source_span": "which at approximately 600 cm (37 cu in) had a brain slightly larger than chimpanzees",
+                  "entities_resolved": true,
+                  "logical_relation": "SINGLE",
+                  "unresolved_reference": false
+                },
+                {
+                  "id": "SC3",
+                  "text": "Homo erectus had a brain size of 800–1,100 cm (49–67 cu in).",
+                  "source_span": "(800–1,100 cm (49–67 cu in))",
+                  "entities_resolved": true,
+                  "logical_relation": "SINGLE",
+                  "unresolved_reference": false
+                },
+                {
+                  "id": "SC4",
+                  "text": "Neanderthals had an average brain size of 1,200–1,900 cm (73–116 cu in).",
+                  "source_span": "with an average size of  1,200–1,900 cm (73–116 cu in)",
+                  "entities_resolved": true,
+                  "logical_relation": "SINGLE",
+                  "unresolved_reference": false
+                },
+                {
+                  "id": "SC5",
+                  "text": "Neanderthals' average brain size was larger even than Homo sapiens, but Neanderthals were less encephalized (than Homo sapiens).",
+                  "source_span": "larger even than \"Homo sapiens\" (but less encephalized)",
+                  "entities_resolved": true,
+                  "logical_relation": "CONJUNCTION",
+                  "unresolved_reference": false
+                }
+              ]
+            },
+            "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"SC1\",\n      \"text\": \"The pattern of encephalization started with Homo habilis, continued with Homo erectus, and reached a maximum in Neanderthals.\",\n      \"source_span\": \"The pattern of encephalization started with \\\"Homo habilis\\\" which at approximately 600 cm (37 cu in) had a brain slightly larger than chimpanzees, and continued with \\\"Homo erectus\\\" (800–1,100 cm (49–67 cu in)), and reached a maximum in Neanderthals with an average size of  1,200–1,900 cm (73–116 cu in), larger even than \\\"Homo sapiens\\\" (but less encephalized).\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"TEMPORAL\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"id\": \"SC2\",\n      \"text\": \"Homo habilis at approximately 600 cm (37 cu in) had a brain slightly larger than chimpanzees.\",\n      \"source_span\": \"which at approximately 600 cm (37 cu in) had a brain slightly larger than chimpanzees\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"id\": \"SC3\",\n      \"text\": \"Homo erectus had a brain size of 800–1,100 cm (49–67 cu in).\",\n      \"source_span\": \"(800–1,100 cm (49–67 cu in))\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"id\": \"SC4\",\n      \"text\": \"Neanderthals had an average brain size of 1,200–1,900 cm (73–116 cu in).\",\n      \"source_span\": \"with an average size of  1,200–1,900 cm (73–116 cu in)\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"id\": \"SC5\",\n      \"text\": \"Neanderthals' average brain size was larger even than Homo sapiens, but Neanderthals were less encephalized (than Homo sapiens).\",\n      \"source_span\": \"larger even than \\\"Homo sapiens\\\" (but less encephalized)\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"unresolved_reference\": false\n    }\n  ]\n}",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 598,
+              "completion_tokens": 12529,
+              "total_tokens": 13127,
+              "cost": 0.015101304,
+              "is_byok": false,
+              "prompt_tokens_details": {
+                "cached_tokens": 384,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+              },
+              "cost_details": {
+                "upstream_inference_cost": 0.015101304,
+                "upstream_inference_prompt_cost": 6.6504e-05,
+                "upstream_inference_completions_cost": 0.0150348
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 11942,
+                "image_tokens": 0,
+                "audio_tokens": 0
+              }
+            },
+            "provider": "Parasail",
+            "endpoint_id": "gen-1795763447-PWA7Dsym5ioUMpNuMV55",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "latency_s": 42.489,
+            "validation_error": null,
+            "request_max_tokens": 32768,
+            "reasoning_effort": null,
+            "request_body_keys": [
+              "max_tokens",
+              "messages",
+              "model",
+              "provider",
+              "response_format",
+              "temperature"
+            ]
+          }
+        }
+      ],
+      "attempt_count": 2
+    }
+  ],
+  "errors": [
+    "empty units, blank text, or source span absent from claim"
+  ],
+  "success": false
+}

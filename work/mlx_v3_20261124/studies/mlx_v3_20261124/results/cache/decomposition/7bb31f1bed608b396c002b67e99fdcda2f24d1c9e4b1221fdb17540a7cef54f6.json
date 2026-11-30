@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01665"
+  },
+  "cache_key_hash": "7bb31f1bed608b396c002b67e99fdcda2f24d1c9e4b1221fdb17540a7cef54f6",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "sc1",
+        "text": "Mike Inez had previously joined Black Label Society.",
+        "source_span": "In June 2001, Mike Inez joined Zakk Wylde's Black Label Society...",
+        "entities_resolved": true,
+        "logical_relation": "DISJUNCTION",
+        "unresolved_reference": false
+      },
+      {
+        "id": "sc2",
+        "text": "Mike Inez joined Black Label Society again for Black Label Society's West Coast and Japanese tour.",
+        "source_span": "Inez joined the band again for their West Coast and Japanese tour...",
+        "entities_resolved": true,
+        "logical_relation": "DISJUNCTION",
+        "unresolved_reference": false
+      },
+      {
+        "id": "sc3",
+        "text": "Black Label Society's West Coast and Japanese tour occurred in 2003.",
+        "source_span": "their West Coast and Japanese tour in 2003",
+        "entities_resolved": true,
+        "logical_relation": "DISJUNCTION",
+        "unresolved_reference": false
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "sc1",
+          "text": "Mike Inez had previously joined Black Label Society.",
+          "source_span": "In June 2001, Mike Inez joined Zakk Wylde's Black Label Society...",
+          "entities_resolved": true,
+          "logical_relation": "DISJUNCTION",
+          "unresolved_reference": false
+        },
+        {
+          "id": "sc2",
+          "text": "Mike Inez joined Black Label Society again for Black Label Society's West Coast and Japanese tour.",
+          "source_span": "Inez joined the band again for their West Coast and Japanese tour...",
+          "entities_resolved": true,
+          "logical_relation": "DISJUNCTION",
+          "unresolved_reference": false
+        },
+        {
+          "id": "sc3",
+          "text": "Black Label Society's West Coast and Japanese tour occurred in 2003.",
+          "source_span": "their West Coast and Japanese tour in 2003",
+          "entities_resolved": true,
+          "logical_relation": "DISJUNCTION",
+          "unresolved_reference": false
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [\n  {\n    \"id\": \"sc1\",\n    \"text\": \"Mike Inez had previously joined Black Label Society.\",\n    \"source_span\": \"In June 2001, Mike Inez joined Zakk Wylde's Black Label Society...\",\n    \"entities_resolved\": true,\n    \"logical_relation\": \"DISJUNCTION\",\n    \"unresolved_reference\": false\n  },\n  {\n    \"id\": \"sc2\",\n    \"text\": \"Mike Inez joined Black Label Society again for Black Label Society's West Coast and Japanese tour.\",\n    \"source_span\": \"Inez joined the band again for their West Coast and Japanese tour...\",\n    \"entities_resolved\": true,\n    \"logical_relation\": \"DISJUNCTION\",\n    \"unresolved_reference\": false\n  },\n  {\n    \"id\": \"sc3\",\n    \"text\": \"Black Label Society's West Coast and Japanese tour occurred in 2003.\",\n    \"source_span\": \"their West Coast and Japanese tour in 2003\",\n    \"entities_resolved\": true,\n    \"logical_relation\": \"DISJUNCTION\",\n    \"unresolved_reference\": false\n  }\n] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 479,
+      "completion_tokens": 13392,
+      "total_tokens": 13871,
+      "cost": 0.008084537,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.008084537,
+        "upstream_inference_prompt_cost": 4.9337e-05,
+        "upstream_inference_completions_cost": 0.0080352
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 13122,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795618548-EprHMABzrPKckGjnFYha",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 78.477,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

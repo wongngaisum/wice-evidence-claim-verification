@@ -1,0 +1,110 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02210"
+  },
+  "cache_key_hash": "5830fc15961d9974cba771e06eebee54e45d132e050ebbff32d8a5cbfaa6b8c0",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "She next took on the role of the young daughter of a bankrupt middle-aged man.",
+        "source_span": "She next took on the role of the young daughter of a bankrupt middle-aged man",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": true
+      },
+      {
+        "id": "2",
+        "text": "The bankrupt middle-aged man was played by Ray Winstone.",
+        "source_span": "a bankrupt middle-aged man (played by Ray Winstone)",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false
+      },
+      {
+        "id": "3",
+        "text": "The role was in the television sitcom \"Get Back\" (1992–93).",
+        "source_span": "in the television sitcom \"Get Back\" (1992–93)",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "She next took on the role of the young daughter of a bankrupt middle-aged man.",
+          "source_span": "She next took on the role of the young daughter of a bankrupt middle-aged man",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": true
+        },
+        {
+          "id": "2",
+          "text": "The bankrupt middle-aged man was played by Ray Winstone.",
+          "source_span": "a bankrupt middle-aged man (played by Ray Winstone)",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false
+        },
+        {
+          "id": "3",
+          "text": "The role was in the television sitcom \"Get Back\" (1992–93).",
+          "source_span": "in the television sitcom \"Get Back\" (1992–93)",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false
+        }
+      ]
+    },
+    "raw": "{\n\"subclaims\": [\n{\n\"id\": \"1\",\n\"text\": \"She next took on the role of the young daughter of a bankrupt middle-aged man.\",\n\"source_span\": \"She next took on the role of the young daughter of a bankrupt middle-aged man\",\n\"entities_resolved\": false,\n\"logical_relation\": \"CONJUNCTION\",\n\"unresolved_reference\": true\n},\n{\n\"id\": \"2\",\n\"text\": \"The bankrupt middle-aged man was played by Ray Winstone.\",\n\"source_span\": \"a bankrupt middle-aged man (played by Ray Winstone)\",\n\"entities_resolved\": true,\n\"logical_relation\": \"CONJUNCTION\",\n\"unresolved_reference\": false\n},\n{\n\"id\": \"3\",\n\"text\": \"The role was in the television sitcom \\\"Get Back\\\" (1992–93).\",\n\"source_span\": \"in the television sitcom \\\"Get Back\\\" (1992–93)\",\n\"entities_resolved\": true,\n\"logical_relation\": \"CONJUNCTION\",\n\"unresolved_reference\": false\n}\n]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 330,
+      "completion_tokens": 7508,
+      "total_tokens": 7838,
+      "cost": 0.0045543,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0045543,
+        "upstream_inference_prompt_cost": 4.95e-05,
+        "upstream_inference_completions_cost": 0.0045048
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7269,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795580364-3lKrTyVtzDw8pEWRI0iA",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 29.785,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

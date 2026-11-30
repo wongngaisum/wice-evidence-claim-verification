@@ -1,0 +1,107 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00556"
+  },
+  "cache_key_hash": "55550c4aca6d1273755253b949117bfdc61cb63697439d76a399991e778bafe2",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        56,
+        141,
+        162
+      ],
+      "rationale": "[56][141] show James Hartley Jones listed on Ambleston War Memorial; [162] says he enlisted with David into 4th Welsh, but no evidence for Woodstock, Wallis, or early WWI enlistment.",
+      "audit": [
+        {
+          "component": "Name appears on Ambleston War Memorial",
+          "status": "supported",
+          "evidence_ids": [
+            56,
+            141
+          ]
+        },
+        {
+          "component": "Enlisted at Woodstock",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Lived in nearby hamlet of Wallis",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Enlisted early in World War I",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Enlisted (general)",
+          "status": "supported",
+          "evidence_ids": [
+            162
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[56,141,162],\"rationale\":\"[56][141] show James Hartley Jones listed on Ambleston War Memorial; [162] says he enlisted with David into 4th Welsh, but no evidence for Woodstock, Wallis, or early WWI enlistment.\",\"audit\":[{\"component\":\"Name appears on Ambleston War Memorial\",\"status\":\"supported\",\"evidence_ids\":[56,141]},{\"component\":\"Enlisted at Woodstock\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"Lived in nearby hamlet of Wallis\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"Enlisted early in World War I\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"Enlisted (general)\",\"status\":\"supported\",\"evidence_ids\":[162]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 325,
+      "completion_tokens": 1993,
+      "total_tokens": 2318,
+      "cost": 0.0010355,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0010355,
+        "upstream_inference_prompt_cost": 3.9e-05,
+        "upstream_inference_completions_cost": 0.0009965
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1806,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795531782-Bv3MnepTLJvmXrdRYGVk",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 16.91,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    56,
+    141,
+    0,
+    60,
+    162
+  ]
+}

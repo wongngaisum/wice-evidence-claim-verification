@@ -1,0 +1,73 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_dev349",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03983"
+  },
+  "cache_key_hash": "a16e7c3ef7129ec36dac1183c5ded01bd744867e3132a452072c029e692177f6",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        32
+      ],
+      "rationale": "Evidence [32] supports that the head of the county council is elected annually by a vote at council, aligning with a one-year term chosen by councillors. However, it does not establish that the head is called a reeve or explicitly that the head is one of its members."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [32], \"rationale\": \"Evidence [32] supports that the head of the county council is elected annually by a vote at council, aligning with a one-year term chosen by councillors. However, it does not establish that the head is called a reeve or explicitly that the head is one of its members.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 291,
+      "completion_tokens": 978,
+      "total_tokens": 1269,
+      "cost": 0.000616773,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000616773,
+        "upstream_inference_prompt_cost": 2.9973e-05,
+        "upstream_inference_completions_cost": 0.0005868
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 897,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795530824-hwZ9odC7J00u5O0z0nMi",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.243,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    32,
+    34,
+    31,
+    33,
+    22
+  ]
+}

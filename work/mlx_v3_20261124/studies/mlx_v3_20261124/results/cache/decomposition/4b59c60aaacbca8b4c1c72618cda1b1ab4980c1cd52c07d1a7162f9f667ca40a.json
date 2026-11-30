@@ -1,0 +1,110 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02638"
+  },
+  "cache_key_hash": "4b59c60aaacbca8b4c1c72618cda1b1ab4980c1cd52c07d1a7162f9f667ca40a",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "In November 2013, she was a member of the Washington Health Benefit Exchange.",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "In November 2013, she was the only member of the Washington Health Benefit Exchange",
+        "text": "In November 2013, she was a member of the Washington Health Benefit Exchange."
+      },
+      {
+        "context_anchor": "She voted against increasing the salary of the health exchange's CEO by 13%.",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "voted against increasing the salary of the health exchange's CEO by 13%",
+        "text": "She voted against increasing the salary of the health exchange's CEO by 13%."
+      },
+      {
+        "context_anchor": "In November 2013, no other member of the Washington Health Benefit Exchange voted against increasing the salary of the health exchange's CEO by 13%.",
+        "entities_resolved": false,
+        "id": "sc3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "the only member of the Washington Health Benefit Exchange who voted against increasing the salary of the health exchange's CEO by 13%",
+        "text": "In November 2013, no other member of the Washington Health Benefit Exchange voted against increasing the salary of the health exchange's CEO by 13%."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "In November 2013, she was a member of the Washington Health Benefit Exchange.",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "In November 2013, she was the only member of the Washington Health Benefit Exchange",
+          "text": "In November 2013, she was a member of the Washington Health Benefit Exchange."
+        },
+        {
+          "context_anchor": "She voted against increasing the salary of the health exchange's CEO by 13%.",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "voted against increasing the salary of the health exchange's CEO by 13%",
+          "text": "She voted against increasing the salary of the health exchange's CEO by 13%."
+        },
+        {
+          "context_anchor": "In November 2013, no other member of the Washington Health Benefit Exchange voted against increasing the salary of the health exchange's CEO by 13%.",
+          "entities_resolved": false,
+          "id": "sc3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "the only member of the Washington Health Benefit Exchange who voted against increasing the salary of the health exchange's CEO by 13%",
+          "text": "In November 2013, no other member of the Washington Health Benefit Exchange voted against increasing the salary of the health exchange's CEO by 13%."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"In November 2013, she was a member of the Washington Health Benefit Exchange.\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"In November 2013, she was the only member of the Washington Health Benefit Exchange\"\n    ,\n      \"text\": \"In November 2013, she was a member of the Washington Health Benefit Exchange.\"\n    },\n    {\n      \"context_anchor\": \"She voted against increasing the salary of the health exchange's CEO by 13%.\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"voted against increasing the salary of the health exchange's CEO by 13%\"\n    ,\n      \"text\": \"She voted against increasing the salary of the health exchange's CEO by 13%.\"\n    },\n    {\n      \"context_anchor\": \"In November 2013, no other member of the Washington Health Benefit Exchange voted against increasing the salary of the health exchange's CEO by 13%.\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc3\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"the only member of the Washington Health Benefit Exchange who voted against increasing the salary of the health exchange's CEO by 13%\"\n    ,\n      \"text\": \"In November 2013, no other member of the Washington Health Benefit Exchange voted against increasing the salary of the health exchange's CEO by 13%.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 121,
+      "completion_tokens": 10418,
+      "total_tokens": 10539,
+      "cost": 0.0125379,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0125379,
+        "upstream_inference_prompt_cost": 3.63e-05,
+        "upstream_inference_completions_cost": 0.0125016
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 10952,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Modal",
+    "endpoint_id": "gen-1795591628-eZZT4m24RohVToFPwytF",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 34.894,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

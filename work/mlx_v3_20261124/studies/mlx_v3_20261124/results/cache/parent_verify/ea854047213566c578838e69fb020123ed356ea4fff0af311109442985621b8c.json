@@ -1,0 +1,132 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_scope_openrouter_dev349",
+    "condition": "J5_prompt_scope",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03713"
+  },
+  "cache_key_hash": "ea854047213566c578838e69fb020123ed356ea4fff0af311109442985621b8c",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        3,
+        6,
+        8
+      ],
+      "label": "partially_supported",
+      "rationale": "The decomposition preserves the parent claim's components. Evidence [3][6][8] supports a scheduled Young-Kedzie bout at Jackson's MMA Series 4, and the child rationales indicate the five-round title, date, and Albuquerque location are supported. However, the key 'again'/'rematch' component is not established. The gen-0 child assessment most affects the verdict because it isolates the unsupported rematch/prior-meeting element. Thus some but not all factual content is supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [3, 6, 8],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The decomposition preserves the parent claim's components. Evidence [3][6][8] supports a scheduled Young-Kedzie bout at Jackson's MMA Series 4, and the child rationales indicate the five-round title, date, and Albuquerque location are supported. However, the key 'again'/'rematch' component is not established. The gen-0 child assessment most affects the verdict because it isolates the unsupported rematch/prior-meeting element. Thus some but not all factual content is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 616,
+      "completion_tokens": 1218,
+      "total_tokens": 1834,
+      "cost": 0.000885956,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000885956,
+        "upstream_inference_prompt_cost": 9.4256e-05,
+        "upstream_inference_completions_cost": 0.0007917
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1083,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795738650-pVOPuCMvqNlp6eUQ6dQK",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.653,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            3,
+            6,
+            8
+          ],
+          "label": "partially_supported",
+          "rationale": "The decomposition preserves the parent claim's components. Evidence [3][6][8] supports a scheduled Young-Kedzie bout at Jackson's MMA Series 4, and the child rationales indicate the five-round title, date, and Albuquerque location are supported. However, the key 'again'/'rematch' component is not established. The gen-0 child assessment most affects the verdict because it isolates the unsupported rematch/prior-meeting element. Thus some but not all factual content is supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [3, 6, 8],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The decomposition preserves the parent claim's components. Evidence [3][6][8] supports a scheduled Young-Kedzie bout at Jackson's MMA Series 4, and the child rationales indicate the five-round title, date, and Albuquerque location are supported. However, the key 'again'/'rematch' component is not established. The gen-0 child assessment most affects the verdict because it isolates the unsupported rematch/prior-meeting element. Thus some but not all factual content is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 616,
+          "completion_tokens": 1218,
+          "total_tokens": 1834,
+          "cost": 0.000885956,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000885956,
+            "upstream_inference_prompt_cost": 9.4256e-05,
+            "upstream_inference_completions_cost": 0.0007917
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1083,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795738650-pVOPuCMvqNlp6eUQ6dQK",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.653,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    3,
+    4,
+    6,
+    8
+  ]
+}

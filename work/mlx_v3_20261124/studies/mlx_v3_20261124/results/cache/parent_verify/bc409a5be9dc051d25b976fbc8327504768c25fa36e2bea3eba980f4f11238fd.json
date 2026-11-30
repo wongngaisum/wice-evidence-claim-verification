@@ -1,0 +1,96 @@
+{
+  "cache_key_hash": "bc409a5be9dc051d25b976fbc8327504768c25fa36e2bea3eba980f4f11238fd",
+  "cache_key": {
+    "experiment_id": "J8_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J8_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03712"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        19,
+        30,
+        31,
+        33
+      ],
+      "rationale": "The claim has two components. Evidence 30 and 31 support that UC Davis medical students volunteer at student clinics and that the clinics are part of the first two years' curriculum, and evidence 33 shows those clinics serve patients, together supporting the real-world clinical experience component during early training. However, the quality health care component is only partially established: evidence 33 describes culturally sensitive care in a respectful and comfortable environment, and evidence 19 notes contributions to health for underserved populations, but the supplied evidence does not explicitly establish the broader claim that these clinics provide patients with overall quality health care.",
+      "audit": [
+        {
+          "component": "These clinics provide patients quality health care.",
+          "status": "partially_supported",
+          "evidence_ids": [
+            19,
+            33
+          ]
+        },
+        {
+          "component": "These clinics allow UC Davis medical students to gain real world clinical experience during the early stages of their training.",
+          "status": "supported",
+          "evidence_ids": [
+            30,
+            31,
+            33
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[19,30,31,33],\"rationale\":\"The claim has two components. Evidence 30 and 31 support that UC Davis medical students volunteer at student clinics and that the clinics are part of the first two years' curriculum, and evidence 33 shows those clinics serve patients, together supporting the real-world clinical experience component during early training. However, the quality health care component is only partially established: evidence 33 describes culturally sensitive care in a respectful and comfortable environment, and evidence 19 notes contributions to health for underserved populations, but the supplied evidence does not explicitly establish the broader claim that these clinics provide patients with overall quality health care.\",\"audit\":[{\"component\":\"These clinics provide patients quality health care.\",\"status\":\"partially_supported\",\"evidence_ids\":[19,33]},{\"component\":\"These clinics allow UC Davis medical students to gain real world clinical experience during the early stages of their training.\",\"status\":\"supported\",\"evidence_ids\":[30,31,33]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 822,
+      "completion_tokens": 1016,
+      "total_tokens": 1838,
+      "cost": 0.001390792,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001390792,
+        "upstream_inference_prompt_cost": 0.000171592,
+        "upstream_inference_completions_cost": 0.0012192
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 804,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795734826-wRXUF7LS0CeqDcSWngbw",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.521,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    19,
+    30,
+    33,
+    31,
+    0
+  ]
+}

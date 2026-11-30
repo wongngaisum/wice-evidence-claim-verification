@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_scope_openrouter_dev349",
+    "condition": "J5_prompt_scope",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04359"
+  },
+  "cache_key_hash": "33391ad87f5f781fcae550a9abd7027d16737da5dbb051c9028d60389c24eafe",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        53,
+        16
+      ],
+      "label": "partially_supported",
+      "rationale": "Child gen-1 most affects the verdict because it matches the full parent claim and is only partially supported: evidence 53 supports that dogs started training about three months before, and evidence 16 supports that real dogs portray the film’s pooches, but the evidence does not establish the parent’s temporal relation that this was prior to the start of filming. Child gen-0 supports only the weaker training-for-film component."
+    },
+    "raw": "{\n  \"evidence_ids\": [53, 16],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Child gen-1 most affects the verdict because it matches the full parent claim and is only partially supported: evidence 53 supports that dogs started training about three months before, and evidence 16 supports that real dogs portray the film’s pooches, but the evidence does not establish the parent’s temporal relation that this was prior to the start of filming. Child gen-0 supports only the weaker training-for-film component.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 400,
+      "completion_tokens": 1764,
+      "total_tokens": 2164,
+      "cost": 0.001199816,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001199816,
+        "upstream_inference_prompt_cost": 5.3216e-05,
+        "upstream_inference_completions_cost": 0.0011466
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1648,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795738708-w6zrBRNn58SP6uwTwpCG",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.472,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            53,
+            16
+          ],
+          "label": "partially_supported",
+          "rationale": "Child gen-1 most affects the verdict because it matches the full parent claim and is only partially supported: evidence 53 supports that dogs started training about three months before, and evidence 16 supports that real dogs portray the film’s pooches, but the evidence does not establish the parent’s temporal relation that this was prior to the start of filming. Child gen-0 supports only the weaker training-for-film component."
+        },
+        "raw": "{\n  \"evidence_ids\": [53, 16],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Child gen-1 most affects the verdict because it matches the full parent claim and is only partially supported: evidence 53 supports that dogs started training about three months before, and evidence 16 supports that real dogs portray the film’s pooches, but the evidence does not establish the parent’s temporal relation that this was prior to the start of filming. Child gen-0 supports only the weaker training-for-film component.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 400,
+          "completion_tokens": 1764,
+          "total_tokens": 2164,
+          "cost": 0.001199816,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001199816,
+            "upstream_inference_prompt_cost": 5.3216e-05,
+            "upstream_inference_completions_cost": 0.0011466
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1648,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795738708-w6zrBRNn58SP6uwTwpCG",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 7.472,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    16,
+    53
+  ]
+}

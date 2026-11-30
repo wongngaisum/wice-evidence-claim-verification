@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01660"
+  },
+  "cache_key_hash": "5d709a1a68d16cecd7a0fc25e48998769ca8769aec1e509960dff2fb33943fd2",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "In 2019 she became the first person with a disability to brief the United Nations Security Council.",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "In 2019 she became the first person with a disability to brief the United Nations Security Council",
+        "text": "In 2019 she became the first person with a disability to brief the United Nations Security Council."
+      },
+      {
+        "context_anchor": "She briefed the United Nations Security Council on her experiences during the war in Syria.",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "brief the United Nations Security Council on her experiences during the war in Syria",
+        "text": "She briefed the United Nations Security Council on her experiences during the war in Syria."
+      },
+      {
+        "context_anchor": "She briefed the United Nations Security Council on policy regarding disabled persons.",
+        "entities_resolved": false,
+        "id": "sc3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "brief the United Nations Security Council on her experiences during the war in Syria and policy regarding disabled persons",
+        "text": "She briefed the United Nations Security Council on policy regarding disabled persons."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "In 2019 she became the first person with a disability to brief the United Nations Security Council.",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "In 2019 she became the first person with a disability to brief the United Nations Security Council",
+          "text": "In 2019 she became the first person with a disability to brief the United Nations Security Council."
+        },
+        {
+          "context_anchor": "She briefed the United Nations Security Council on her experiences during the war in Syria.",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "brief the United Nations Security Council on her experiences during the war in Syria",
+          "text": "She briefed the United Nations Security Council on her experiences during the war in Syria."
+        },
+        {
+          "context_anchor": "She briefed the United Nations Security Council on policy regarding disabled persons.",
+          "entities_resolved": false,
+          "id": "sc3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "brief the United Nations Security Council on her experiences during the war in Syria and policy regarding disabled persons",
+          "text": "She briefed the United Nations Security Council on policy regarding disabled persons."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"In 2019 she became the first person with a disability to brief the United Nations Security Council.\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"In 2019 she became the first person with a disability to brief the United Nations Security Council\",\n      \"text\": \"In 2019 she became the first person with a disability to brief the United Nations Security Council.\"\n    },\n    {\n      \"context_anchor\": \"She briefed the United Nations Security Council on her experiences during the war in Syria.\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"brief the United Nations Security Council on her experiences during the war in Syria\",\n      \"text\": \"She briefed the United Nations Security Council on her experiences during the war in Syria.\"\n    },\n    {\n      \"context_anchor\": \"She briefed the United Nations Security Council on policy regarding disabled persons.\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc3\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"brief the United Nations Security Council on her experiences during the war in Syria and policy regarding disabled persons\",\n      \"text\": \"She briefed the United Nations Security Council on policy regarding disabled persons.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 121,
+      "completion_tokens": 18814,
+      "total_tokens": 18935,
+      "cost": 0.01225209,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.01225209,
+        "upstream_inference_prompt_cost": 2.299e-05,
+        "upstream_inference_completions_cost": 0.0122291
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 18477,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795530406-Bg7M4FpjwdV3zE37yFbk",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 75.449,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

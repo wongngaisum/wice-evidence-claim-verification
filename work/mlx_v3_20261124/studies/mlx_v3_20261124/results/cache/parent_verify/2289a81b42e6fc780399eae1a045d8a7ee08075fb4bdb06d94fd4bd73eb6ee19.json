@@ -1,0 +1,85 @@
+{
+  "cache_key": {
+    "experiment_id": "L3_openrouter_dev349",
+    "condition": "L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02401"
+  },
+  "cache_key_hash": "2289a81b42e6fc780399eae1a045d8a7ee08075fb4bdb06d94fd4bd73eb6ee19",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        66,
+        70,
+        71,
+        65,
+        0,
+        73,
+        74
+      ],
+      "rationale": "Evidence 66 dates the report to Nov 14, 2018; evidence 71 states the City of Milwaukee's Arts Board said the original search wasn't inclusive enough; evidence 70/65 state the flag search could head back to the drawing board."
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [66, 70, 71, 65, 0, 73, 74]  \n  , \"rationale\": \"Evidence 66 dates the report to Nov 14, 2018; evidence 71 states the City of Milwaukee's Arts Board said the original search wasn't inclusive enough; evidence 70/65 state the flag search could head back to the drawing board.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 412,
+      "completion_tokens": 798,
+      "total_tokens": 1210,
+      "cost": 0.00044844,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00044844,
+        "upstream_inference_prompt_cost": 4.944e-05,
+        "upstream_inference_completions_cost": 0.000399
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 744,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795533972-S2dQ7HZaXB1utPyA0IhW",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.261,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    70,
+    71,
+    72,
+    69,
+    64,
+    65,
+    66,
+    0,
+    1,
+    73,
+    74
+  ]
+}

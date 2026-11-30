@@ -1,0 +1,146 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_L1_openrouter_dev349",
+    "condition": "J6_L1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03925"
+  },
+  "cache_key_hash": "4f9e6dba356aab53220757f9f4cd14dce4186d98b57a810cd81e9602511c21d9",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        10,
+        11
+      ],
+      "rationale": "Evidence [11] states Riverside Military Academy earned its seventh consecutive President's Trophy for most outstanding entry in the Atlanta Veterans' Day Parade, and says the parade was held 'last month.' Evidence [10] dates the article to Dec. 11, 2016, so the parade and trophy win occurred in 2016. Thus the parent claim is fully supported. The child labels were overly cautious because they did not infer the 2016 date from the article date plus 'held last month.'"
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [10, 11], \"rationale\": \"Evidence [11] states Riverside Military Academy earned its seventh consecutive President's Trophy for most outstanding entry in the Atlanta Veterans' Day Parade, and says the parade was held 'last month.' Evidence [10] dates the article to Dec. 11, 2016, so the parade and trophy win occurred in 2016. Thus the parent claim is fully supported. The child labels were overly cautious because they did not infer the 2016 date from the article date plus 'held last month.'\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 951,
+      "completion_tokens": 589,
+      "total_tokens": 1540,
+      "cost": 0.000917092,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000917092,
+        "upstream_inference_prompt_cost": 0.000210292,
+        "upstream_inference_completions_cost": 0.0007068
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 465,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795736901-I3vLETS4yzayM4hjTwtU",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.524,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            10,
+            11
+          ],
+          "rationale": "Evidence [11] states Riverside Military Academy earned its seventh consecutive President's Trophy for most outstanding entry in the Atlanta Veterans' Day Parade, and says the parade was held 'last month.' Evidence [10] dates the article to Dec. 11, 2016, so the parade and trophy win occurred in 2016. Thus the parent claim is fully supported. The child labels were overly cautious because they did not infer the 2016 date from the article date plus 'held last month.'"
+        },
+        "raw": "{\"label\": \"supported\", \"evidence_ids\": [10, 11], \"rationale\": \"Evidence [11] states Riverside Military Academy earned its seventh consecutive President's Trophy for most outstanding entry in the Atlanta Veterans' Day Parade, and says the parade was held 'last month.' Evidence [10] dates the article to Dec. 11, 2016, so the parade and trophy win occurred in 2016. Thus the parent claim is fully supported. The child labels were overly cautious because they did not infer the 2016 date from the article date plus 'held last month.'\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 951,
+          "completion_tokens": 589,
+          "total_tokens": 1540,
+          "cost": 0.000917092,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000917092,
+            "upstream_inference_prompt_cost": 0.000210292,
+            "upstream_inference_completions_cost": 0.0007068
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 465,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "BaseTen",
+        "endpoint_id": "gen-1795736901-I3vLETS4yzayM4hjTwtU",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.524,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ]
+}

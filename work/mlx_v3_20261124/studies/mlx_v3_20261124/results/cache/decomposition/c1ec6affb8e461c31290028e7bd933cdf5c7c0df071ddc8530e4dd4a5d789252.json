@@ -1,0 +1,94 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02849"
+  },
+  "cache_key_hash": "c1ec6affb8e461c31290028e7bd933cdf5c7c0df071ddc8530e4dd4a5d789252",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "The end of the tour concluded his relationship with Pepsi-Cola",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "The end of the tour concluded his relationship with Pepsi-Cola",
+        "text": "The end of the tour concluded his relationship with Pepsi-Cola."
+      },
+      {
+        "context_anchor": "Pepsi-Cola which sponsored the tour",
+        "entities_resolved": true,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Pepsi-Cola which sponsored the tour",
+        "text": "Pepsi-Cola sponsored the tour."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "The end of the tour concluded his relationship with Pepsi-Cola",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "The end of the tour concluded his relationship with Pepsi-Cola",
+          "text": "The end of the tour concluded his relationship with Pepsi-Cola."
+        },
+        {
+          "context_anchor": "Pepsi-Cola which sponsored the tour",
+          "entities_resolved": true,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Pepsi-Cola which sponsored the tour",
+          "text": "Pepsi-Cola sponsored the tour."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"The end of the tour concluded his relationship with Pepsi-Cola\",\n      \"entities_resolved\": false,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"The end of the tour concluded his relationship with Pepsi-Cola\",\n      \"text\": \"The end of the tour concluded his relationship with Pepsi-Cola.\"\n    },\n    {\n      \"context_anchor\": \"Pepsi-Cola which sponsored the tour\",\n      \"entities_resolved\": true,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"Pepsi-Cola which sponsored the tour\",\n      \"text\": \"Pepsi-Cola sponsored the tour.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 105,
+      "completion_tokens": 3315,
+      "total_tokens": 3420,
+      "cost": 0.00188496,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00188496,
+        "upstream_inference_prompt_cost": 5.355e-06,
+        "upstream_inference_completions_cost": 0.001879605
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3128,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795582657-w3mudCuvCSdNx5K9ZK89",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.547,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

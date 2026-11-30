@@ -1,0 +1,210 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev04047"
+  },
+  "cache_key_hash": "1b3262e63b579e1b1d50ed5bb9a6aba8934df97cf4c148a2d923869d97a72f15",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        1,
+        33,
+        39,
+        40
+      ],
+      "rationale": "The parent claim contains five factual components: (1) Cokeboy Zack is French Montana's brother, (2) On October 9, Cokeboy Zack appeared on Revolt TV, (3) Cokeboy Zack announced the release of the mixtape 'Coke Zoo', (4) 'Coke Zoo' is a mixtape, and (5) 'Coke Zoo' is a collaboration between French Montana and Fetty Wap. The child assessments show that components (4) and (5) are fully supported by evidence [40, 33, 1]. However, components (1), (2), and (3) are only partially supported: evidence [40] confirms Zack is French Montana's brother but does not explicitly name him 'Cokeboy Zack'; the October 9 date is not established in the evidence; and while Zack announced the mixtape 'Coke Zoo', the evidence does not explicitly state he is 'Cokeboy Zack'. Thus, the parent claim is only partially supported by the cited evidence.",
+      "audit": [
+        {
+          "component": "Cokeboy Zack is French Montana's brother",
+          "status": "partially_supported",
+          "evidence_ids": [
+            40
+          ]
+        },
+        {
+          "component": "On October 9, Cokeboy Zack appeared on Revolt TV",
+          "status": "partially_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Cokeboy Zack announced the release of the mixtape 'Coke Zoo'",
+          "status": "partially_supported",
+          "evidence_ids": [
+            40
+          ]
+        },
+        {
+          "component": "'Coke Zoo' is a mixtape",
+          "status": "supported",
+          "evidence_ids": [
+            40,
+            33
+          ]
+        },
+        {
+          "component": "'Coke Zoo' is a collaboration between French Montana and Fetty Wap",
+          "status": "supported",
+          "evidence_ids": [
+            40,
+            33,
+            1
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [1, 33, 39, 40], \"rationale\": \"The parent claim contains five factual components: (1) Cokeboy Zack is French Montana's brother, (2) On October 9, Cokeboy Zack appeared on Revolt TV, (3) Cokeboy Zack announced the release of the mixtape 'Coke Zoo', (4) 'Coke Zoo' is a mixtape, and (5) 'Coke Zoo' is a collaboration between French Montana and Fetty Wap. The child assessments show that components (4) and (5) are fully supported by evidence [40, 33, 1]. However, components (1), (2), and (3) are only partially supported: evidence [40] confirms Zack is French Montana's brother but does not explicitly name him 'Cokeboy Zack'; the October 9 date is not established in the evidence; and while Zack announced the mixtape 'Coke Zoo', the evidence does not explicitly state he is 'Cokeboy Zack'. Thus, the parent claim is only partially supported by the cited evidence.\", \"audit\": [{\"component\": \"Cokeboy Zack is French Montana's brother\", \"status\": \"partially_supported\", \"evidence_ids\": [40]}, {\"component\": \"On October 9, Cokeboy Zack appeared on Revolt TV\", \"status\": \"partially_supported\", \"evidence_ids\": []}, {\"component\": \"Cokeboy Zack announced the release of the mixtape 'Coke Zoo'\", \"status\": \"partially_supported\", \"evidence_ids\": [40]}, {\"component\": \"'Coke Zoo' is a mixtape\", \"status\": \"supported\", \"evidence_ids\": [40, 33]}, {\"component\": \"'Coke Zoo' is a collaboration between French Montana and Fetty Wap\", \"status\": \"supported\", \"evidence_ids\": [40, 33, 1]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 645,
+      "completion_tokens": 445,
+      "total_tokens": 1090,
+      "cost": 0.00034161,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00034161,
+        "upstream_inference_prompt_cost": 7.461e-05,
+        "upstream_inference_completions_cost": 0.000267
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738133-t64ZlhG3KH3ItjqsqgWO",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.701,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            1,
+            33,
+            39,
+            40
+          ],
+          "rationale": "The parent claim contains five factual components: (1) Cokeboy Zack is French Montana's brother, (2) On October 9, Cokeboy Zack appeared on Revolt TV, (3) Cokeboy Zack announced the release of the mixtape 'Coke Zoo', (4) 'Coke Zoo' is a mixtape, and (5) 'Coke Zoo' is a collaboration between French Montana and Fetty Wap. The child assessments show that components (4) and (5) are fully supported by evidence [40, 33, 1]. However, components (1), (2), and (3) are only partially supported: evidence [40] confirms Zack is French Montana's brother but does not explicitly name him 'Cokeboy Zack'; the October 9 date is not established in the evidence; and while Zack announced the mixtape 'Coke Zoo', the evidence does not explicitly state he is 'Cokeboy Zack'. Thus, the parent claim is only partially supported by the cited evidence.",
+          "audit": [
+            {
+              "component": "Cokeboy Zack is French Montana's brother",
+              "status": "partially_supported",
+              "evidence_ids": [
+                40
+              ]
+            },
+            {
+              "component": "On October 9, Cokeboy Zack appeared on Revolt TV",
+              "status": "partially_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "Cokeboy Zack announced the release of the mixtape 'Coke Zoo'",
+              "status": "partially_supported",
+              "evidence_ids": [
+                40
+              ]
+            },
+            {
+              "component": "'Coke Zoo' is a mixtape",
+              "status": "supported",
+              "evidence_ids": [
+                40,
+                33
+              ]
+            },
+            {
+              "component": "'Coke Zoo' is a collaboration between French Montana and Fetty Wap",
+              "status": "supported",
+              "evidence_ids": [
+                40,
+                33,
+                1
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [1, 33, 39, 40], \"rationale\": \"The parent claim contains five factual components: (1) Cokeboy Zack is French Montana's brother, (2) On October 9, Cokeboy Zack appeared on Revolt TV, (3) Cokeboy Zack announced the release of the mixtape 'Coke Zoo', (4) 'Coke Zoo' is a mixtape, and (5) 'Coke Zoo' is a collaboration between French Montana and Fetty Wap. The child assessments show that components (4) and (5) are fully supported by evidence [40, 33, 1]. However, components (1), (2), and (3) are only partially supported: evidence [40] confirms Zack is French Montana's brother but does not explicitly name him 'Cokeboy Zack'; the October 9 date is not established in the evidence; and while Zack announced the mixtape 'Coke Zoo', the evidence does not explicitly state he is 'Cokeboy Zack'. Thus, the parent claim is only partially supported by the cited evidence.\", \"audit\": [{\"component\": \"Cokeboy Zack is French Montana's brother\", \"status\": \"partially_supported\", \"evidence_ids\": [40]}, {\"component\": \"On October 9, Cokeboy Zack appeared on Revolt TV\", \"status\": \"partially_supported\", \"evidence_ids\": []}, {\"component\": \"Cokeboy Zack announced the release of the mixtape 'Coke Zoo'\", \"status\": \"partially_supported\", \"evidence_ids\": [40]}, {\"component\": \"'Coke Zoo' is a mixtape\", \"status\": \"supported\", \"evidence_ids\": [40, 33]}, {\"component\": \"'Coke Zoo' is a collaboration between French Montana and Fetty Wap\", \"status\": \"supported\", \"evidence_ids\": [40, 33, 1]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 645,
+          "completion_tokens": 445,
+          "total_tokens": 1090,
+          "cost": 0.00034161,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00034161,
+            "upstream_inference_prompt_cost": 7.461e-05,
+            "upstream_inference_completions_cost": 0.000267
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738133-t64ZlhG3KH3ItjqsqgWO",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.701,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    1,
+    33,
+    39,
+    40
+  ]
+}

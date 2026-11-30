@@ -1,0 +1,135 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01209"
+  },
+  "cache_key_hash": "74edbe079cef63c2955cd85311ec1340b95f62cee65f4688f518bd58c6d3a08c",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "John Tooth was declared bankrupt during the period referred to in the source as \"this time.\"",
+        "source_span": "During this time John Tooth was declared bankrupt",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": true,
+        "context_anchor": "During this time"
+      },
+      {
+        "id": "2",
+        "text": "The Kent Brewery was leased to Robert Tooth and Edwin Tooth during the period referred to in the source as \"this time.\"",
+        "source_span": "the Kent Brewery was leased to his nephews, brothers Robert and Edwin Tooth",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": true,
+        "context_anchor": "During this time"
+      },
+      {
+        "id": "3",
+        "text": "Robert Tooth and Edwin Tooth were brothers.",
+        "source_span": "brothers Robert and Edwin Tooth",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": ""
+      },
+      {
+        "id": "4",
+        "text": "Robert Tooth and Edwin Tooth were nephews of John Tooth.",
+        "source_span": "his nephews, brothers Robert and Edwin Tooth",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": true,
+        "context_anchor": "his"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "John Tooth was declared bankrupt during the period referred to in the source as \"this time.\"",
+          "source_span": "During this time John Tooth was declared bankrupt",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": true,
+          "context_anchor": "During this time"
+        },
+        {
+          "id": "2",
+          "text": "The Kent Brewery was leased to Robert Tooth and Edwin Tooth during the period referred to in the source as \"this time.\"",
+          "source_span": "the Kent Brewery was leased to his nephews, brothers Robert and Edwin Tooth",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": true,
+          "context_anchor": "During this time"
+        },
+        {
+          "id": "3",
+          "text": "Robert Tooth and Edwin Tooth were brothers.",
+          "source_span": "brothers Robert and Edwin Tooth",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": ""
+        },
+        {
+          "id": "4",
+          "text": "Robert Tooth and Edwin Tooth were nephews of John Tooth.",
+          "source_span": "his nephews, brothers Robert and Edwin Tooth",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": true,
+          "context_anchor": "his"
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"1\", \"text\": \"John Tooth was declared bankrupt during the period referred to in the source as \\\"this time.\\\"\", \"source_span\": \"During this time John Tooth was declared bankrupt\", \"entities_resolved\": true, \"logical_relation\": \"TEMPORAL\", \"unresolved_reference\": true, \"context_anchor\": \"During this time\" }, { \"id\": \"2\", \"text\": \"The Kent Brewery was leased to Robert Tooth and Edwin Tooth during the period referred to in the source as \\\"this time.\\\"\", \"source_span\": \"the Kent Brewery was leased to his nephews, brothers Robert and Edwin Tooth\", \"entities_resolved\": true, \"logical_relation\": \"TEMPORAL\", \"unresolved_reference\": true, \"context_anchor\": \"During this time\" }, { \"id\": \"3\", \"text\": \"Robert Tooth and Edwin Tooth were brothers.\", \"source_span\": \"brothers Robert and Edwin Tooth\", \"entities_resolved\": true, \"logical_relation\": \"SINGLE\", \"unresolved_reference\": false, \"context_anchor\": \"\" }, { \"id\": \"4\", \"text\": \"Robert Tooth and Edwin Tooth were nephews of John Tooth.\", \"source_span\": \"his nephews, brothers Robert and Edwin Tooth\", \"entities_resolved\": true, \"logical_relation\": \"SINGLE\", \"unresolved_reference\": true, \"context_anchor\": \"his\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 389,
+      "completion_tokens": 5582,
+      "total_tokens": 5971,
+      "cost": 0.00283768,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00283768,
+        "upstream_inference_prompt_cost": 4.668e-05,
+        "upstream_inference_completions_cost": 0.002791
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5919,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795533527-uJETWaazLD9jeM0UFxxX",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 38.15,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

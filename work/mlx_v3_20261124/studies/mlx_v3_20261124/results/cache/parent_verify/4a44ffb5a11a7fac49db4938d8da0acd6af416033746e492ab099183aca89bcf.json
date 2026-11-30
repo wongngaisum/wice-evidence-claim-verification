@@ -1,0 +1,135 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_openrouter_dev349",
+    "condition": "J3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03946"
+  },
+  "cache_key_hash": "4a44ffb5a11a7fac49db4938d8da0acd6af416033746e492ab099183aca89bcf",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        100,
+        108,
+        57,
+        44
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [100] confirms a book titled The New Face of Asian Pacific America was co-published with AsianWeek, but it dates it to 1998, not spring 2003, and does not establish a UCLA Asian American Studies Department partnership. [108] supports broad demographic/cultural changes but not specifically 2000 U.S. Census data. [57] and [44] mention UCLA Asian American Studies Center/Department but do not establish the claimed 2003 partnership or co-publication. The subtitle is also not confirmed. Thus some factual content is supported, but the key 2003 UCLA partnership and 2000 Census focus are not."
+    },
+    "raw": "{\"evidence_ids\": [100, 108, 57, 44], \"label\": \"partially_supported\", \"rationale\": \"Evidence [100] confirms a book titled The New Face of Asian Pacific America was co-published with AsianWeek, but it dates it to 1998, not spring 2003, and does not establish a UCLA Asian American Studies Department partnership. [108] supports broad demographic/cultural changes but not specifically 2000 U.S. Census data. [57] and [44] mention UCLA Asian American Studies Center/Department but do not establish the claimed 2003 partnership or co-publication. The subtitle is also not confirmed. Thus some factual content is supported, but the key 2003 UCLA partnership and 2000 Census focus are not.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 905,
+      "completion_tokens": 5376,
+      "total_tokens": 6281,
+      "cost": 0.003643566,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003643566,
+        "upstream_inference_prompt_cost": 0.000149166,
+        "upstream_inference_completions_cost": 0.0034944
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5212,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795707897-DbKSxUhO7FjH37J86mXD",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 22.027,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            100,
+            108,
+            57,
+            44
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [100] confirms a book titled The New Face of Asian Pacific America was co-published with AsianWeek, but it dates it to 1998, not spring 2003, and does not establish a UCLA Asian American Studies Department partnership. [108] supports broad demographic/cultural changes but not specifically 2000 U.S. Census data. [57] and [44] mention UCLA Asian American Studies Center/Department but do not establish the claimed 2003 partnership or co-publication. The subtitle is also not confirmed. Thus some factual content is supported, but the key 2003 UCLA partnership and 2000 Census focus are not."
+        },
+        "raw": "{\"evidence_ids\": [100, 108, 57, 44], \"label\": \"partially_supported\", \"rationale\": \"Evidence [100] confirms a book titled The New Face of Asian Pacific America was co-published with AsianWeek, but it dates it to 1998, not spring 2003, and does not establish a UCLA Asian American Studies Department partnership. [108] supports broad demographic/cultural changes but not specifically 2000 U.S. Census data. [57] and [44] mention UCLA Asian American Studies Center/Department but do not establish the claimed 2003 partnership or co-publication. The subtitle is also not confirmed. Thus some factual content is supported, but the key 2003 UCLA partnership and 2000 Census focus are not.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 905,
+          "completion_tokens": 5376,
+          "total_tokens": 6281,
+          "cost": 0.003643566,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.003643566,
+            "upstream_inference_prompt_cost": 0.000149166,
+            "upstream_inference_completions_cost": 0.0034944
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 5212,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795707897-DbKSxUhO7FjH37J86mXD",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 22.027,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    44,
+    57,
+    100,
+    108,
+    134
+  ]
+}

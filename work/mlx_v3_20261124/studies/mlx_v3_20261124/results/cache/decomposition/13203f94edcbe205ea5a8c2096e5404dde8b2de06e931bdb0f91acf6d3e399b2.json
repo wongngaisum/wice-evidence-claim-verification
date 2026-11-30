@@ -1,0 +1,77 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01654"
+  },
+  "cache_key_hash": "13203f94edcbe205ea5a8c2096e5404dde8b2de06e931bdb0f91acf6d3e399b2",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "In 2012, Sullivan sentenced Vitaly Borker to four years in prison.",
+        "source_span": "In 2012, Sullivan sentenced Vitaly Borker",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "In 2012, Sullivan sentenced Vitaly Borker to four years in prison.",
+          "source_span": "In 2012, Sullivan sentenced Vitaly Borker",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"In 2012, Sullivan sentenced Vitaly Borker to four years in prison.\",\n      \"source_span\": \"In 2012, Sullivan sentenced Vitaly Borker\",\n      \"entities_resolved\": false\n    , \"logical_relation\": \"SINGLE\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 134,
+      "completion_tokens": 13487,
+      "total_tokens": 13621,
+      "cost": 0.00864776,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00864776,
+        "upstream_inference_prompt_cost": 1.608e-05,
+        "upstream_inference_completions_cost": 0.00863168
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 13390,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795585567-akYIqMS7bgNMQx54dAyh",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 96.08,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

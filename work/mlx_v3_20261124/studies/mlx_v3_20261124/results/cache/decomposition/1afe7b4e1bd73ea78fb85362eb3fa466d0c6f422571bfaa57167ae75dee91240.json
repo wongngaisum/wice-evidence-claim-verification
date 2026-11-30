@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00405"
+  },
+  "cache_key_hash": "1afe7b4e1bd73ea78fb85362eb3fa466d0c6f422571bfaa57167ae75dee91240",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Taylor Swift announced in February 2014 that she was working again with Max Martin and Shellback.",
+        "entities_resolved": true,
+        "id": "subclaim_1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Swift announced in February 2014 that she was working again with Max Martin and Shellback",
+        "text": "Taylor Swift announced in February 2014 that she was working again with Max Martin and Shellback."
+      },
+      {
+        "context_anchor": "Before February 2014, Taylor Swift had collaborated with Max Martin and Shellback on three songs for her fourth studio album, Red.",
+        "entities_resolved": true,
+        "id": "subclaim_2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "with whom she had collaborated on three songs for \"Red\"",
+        "text": "Before February 2014, Taylor Swift had collaborated with Max Martin and Shellback on three songs for her fourth studio album, Red."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Taylor Swift announced in February 2014 that she was working again with Max Martin and Shellback.",
+          "entities_resolved": true,
+          "id": "subclaim_1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Swift announced in February 2014 that she was working again with Max Martin and Shellback",
+          "text": "Taylor Swift announced in February 2014 that she was working again with Max Martin and Shellback."
+        },
+        {
+          "context_anchor": "Before February 2014, Taylor Swift had collaborated with Max Martin and Shellback on three songs for her fourth studio album, Red.",
+          "entities_resolved": true,
+          "id": "subclaim_2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "with whom she had collaborated on three songs for \"Red\"",
+          "text": "Before February 2014, Taylor Swift had collaborated with Max Martin and Shellback on three songs for her fourth studio album, Red."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Taylor Swift announced in February 2014 that she was working again with Max Martin and Shellback.\",\n      \"entities_resolved\": true,\n      \"id\": \"subclaim_1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"Swift announced in February 2014 that she was working again with Max Martin and Shellback\",\n      \"text\": \"Taylor Swift announced in February 2014 that she was working again with Max Martin and Shellback.\"\n    },\n    {\n      \"context_anchor\": \"Before February 2014, Taylor Swift had collaborated with Max Martin and Shellback on three songs for her fourth studio album, Red.\",\n      \"entities_resolved\": true,\n      \"id\": \"subclaim_2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"with whom she had collaborated on three songs for \\\"Red\\\"\",\n      \"text\": \"Before February 2014, Taylor Swift had collaborated with Max Martin and Shellback on three songs for her fourth studio album, Red.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 241,
+      "completion_tokens": 5473,
+      "total_tokens": 5714,
+      "cost": 0.00360324,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00360324,
+        "upstream_inference_prompt_cost": 4.579e-05,
+        "upstream_inference_completions_cost": 0.00355745
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5226,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795614878-3yrmgCSRmZSwox1kk9rT",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 20.862,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

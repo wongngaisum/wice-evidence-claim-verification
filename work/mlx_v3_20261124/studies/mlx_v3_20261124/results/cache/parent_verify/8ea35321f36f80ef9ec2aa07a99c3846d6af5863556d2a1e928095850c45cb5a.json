@@ -1,0 +1,75 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_dev349",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00030"
+  },
+  "cache_key_hash": "8ea35321f36f80ef9ec2aa07a99c3846d6af5863556d2a1e928095850c45cb5a",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        8,
+        10,
+        53
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [53] contains the quoted criticism about the songwriting being done a great disservice by ill-fitting arrangements, and [8]/[10] attribute the article to Kurt B. Reighley. However, the claim attributes it to Kurt B. Riley, which is not established by the shown evidence."
+    },
+    "raw": "{\"evidence_ids\": [8, 10, 53], \"label\": \"partially_supported\", \"rationale\": \"Evidence [53] contains the quoted criticism about the songwriting being done a great disservice by ill-fitting arrangements, and [8]/[10] attribute the article to Kurt B. Reighley. However, the claim attributes it to Kurt B. Riley, which is not established by the shown evidence.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 371,
+      "completion_tokens": 5064,
+      "total_tokens": 5435,
+      "cost": 0.003339306,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003339306,
+        "upstream_inference_prompt_cost": 4.7706e-05,
+        "upstream_inference_completions_cost": 0.0032916
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4973,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795527848-Kj7UIuvNdlrsQWjLF276",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 44.518,
+    "validation_error": null,
+    "request_max_tokens": 8192,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    8,
+    53,
+    10,
+    0,
+    23
+  ]
+}

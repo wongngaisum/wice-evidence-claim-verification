@@ -1,0 +1,115 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01180"
+  },
+  "cache_key_hash": "b8ac6cb8bbf3b2dc6d77016f3c3e5b664db3deaf9830acb539d5a1a55eee31ef",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        6,
+        11,
+        9,
+        7
+      ],
+      "rationale": "Evidence [11] states that the service replaces La Québécoise's Aérobus shuttle between the bus station and the airport, and [6]/[7] identify the STM 747 launch/new route. [9] says the 747 provides a direct, non-stop link between downtown and the airport. However, the evidence does not explicitly establish the exact entity name \"Groupe La Québécoise,\" that the Aérobus was \"privately operated,\" or that the bus station was specifically the \"former Montreal central bus station.\" Thus some but not all factual content is supported.",
+      "audit": [
+        {
+          "component": "STM 747 replaced the Aérobus",
+          "status": "supported",
+          "evidence_ids": [
+            6,
+            11
+          ]
+        },
+        {
+          "component": "Aérobus was operated by La Québécoise",
+          "status": "supported",
+          "evidence_ids": [
+            11
+          ]
+        },
+        {
+          "component": "Aérobus was privately operated by Groupe La Québécoise",
+          "status": "partially_supported",
+          "evidence_ids": [
+            11
+          ]
+        },
+        {
+          "component": "Direct connection between bus station and airport",
+          "status": "supported",
+          "evidence_ids": [
+            11,
+            9
+          ]
+        },
+        {
+          "component": "Bus station was the former Montreal central bus station",
+          "status": "partially_supported",
+          "evidence_ids": [
+            11
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[6,11,9,7],\"rationale\":\"Evidence [11] states that the service replaces La Québécoise's Aérobus shuttle between the bus station and the airport, and [6]/[7] identify the STM 747 launch/new route. [9] says the 747 provides a direct, non-stop link between downtown and the airport. However, the evidence does not explicitly establish the exact entity name \\\"Groupe La Québécoise,\\\" that the Aérobus was \\\"privately operated,\\\" or that the bus station was specifically the \\\"former Montreal central bus station.\\\" Thus some but not all factual content is supported.\",\"audit\":[{\"component\":\"STM 747 replaced the Aérobus\",\"status\":\"supported\",\"evidence_ids\":[6,11]},{\"component\":\"Aérobus was operated by La Québécoise\",\"status\":\"supported\",\"evidence_ids\":[11]},{\"component\":\"Aérobus was privately operated by Groupe La Québécoise\",\"status\":\"partially_supported\",\"evidence_ids\":[11]},{\"component\":\"Direct connection between bus station and airport\",\"status\":\"supported\",\"evidence_ids\":[11,9]},{\"component\":\"Bus station was the former Montreal central bus station\",\"status\":\"partially_supported\",\"evidence_ids\":[11]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 601,
+      "completion_tokens": 2130,
+      "total_tokens": 2731,
+      "cost": 0.001334046,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 232,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001334046,
+        "upstream_inference_prompt_cost": 5.6046e-05,
+        "upstream_inference_completions_cost": 0.001278
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1843,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795537091-7tlFopqneNA7pRct2UuQ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.391,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    6,
+    11,
+    7,
+    200,
+    9
+  ]
+}

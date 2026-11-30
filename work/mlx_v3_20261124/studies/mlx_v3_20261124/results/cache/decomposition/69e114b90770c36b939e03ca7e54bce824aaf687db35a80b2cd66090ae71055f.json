@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train01234"
+  },
+  "cache_key_hash": "69e114b90770c36b939e03ca7e54bce824aaf687db35a80b2cd66090ae71055f",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The U.S. Senate confirmed Jeffrey A. Meyer after Kravitz's death.",
+        "source_span": "After Kravitz's death, on February 24, 2014, the U.S. Senate confirmed Jeffrey A. Meyer",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL",
+        "context_anchor": "After Kravitz's death"
+      },
+      {
+        "id": "2",
+        "text": "The U.S. Senate confirmed Jeffrey A. Meyer to fill the seat on February 24, 2014.",
+        "source_span": "on February 24, 2014, the U.S. Senate confirmed Jeffrey A. Meyer to fill the seat",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION",
+        "context_anchor": "on February 24, 2014, the U.S. Senate confirmed Jeffrey A. Meyer to fill the seat"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The U.S. Senate confirmed Jeffrey A. Meyer after Kravitz's death.",
+          "source_span": "After Kravitz's death, on February 24, 2014, the U.S. Senate confirmed Jeffrey A. Meyer",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL",
+          "context_anchor": "After Kravitz's death"
+        },
+        {
+          "id": "2",
+          "text": "The U.S. Senate confirmed Jeffrey A. Meyer to fill the seat on February 24, 2014.",
+          "source_span": "on February 24, 2014, the U.S. Senate confirmed Jeffrey A. Meyer to fill the seat",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "context_anchor": "on February 24, 2014, the U.S. Senate confirmed Jeffrey A. Meyer to fill the seat"
+        }
+      ]
+    },
+    "raw": "{\"subclaims\":[{\"id\": \"1\", \"text\": \"The U.S. Senate confirmed Jeffrey A. Meyer after Kravitz's death.\", \"source_span\": \"After Kravitz's death, on February 24, 2014, the U.S. Senate confirmed Jeffrey A. Meyer\" \n  ,\"entities_resolved\": false\n  ,\"logical_relation\": \"TEMPORAL\" \n  ,\"context_anchor\": \"After Kravitz's death\"\n  }, \n  {\"id\": \"2\", \"text\": \"The U.S. Senate confirmed Jeffrey A. Meyer to fill the seat on February 24, 2014.\", \"source_span\": \"on February 24, 2014, the U.S. Senate confirmed Jeffrey A. Meyer to fill the seat\" \n  ,\"entities_resolved\": false\n  ,\"logical_relation\": \"CONJUNCTION\" \n  ,\"context_anchor\": \"on February 24, 2014, the U.S. Senate confirmed Jeffrey A. Meyer to fill the seat\"\n  }]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 119,
+      "completion_tokens": 13195,
+      "total_tokens": 13314,
+      "cost": 0.007929257,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.007929257,
+        "upstream_inference_prompt_cost": 1.2257e-05,
+        "upstream_inference_completions_cost": 0.007917
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 12958,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795858185-NHx8ZcqzwubgaSjCyLYK",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 63.361,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

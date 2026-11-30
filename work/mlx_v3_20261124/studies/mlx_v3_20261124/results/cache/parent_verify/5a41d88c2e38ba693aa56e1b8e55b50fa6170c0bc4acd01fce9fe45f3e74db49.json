@@ -1,0 +1,211 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_L3_openrouter_dev349",
+    "condition": "J3_L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04052"
+  },
+  "cache_key_hash": "5a41d88c2e38ba693aa56e1b8e55b50fa6170c0bc4acd01fce9fe45f3e74db49",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        85,
+        86,
+        92
+      ],
+      "rationale": "Evidence [86] establishes that Paul Collingwood announced retirement, and [85]/[92] date that announcement to September 2018. However, none of the supplied evidence specifies that the retirement was from first-class cricket or from List A cricket; [93] mentions ODI cricket only. Thus the September 2018 retirement is supported, but the specific first-class and List A components are not established.",
+      "audit": [
+        {
+          "component": "first-class retirement in September 2018",
+          "status": "partially_supported",
+          "evidence_ids": [
+            85,
+            86,
+            92
+          ]
+        },
+        {
+          "component": "List A retirement in September 2018",
+          "status": "partially_supported",
+          "evidence_ids": [
+            85,
+            86,
+            92
+          ]
+        },
+        {
+          "component": "September 2018 date",
+          "status": "supported",
+          "evidence_ids": [
+            85,
+            92
+          ]
+        },
+        {
+          "component": "general retirement announcement",
+          "status": "supported",
+          "evidence_ids": [
+            86
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [85, 86, 92], \"rationale\": \"Evidence [86] establishes that Paul Collingwood announced retirement, and [85]/[92] date that announcement to September 2018. However, none of the supplied evidence specifies that the retirement was from first-class cricket or from List A cricket; [93] mentions ODI cricket only. Thus the September 2018 retirement is supported, but the specific first-class and List A components are not established.\", \"audit\": [{\"component\": \"first-class retirement in September 2018\", \"status\": \"partially_supported\", \"evidence_ids\": [85, 86, 92]}, {\"component\": \"List A retirement in September 2018\", \"status\": \"partially_supported\", \"evidence_ids\": [85, 86, 92]}, {\"component\": \"September 2018 date\", \"status\": \"supported\", \"evidence_ids\": [85, 92]}, {\"component\": \"general retirement announcement\", \"status\": \"supported\", \"evidence_ids\": [86]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 831,
+      "completion_tokens": 1691,
+      "total_tokens": 2522,
+      "cost": 0.001100148,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001100148,
+        "upstream_inference_prompt_cost": 8.5548e-05,
+        "upstream_inference_completions_cost": 0.0010146
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1453,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795735231-5i3MMkOfetICDKsOFPrY",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.225,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            85,
+            86,
+            92
+          ],
+          "rationale": "Evidence [86] establishes that Paul Collingwood announced retirement, and [85]/[92] date that announcement to September 2018. However, none of the supplied evidence specifies that the retirement was from first-class cricket or from List A cricket; [93] mentions ODI cricket only. Thus the September 2018 retirement is supported, but the specific first-class and List A components are not established.",
+          "audit": [
+            {
+              "component": "first-class retirement in September 2018",
+              "status": "partially_supported",
+              "evidence_ids": [
+                85,
+                86,
+                92
+              ]
+            },
+            {
+              "component": "List A retirement in September 2018",
+              "status": "partially_supported",
+              "evidence_ids": [
+                85,
+                86,
+                92
+              ]
+            },
+            {
+              "component": "September 2018 date",
+              "status": "supported",
+              "evidence_ids": [
+                85,
+                92
+              ]
+            },
+            {
+              "component": "general retirement announcement",
+              "status": "supported",
+              "evidence_ids": [
+                86
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [85, 86, 92], \"rationale\": \"Evidence [86] establishes that Paul Collingwood announced retirement, and [85]/[92] date that announcement to September 2018. However, none of the supplied evidence specifies that the retirement was from first-class cricket or from List A cricket; [93] mentions ODI cricket only. Thus the September 2018 retirement is supported, but the specific first-class and List A components are not established.\", \"audit\": [{\"component\": \"first-class retirement in September 2018\", \"status\": \"partially_supported\", \"evidence_ids\": [85, 86, 92]}, {\"component\": \"List A retirement in September 2018\", \"status\": \"partially_supported\", \"evidence_ids\": [85, 86, 92]}, {\"component\": \"September 2018 date\", \"status\": \"supported\", \"evidence_ids\": [85, 92]}, {\"component\": \"general retirement announcement\", \"status\": \"supported\", \"evidence_ids\": [86]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 831,
+          "completion_tokens": 1691,
+          "total_tokens": 2522,
+          "cost": 0.001100148,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 266,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001100148,
+            "upstream_inference_prompt_cost": 8.5548e-05,
+            "upstream_inference_completions_cost": 0.0010146
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1453,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795735231-5i3MMkOfetICDKsOFPrY",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 9.225,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    91,
+    92,
+    93,
+    96,
+    97,
+    98,
+    34,
+    35,
+    36,
+    99,
+    85,
+    86,
+    87
+  ]
+}

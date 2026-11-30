@@ -1,0 +1,155 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_openrouter_dev349",
+    "condition": "J3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02139"
+  },
+  "cache_key_hash": "59f8c8ef7beffd78aeb88742956d312fa578b4e9cb2fb092073cf7a8d55e01af",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        18,
+        17
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [18] establishes that second-round action is on November 20, and [17] indicates top-16 teams are seeded and receive first-round byes, providing context for a winner advancing to play a seeded team. However, no evidence establishes that the opponent is the 15th-ranked and 15th-seeded Butler Bulldogs, nor that the game is in Indianapolis. Therefore, only part of the claim is supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [18, 17],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [18] establishes that second-round action is on November 20, and [17] indicates top-16 teams are seeded and receive first-round byes, providing context for a winner advancing to play a seeded team. However, no evidence establishes that the opponent is the 15th-ranked and 15th-seeded Butler Bulldogs, nor that the game is in Indianapolis. Therefore, only part of the claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 609,
+      "completion_tokens": 4995,
+      "total_tokens": 5604,
+      "cost": 0.003339676,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003339676,
+        "upstream_inference_prompt_cost": 9.2926e-05,
+        "upstream_inference_completions_cost": 0.00324675
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4879,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795707768-UouWVpz7YhiZFsxArKgf",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 17.184,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 2
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 68.932,
+        "validation_error": "empty message content (finish_reason=length, reasoning_tokens=16384)",
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "truncation_retry",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            18,
+            17
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [18] establishes that second-round action is on November 20, and [17] indicates top-16 teams are seeded and receive first-round byes, providing context for a winner advancing to play a seeded team. However, no evidence establishes that the opponent is the 15th-ranked and 15th-seeded Butler Bulldogs, nor that the game is in Indianapolis. Therefore, only part of the claim is supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [18, 17],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [18] establishes that second-round action is on November 20, and [17] indicates top-16 teams are seeded and receive first-round byes, providing context for a winner advancing to play a seeded team. However, no evidence establishes that the opponent is the 15th-ranked and 15th-seeded Butler Bulldogs, nor that the game is in Indianapolis. Therefore, only part of the claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 609,
+          "completion_tokens": 4995,
+          "total_tokens": 5604,
+          "cost": 0.003339676,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.003339676,
+            "upstream_inference_prompt_cost": 9.2926e-05,
+            "upstream_inference_completions_cost": 0.00324675
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 4879,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795707768-UouWVpz7YhiZFsxArKgf",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 17.184,
+        "validation_error": null,
+        "request_max_tokens": 32768,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 2,
+  "evidence_ids_presented": [
+    8,
+    11,
+    17,
+    18,
+    19
+  ]
+}

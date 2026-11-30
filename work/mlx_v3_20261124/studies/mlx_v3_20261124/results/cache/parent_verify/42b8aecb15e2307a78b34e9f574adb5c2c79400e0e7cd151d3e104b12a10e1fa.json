@@ -1,0 +1,112 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00572"
+  },
+  "cache_key_hash": "42b8aecb15e2307a78b34e9f574adb5c2c79400e0e7cd151d3e104b12a10e1fa",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        5,
+        8,
+        9,
+        11,
+        14
+      ],
+      "rationale": "The evidence supports that \"Wicked\" is a general intensifier and that \"Pissa\" is listed among words used by Bostonites, so some parts of the claim are established. However, it does not establish that \"pisser\" (or \"pissa(h)\") is an intensifier meaning something highly regarded, nor that it is sometimes an uncountable noun or often phonetically spelled \"pissa(h).\" Evidence [14] instead gives an old English meaning of \"pisser\" as something unpleasant or painful.",
+      "audit": [
+        {
+          "component": "\"wicked\" is a term/intensifier",
+          "status": "supported",
+          "evidence_ids": [
+            8,
+            9
+          ]
+        },
+        {
+          "component": "\"pissa\" is a Boston/New England word",
+          "status": "partially_supported",
+          "evidence_ids": [
+            5,
+            11
+          ]
+        },
+        {
+          "component": "\"pisser\"/\"pissa(h)\" is an intensifier for something highly regarded",
+          "status": "not_supported",
+          "evidence_ids": [
+            14
+          ]
+        },
+        {
+          "component": "\"pisser\" is sometimes an uncountable noun",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "\"pisser\" is often phonetically spelled \"pissa(h)\"",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[5,8,9,11,14],\"rationale\":\"The evidence supports that \\\"Wicked\\\" is a general intensifier and that \\\"Pissa\\\" is listed among words used by Bostonites, so some parts of the claim are established. However, it does not establish that \\\"pisser\\\" (or \\\"pissa(h)\\\") is an intensifier meaning something highly regarded, nor that it is sometimes an uncountable noun or often phonetically spelled \\\"pissa(h).\\\" Evidence [14] instead gives an old English meaning of \\\"pisser\\\" as something unpleasant or painful.\",\"audit\":[{\"component\":\"\\\"wicked\\\" is a term/intensifier\",\"status\":\"supported\",\"evidence_ids\":[8,9]},{\"component\":\"\\\"pissa\\\" is a Boston/New England word\",\"status\":\"partially_supported\",\"evidence_ids\":[5,11]},{\"component\":\"\\\"pisser\\\"/\\\"pissa(h)\\\" is an intensifier for something highly regarded\",\"status\":\"not_supported\",\"evidence_ids\":[14]},{\"component\":\"\\\"pisser\\\" is sometimes an uncountable noun\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"\\\"pisser\\\" is often phonetically spelled \\\"pissa(h)\\\"\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 486,
+      "completion_tokens": 3680,
+      "total_tokens": 4166,
+      "cost": 0.004486536,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004486536,
+        "upstream_inference_prompt_cost": 7.0536e-05,
+        "upstream_inference_completions_cost": 0.004416
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3401,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795536822-IfV3wwdXYwHFTY7MjGUD",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.628,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    5,
+    8,
+    9,
+    11,
+    14
+  ]
+}

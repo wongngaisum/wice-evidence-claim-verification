@@ -1,0 +1,188 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_scope_openrouter_dev349",
+    "condition": "J5_prompt_scope",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04425"
+  },
+  "cache_key_hash": "463e658b08a918dbebf5679886e49d5be87b22d05eabba7b85d33daa6bedce74",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        6,
+        7
+      ],
+      "rationale": "The decomposition covers the main factual components, but the evidence only partially establishes the parent claim. Evidence 6 supports that Kai provides vocals, but not that Kai is Canadian. Evidence 7 supports a No.1 single, but it does not establish that it was the \"first single\" or that the No.1 occurred \"the following month\"; the Flume-first-chart-topper component is also not fully established by the cited evidence. Child dev04425-gen-2 most affects the verdict because it bundles the supported No.1 facts with the unsupported temporal and \"first single\" elements, making the overall parent claim only partially supported.",
+      "audit": [
+        {
+          "component": "first single is \"Never Be like You\"",
+          "status": "not_supported",
+          "evidence_ids": [
+            7
+          ]
+        },
+        {
+          "component": "features vocals from Canadian singer Kai",
+          "status": "partially_supported",
+          "evidence_ids": [
+            6
+          ]
+        },
+        {
+          "component": "following month reached number one in Australia",
+          "status": "partially_supported",
+          "evidence_ids": [
+            7
+          ]
+        },
+        {
+          "component": "making it Flume's first chart-topping song",
+          "status": "partially_supported",
+          "evidence_ids": [
+            7
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[6,7],\"rationale\":\"The decomposition covers the main factual components, but the evidence only partially establishes the parent claim. Evidence 6 supports that Kai provides vocals, but not that Kai is Canadian. Evidence 7 supports a No.1 single, but it does not establish that it was the \\\"first single\\\" or that the No.1 occurred \\\"the following month\\\"; the Flume-first-chart-topper component is also not fully established by the cited evidence. Child dev04425-gen-2 most affects the verdict because it bundles the supported No.1 facts with the unsupported temporal and \\\"first single\\\" elements, making the overall parent claim only partially supported.\",\"audit\":[{\"component\":\"first single is \\\"Never Be like You\\\"\",\"status\":\"not_supported\",\"evidence_ids\":[7]},{\"component\":\"features vocals from Canadian singer Kai\",\"status\":\"partially_supported\",\"evidence_ids\":[6]},{\"component\":\"following month reached number one in Australia\",\"status\":\"partially_supported\",\"evidence_ids\":[7]},{\"component\":\"making it Flume's first chart-topping song\",\"status\":\"partially_supported\",\"evidence_ids\":[7]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 703,
+      "completion_tokens": 2756,
+      "total_tokens": 3459,
+      "cost": 0.003443092,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003443092,
+        "upstream_inference_prompt_cost": 0.000135892,
+        "upstream_inference_completions_cost": 0.0033072
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2505,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795738716-JjM5WkAd5K90UHLyFIXj",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.197,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            6,
+            7
+          ],
+          "rationale": "The decomposition covers the main factual components, but the evidence only partially establishes the parent claim. Evidence 6 supports that Kai provides vocals, but not that Kai is Canadian. Evidence 7 supports a No.1 single, but it does not establish that it was the \"first single\" or that the No.1 occurred \"the following month\"; the Flume-first-chart-topper component is also not fully established by the cited evidence. Child dev04425-gen-2 most affects the verdict because it bundles the supported No.1 facts with the unsupported temporal and \"first single\" elements, making the overall parent claim only partially supported.",
+          "audit": [
+            {
+              "component": "first single is \"Never Be like You\"",
+              "status": "not_supported",
+              "evidence_ids": [
+                7
+              ]
+            },
+            {
+              "component": "features vocals from Canadian singer Kai",
+              "status": "partially_supported",
+              "evidence_ids": [
+                6
+              ]
+            },
+            {
+              "component": "following month reached number one in Australia",
+              "status": "partially_supported",
+              "evidence_ids": [
+                7
+              ]
+            },
+            {
+              "component": "making it Flume's first chart-topping song",
+              "status": "partially_supported",
+              "evidence_ids": [
+                7
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[6,7],\"rationale\":\"The decomposition covers the main factual components, but the evidence only partially establishes the parent claim. Evidence 6 supports that Kai provides vocals, but not that Kai is Canadian. Evidence 7 supports a No.1 single, but it does not establish that it was the \\\"first single\\\" or that the No.1 occurred \\\"the following month\\\"; the Flume-first-chart-topper component is also not fully established by the cited evidence. Child dev04425-gen-2 most affects the verdict because it bundles the supported No.1 facts with the unsupported temporal and \\\"first single\\\" elements, making the overall parent claim only partially supported.\",\"audit\":[{\"component\":\"first single is \\\"Never Be like You\\\"\",\"status\":\"not_supported\",\"evidence_ids\":[7]},{\"component\":\"features vocals from Canadian singer Kai\",\"status\":\"partially_supported\",\"evidence_ids\":[6]},{\"component\":\"following month reached number one in Australia\",\"status\":\"partially_supported\",\"evidence_ids\":[7]},{\"component\":\"making it Flume's first chart-topping song\",\"status\":\"partially_supported\",\"evidence_ids\":[7]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 703,
+          "completion_tokens": 2756,
+          "total_tokens": 3459,
+          "cost": 0.003443092,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.003443092,
+            "upstream_inference_prompt_cost": 0.000135892,
+            "upstream_inference_completions_cost": 0.0033072
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2505,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "BaseTen",
+        "endpoint_id": "gen-1795738716-JjM5WkAd5K90UHLyFIXj",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 11.197,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    6,
+    7
+  ]
+}

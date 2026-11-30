@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04062"
+  },
+  "cache_key_hash": "7cac37e06c5b2ed641aa73d09ea518609232d9acb7ba79959980f369fff60a64",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "In the Teaching Excellence Framework (TEF), LIPA was placed in the gold category.",
+        "source_span": "Teaching Excellence Framework (TEF): LIPA was placed in the gold category",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "In the Teaching Excellence Framework (TEF), LIPA achieved the 15th highest award in the country.",
+        "source_span": "Teaching Excellence Framework (TEF): LIPA was placed in the gold category, achieving the 15th highest award in the country",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "In the Teaching Excellence Framework (TEF), LIPA was placed in the gold category.",
+          "source_span": "Teaching Excellence Framework (TEF): LIPA was placed in the gold category",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "In the Teaching Excellence Framework (TEF), LIPA achieved the 15th highest award in the country.",
+          "source_span": "Teaching Excellence Framework (TEF): LIPA was placed in the gold category, achieving the 15th highest award in the country",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"In the Teaching Excellence Framework (TEF), LIPA was placed in the gold category.\",\n      \"source_span\": \"Teaching Excellence Framework (TEF): LIPA was placed in the gold category\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"In the Teaching Excellence Framework (TEF), LIPA achieved the 15th highest award in the country.\",\n      \"source_span\": \"Teaching Excellence Framework (TEF): LIPA was placed in the gold category, achieving the 15th highest award in the country\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 115,
+      "completion_tokens": 7922,
+      "total_tokens": 8037,
+      "cost": 0.0039748,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0039748,
+        "upstream_inference_prompt_cost": 1.38e-05,
+        "upstream_inference_completions_cost": 0.003961
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8239,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795599774-GXj3ioX2aIaRfvGUcWM2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 44.716,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

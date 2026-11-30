@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_mistral_openrouter_dev349",
+    "condition": "J5_child_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04101"
+  },
+  "cache_key_hash": "79c3590e899ee7d6eae3df9e13753873ad02f68ceb98c5007aba6f44eab4832d",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        7
+      ],
+      "rationale": "The decomposition covers the parent claim's components. Evidence [7] supports that the ditcher is a flatcar-mounted crane and that it excavates soil on either side of a railroad track. However, the component that Oliver Crosby invented it in 1904 is only partially supported: the child rationale indicates evidence confirms Crosby designed a ditcher but does not explicitly establish invention in 1904. Therefore, some but not all factual content is supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[7],\"rationale\":\"The decomposition covers the parent claim's components. Evidence [7] supports that the ditcher is a flatcar-mounted crane and that it excavates soil on either side of a railroad track. However, the component that Oliver Crosby invented it in 1904 is only partially supported: the child rationale indicates evidence confirms Crosby designed a ditcher but does not explicitly establish invention in 1904. Therefore, some but not all factual content is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 443,
+      "completion_tokens": 1123,
+      "total_tokens": 1566,
+      "cost": 0.000695109,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000695109,
+        "upstream_inference_prompt_cost": 2.1309e-05,
+        "upstream_inference_completions_cost": 0.0006738
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1015,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795740148-prld1ZlAMWKO3NnEvNbk",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.671,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            7
+          ],
+          "rationale": "The decomposition covers the parent claim's components. Evidence [7] supports that the ditcher is a flatcar-mounted crane and that it excavates soil on either side of a railroad track. However, the component that Oliver Crosby invented it in 1904 is only partially supported: the child rationale indicates evidence confirms Crosby designed a ditcher but does not explicitly establish invention in 1904. Therefore, some but not all factual content is supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[7],\"rationale\":\"The decomposition covers the parent claim's components. Evidence [7] supports that the ditcher is a flatcar-mounted crane and that it excavates soil on either side of a railroad track. However, the component that Oliver Crosby invented it in 1904 is only partially supported: the child rationale indicates evidence confirms Crosby designed a ditcher but does not explicitly establish invention in 1904. Therefore, some but not all factual content is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 443,
+          "completion_tokens": 1123,
+          "total_tokens": 1566,
+          "cost": 0.000695109,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000695109,
+            "upstream_inference_prompt_cost": 2.1309e-05,
+            "upstream_inference_completions_cost": 0.0006738
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1015,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795740148-prld1ZlAMWKO3NnEvNbk",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.671,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    7
+  ]
+}

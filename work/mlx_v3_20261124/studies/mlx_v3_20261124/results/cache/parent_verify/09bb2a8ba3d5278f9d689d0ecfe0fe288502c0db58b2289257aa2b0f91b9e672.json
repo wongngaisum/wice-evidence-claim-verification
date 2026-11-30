@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_scope_openrouter_dev349",
+    "condition": "J5_prompt_scope",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02252"
+  },
+  "cache_key_hash": "09bb2a8ba3d5278f9d689d0ecfe0fe288502c0db58b2289257aa2b0f91b9e672",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        22,
+        14,
+        58
+      ],
+      "rationale": "The parent claim has two main components: (1) the expedition found several new strains of extremophiles in the lake, and (2) one of them was a hydrogen-metabolising chemolithotroph. Evidence [22] supports the chemolithotroph and its hydrogen metabolism, but only as one Lake Untersee microbe, not several new strains. [14] only mentions an expedition searching Lake Untersee, and [58] concerns a Yellowstone hot-spring bacterium, so neither establishes several new lake strains. Thus some but not all factual content is supported; child 1 is correct that 'several new strains' is unsupported, while child 3 is correct on hydrogen metabolism. The decisive limitation is the unsupported 'several new strains' quantifier."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [22, 14, 58], \"rationale\": \"The parent claim has two main components: (1) the expedition found several new strains of extremophiles in the lake, and (2) one of them was a hydrogen-metabolising chemolithotroph. Evidence [22] supports the chemolithotroph and its hydrogen metabolism, but only as one Lake Untersee microbe, not several new strains. [14] only mentions an expedition searching Lake Untersee, and [58] concerns a Yellowstone hot-spring bacterium, so neither establishes several new lake strains. Thus some but not all factual content is supported; child 1 is correct that 'several new strains' is unsupported, while child 3 is correct on hydrogen metabolism. The decisive limitation is the unsupported 'several new strains' quantifier.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 683,
+      "completion_tokens": 2659,
+      "total_tokens": 3342,
+      "cost": 0.001658748,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001658748,
+        "upstream_inference_prompt_cost": 6.3348e-05,
+        "upstream_inference_completions_cost": 0.0015954
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2474,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795738548-Eoosy0qcXAXzUTzx4CNK",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 19.374,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            22,
+            14,
+            58
+          ],
+          "rationale": "The parent claim has two main components: (1) the expedition found several new strains of extremophiles in the lake, and (2) one of them was a hydrogen-metabolising chemolithotroph. Evidence [22] supports the chemolithotroph and its hydrogen metabolism, but only as one Lake Untersee microbe, not several new strains. [14] only mentions an expedition searching Lake Untersee, and [58] concerns a Yellowstone hot-spring bacterium, so neither establishes several new lake strains. Thus some but not all factual content is supported; child 1 is correct that 'several new strains' is unsupported, while child 3 is correct on hydrogen metabolism. The decisive limitation is the unsupported 'several new strains' quantifier."
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [22, 14, 58], \"rationale\": \"The parent claim has two main components: (1) the expedition found several new strains of extremophiles in the lake, and (2) one of them was a hydrogen-metabolising chemolithotroph. Evidence [22] supports the chemolithotroph and its hydrogen metabolism, but only as one Lake Untersee microbe, not several new strains. [14] only mentions an expedition searching Lake Untersee, and [58] concerns a Yellowstone hot-spring bacterium, so neither establishes several new lake strains. Thus some but not all factual content is supported; child 1 is correct that 'several new strains' is unsupported, while child 3 is correct on hydrogen metabolism. The decisive limitation is the unsupported 'several new strains' quantifier.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 683,
+          "completion_tokens": 2659,
+          "total_tokens": 3342,
+          "cost": 0.001658748,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 266,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001658748,
+            "upstream_inference_prompt_cost": 6.3348e-05,
+            "upstream_inference_completions_cost": 0.0015954
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2474,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795738548-Eoosy0qcXAXzUTzx4CNK",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 19.374,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    14,
+    22,
+    58
+  ]
+}

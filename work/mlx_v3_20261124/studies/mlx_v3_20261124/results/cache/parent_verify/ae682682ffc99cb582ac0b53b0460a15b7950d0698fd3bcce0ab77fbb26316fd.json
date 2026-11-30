@@ -1,0 +1,201 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_off_openrouter_confirmation200",
+    "condition": "L2_off",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train43065"
+  },
+  "cache_key_hash": "ae682682ffc99cb582ac0b53b0460a15b7950d0698fd3bcce0ab77fbb26316fd",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        91,
+        85,
+        81,
+        34,
+        64
+      ],
+      "rationale": "The evidence establishes that the film is connected to Naperville and DuPage County, that it is based on true stories from Naperville-area families, and that concerns in those areas center on pressure. However, the shown evidence does not explicitly establish that the film revolves around pressures to be successful or around meeting the expectations of families, schools, and friends. Thus, the claim is only partially supported by the supplied evidence.",
+      "audit": [
+        {
+          "component": "The film revolves around pressures",
+          "status": "partially_supported",
+          "evidence_ids": [
+            85,
+            81
+          ]
+        },
+        {
+          "component": "being successful",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "meeting the expectations of families, schools, and friends",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "in Naperville and DuPage County",
+          "status": "supported",
+          "evidence_ids": [
+            91,
+            85,
+            81,
+            34,
+            64
+          ]
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [91, 85, 81, 34, 64],\n  \"rationale\": \"The evidence establishes that the film is connected to Naperville and DuPage County, that it is based on true stories from Naperville-area families, and that concerns in those areas center on pressure. However, the shown evidence does not explicitly establish that the film revolves around pressures to be successful or around meeting the expectations of families, schools, and friends. Thus, the claim is only partially supported by the supplied evidence.\",\n  \"audit\": [\n    {\n      \"component\": \"The film revolves around pressures\",\n      \"status\": \"partially_supported\",\n      \"evidence_ids\": [85, 81]\n    },\n    {\n      \"component\": \"being successful\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"meeting the expectations of families, schools, and friends\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"in Naperville and DuPage County\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [91, 85, 81, 34, 64]\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 521,
+      "completion_tokens": 276,
+      "total_tokens": 797,
+      "cost": 0.00041262,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00041262,
+        "upstream_inference_prompt_cost": 8.142e-05,
+        "upstream_inference_completions_cost": 0.0003312
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Venice",
+    "endpoint_id": "gen-1795864109-0d5Euv7uSN5ezn8wg5jj",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 1.423,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": "none",
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "reasoning",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            91,
+            85,
+            81,
+            34,
+            64
+          ],
+          "rationale": "The evidence establishes that the film is connected to Naperville and DuPage County, that it is based on true stories from Naperville-area families, and that concerns in those areas center on pressure. However, the shown evidence does not explicitly establish that the film revolves around pressures to be successful or around meeting the expectations of families, schools, and friends. Thus, the claim is only partially supported by the supplied evidence.",
+          "audit": [
+            {
+              "component": "The film revolves around pressures",
+              "status": "partially_supported",
+              "evidence_ids": [
+                85,
+                81
+              ]
+            },
+            {
+              "component": "being successful",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "meeting the expectations of families, schools, and friends",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "in Naperville and DuPage County",
+              "status": "supported",
+              "evidence_ids": [
+                91,
+                85,
+                81,
+                34,
+                64
+              ]
+            }
+          ]
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [91, 85, 81, 34, 64],\n  \"rationale\": \"The evidence establishes that the film is connected to Naperville and DuPage County, that it is based on true stories from Naperville-area families, and that concerns in those areas center on pressure. However, the shown evidence does not explicitly establish that the film revolves around pressures to be successful or around meeting the expectations of families, schools, and friends. Thus, the claim is only partially supported by the supplied evidence.\",\n  \"audit\": [\n    {\n      \"component\": \"The film revolves around pressures\",\n      \"status\": \"partially_supported\",\n      \"evidence_ids\": [85, 81]\n    },\n    {\n      \"component\": \"being successful\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"meeting the expectations of families, schools, and friends\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"in Naperville and DuPage County\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [91, 85, 81, 34, 64]\n    }\n  ]\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 521,
+          "completion_tokens": 276,
+          "total_tokens": 797,
+          "cost": 0.00041262,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00041262,
+            "upstream_inference_prompt_cost": 8.142e-05,
+            "upstream_inference_completions_cost": 0.0003312
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Venice",
+        "endpoint_id": "gen-1795864109-0d5Euv7uSN5ezn8wg5jj",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 1.423,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": "none",
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "reasoning",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    91,
+    34,
+    85,
+    81,
+    64
+  ]
+}

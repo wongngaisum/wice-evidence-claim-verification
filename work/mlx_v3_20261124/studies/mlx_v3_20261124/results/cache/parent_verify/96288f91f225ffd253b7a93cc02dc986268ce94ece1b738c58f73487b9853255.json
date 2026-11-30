@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02830"
+  },
+  "cache_key_hash": "96288f91f225ffd253b7a93cc02dc986268ce94ece1b738c58f73487b9853255",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        23,
+        24
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [23][24] confirms a unanimous Supreme Court ruling decriminalising gay sex and declaring the law unconstitutional, but lacks the 2018 date, case name, and exact quoted scope."
+    },
+    "raw": " {\n    \"evidence_ids\": [23, 24],\n    \"label\": \"partially_supported\",\n    \"rationale\": \"Evidence [23][24] confirms a unanimous Supreme Court ruling decriminalising gay sex and declaring the law unconstitutional, but lacks the 2018 date, case name, and exact quoted scope.\"\n  }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 745,
+      "completion_tokens": 1295,
+      "total_tokens": 2040,
+      "cost": 0.000755364,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000755364,
+        "upstream_inference_prompt_cost": 2.1099e-05,
+        "upstream_inference_completions_cost": 0.000734265
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1223,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795538124-sviWN5fqARCrGqc9Tnt4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.168,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    23,
+    60,
+    25,
+    24,
+    65
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04169"
+  },
+  "cache_key_hash": "3cb069ea16efa3c76cad46054cbd3e4f7ff0a3af01489a068523b4e88117ea4f",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Petiver amassed a collection.",
+        "source_span": "The collection that Petiver amassed",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "The collection was the largest natural history collection in Petiver's time.",
+        "source_span": "was the largest natural history collection in his time",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Petiver amassed a collection.",
+          "source_span": "The collection that Petiver amassed",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "The collection was the largest natural history collection in Petiver's time.",
+          "source_span": "was the largest natural history collection in his time",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\"subclaims\":[{\"id\": \"1\", \"text\": \"Petiver amassed a collection.\", \"source_span\": \"The collection that Petiver amassed\" , \"entities_resolved\": false, \"logical_relation\": \"CONJUNCTION\"}, {\"id\": \"2\", \"text\": \"The collection was the largest natural history collection in Petiver's time.\", \"source_span\": \"was the largest natural history collection in his time\", \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\"}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 105,
+      "completion_tokens": 6130,
+      "total_tokens": 6235,
+      "cost": 0.0030776,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0030776,
+        "upstream_inference_prompt_cost": 1.26e-05,
+        "upstream_inference_completions_cost": 0.003065
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6867,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795607354-3tLAKtVRqH8nsj7pFOfJ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 47.894,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "B0_openrouter_confirmation200",
+    "condition": "B0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train00189"
+  },
+  "cache_key_hash": "798c6e83226b56cd2acfc31557292a80c818948be4475a46d4af0f5f6fb08c8f",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [],
+      "label": "partially_supported",
+      "rationale": "No source was supplied. Based on prior knowledge of the 2018 Oaxaca helicopter crash, the cited source would likely establish that Navarrete and Alejandro Murat Hinojosa survived with minor injuries, but it would not establish the claim that 15 people were killed (initial reports cited 13)."
+    },
+    "raw": "{\n  \"evidence_ids\": [],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"No source was supplied. Based on prior knowledge of the 2018 Oaxaca helicopter crash, the cited source would likely establish that Navarrete and Alejandro Murat Hinojosa survived with minor injuries, but it would not establish the claim that 15 people were killed (initial reports cited 13).\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 216,
+      "completion_tokens": 13170,
+      "total_tokens": 13386,
+      "cost": 0.007478406,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.007478406,
+        "upstream_inference_prompt_cost": 1.1016e-05,
+        "upstream_inference_completions_cost": 0.00746739
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 13081,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795884510-YdWO9RwJuzryiurxU149",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 47.103,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [],
+          "label": "partially_supported",
+          "rationale": "No source was supplied. Based on prior knowledge of the 2018 Oaxaca helicopter crash, the cited source would likely establish that Navarrete and Alejandro Murat Hinojosa survived with minor injuries, but it would not establish the claim that 15 people were killed (initial reports cited 13)."
+        },
+        "raw": "{\n  \"evidence_ids\": [],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"No source was supplied. Based on prior knowledge of the 2018 Oaxaca helicopter crash, the cited source would likely establish that Navarrete and Alejandro Murat Hinojosa survived with minor injuries, but it would not establish the claim that 15 people were killed (initial reports cited 13).\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 216,
+          "completion_tokens": 13170,
+          "total_tokens": 13386,
+          "cost": 0.007478406,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.007478406,
+            "upstream_inference_prompt_cost": 1.1016e-05,
+            "upstream_inference_completions_cost": 0.00746739
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 13081,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795884510-YdWO9RwJuzryiurxU149",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 47.103,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

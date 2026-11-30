@@ -1,0 +1,143 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_L3_openrouter_dev349",
+    "condition": "J6_L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00932"
+  },
+  "cache_key_hash": "c33471e48b5f494d4ffc949d6d7eff5033b235d2d6855a6afbc79dd177ce8376",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        0,
+        9,
+        10,
+        12,
+        13
+      ],
+      "rationale": "Evidence [0][9][10] indicates a 2014 Variety item about Rihanna and a concept album for 'Home,' and [12] says she will create a concept album for the film. However, [12] says the film is out in theaters in November, not March 23, 2015, and [13] only says she will perform new songs in the film, not that she had a voice role. The evidence also uses future 'will create,' not that she had already created it. Thus some but not all components of the parent claim are supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [0, 9, 10, 12, 13],\n  \"rationale\": \"Evidence [0][9][10] indicates a 2014 Variety item about Rihanna and a concept album for 'Home,' and [12] says she will create a concept album for the film. However, [12] says the film is out in theaters in November, not March 23, 2015, and [13] only says she will perform new songs in the film, not that she had a voice role. The evidence also uses future 'will create,' not that she had already created it. Thus some but not all components of the parent claim are supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 766,
+      "completion_tokens": 1854,
+      "total_tokens": 2620,
+      "cost": 0.0009216288,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0009216288,
+        "upstream_inference_prompt_cost": 3.17088e-05,
+        "upstream_inference_completions_cost": 0.00088992
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1695,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795735364-MR7fgyEwcTDWeWlTXZI5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.616,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            0,
+            9,
+            10,
+            12,
+            13
+          ],
+          "rationale": "Evidence [0][9][10] indicates a 2014 Variety item about Rihanna and a concept album for 'Home,' and [12] says she will create a concept album for the film. However, [12] says the film is out in theaters in November, not March 23, 2015, and [13] only says she will perform new songs in the film, not that she had a voice role. The evidence also uses future 'will create,' not that she had already created it. Thus some but not all components of the parent claim are supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [0, 9, 10, 12, 13],\n  \"rationale\": \"Evidence [0][9][10] indicates a 2014 Variety item about Rihanna and a concept album for 'Home,' and [12] says she will create a concept album for the film. However, [12] says the film is out in theaters in November, not March 23, 2015, and [13] only says she will perform new songs in the film, not that she had a voice role. The evidence also uses future 'will create,' not that she had already created it. Thus some but not all components of the parent claim are supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 766,
+          "completion_tokens": 1854,
+          "total_tokens": 2620,
+          "cost": 0.0009216288,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 512,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0009216288,
+            "upstream_inference_prompt_cost": 3.17088e-05,
+            "upstream_inference_completions_cost": 0.00088992
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1695,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "River",
+        "endpoint_id": "gen-1795735364-MR7fgyEwcTDWeWlTXZI5",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 9.616,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    11,
+    12,
+    13,
+    9,
+    10,
+    0,
+    1,
+    14,
+    38,
+    39,
+    40
+  ]
+}

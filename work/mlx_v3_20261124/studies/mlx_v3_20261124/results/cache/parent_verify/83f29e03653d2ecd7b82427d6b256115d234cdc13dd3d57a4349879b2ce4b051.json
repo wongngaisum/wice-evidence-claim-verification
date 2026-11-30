@@ -1,0 +1,72 @@
+{
+  "cache_key_hash": "83f29e03653d2ecd7b82427d6b256115d234cdc13dd3d57a4349879b2ce4b051",
+  "cache_key": {
+    "experiment_id": "J5_openrouter_dev349",
+    "condition": "J5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02203"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        42,
+        45
+      ],
+      "rationale": "The parent claim combines several factual components. The child assessments show the debut date is only partially supported (the year 2018 is established, but the exact date August 4, 2018 is not), while the start, match result, 8 saves, and 2 goals allowed are not supported. Evidence [42] and [45] do not establish 8 saves or 2 goals allowed, and the shown result contradicts a 2-1 loss. Therefore, some but not all factual content in the parent claim is established."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [42, 45],\n  \"rationale\": \"The parent claim combines several factual components. The child assessments show the debut date is only partially supported (the year 2018 is established, but the exact date August 4, 2018 is not), while the start, match result, 8 saves, and 2 goals allowed are not supported. Evidence [42] and [45] do not establish 8 saves or 2 goals allowed, and the shown result contradicts a 2-1 loss. Therefore, some but not all factual content in the parent claim is established.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 529,
+      "completion_tokens": 4410,
+      "total_tokens": 4939,
+      "cost": 0.00316976,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00316976,
+        "upstream_inference_prompt_cost": 8.276e-05,
+        "upstream_inference_completions_cost": 0.003087
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4270,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795706630-Oe4rXFg7tS6AEUsvwZ1d",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 30.754,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    42,
+    45
+  ]
+}

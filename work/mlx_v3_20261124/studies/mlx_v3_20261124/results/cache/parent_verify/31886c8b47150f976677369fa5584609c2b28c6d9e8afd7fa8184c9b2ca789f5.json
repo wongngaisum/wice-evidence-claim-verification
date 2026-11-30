@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_citations_openrouter_dev349",
+    "condition": "J6_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02178"
+  },
+  "cache_key_hash": "31886c8b47150f976677369fa5584609c2b28c6d9e8afd7fa8184c9b2ca789f5",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        145,
+        146
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [145][146] establishes that they were towed all the way back to England, but it does not establish that the AA did the towing. Thus only part of the parent claim is supported by the supplied evidence."
+    },
+    "raw": "{\n  \"evidence_ids\": [145, 146],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [145][146] establishes that they were towed all the way back to England, but it does not establish that the AA did the towing. Thus only part of the parent claim is supported by the supplied evidence.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 407,
+      "completion_tokens": 1310,
+      "total_tokens": 1717,
+      "cost": 0.000906046,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000906046,
+        "upstream_inference_prompt_cost": 5.4546e-05,
+        "upstream_inference_completions_cost": 0.0008515
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1234,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733646-JrTW4tD9JEvnNzhINP7Y",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.799,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            145,
+            146
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [145][146] establishes that they were towed all the way back to England, but it does not establish that the AA did the towing. Thus only part of the parent claim is supported by the supplied evidence."
+        },
+        "raw": "{\n  \"evidence_ids\": [145, 146],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [145][146] establishes that they were towed all the way back to England, but it does not establish that the AA did the towing. Thus only part of the parent claim is supported by the supplied evidence.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 407,
+          "completion_tokens": 1310,
+          "total_tokens": 1717,
+          "cost": 0.000906046,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000906046,
+            "upstream_inference_prompt_cost": 5.4546e-05,
+            "upstream_inference_completions_cost": 0.0008515
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1234,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795733646-JrTW4tD9JEvnNzhINP7Y",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 4.799,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    145,
+    146
+  ]
+}

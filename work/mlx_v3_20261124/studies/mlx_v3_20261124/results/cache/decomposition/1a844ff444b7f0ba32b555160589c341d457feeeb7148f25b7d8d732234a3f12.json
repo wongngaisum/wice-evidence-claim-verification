@@ -1,0 +1,110 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02178"
+  },
+  "cache_key_hash": "1a844ff444b7f0ba32b555160589c341d457feeeb7148f25b7d8d732234a3f12",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "The JAMs (King Boy D and Rockman Rock)",
+        "entities_resolved": true,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "They were, by their own account, towed back to England by the AA.",
+        "text": "According to The JAMs' own account, The JAMs were towed back to England."
+      },
+      {
+        "context_anchor": "The JAMs (King Boy D and Rockman Rock)",
+        "entities_resolved": true,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "They were, by their own account, towed back to England by the AA.",
+        "text": "According to The JAMs' own account, the AA performed the towing back to England."
+      },
+      {
+        "context_anchor": "The JAMs (King Boy D and Rockman Rock)",
+        "entities_resolved": true,
+        "id": "sc3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "They were, by their own account, towed back to England by the AA.",
+        "text": "The JAMs themselves are the source of the account that they were towed back to England by the AA."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "The JAMs (King Boy D and Rockman Rock)",
+          "entities_resolved": true,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "They were, by their own account, towed back to England by the AA.",
+          "text": "According to The JAMs' own account, The JAMs were towed back to England."
+        },
+        {
+          "context_anchor": "The JAMs (King Boy D and Rockman Rock)",
+          "entities_resolved": true,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "They were, by their own account, towed back to England by the AA.",
+          "text": "According to The JAMs' own account, the AA performed the towing back to England."
+        },
+        {
+          "context_anchor": "The JAMs (King Boy D and Rockman Rock)",
+          "entities_resolved": true,
+          "id": "sc3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "They were, by their own account, towed back to England by the AA.",
+          "text": "The JAMs themselves are the source of the account that they were towed back to England by the AA."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"The JAMs (King Boy D and Rockman Rock)\",\n      \"entities_resolved\": true,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"They were, by their own account, towed back to England by the AA.\",\n      \"text\": \"According to The JAMs' own account, The JAMs were towed back to England.\"\n    },\n    {\n      \"context_anchor\": \"The JAMs (King Boy D and Rockman Rock)\",\n      \"entities_resolved\": true,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"They were, by their own account, towed back to England by the AA.\",\n      \"text\": \"According to The JAMs' own account, the AA performed the towing back to England.\"\n    },\n    {\n      \"context_anchor\": \"The JAMs (King Boy D and Rockman Rock)\",\n      \"entities_resolved\": true,\n      \"id\": \"sc3\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"They were, by their own account, towed back to England by the AA.\",\n      \"text\": \"The JAMs themselves are the source of the account that they were towed back to England by the AA.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 511,
+      "completion_tokens": 6368,
+      "total_tokens": 6879,
+      "cost": 0.00423629,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00423629,
+        "upstream_inference_prompt_cost": 9.709e-05,
+        "upstream_inference_completions_cost": 0.0041392
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6048,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795535807-nEEF6uO34mpbC3gmaERj",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 31.929,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04059"
+  },
+  "cache_key_hash": "8c2068e5a1644f3d537a89ad3f5723f147b98c97d463318c37a5fe3856a86d03",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "On October 6, 1995, the band released the studio version of the song to radio",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "On October 6, 1995, the band released the studio version of the song to radio",
+        "text": "On October 6, 1995, the band released the studio version of the song to radio."
+      },
+      {
+        "context_anchor": "the band released the studio version of the song to radio via satellite uplink",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "the band released the studio version of the song to radio via satellite uplink",
+        "text": "The band released the studio version of the song via satellite uplink."
+      },
+      {
+        "context_anchor": "the band released the studio version of the song to radio via satellite uplink to stem excessive spread of taped copies of the song",
+        "entities_resolved": false,
+        "id": "sc3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "the band released the studio version of the song to radio via satellite uplink to stem excessive spread of taped copies of the song",
+        "text": "The band released the studio version of the song to stem excessive spread of taped copies of the song."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "On October 6, 1995, the band released the studio version of the song to radio",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "On October 6, 1995, the band released the studio version of the song to radio",
+          "text": "On October 6, 1995, the band released the studio version of the song to radio."
+        },
+        {
+          "context_anchor": "the band released the studio version of the song to radio via satellite uplink",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "the band released the studio version of the song to radio via satellite uplink",
+          "text": "The band released the studio version of the song via satellite uplink."
+        },
+        {
+          "context_anchor": "the band released the studio version of the song to radio via satellite uplink to stem excessive spread of taped copies of the song",
+          "entities_resolved": false,
+          "id": "sc3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "the band released the studio version of the song to radio via satellite uplink to stem excessive spread of taped copies of the song",
+          "text": "The band released the studio version of the song to stem excessive spread of taped copies of the song."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"On October 6, 1995, the band released the studio version of the song to radio\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"On October 6, 1995, the band released the studio version of the song to radio\",\n      \"text\": \"On October 6, 1995, the band released the studio version of the song to radio.\"\n    },\n    {\n      \"context_anchor\": \"the band released the studio version of the song to radio via satellite uplink\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"the band released the studio version of the song to radio via satellite uplink\",\n      \"text\": \"The band released the studio version of the song via satellite uplink.\"\n    },\n    {\n      \"context_anchor\": \"the band released the studio version of the song to radio via satellite uplink to stem excessive spread of taped copies of the song\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc3\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"the band released the studio version of the song to radio via satellite uplink to stem excessive spread of taped copies of the song\",\n      \"text\": \"The band released the studio version of the song to stem excessive spread of taped copies of the song.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 124,
+      "completion_tokens": 10241,
+      "total_tokens": 10365,
+      "cost": 0.00668021,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00668021,
+        "upstream_inference_prompt_cost": 2.356e-05,
+        "upstream_inference_completions_cost": 0.00665665
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9876,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795588251-0xAlTkSKLHjCoHi7d3mQ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 63.231,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

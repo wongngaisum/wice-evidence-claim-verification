@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J8_parent_top5_openrouter_dev349",
+    "condition": "J8_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02115"
+  },
+  "cache_key_hash": "91a9e7b1c2db1f0ec1c858be1e86bac1ec7c0086a5f2d5925e2602dd32bc3221",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        30,
+        15
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence supports that there was a radiocarbon dating study and that the Predynastic period began in 3800-3700 BC. However, it does not establish that the study was from 2013 or Oxford University, nor does it explicitly establish that the study suggested a 'much later date'; [30] instead says the period lasted several centuries less than previously thought."
+    },
+    "raw": "{\"evidence_ids\": [30, 15], \"label\": \"partially_supported\", \"rationale\": \"The evidence supports that there was a radiocarbon dating study and that the Predynastic period began in 3800-3700 BC. However, it does not establish that the study was from 2013 or Oxford University, nor does it explicitly establish that the study suggested a 'much later date'; [30] instead says the period lasted several centuries less than previously thought.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 714,
+      "completion_tokens": 2039,
+      "total_tokens": 2753,
+      "cost": 0.001184079,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001184079,
+        "upstream_inference_prompt_cost": 2.7966e-05,
+        "upstream_inference_completions_cost": 0.001156113
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1937,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795734776-i2gKaG5uvJ5Yf6KY335G",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.33,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            30,
+            15
+          ],
+          "label": "partially_supported",
+          "rationale": "The evidence supports that there was a radiocarbon dating study and that the Predynastic period began in 3800-3700 BC. However, it does not establish that the study was from 2013 or Oxford University, nor does it explicitly establish that the study suggested a 'much later date'; [30] instead says the period lasted several centuries less than previously thought."
+        },
+        "raw": "{\"evidence_ids\": [30, 15], \"label\": \"partially_supported\", \"rationale\": \"The evidence supports that there was a radiocarbon dating study and that the Predynastic period began in 3800-3700 BC. However, it does not establish that the study was from 2013 or Oxford University, nor does it explicitly establish that the study suggested a 'much later date'; [30] instead says the period lasted several centuries less than previously thought.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 714,
+          "completion_tokens": 2039,
+          "total_tokens": 2753,
+          "cost": 0.001184079,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001184079,
+            "upstream_inference_prompt_cost": 2.7966e-05,
+            "upstream_inference_completions_cost": 0.001156113
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1937,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795734776-i2gKaG5uvJ5Yf6KY335G",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.33,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    30,
+    15,
+    10,
+    0,
+    29
+  ]
+}

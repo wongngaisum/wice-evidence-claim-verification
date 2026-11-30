@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02252"
+  },
+  "cache_key_hash": "13445bb841136959be3cf2d53dc9a662e9b11d13024e7259aa40040e5f81426d",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The expedition did find several new strains of extremophile microorganisms in the lake's waters.",
+        "source_span": "The expedition did find several new strains of extremophile microorganisms in the lake's waters",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "The several new strains of extremophile microorganisms in the lake's waters included a chemolithotroph.",
+        "source_span": "several new strains of extremophile microorganisms in the lake's waters, including a chemolithotroph",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "The chemolithotroph metabolises hydrogen.",
+        "source_span": "a chemolithotroph that metabolises hydrogen",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The expedition did find several new strains of extremophile microorganisms in the lake's waters.",
+          "source_span": "The expedition did find several new strains of extremophile microorganisms in the lake's waters",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "The several new strains of extremophile microorganisms in the lake's waters included a chemolithotroph.",
+          "source_span": "several new strains of extremophile microorganisms in the lake's waters, including a chemolithotroph",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "The chemolithotroph metabolises hydrogen.",
+          "source_span": "a chemolithotroph that metabolises hydrogen",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"The expedition did find several new strains of extremophile microorganisms in the lake's waters.\",\n      \"source_span\": \"The expedition did find several new strains of extremophile microorganisms in the lake's waters\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"The several new strains of extremophile microorganisms in the lake's waters included a chemolithotroph.\",\n      \"source_span\": \"several new strains of extremophile microorganisms in the lake's waters, including a chemolithotroph\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"The chemolithotroph metabolises hydrogen.\",\n      \"source_span\": \"a chemolithotroph that metabolises hydrogen\"\n    ,\n    \"entities_resolved\": true\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 115,
+      "completion_tokens": 10309,
+      "total_tokens": 10424,
+      "cost": 0.00496212,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00496212,
+        "upstream_inference_prompt_cost": 1.38e-05,
+        "upstream_inference_completions_cost": 0.00494832
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 10054,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795675700-JNRFfB3PnTKWDNbuSVd3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 50.115,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

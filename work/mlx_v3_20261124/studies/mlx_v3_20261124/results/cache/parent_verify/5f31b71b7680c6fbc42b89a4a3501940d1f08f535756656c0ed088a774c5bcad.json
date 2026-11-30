@@ -1,0 +1,100 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02692"
+  },
+  "cache_key_hash": "5f31b71b7680c6fbc42b89a4a3501940d1f08f535756656c0ed088a774c5bcad",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        20,
+        18
+      ],
+      "rationale": "Evidence [20] only places the first store in Montego Bay; [18] confirms a Starbucks licensing announcement. Neither mentions Doctor's Cave Beach or Caribbean Sea views.",
+      "audit": [
+        {
+          "component": "First store slated to open in Montego Bay",
+          "status": "supported",
+          "evidence_ids": [
+            20
+          ]
+        },
+        {
+          "component": "Starbucks licensing announcement",
+          "status": "supported",
+          "evidence_ids": [
+            18
+          ]
+        },
+        {
+          "component": "Located on shores of Doctor's Cave Beach",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Offering views of the Caribbean Sea",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [20, 18],\n  \"rationale\": \"Evidence [20] only places the first store in Montego Bay; [18] confirms a Starbucks licensing announcement. Neither mentions Doctor's Cave Beach or Caribbean Sea views.\",\n  \"audit\": [\n    {\n      \"component\": \"First store slated to open in Montego Bay\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [20]\n    },\n    {\n      \"component\": \"Starbucks licensing announcement\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [18]\n    },\n    {\n      \"component\": \"Located on shores of Doctor's Cave Beach\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"Offering views of the Caribbean Sea\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 455,
+      "completion_tokens": 2517,
+      "total_tokens": 2972,
+      "cost": 0.00126276,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00126276,
+        "upstream_inference_prompt_cost": 5.46e-05,
+        "upstream_inference_completions_cost": 0.00120816
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2315,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795533720-dWgswBlcd4ZvTtWSBHbb",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 19.81,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    20,
+    6,
+    18,
+    8,
+    11
+  ]
+}

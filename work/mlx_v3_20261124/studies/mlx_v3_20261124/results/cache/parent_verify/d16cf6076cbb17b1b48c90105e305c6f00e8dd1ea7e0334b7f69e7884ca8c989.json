@@ -1,0 +1,218 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_openrouter_dev349",
+    "condition": "J6",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01152"
+  },
+  "cache_key_hash": "d16cf6076cbb17b1b48c90105e305c6f00e8dd1ea7e0334b7f69e7884ca8c989",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        34,
+        36,
+        38,
+        42
+      ],
+      "rationale": "Evidence [34] and [36] establish that in the 1940s and 50s the Québec government was responsible for a significant number of healthy children being diagnosed as mentally incompetent and sent to psychiatric hospitals. Evidence [38] states the diagnoses were made quickly and for fiscal reasons, and [42] supports institutionalization for financial rather than medical purposes. However, the supplied evidence does not specify that the children were 'older' at the time; it only says 'children' and later refers to them as adults. Thus the claim is only partially supported.",
+      "audit": [
+        {
+          "component": "1940s and 50s Québec government responsibility",
+          "status": "supported",
+          "evidence_ids": [
+            34,
+            36
+          ]
+        },
+        {
+          "component": "significant number of healthy children diagnosed mentally incompetent and sent to psychiatric hospitals",
+          "status": "supported",
+          "evidence_ids": [
+            34,
+            36
+          ]
+        },
+        {
+          "component": "older children",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "superficial diagnoses",
+          "status": "partially_supported",
+          "evidence_ids": [
+            38
+          ]
+        },
+        {
+          "component": "fiscal reasons",
+          "status": "supported",
+          "evidence_ids": [
+            38,
+            42
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[34,36,38,42],\"rationale\":\"Evidence [34] and [36] establish that in the 1940s and 50s the Québec government was responsible for a significant number of healthy children being diagnosed as mentally incompetent and sent to psychiatric hospitals. Evidence [38] states the diagnoses were made quickly and for fiscal reasons, and [42] supports institutionalization for financial rather than medical purposes. However, the supplied evidence does not specify that the children were 'older' at the time; it only says 'children' and later refers to them as adults. Thus the claim is only partially supported.\",\"audit\":[{\"component\":\"1940s and 50s Québec government responsibility\",\"status\":\"supported\",\"evidence_ids\":[34,36]},{\"component\":\"significant number of healthy children diagnosed mentally incompetent and sent to psychiatric hospitals\",\"status\":\"supported\",\"evidence_ids\":[34,36]},{\"component\":\"older children\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"superficial diagnoses\",\"status\":\"partially_supported\",\"evidence_ids\":[38]},{\"component\":\"fiscal reasons\",\"status\":\"supported\",\"evidence_ids\":[38,42]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1830,
+      "completion_tokens": 2306,
+      "total_tokens": 4136,
+      "cost": 0.003203304,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 384,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003203304,
+        "upstream_inference_prompt_cost": 0.000436104,
+        "upstream_inference_completions_cost": 0.0027672
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2056,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795732240-hsJ2kn4tW7q4S4PaeVFP",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.16,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            34,
+            36,
+            38,
+            42
+          ],
+          "rationale": "Evidence [34] and [36] establish that in the 1940s and 50s the Québec government was responsible for a significant number of healthy children being diagnosed as mentally incompetent and sent to psychiatric hospitals. Evidence [38] states the diagnoses were made quickly and for fiscal reasons, and [42] supports institutionalization for financial rather than medical purposes. However, the supplied evidence does not specify that the children were 'older' at the time; it only says 'children' and later refers to them as adults. Thus the claim is only partially supported.",
+          "audit": [
+            {
+              "component": "1940s and 50s Québec government responsibility",
+              "status": "supported",
+              "evidence_ids": [
+                34,
+                36
+              ]
+            },
+            {
+              "component": "significant number of healthy children diagnosed mentally incompetent and sent to psychiatric hospitals",
+              "status": "supported",
+              "evidence_ids": [
+                34,
+                36
+              ]
+            },
+            {
+              "component": "older children",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "superficial diagnoses",
+              "status": "partially_supported",
+              "evidence_ids": [
+                38
+              ]
+            },
+            {
+              "component": "fiscal reasons",
+              "status": "supported",
+              "evidence_ids": [
+                38,
+                42
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[34,36,38,42],\"rationale\":\"Evidence [34] and [36] establish that in the 1940s and 50s the Québec government was responsible for a significant number of healthy children being diagnosed as mentally incompetent and sent to psychiatric hospitals. Evidence [38] states the diagnoses were made quickly and for fiscal reasons, and [42] supports institutionalization for financial rather than medical purposes. However, the supplied evidence does not specify that the children were 'older' at the time; it only says 'children' and later refers to them as adults. Thus the claim is only partially supported.\",\"audit\":[{\"component\":\"1940s and 50s Québec government responsibility\",\"status\":\"supported\",\"evidence_ids\":[34,36]},{\"component\":\"significant number of healthy children diagnosed mentally incompetent and sent to psychiatric hospitals\",\"status\":\"supported\",\"evidence_ids\":[34,36]},{\"component\":\"older children\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"superficial diagnoses\",\"status\":\"partially_supported\",\"evidence_ids\":[38]},{\"component\":\"fiscal reasons\",\"status\":\"supported\",\"evidence_ids\":[38,42]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 1830,
+          "completion_tokens": 2306,
+          "total_tokens": 4136,
+          "cost": 0.003203304,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 384,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.003203304,
+            "upstream_inference_prompt_cost": 0.000436104,
+            "upstream_inference_completions_cost": 0.0027672
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2056,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Parasail",
+        "endpoint_id": "gen-1795732240-hsJ2kn4tW7q4S4PaeVFP",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 7.16,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    21,
+    34,
+    36,
+    37,
+    38,
+    40,
+    42,
+    43,
+    49,
+    50,
+    53,
+    61
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev00287"
+  },
+  "cache_key_hash": "4e482303c3d704e5e32190f27c3817fd37ac6e381c41c132a0b4d4aa29afc5e4",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        51,
+        53,
+        331,
+        336
+      ],
+      "rationale": "The parent claim states that both tobacco and alcohol are not allowed. The child assessment for tobacco ('Tobacco is not allowed') is labeled as partially_supported because evidence [53] supports prohibition for New Order Amish, but evidence [51][331][336] indicates that some Amish groups grow or use tobacco, meaning the prohibition is not universal. The child assessment for alcohol ('Alcohol is not allowed') is labeled as supported, as evidence states New Order Amish prohibit or are against alcohol. Since the parent claim requires both components to be fully supported and tobacco is only partially supported, the parent claim is partially_supported.",
+      "audit": [
+        {
+          "component": "Tobacco is not allowed",
+          "status": "partially_supported",
+          "evidence_ids": [
+            51,
+            53,
+            331,
+            336
+          ]
+        },
+        {
+          "component": "Alcohol is not allowed",
+          "status": "supported",
+          "evidence_ids": [
+            53
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [51, 53, 331, 336], \"rationale\": \"The parent claim states that both tobacco and alcohol are not allowed. The child assessment for tobacco ('Tobacco is not allowed') is labeled as partially_supported because evidence [53] supports prohibition for New Order Amish, but evidence [51][331][336] indicates that some Amish groups grow or use tobacco, meaning the prohibition is not universal. The child assessment for alcohol ('Alcohol is not allowed') is labeled as supported, as evidence states New Order Amish prohibit or are against alcohol. Since the parent claim requires both components to be fully supported and tobacco is only partially supported, the parent claim is partially_supported.\", \"audit\": [{\"component\": \"Tobacco is not allowed\", \"status\": \"partially_supported\", \"evidence_ids\": [51, 53, 331, 336]}, {\"component\": \"Alcohol is not allowed\", \"status\": \"supported\", \"evidence_ids\": [53]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 349,
+      "completion_tokens": 246,
+      "total_tokens": 595,
+      "cost": 0.000195591,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000195591,
+        "upstream_inference_prompt_cost": 3.3231e-05,
+        "upstream_inference_completions_cost": 0.00016236
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738085-JuXGYraOiXn8ZCVMw0bb",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.41,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            51,
+            53,
+            331,
+            336
+          ],
+          "rationale": "The parent claim states that both tobacco and alcohol are not allowed. The child assessment for tobacco ('Tobacco is not allowed') is labeled as partially_supported because evidence [53] supports prohibition for New Order Amish, but evidence [51][331][336] indicates that some Amish groups grow or use tobacco, meaning the prohibition is not universal. The child assessment for alcohol ('Alcohol is not allowed') is labeled as supported, as evidence states New Order Amish prohibit or are against alcohol. Since the parent claim requires both components to be fully supported and tobacco is only partially supported, the parent claim is partially_supported.",
+          "audit": [
+            {
+              "component": "Tobacco is not allowed",
+              "status": "partially_supported",
+              "evidence_ids": [
+                51,
+                53,
+                331,
+                336
+              ]
+            },
+            {
+              "component": "Alcohol is not allowed",
+              "status": "supported",
+              "evidence_ids": [
+                53
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [51, 53, 331, 336], \"rationale\": \"The parent claim states that both tobacco and alcohol are not allowed. The child assessment for tobacco ('Tobacco is not allowed') is labeled as partially_supported because evidence [53] supports prohibition for New Order Amish, but evidence [51][331][336] indicates that some Amish groups grow or use tobacco, meaning the prohibition is not universal. The child assessment for alcohol ('Alcohol is not allowed') is labeled as supported, as evidence states New Order Amish prohibit or are against alcohol. Since the parent claim requires both components to be fully supported and tobacco is only partially supported, the parent claim is partially_supported.\", \"audit\": [{\"component\": \"Tobacco is not allowed\", \"status\": \"partially_supported\", \"evidence_ids\": [51, 53, 331, 336]}, {\"component\": \"Alcohol is not allowed\", \"status\": \"supported\", \"evidence_ids\": [53]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 349,
+          "completion_tokens": 246,
+          "total_tokens": 595,
+          "cost": 0.000195591,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000195591,
+            "upstream_inference_prompt_cost": 3.3231e-05,
+            "upstream_inference_completions_cost": 0.00016236
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738085-JuXGYraOiXn8ZCVMw0bb",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.41,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    51,
+    53,
+    331,
+    336
+  ]
+}

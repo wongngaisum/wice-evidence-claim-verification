@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03528"
+  },
+  "cache_key_hash": "98ca2b9aa741b6c5717cd00466259adb520617b361c10e3f1d652b46ffb7c4e8",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Season 1 was released on Netflix streaming service.",
+        "source_span": "Season 1 was released on Netflix streaming service",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "Season 1 was released in 2013.",
+        "source_span": "Season 1 was released on Netflix streaming service in 2013",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Season 1 was released on Netflix streaming service.",
+          "source_span": "Season 1 was released on Netflix streaming service",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "Season 1 was released in 2013.",
+          "source_span": "Season 1 was released on Netflix streaming service in 2013",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"Season 1 was released on Netflix streaming service.\",\n      \"source_span\": \"Season 1 was released on Netflix streaming service\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"Season 1 was released in 2013.\",\n      \"source_span\": \"Season 1 was released on Netflix streaming service in 2013\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 102,
+      "completion_tokens": 4299,
+      "total_tokens": 4401,
+      "cost": 0.00216174,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00216174,
+        "upstream_inference_prompt_cost": 1.224e-05,
+        "upstream_inference_completions_cost": 0.0021495
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4361,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795682187-bHLBD4Mr6MybZeWN0Dd4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 32.182,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

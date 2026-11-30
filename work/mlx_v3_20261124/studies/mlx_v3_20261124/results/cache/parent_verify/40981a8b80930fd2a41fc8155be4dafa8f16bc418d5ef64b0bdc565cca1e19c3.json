@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_qwen_openrouter_dev349",
+    "condition": "J5_judge_qwen",
+    "model": "qwen/qwen3.8-flash",
+    "parent_id": "dev04076"
+  },
+  "cache_key_hash": "40981a8b80930fd2a41fc8155be4dafa8f16bc418d5ef64b0bdc565cca1e19c3",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        120,
+        135
+      ],
+      "rationale": "The decomposition preserves the original claim’s two factual components—2015 second-place ranking and $9 million earnings—and the child labels are justified by the shown evidence. Evidence [135] supports a second-place ranking only relative to 'last year,' not specifically 2015, and evidence [120] gives $9.2 million rather than $9 million and does not establish 2015 earnings. Because the retrieved evidence fails to establish the parent claim’s required temporal and exact monetary details, the parent label is not_supported."
+    },
+    "raw": "{\n  \"label\": \"not_supported\",\n  \"evidence_ids\": [120, 135],\n  \"rationale\": \"The decomposition preserves the original claim’s two factual components—2015 second-place ranking and $9 million earnings—and the child labels are justified by the shown evidence. Evidence [135] supports a second-place ranking only relative to 'last year,' not specifically 2015, and evidence [120] gives $9.2 million rather than $9 million and does not establish 2015 earnings. Because the retrieved evidence fails to establish the parent claim’s required temporal and exact monetary details, the parent label is not_supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 431,
+      "completion_tokens": 374,
+      "total_tokens": 805,
+      "cost": 0.00024043,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00024043,
+        "upstream_inference_prompt_cost": 6.465e-05,
+        "upstream_inference_completions_cost": 0.00017578
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 221,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Alibaba",
+    "endpoint_id": "gen-1795737972-FDuTKRwgkTk3Q6K5OgXU",
+    "model": "qwen/qwen3.8-flash",
+    "latency_s": 4.445,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            120,
+            135
+          ],
+          "rationale": "The decomposition preserves the original claim’s two factual components—2015 second-place ranking and $9 million earnings—and the child labels are justified by the shown evidence. Evidence [135] supports a second-place ranking only relative to 'last year,' not specifically 2015, and evidence [120] gives $9.2 million rather than $9 million and does not establish 2015 earnings. Because the retrieved evidence fails to establish the parent claim’s required temporal and exact monetary details, the parent label is not_supported."
+        },
+        "raw": "{\n  \"label\": \"not_supported\",\n  \"evidence_ids\": [120, 135],\n  \"rationale\": \"The decomposition preserves the original claim’s two factual components—2015 second-place ranking and $9 million earnings—and the child labels are justified by the shown evidence. Evidence [135] supports a second-place ranking only relative to 'last year,' not specifically 2015, and evidence [120] gives $9.2 million rather than $9 million and does not establish 2015 earnings. Because the retrieved evidence fails to establish the parent claim’s required temporal and exact monetary details, the parent label is not_supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 431,
+          "completion_tokens": 374,
+          "total_tokens": 805,
+          "cost": 0.00024043,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00024043,
+            "upstream_inference_prompt_cost": 6.465e-05,
+            "upstream_inference_completions_cost": 0.00017578
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 221,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Alibaba",
+        "endpoint_id": "gen-1795737972-FDuTKRwgkTk3Q6K5OgXU",
+        "model": "qwen/qwen3.8-flash",
+        "latency_s": 4.445,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    120,
+    135
+  ]
+}

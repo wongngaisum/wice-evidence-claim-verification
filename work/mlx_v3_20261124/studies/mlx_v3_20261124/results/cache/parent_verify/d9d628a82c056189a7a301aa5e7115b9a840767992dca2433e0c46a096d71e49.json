@@ -1,0 +1,135 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_openrouter_dev349",
+    "condition": "J6",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02178"
+  },
+  "cache_key_hash": "d9d628a82c056189a7a301aa5e7115b9a840767992dca2433e0c46a096d71e49",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        145,
+        146,
+        147
+      ],
+      "rationale": "Evidence [145][146] establishes that they were towed all the way back to England in their own first-person account, but [147] only shows they had just joined the AA the day before. No cited evidence establishes that the AA itself towed them back to England, so only part of the parent claim is supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[145,146,147],\"rationale\":\"Evidence [145][146] establishes that they were towed all the way back to England in their own first-person account, but [147] only shows they had just joined the AA the day before. No cited evidence establishes that the AA itself towed them back to England, so only part of the parent claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 507,
+      "completion_tokens": 1343,
+      "total_tokens": 1850,
+      "cost": 0.000858021,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000858021,
+        "upstream_inference_prompt_cost": 5.2221e-05,
+        "upstream_inference_completions_cost": 0.0008058
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1254,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795732296-LPc8IR4giZu2kJAji38F",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.763,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            145,
+            146,
+            147
+          ],
+          "rationale": "Evidence [145][146] establishes that they were towed all the way back to England in their own first-person account, but [147] only shows they had just joined the AA the day before. No cited evidence establishes that the AA itself towed them back to England, so only part of the parent claim is supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[145,146,147],\"rationale\":\"Evidence [145][146] establishes that they were towed all the way back to England in their own first-person account, but [147] only shows they had just joined the AA the day before. No cited evidence establishes that the AA itself towed them back to England, so only part of the parent claim is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 507,
+          "completion_tokens": 1343,
+          "total_tokens": 1850,
+          "cost": 0.000858021,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000858021,
+            "upstream_inference_prompt_cost": 5.2221e-05,
+            "upstream_inference_completions_cost": 0.0008058
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1254,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795732296-LPc8IR4giZu2kJAji38F",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 7.763,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    55,
+    75,
+    77,
+    81,
+    145,
+    146,
+    147
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00771"
+  },
+  "cache_key_hash": "bcfa7469c3ea39a9cac991cba22da2b5edf6263d317d3c54e587a9dc57082e03",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        70
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [70] supports that Powell had a libel action against the Sunday Times and dropped it while keeping an identity secret, but it does not establish that the Sunday Times branded his speeches \"racialist,\" that letters he quoted were required, or that the writer refused to waive anonymity."
+    },
+    "raw": "{\"evidence_ids\": [70], \"label\": \"partially_supported\", \"rationale\": \"Evidence [70] supports that Powell had a libel action against the Sunday Times and dropped it while keeping an identity secret, but it does not establish that the Sunday Times branded his speeches \\\"racialist,\\\" that letters he quoted were required, or that the writer refused to waive anonymity.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 714,
+      "completion_tokens": 871,
+      "total_tokens": 1585,
+      "cost": 0.000513375,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000513375,
+        "upstream_inference_prompt_cost": 1.9518e-05,
+        "upstream_inference_completions_cost": 0.000493857
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 789,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795528055-FD6RgwDJixiLPLymdzz5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.366,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    70,
+    20,
+    29,
+    54,
+    52
+  ]
+}

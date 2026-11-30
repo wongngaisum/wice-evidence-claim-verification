@@ -1,0 +1,116 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03706"
+  },
+  "cache_key_hash": "c5f8d12509ab841e3f9a3bec89e256b5f4ca1f9c4ca9bfd84590bfc2467078d8",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "sc1",
+        "text": "Rare Beasts (film) had its world premiere.",
+        "source_span": "It will have its world premiere",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "CLAIM_TITLE: Rare Beasts (film)"
+      },
+      {
+        "id": "sc2",
+        "text": "The world premiere of Rare Beasts (film) took place at the Venice Film Festival.",
+        "source_span": "at the Venice Film Festival",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "CLAIM_TITLE: Rare Beasts (film)"
+      },
+      {
+        "id": "sc3",
+        "text": "The world premiere of Rare Beasts (film) took place in August 2019.",
+        "source_span": "in August 2019",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "CLAIM_TITLE: Rare Beasts (film)"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "sc1",
+          "text": "Rare Beasts (film) had its world premiere.",
+          "source_span": "It will have its world premiere",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "CLAIM_TITLE: Rare Beasts (film)"
+        },
+        {
+          "id": "sc2",
+          "text": "The world premiere of Rare Beasts (film) took place at the Venice Film Festival.",
+          "source_span": "at the Venice Film Festival",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "CLAIM_TITLE: Rare Beasts (film)"
+        },
+        {
+          "id": "sc3",
+          "text": "The world premiere of Rare Beasts (film) took place in August 2019.",
+          "source_span": "in August 2019",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "CLAIM_TITLE: Rare Beasts (film)"
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"sc1\", \"text\": \"Rare Beasts (film) had its world premiere.\", \"source_span\": \"It will have its world premiere\", \"entities_resolved\": true, \"logical_relation\": \"SINGLE\", \"unresolved_reference\": false, \"context_anchor\": \"CLAIM_TITLE: Rare Beasts (film)\" }, { \"id\": \"sc2\", \"text\": \"The world premiere of Rare Beasts (film) took place at the Venice Film Festival.\", \"source_span\": \"at the Venice Film Festival\", \"entities_resolved\": true, \"logical_relation\": \"SINGLE\", \"unresolved_reference\": false, \"context_anchor\": \"CLAIM_TITLE: Rare Beasts (film)\" }, { \"id\": \"sc3\", \"text\": \"The world premiere of Rare Beasts (film) took place in August 2019.\", \"source_span\": \"in August 2019\", \"entities_resolved\": true, \"logical_relation\": \"SINGLE\", \"unresolved_reference\": false, \"context_anchor\": \"CLAIM_TITLE: Rare Beasts (film)\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 134,
+      "completion_tokens": 4023,
+      "total_tokens": 4157,
+      "cost": 0.0028429,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0028429,
+        "upstream_inference_prompt_cost": 2.68e-05,
+        "upstream_inference_completions_cost": 0.0028161
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3755,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795625825-F6lsTtbjBjzTPX4fk0aA",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 583.365,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

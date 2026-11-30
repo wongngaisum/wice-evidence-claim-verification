@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00405"
+  },
+  "cache_key_hash": "c2e80712dd5b9143d9216c4452e3dfbb6e78899b54bb6f427b0c8419a81d083e",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        26,
+        74
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence 26 establishes that Swift had collaborated with Max Martin and Shellback on three songs for Red. Evidence 74 only supplies the February 2014 date. Neither evidence establishes that Swift announced in February 2014 that she was working again with Max Martin and Shellback, so only part of the parent claim is supported."
+    },
+    "raw": "{\"evidence_ids\": [26, 74], \"label\": \"partially_supported\", \"rationale\": \"Evidence 26 establishes that Swift had collaborated with Max Martin and Shellback on three songs for Red. Evidence 74 only supplies the February 2014 date. Neither evidence establishes that Swift announced in February 2014 that she was working again with Max Martin and Shellback, so only part of the parent claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 571,
+      "completion_tokens": 806,
+      "total_tokens": 1377,
+      "cost": 0.000481899,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000481899,
+        "upstream_inference_prompt_cost": 2.4897e-05,
+        "upstream_inference_completions_cost": 0.000457002
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 715,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733244-PJyY84vxuoGz4gPV1xty",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.21,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            26,
+            74
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence 26 establishes that Swift had collaborated with Max Martin and Shellback on three songs for Red. Evidence 74 only supplies the February 2014 date. Neither evidence establishes that Swift announced in February 2014 that she was working again with Max Martin and Shellback, so only part of the parent claim is supported."
+        },
+        "raw": "{\"evidence_ids\": [26, 74], \"label\": \"partially_supported\", \"rationale\": \"Evidence 26 establishes that Swift had collaborated with Max Martin and Shellback on three songs for Red. Evidence 74 only supplies the February 2014 date. Neither evidence establishes that Swift announced in February 2014 that she was working again with Max Martin and Shellback, so only part of the parent claim is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 571,
+          "completion_tokens": 806,
+          "total_tokens": 1377,
+          "cost": 0.000481899,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000481899,
+            "upstream_inference_prompt_cost": 2.4897e-05,
+            "upstream_inference_completions_cost": 0.000457002
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 715,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795733244-PJyY84vxuoGz4gPV1xty",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.21,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    26,
+    74
+  ]
+}

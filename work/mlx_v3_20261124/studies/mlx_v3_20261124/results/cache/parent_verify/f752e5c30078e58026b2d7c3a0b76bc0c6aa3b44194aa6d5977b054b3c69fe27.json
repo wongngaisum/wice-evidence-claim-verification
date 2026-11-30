@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_confirmation200",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train13952"
+  },
+  "cache_key_hash": "f752e5c30078e58026b2d7c3a0b76bc0c6aa3b44194aa6d5977b054b3c69fe27",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        4,
+        10,
+        11
+      ],
+      "rationale": "The evidence supports the dispute, blackout, more than 120 stations in 97 markets, and July 3 timing, but it does not establish DirecTV Now as a platform affected."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[4,10,11],\"rationale\":\"The evidence supports the dispute, blackout, more than 120 stations in 97 markets, and July 3 timing, but it does not establish DirecTV Now as a platform affected.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 654,
+      "completion_tokens": 1157,
+      "total_tokens": 1811,
+      "cost": 0.000725495,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 227,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000725495,
+        "upstream_inference_prompt_cost": 3.1295e-05,
+        "upstream_inference_completions_cost": 0.0006942
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1096,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "OpenInference",
+    "endpoint_id": "gen-1795857898-HGVumSmHgIa7SAioS8dV",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.445,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            4,
+            10,
+            11
+          ],
+          "rationale": "The evidence supports the dispute, blackout, more than 120 stations in 97 markets, and July 3 timing, but it does not establish DirecTV Now as a platform affected."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[4,10,11],\"rationale\":\"The evidence supports the dispute, blackout, more than 120 stations in 97 markets, and July 3 timing, but it does not establish DirecTV Now as a platform affected.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 654,
+          "completion_tokens": 1157,
+          "total_tokens": 1811,
+          "cost": 0.000725495,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 227,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000725495,
+            "upstream_inference_prompt_cost": 3.1295e-05,
+            "upstream_inference_completions_cost": 0.0006942
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1096,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "OpenInference",
+        "endpoint_id": "gen-1795857898-HGVumSmHgIa7SAioS8dV",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.445,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    4,
+    11,
+    0,
+    10,
+    12
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04093"
+  },
+  "cache_key_hash": "4a42f848a28b101103634ea3b547d791b568a8d0f89ea75b518508c0cb518f91",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "S1",
+        "text": "A second student accused David Daniels of sexual assault.",
+        "source_span": "A second student accused Daniels of sexual assault",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "Daniels -> David Daniels (from claim title); 'second student' is defined relative to the student who made the August 2018 allegations in the context."
+      },
+      {
+        "id": "S2",
+        "text": "The second student brought civil lawsuits against both David Daniels and the University of Michigan in October 2018.",
+        "source_span": "and brought civil lawsuits against both Daniels and the University of Michigan, in October 2018",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "Daniels -> David Daniels; 'the University of Michigan' is kept as named in the claim, not narrowed to the School of Music, Theatre & Dance; 'in October 2018' is attached to the lawsuit filing."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "S1",
+          "text": "A second student accused David Daniels of sexual assault.",
+          "source_span": "A second student accused Daniels of sexual assault",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "Daniels -> David Daniels (from claim title); 'second student' is defined relative to the student who made the August 2018 allegations in the context."
+        },
+        {
+          "id": "S2",
+          "text": "The second student brought civil lawsuits against both David Daniels and the University of Michigan in October 2018.",
+          "source_span": "and brought civil lawsuits against both Daniels and the University of Michigan, in October 2018",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "Daniels -> David Daniels; 'the University of Michigan' is kept as named in the claim, not narrowed to the School of Music, Theatre & Dance; 'in October 2018' is attached to the lawsuit filing."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"S1\",\n      \"text\": \"A second student accused David Daniels of sexual assault.\",\n      \"source_span\": \"A second student accused Daniels of sexual assault\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": false,\n      \"context_anchor\": \"Daniels -> David Daniels (from claim title); 'second student' is defined relative to the student who made the August 2018 allegations in the context.\"\n    },\n    {\n      \"id\": \"S2\",\n      \"text\": \"The second student brought civil lawsuits against both David Daniels and the University of Michigan in October 2018.\",\n      \"source_span\": \"and brought civil lawsuits against both Daniels and the University of Michigan, in October 2018\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": false,\n      \"context_anchor\": \"Daniels -> David Daniels; 'the University of Michigan' is kept as named in the claim, not narrowed to the School of Music, Theatre & Dance; 'in October 2018' is attached to the lawsuit filing.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 197,
+      "completion_tokens": 6563,
+      "total_tokens": 6760,
+      "cost": 0.00330514,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00330514,
+        "upstream_inference_prompt_cost": 2.364e-05,
+        "upstream_inference_completions_cost": 0.0032815
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7558,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795665145-wU4IPjdHxHiGUzvV0G6z",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 34.89,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

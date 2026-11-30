@@ -1,0 +1,129 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_confirmation200",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train38235"
+  },
+  "cache_key_hash": "860e4d8e28960d51a0c2aab7137537e2056e0385797fcc2155130d7ddd1cbae0",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        24
+      ],
+      "rationale": "[24] establishes a 10-episode order for Narcos, but the shown evidence does not establish the Season 1 designation, the August 28, 2015 air date, or Netflix exclusivity."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [24] , \"rationale\": \"[24] establishes a 10-episode order for Narcos, but the shown evidence does not establish the Season 1 designation, the August 28, 2015 air date, or Netflix exclusivity.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 333,
+      "completion_tokens": 994,
+      "total_tokens": 1327,
+      "cost": 0.000630699,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000630699,
+        "upstream_inference_prompt_cost": 3.4299e-05,
+        "upstream_inference_completions_cost": 0.0005964
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 926,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795858034-r74P4itEiyuuAICMxSjK",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.942,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            24
+          ],
+          "rationale": "[24] establishes a 10-episode order for Narcos, but the shown evidence does not establish the Season 1 designation, the August 28, 2015 air date, or Netflix exclusivity."
+        },
+        "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [24] , \"rationale\": \"[24] establishes a 10-episode order for Narcos, but the shown evidence does not establish the Season 1 designation, the August 28, 2015 air date, or Netflix exclusivity.\" }",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 333,
+          "completion_tokens": 994,
+          "total_tokens": 1327,
+          "cost": 0.000630699,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000630699,
+            "upstream_inference_prompt_cost": 3.4299e-05,
+            "upstream_inference_completions_cost": 0.0005964
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 926,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795858034-r74P4itEiyuuAICMxSjK",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.942,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    18,
+    0,
+    35,
+    24,
+    23
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04117"
+  },
+  "cache_key_hash": "d59b713064bef025222e150d6d713444726558d74ba4a63f569c8eb604ea82ba",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        90,
+        18
+      ],
+      "rationale": "Evidence establishes a December departure and Saudi Arabian national team advisor role, but no evidence describes the post as financially lucrative.",
+      "audit": [
+        {
+          "component": "He stepped down/left in December",
+          "status": "supported",
+          "evidence_ids": [
+            90,
+            18
+          ]
+        },
+        {
+          "component": "He took up advisor post with Saudi Arabia national football team",
+          "status": "supported",
+          "evidence_ids": [
+            90,
+            18
+          ]
+        },
+        {
+          "component": "The post was financially lucrative",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [90, 18],\n  \"rationale\": \"Evidence establishes a December departure and Saudi Arabian national team advisor role, but no evidence describes the post as financially lucrative.\",\n  \"audit\": [\n    {\n      \"component\": \"He stepped down/left in December\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [90, 18]\n    },\n    {\n      \"component\": \"He took up advisor post with Saudi Arabia national football team\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [90, 18]\n    },\n    {\n      \"component\": \"The post was financially lucrative\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 405,
+      "completion_tokens": 924,
+      "total_tokens": 1329,
+      "cost": 0.000596115,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000596115,
+        "upstream_inference_prompt_cost": 4.1715e-05,
+        "upstream_inference_completions_cost": 0.0005544
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 758,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795535525-9WhEQBppNJpc14kvCArn",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.782,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    90,
+    18,
+    19,
+    59,
+    91
+  ]
+}

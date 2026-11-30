@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J7_openrouter_dev349",
+    "condition": "J7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01275"
+  },
+  "cache_key_hash": "5561baaa6c3c8156f1d3f5f441556e0df79c548daa0d050af2c8281b50713270",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        8,
+        26,
+        23
+      ],
+      "label": "partially_supported",
+      "rationale": "The child subclaim omits the parent's 'three weeks before election day' component. Evidence [8] supports only that Bender welcomed a baby girl one month before an election, not that it was three weeks before election day, in October 2013, or explicitly her second daughter. Evidence [26] and [23] support a first daughter, Alice, around March 2011, not the second-daughter or October 2013 details. Thus some birth/daughter content is supported, but key parent components remain unestablished."
+    },
+    "raw": "{\"evidence_ids\": [8, 26, 23], \"label\": \"partially_supported\", \"rationale\": \"The child subclaim omits the parent's 'three weeks before election day' component. Evidence [8] supports only that Bender welcomed a baby girl one month before an election, not that it was three weeks before election day, in October 2013, or explicitly her second daughter. Evidence [26] and [23] support a first daughter, Alice, around March 2011, not the second-daughter or October 2013 details. Thus some birth/daughter content is supported, but key parent components remain unestablished.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 377,
+      "completion_tokens": 2554,
+      "total_tokens": 2931,
+      "cost": 0.001708946,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001708946,
+        "upstream_inference_prompt_cost": 4.8846e-05,
+        "upstream_inference_completions_cost": 0.0016601
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2416,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795732903-0FMftOSuizIBJdjYouoa",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.273,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            8,
+            26,
+            23
+          ],
+          "label": "partially_supported",
+          "rationale": "The child subclaim omits the parent's 'three weeks before election day' component. Evidence [8] supports only that Bender welcomed a baby girl one month before an election, not that it was three weeks before election day, in October 2013, or explicitly her second daughter. Evidence [26] and [23] support a first daughter, Alice, around March 2011, not the second-daughter or October 2013 details. Thus some birth/daughter content is supported, but key parent components remain unestablished."
+        },
+        "raw": "{\"evidence_ids\": [8, 26, 23], \"label\": \"partially_supported\", \"rationale\": \"The child subclaim omits the parent's 'three weeks before election day' component. Evidence [8] supports only that Bender welcomed a baby girl one month before an election, not that it was three weeks before election day, in October 2013, or explicitly her second daughter. Evidence [26] and [23] support a first daughter, Alice, around March 2011, not the second-daughter or October 2013 details. Thus some birth/daughter content is supported, but key parent components remain unestablished.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 377,
+          "completion_tokens": 2554,
+          "total_tokens": 2931,
+          "cost": 0.001708946,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001708946,
+            "upstream_inference_prompt_cost": 4.8846e-05,
+            "upstream_inference_completions_cost": 0.0016601
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2416,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795732903-0FMftOSuizIBJdjYouoa",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 10.273,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    8,
+    23,
+    26
+  ]
+}

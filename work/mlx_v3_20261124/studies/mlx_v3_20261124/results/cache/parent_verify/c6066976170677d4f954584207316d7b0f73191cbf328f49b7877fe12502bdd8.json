@@ -1,0 +1,110 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04093"
+  },
+  "cache_key_hash": "c6066976170677d4f954584207316d7b0f73191cbf328f49b7877fe12502bdd8",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "A second student accused Daniels of sexual assault",
+          "evidence_ids": [
+            10
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "The student sued both Daniels and the University of Michigan",
+          "evidence_ids": [
+            10
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "The events occurred in October",
+          "evidence_ids": [
+            10
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "The events occurred in 2018",
+          "evidence_ids": [
+            10
+          ],
+          "status": "not_supported"
+        },
+        {
+          "component": "The student brought multiple civil lawsuits",
+          "evidence_ids": [
+            10
+          ],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        10
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence 10 supports a second student suing Daniels and the University of Michigan over an alleged assault in October, but does not confirm 2018 or multiple lawsuits."
+    },
+    "raw": "{\"audit\":[{\"component\":\"A second student accused Daniels of sexual assault\",\"evidence_ids\":[10],\"status\":\"supported\"},{\"component\":\"The student sued both Daniels and the University of Michigan\",\"evidence_ids\":[10],\"status\":\"supported\"},{\"component\":\"The events occurred in October\",\"evidence_ids\":[10],\"status\":\"supported\"},{\"component\":\"The events occurred in 2018\",\"evidence_ids\":[10],\"status\":\"not_supported\"},{\"component\":\"The student brought multiple civil lawsuits\",\"evidence_ids\":[10],\"status\":\"not_supported\"}],\"evidence_ids\":[10],\"label\":\"partially_supported\",\"rationale\":\"Evidence 10 supports a second student suing Daniels and the University of Michigan over an alleged assault in October, but does not confirm 2018 or multiple lawsuits.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1045,
+      "completion_tokens": 1345,
+      "total_tokens": 2390,
+      "cost": 0.000287588652,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000287588652,
+        "upstream_inference_prompt_cost": 1.4822652e-05,
+        "upstream_inference_completions_cost": 0.000272766
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1185,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Baidu",
+    "endpoint_id": "gen-1795539208-W58y3YHelUfXU6VzB6fu",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.605,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    10,
+    15,
+    9,
+    11,
+    8
+  ]
+}

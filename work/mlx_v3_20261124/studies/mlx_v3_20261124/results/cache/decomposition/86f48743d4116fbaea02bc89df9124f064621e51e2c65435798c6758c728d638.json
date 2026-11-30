@@ -1,0 +1,79 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train27832"
+  },
+  "cache_key_hash": "86f48743d4116fbaea02bc89df9124f064621e51e2c65435798c6758c728d638",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "As Minister she has been in charge of the World War 100 celebrations.",
+        "source_span": "As Minister she has been in charge of the World War 100 celebrations",
+        "entities_resolved": false,
+        "logical_relation": "CONDITIONAL",
+        "context_anchor": "As Minister"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "As Minister she has been in charge of the World War 100 celebrations.",
+          "source_span": "As Minister she has been in charge of the World War 100 celebrations",
+          "entities_resolved": false,
+          "logical_relation": "CONDITIONAL",
+          "context_anchor": "As Minister"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"As Minister she has been in charge of the World War 100 celebrations.\",\n      \"source_span\": \"As Minister she has been in charge of the World War 100 celebrations\"\n    ,\n    \"entities_resolved\": false\n    , \"logical_relation\": \"CONDITIONAL\"  ,\n    \"context_anchor\": \"As Minister\"  \n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 113,
+      "completion_tokens": 5591,
+      "total_tokens": 5704,
+      "cost": 0.003366239,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003366239,
+        "upstream_inference_prompt_cost": 1.1639e-05,
+        "upstream_inference_completions_cost": 0.0033546
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5485,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795859164-KBYaXypqT5dVwAoyjxjh",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 26.81,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

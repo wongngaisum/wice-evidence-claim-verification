@@ -1,0 +1,77 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03055"
+  },
+  "cache_key_hash": "523253a53782414ba4300018b1fd9301a707165ca37eaad9de350455ab992c99",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        4,
+        6,
+        27,
+        34,
+        36
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [4] supports general publication by group members, and [6] shows a workshop/feedback process, while [27], [34], and [36] mention some named individuals. However, the full causal/recency claim and Hal Duncan are not established by the supplied evidence."
+    },
+    "raw": "{\"evidence_ids\": [4, 6, 27, 34, 36], \"label\": \"partially_supported\", \"rationale\": \"Evidence [4] supports general publication by group members, and [6] shows a workshop/feedback process, while [27], [34], and [36] mention some named individuals. However, the full causal/recency claim and Hal Duncan are not established by the supplied evidence.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 671,
+      "completion_tokens": 3859,
+      "total_tokens": 4530,
+      "cost": 0.002544704,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002544704,
+        "upstream_inference_prompt_cost": 3.6354e-05,
+        "upstream_inference_completions_cost": 0.00250835
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3766,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795529724-p3mLLwN9HZD7P104Lpcy",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 19.963,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    4,
+    27,
+    34,
+    36,
+    6
+  ]
+}

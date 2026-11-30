@@ -1,0 +1,1039 @@
+{
+  "split": "confirmation",
+  "n_parents": 200,
+  "models": [
+    "qwen",
+    "llama",
+    "mistral",
+    "deepseek",
+    "gemma"
+  ],
+  "format_validity_diagnostic": {
+    "n_all_models_valid": 194,
+    "n_at_least_one_invalid": 6,
+    "invalid_parent_counts_by_model": {
+      "qwen": 0,
+      "llama": 1,
+      "mistral": 1,
+      "deepseek": 4,
+      "gemma": 1
+    },
+    "interpretation": "Primary results retain every parent and count invalid outputs as wrong. This conditional diagnostic uses the identical all-five-valid subset for every individual and the full ensemble; it is selected by output validity and is not an independent evaluation.",
+    "conditional_metrics": {
+      "qwen": {
+        "n": 194,
+        "accuracy": 0.5051546391752577,
+        "macro_f1": 0.47148143385767144,
+        "per_class": {
+          "supported": {
+            "precision": 0.6206896551724138,
+            "recall": 0.25,
+            "f1-score": 0.3564356435643564,
+            "support": 72.0
+          },
+          "partially_supported": {
+            "precision": 0.5486725663716814,
+            "recall": 0.6391752577319587,
+            "f1-score": 0.5904761904761905,
+            "support": 97.0
+          },
+          "not_supported": {
+            "precision": 0.34615384615384615,
+            "recall": 0.72,
+            "f1-score": 0.4675324675324675,
+            "support": 25.0
+          }
+        },
+        "confusion_labels": [
+          "supported",
+          "partially_supported",
+          "not_supported",
+          "__invalid__"
+        ],
+        "confusion_matrix": [
+          [
+            18,
+            45,
+            9,
+            0
+          ],
+          [
+            10,
+            62,
+            25,
+            0
+          ],
+          [
+            1,
+            6,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "invalid_predictions": 0,
+        "instruction_noncompliance": 2,
+        "model_calls": 194,
+        "new_model_calls": 194,
+        "input_tokens": 94063,
+        "output_tokens": 5472,
+        "model_calls_per_parent": 1.0,
+        "input_tokens_per_parent": 484.86082474226805,
+        "output_tokens_per_parent": 28.20618556701031
+      },
+      "llama": {
+        "n": 194,
+        "accuracy": 0.5,
+        "macro_f1": 0.4627124030186612,
+        "per_class": {
+          "supported": {
+            "precision": 0.5675675675675675,
+            "recall": 0.2916666666666667,
+            "f1-score": 0.3853211009174312,
+            "support": 72.0
+          },
+          "partially_supported": {
+            "precision": 0.5391304347826087,
+            "recall": 0.6391752577319587,
+            "f1-score": 0.5849056603773585,
+            "support": 97.0
+          },
+          "not_supported": {
+            "precision": 0.3333333333333333,
+            "recall": 0.56,
+            "f1-score": 0.417910447761194,
+            "support": 25.0
+          }
+        },
+        "confusion_labels": [
+          "supported",
+          "partially_supported",
+          "not_supported",
+          "__invalid__"
+        ],
+        "confusion_matrix": [
+          [
+            21,
+            43,
+            8,
+            0
+          ],
+          [
+            15,
+            62,
+            20,
+            0
+          ],
+          [
+            1,
+            10,
+            14,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "invalid_predictions": 0,
+        "instruction_noncompliance": 4,
+        "model_calls": 194,
+        "new_model_calls": 194,
+        "input_tokens": 96472,
+        "output_tokens": 6137,
+        "model_calls_per_parent": 1.0,
+        "input_tokens_per_parent": 497.2783505154639,
+        "output_tokens_per_parent": 31.6340206185567
+      },
+      "mistral": {
+        "n": 194,
+        "accuracy": 0.4020618556701031,
+        "macro_f1": 0.31834408627060334,
+        "per_class": {
+          "supported": {
+            "precision": 0.3885350318471338,
+            "recall": 0.8472222222222222,
+            "f1-score": 0.5327510917030568,
+            "support": 72.0
+          },
+          "partially_supported": {
+            "precision": 0.42424242424242425,
+            "recall": 0.14432989690721648,
+            "f1-score": 0.2153846153846154,
+            "support": 97.0
+          },
+          "not_supported": {
+            "precision": 0.75,
+            "recall": 0.12,
+            "f1-score": 0.20689655172413793,
+            "support": 25.0
+          }
+        },
+        "confusion_labels": [
+          "supported",
+          "partially_supported",
+          "not_supported",
+          "__invalid__"
+        ],
+        "confusion_matrix": [
+          [
+            61,
+            11,
+            0,
+            0
+          ],
+          [
+            82,
+            14,
+            1,
+            0
+          ],
+          [
+            14,
+            8,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "invalid_predictions": 0,
+        "instruction_noncompliance": 4,
+        "model_calls": 194,
+        "new_model_calls": 194,
+        "input_tokens": 107350,
+        "output_tokens": 6808,
+        "model_calls_per_parent": 1.0,
+        "input_tokens_per_parent": 553.3505154639175,
+        "output_tokens_per_parent": 35.09278350515464
+      },
+      "deepseek": {
+        "n": 194,
+        "accuracy": 0.4536082474226804,
+        "macro_f1": 0.24547988849064117,
+        "per_class": {
+          "supported": {
+            "precision": 0.2857142857142857,
+            "recall": 0.08333333333333333,
+            "f1-score": 0.12903225806451613,
+            "support": 72.0
+          },
+          "partially_supported": {
+            "precision": 0.47398843930635837,
+            "recall": 0.845360824742268,
+            "f1-score": 0.6074074074074074,
+            "support": 97.0
+          },
+          "not_supported": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 25.0
+          }
+        },
+        "confusion_labels": [
+          "supported",
+          "partially_supported",
+          "not_supported",
+          "__invalid__"
+        ],
+        "confusion_matrix": [
+          [
+            6,
+            66,
+            0,
+            0
+          ],
+          [
+            15,
+            82,
+            0,
+            0
+          ],
+          [
+            0,
+            25,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "invalid_predictions": 0,
+        "instruction_noncompliance": 5,
+        "model_calls": 194,
+        "new_model_calls": 194,
+        "input_tokens": 99090,
+        "output_tokens": 8548,
+        "model_calls_per_parent": 1.0,
+        "input_tokens_per_parent": 510.77319587628864,
+        "output_tokens_per_parent": 44.06185567010309
+      },
+      "gemma": {
+        "n": 194,
+        "accuracy": 0.5103092783505154,
+        "macro_f1": 0.44343434343434346,
+        "per_class": {
+          "supported": {
+            "precision": 0.4594594594594595,
+            "recall": 0.9444444444444444,
+            "f1-score": 0.6181818181818182,
+            "support": 72.0
+          },
+          "partially_supported": {
+            "precision": 0.7142857142857143,
+            "recall": 0.25773195876288657,
+            "f1-score": 0.3787878787878788,
+            "support": 97.0
+          },
+          "not_supported": {
+            "precision": 0.5454545454545454,
+            "recall": 0.24,
+            "f1-score": 0.3333333333333333,
+            "support": 25.0
+          }
+        },
+        "confusion_labels": [
+          "supported",
+          "partially_supported",
+          "not_supported",
+          "__invalid__"
+        ],
+        "confusion_matrix": [
+          [
+            68,
+            3,
+            1,
+            0
+          ],
+          [
+            68,
+            25,
+            4,
+            0
+          ],
+          [
+            12,
+            7,
+            6,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "invalid_predictions": 0,
+        "instruction_noncompliance": 0,
+        "model_calls": 194,
+        "new_model_calls": 179,
+        "input_tokens": 96753,
+        "output_tokens": 6446,
+        "model_calls_per_parent": 1.0,
+        "input_tokens_per_parent": 498.72680412371136,
+        "output_tokens_per_parent": 33.22680412371134
+      },
+      "plurality": {
+        "n": 194,
+        "accuracy": 0.5309278350515464,
+        "macro_f1": 0.4901267075991281,
+        "per_class": {
+          "supported": {
+            "precision": 0.532258064516129,
+            "recall": 0.4583333333333333,
+            "f1-score": 0.4925373134328358,
+            "support": 72.0
+          },
+          "partially_supported": {
+            "precision": 0.5495495495495496,
+            "recall": 0.6288659793814433,
+            "f1-score": 0.5865384615384616,
+            "support": 97.0
+          },
+          "not_supported": {
+            "precision": 0.42857142857142855,
+            "recall": 0.36,
+            "f1-score": 0.391304347826087,
+            "support": 25.0
+          }
+        },
+        "confusion_labels": [
+          "supported",
+          "partially_supported",
+          "not_supported",
+          "__invalid__"
+        ],
+        "confusion_matrix": [
+          [
+            33,
+            36,
+            3,
+            0
+          ],
+          [
+            27,
+            61,
+            9,
+            0
+          ],
+          [
+            2,
+            14,
+            9,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "invalid_predictions": 0,
+        "instruction_noncompliance": 0,
+        "model_calls": 970,
+        "new_model_calls": 0,
+        "input_tokens": 493728,
+        "output_tokens": 33411,
+        "model_calls_per_parent": 5.0,
+        "input_tokens_per_parent": 2544.9896907216494,
+        "output_tokens_per_parent": 172.22164948453607
+      }
+    }
+  },
+  "pairwise_prediction_disagreement": {
+    "qwen": {
+      "qwen": 0.0,
+      "llama": 0.44,
+      "mistral": 0.76,
+      "deepseek": 0.48,
+      "gemma": 0.72
+    },
+    "llama": {
+      "qwen": 0.44,
+      "llama": 0.0,
+      "mistral": 0.7,
+      "deepseek": 0.45,
+      "gemma": 0.65
+    },
+    "mistral": {
+      "qwen": 0.76,
+      "llama": 0.7,
+      "mistral": 0.0,
+      "deepseek": 0.745,
+      "gemma": 0.3
+    },
+    "deepseek": {
+      "qwen": 0.48,
+      "llama": 0.45,
+      "mistral": 0.745,
+      "deepseek": 0.0,
+      "gemma": 0.75
+    },
+    "gemma": {
+      "qwen": 0.72,
+      "llama": 0.65,
+      "mistral": 0.3,
+      "deepseek": 0.75,
+      "gemma": 0.0
+    }
+  },
+  "disagreement_note": "All-parent output disagreement includes the explicit invalid-output sentinel. Valid-label-only disagreement and its pair-specific denominator are also reported; invalid outputs are not a fourth WiCE label.",
+  "pairwise_valid_label_disagreement": {
+    "qwen": {
+      "qwen": 0.0,
+      "llama": 0.4371859296482412,
+      "mistral": 0.7587939698492462,
+      "deepseek": 0.46938775510204084,
+      "gemma": 0.7185929648241206
+    },
+    "llama": {
+      "qwen": 0.4371859296482412,
+      "llama": 0.0,
+      "mistral": 0.696969696969697,
+      "deepseek": 0.44387755102040816,
+      "gemma": 0.6464646464646465
+    },
+    "mistral": {
+      "qwen": 0.7587939698492462,
+      "llama": 0.696969696969697,
+      "mistral": 0.0,
+      "deepseek": 0.7384615384615385,
+      "gemma": 0.29292929292929293
+    },
+    "deepseek": {
+      "qwen": 0.46938775510204084,
+      "llama": 0.44387755102040816,
+      "mistral": 0.7384615384615385,
+      "deepseek": 0.0,
+      "gemma": 0.7435897435897436
+    },
+    "gemma": {
+      "qwen": 0.7185929648241206,
+      "llama": 0.6464646464646465,
+      "mistral": 0.29292929292929293,
+      "deepseek": 0.7435897435897436,
+      "gemma": 0.0
+    }
+  },
+  "pairwise_valid_label_counts": {
+    "qwen": {
+      "qwen": 200,
+      "llama": 199,
+      "mistral": 199,
+      "deepseek": 196,
+      "gemma": 199
+    },
+    "llama": {
+      "qwen": 199,
+      "llama": 199,
+      "mistral": 198,
+      "deepseek": 196,
+      "gemma": 198
+    },
+    "mistral": {
+      "qwen": 199,
+      "llama": 198,
+      "mistral": 199,
+      "deepseek": 195,
+      "gemma": 198
+    },
+    "deepseek": {
+      "qwen": 196,
+      "llama": 196,
+      "mistral": 195,
+      "deepseek": 196,
+      "gemma": 195
+    },
+    "gemma": {
+      "qwen": 199,
+      "llama": 198,
+      "mistral": 198,
+      "deepseek": 195,
+      "gemma": 199
+    }
+  },
+  "pairwise_correctness_correlation": {
+    "qwen": {
+      "qwen": 1.0,
+      "llama": 0.2298574669532815,
+      "mistral": -0.3021641738225155,
+      "deepseek": 0.18295347673232465,
+      "gemma": -0.28051220488195283
+    },
+    "llama": {
+      "qwen": 0.2298574669532815,
+      "llama": 1.0,
+      "mistral": -0.19188629107243912,
+      "deepseek": 0.19197182154556358,
+      "gemma": -0.09022255665442121
+    },
+    "mistral": {
+      "qwen": -0.3021641738225155,
+      "llama": -0.19188629107243912,
+      "mistral": 1.0,
+      "deepseek": -0.3487592244414428,
+      "gemma": 0.5349122536587777
+    },
+    "deepseek": {
+      "qwen": 0.18295347673232465,
+      "llama": 0.19197182154556358,
+      "mistral": -0.34875922444144275,
+      "deepseek": 1.0,
+      "gemma": -0.35987552016578134
+    },
+    "gemma": {
+      "qwen": -0.28051220488195283,
+      "llama": -0.09022255665442121,
+      "mistral": 0.5349122536587777,
+      "deepseek": -0.35987552016578134,
+      "gemma": 1.0
+    }
+  },
+  "correlation_note": "Error/error correlation equals correctness/correctness correlation. Undefined constant-vector correlations are null.",
+  "unique_correct_predictions": {
+    "qwen": 11,
+    "llama": 6,
+    "mistral": 2,
+    "deepseek": 7,
+    "gemma": 9
+  },
+  "leave_one_out": {
+    "qwen": {
+      "n": 200,
+      "accuracy": 0.48,
+      "macro_f1": 0.4321104904785667,
+      "per_class": {
+        "supported": {
+          "precision": 0.4307692307692308,
+          "recall": 0.3835616438356164,
+          "f1-score": 0.4057971014492754,
+          "support": 73.0
+        },
+        "partially_supported": {
+          "precision": 0.5210084033613446,
+          "recall": 0.62,
+          "f1-score": 0.5662100456621004,
+          "support": 100.0
+        },
+        "not_supported": {
+          "precision": 0.6,
+          "recall": 0.2222222222222222,
+          "f1-score": 0.32432432432432434,
+          "support": 27.0
+        }
+      },
+      "confusion_labels": [
+        "supported",
+        "partially_supported",
+        "not_supported",
+        "__invalid__"
+      ],
+      "confusion_matrix": [
+        [
+          28,
+          43,
+          1,
+          1
+        ],
+        [
+          32,
+          62,
+          3,
+          3
+        ],
+        [
+          5,
+          14,
+          6,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "invalid_predictions": 6,
+      "instruction_noncompliance": 0,
+      "model_calls": 807,
+      "new_model_calls": 0,
+      "input_tokens": 425019,
+      "output_tokens": 29710,
+      "model_calls_per_parent": 4.035,
+      "input_tokens_per_parent": 2125.095,
+      "output_tokens_per_parent": 148.55
+    },
+    "llama": {
+      "n": 200,
+      "accuracy": 0.495,
+      "macro_f1": 0.4501916607179765,
+      "per_class": {
+        "supported": {
+          "precision": 0.45,
+          "recall": 0.3698630136986301,
+          "f1-score": 0.40601503759398494,
+          "support": 73.0
+        },
+        "partially_supported": {
+          "precision": 0.5327868852459017,
+          "recall": 0.65,
+          "f1-score": 0.5855855855855856,
+          "support": 100.0
+        },
+        "not_supported": {
+          "precision": 0.5833333333333334,
+          "recall": 0.25925925925925924,
+          "f1-score": 0.358974358974359,
+          "support": 27.0
+        }
+      },
+      "confusion_labels": [
+        "supported",
+        "partially_supported",
+        "not_supported",
+        "__invalid__"
+      ],
+      "confusion_matrix": [
+        [
+          27,
+          44,
+          1,
+          1
+        ],
+        [
+          28,
+          65,
+          4,
+          3
+        ],
+        [
+          5,
+          13,
+          7,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "invalid_predictions": 6,
+      "instruction_noncompliance": 0,
+      "model_calls": 806,
+      "new_model_calls": 0,
+      "input_tokens": 421358,
+      "output_tokens": 29002,
+      "model_calls_per_parent": 4.03,
+      "input_tokens_per_parent": 2106.79,
+      "output_tokens_per_parent": 145.01
+    },
+    "mistral": {
+      "n": 200,
+      "accuracy": 0.505,
+      "macro_f1": 0.43054535428728974,
+      "per_class": {
+        "supported": {
+          "precision": 0.55,
+          "recall": 0.1506849315068493,
+          "f1-score": 0.23655913978494625,
+          "support": 73.0
+        },
+        "partially_supported": {
+          "precision": 0.5266666666666666,
+          "recall": 0.79,
+          "f1-score": 0.632,
+          "support": 100.0
+        },
+        "not_supported": {
+          "precision": 0.44,
+          "recall": 0.4074074074074074,
+          "f1-score": 0.4230769230769231,
+          "support": 27.0
+        }
+      },
+      "confusion_labels": [
+        "supported",
+        "partially_supported",
+        "not_supported",
+        "__invalid__"
+      ],
+      "confusion_matrix": [
+        [
+          11,
+          58,
+          3,
+          1
+        ],
+        [
+          8,
+          79,
+          11,
+          2
+        ],
+        [
+          1,
+          13,
+          11,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "invalid_predictions": 5,
+      "instruction_noncompliance": 0,
+      "model_calls": 806,
+      "new_model_calls": 0,
+      "input_tokens": 410334,
+      "output_tokens": 28188,
+      "model_calls_per_parent": 4.03,
+      "input_tokens_per_parent": 2051.67,
+      "output_tokens_per_parent": 140.94
+    },
+    "deepseek": {
+      "n": 200,
+      "accuracy": 0.525,
+      "macro_f1": 0.5064247921390778,
+      "per_class": {
+        "supported": {
+          "precision": 0.5,
+          "recall": 0.5068493150684932,
+          "f1-score": 0.5034013605442177,
+          "support": 73.0
+        },
+        "partially_supported": {
+          "precision": 0.5833333333333334,
+          "recall": 0.56,
+          "f1-score": 0.5714285714285714,
+          "support": 100.0
+        },
+        "not_supported": {
+          "precision": 0.4444444444444444,
+          "recall": 0.4444444444444444,
+          "f1-score": 0.4444444444444444,
+          "support": 27.0
+        }
+      },
+      "confusion_labels": [
+        "supported",
+        "partially_supported",
+        "not_supported",
+        "__invalid__"
+      ],
+      "confusion_matrix": [
+        [
+          37,
+          33,
+          3,
+          0
+        ],
+        [
+          30,
+          56,
+          12,
+          2
+        ],
+        [
+          7,
+          7,
+          12,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "invalid_predictions": 3,
+      "instruction_noncompliance": 0,
+      "model_calls": 803,
+      "new_model_calls": 0,
+      "input_tokens": 415222,
+      "output_tokens": 25764,
+      "model_calls_per_parent": 4.015,
+      "input_tokens_per_parent": 2076.11,
+      "output_tokens_per_parent": 128.82
+    },
+    "gemma": {
+      "n": 200,
+      "accuracy": 0.49,
+      "macro_f1": 0.41142663388997197,
+      "per_class": {
+        "supported": {
+          "precision": 0.47619047619047616,
+          "recall": 0.136986301369863,
+          "f1-score": 0.2127659574468085,
+          "support": 73.0
+        },
+        "partially_supported": {
+          "precision": 0.5165562913907285,
+          "recall": 0.78,
+          "f1-score": 0.6215139442231076,
+          "support": 100.0
+        },
+        "not_supported": {
+          "precision": 0.43478260869565216,
+          "recall": 0.37037037037037035,
+          "f1-score": 0.4,
+          "support": 27.0
+        }
+      },
+      "confusion_labels": [
+        "supported",
+        "partially_supported",
+        "not_supported",
+        "__invalid__"
+      ],
+      "confusion_matrix": [
+        [
+          10,
+          59,
+          3,
+          1
+        ],
+        [
+          10,
+          78,
+          10,
+          2
+        ],
+        [
+          1,
+          14,
+          10,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "invalid_predictions": 5,
+      "instruction_noncompliance": 0,
+      "model_calls": 806,
+      "new_model_calls": 0,
+      "input_tokens": 421499,
+      "output_tokens": 28656,
+      "model_calls_per_parent": 4.03,
+      "input_tokens_per_parent": 2107.495,
+      "output_tokens_per_parent": 143.28
+    }
+  },
+  "marginal_voting_contribution": {
+    "qwen": {
+      "full_correct_loo_wrong": 18,
+      "loo_correct_full_wrong": 11,
+      "full_minus_loo_macro_f1": 0.04858548986196343
+    },
+    "llama": {
+      "full_correct_loo_wrong": 21,
+      "loo_correct_full_wrong": 17,
+      "full_minus_loo_macro_f1": 0.03050431962255362
+    },
+    "mistral": {
+      "full_correct_loo_wrong": 24,
+      "loo_correct_full_wrong": 22,
+      "full_minus_loo_macro_f1": 0.05015062605324039
+    },
+    "deepseek": {
+      "full_correct_loo_wrong": 13,
+      "loo_correct_full_wrong": 15,
+      "full_minus_loo_macro_f1": -0.025728811798547635
+    },
+    "gemma": {
+      "full_correct_loo_wrong": 25,
+      "loo_correct_full_wrong": 20,
+      "full_minus_loo_macro_f1": 0.06926934645055816
+    }
+  },
+  "individual_to_ensemble": {
+    "qwen": {
+      "n_parents": 200,
+      "resampling_unit": "parent; all child information remains grouped",
+      "bootstrap_replicates": 2000,
+      "accuracy_delta": 0.0050000000000000044,
+      "macro_f1_delta": 0.0029164313032096767,
+      "accuracy_delta_ci95": [
+        -0.07000000000000006,
+        0.08000000000000002
+      ],
+      "macro_f1_delta_ci95": [
+        -0.07644164034549551,
+        0.08513755344547554
+      ],
+      "successful_corrections": 30,
+      "overcorrections": 29,
+      "baseline_correct": 102,
+      "overcorrection_rate": 0.28431372549019607
+    },
+    "llama": {
+      "n_parents": 200,
+      "resampling_unit": "parent; all child information remains grouped",
+      "bootstrap_replicates": 2000,
+      "accuracy_delta": 0.010000000000000009,
+      "macro_f1_delta": 0.011098194068504874,
+      "accuracy_delta_ci95": [
+        -0.05500000000000005,
+        0.08000000000000002
+      ],
+      "macro_f1_delta_ci95": [
+        -0.05972339733905081,
+        0.08081192637369039
+      ],
+      "successful_corrections": 24,
+      "overcorrections": 22,
+      "baseline_correct": 101,
+      "overcorrection_rate": 0.21782178217821782
+    },
+    "mistral": {
+      "n_parents": 200,
+      "resampling_unit": "parent; all child information remains grouped",
+      "bootstrap_replicates": 2000,
+      "accuracy_delta": 0.11499999999999999,
+      "macro_f1_delta": 0.16470949683362573,
+      "accuracy_delta_ci95": [
+        0.020000000000000018,
+        0.20999999999999996
+      ],
+      "macro_f1_delta_ci95": [
+        0.07748883956243832,
+        0.2568249545483858
+      ],
+      "successful_corrections": 57,
+      "overcorrections": 34,
+      "baseline_correct": 80,
+      "overcorrection_rate": 0.425
+    },
+    "deepseek": {
+      "n_parents": 200,
+      "resampling_unit": "parent; all child information remains grouped",
+      "bootstrap_replicates": 2000,
+      "accuracy_delta": 0.065,
+      "macro_f1_delta": 0.23450642521480478,
+      "accuracy_delta_ci95": [
+        -0.019999999999999962,
+        0.14500000000000002
+      ],
+      "macro_f1_delta_ci95": [
+        0.14236838755618975,
+        0.3146926882701237
+      ],
+      "successful_corrections": 40,
+      "overcorrections": 27,
+      "baseline_correct": 90,
+      "overcorrection_rate": 0.3
+    },
+    "gemma": {
+      "n_parents": 200,
+      "resampling_unit": "parent; all child information remains grouped",
+      "bootstrap_replicates": 2000,
+      "accuracy_delta": 0.0050000000000000044,
+      "macro_f1_delta": 0.028229737433110746,
+      "accuracy_delta_ci95": [
+        -0.08499999999999996,
+        0.09500000000000003
+      ],
+      "macro_f1_delta_ci95": [
+        -0.06162249623114531,
+        0.1223242347587146
+      ],
+      "successful_corrections": 42,
+      "overcorrections": 41,
+      "baseline_correct": 102,
+      "overcorrection_rate": 0.4019607843137255
+    }
+  },
+  "tied_plurality_predictions": 32,
+  "nonunanimous_rate": 0.98,
+  "best_selected_individual": "qwen",
+  "strongest_observed_individual": "qwen",
+  "unique_correct_meaning": "A unique correct vote need not win a plurality; correctness is always checked against gold."
+}

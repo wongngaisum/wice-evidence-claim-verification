@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01583"
+  },
+  "cache_key_hash": "899ed670290691f8c06596ce08ab33f54941f75e03ce0dd53573e622e6012a4f",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "2013 timing",
+          "evidence_ids": [
+            156
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "White recording/producing involvement",
+          "evidence_ids": [
+            156
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "session was for a DIIV album",
+          "evidence_ids": [
+            35
+          ],
+          "status": "not_supported"
+        },
+        {
+          "component": "session scrapped",
+          "evidence_ids": [
+            156
+          ],
+          "status": "supported"
+        }
+      ],
+      "evidence_ids": [
+        156,
+        35
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence 156 confirms a 2013 scrapped recording session with producer Chet White, but it does not explicitly link the session to a DIIV album; 35 only mentions DIIV's album generally."
+    },
+    "raw": "{\"audit\":[{\"component\":\"2013 timing\",\"evidence_ids\":[156],\"status\":\"supported\"},{\"component\":\"White recording/producing involvement\",\"evidence_ids\":[156],\"status\":\"supported\"},{\"component\":\"session was for a DIIV album\",\"evidence_ids\":[35],\"status\":\"not_supported\"},{\"component\":\"session scrapped\",\"evidence_ids\":[156],\"status\":\"supported\"}],\"evidence_ids\":[156,35],\"label\":\"partially_supported\",\"rationale\":\"Evidence 156 confirms a 2013 scrapped recording session with producer Chet White, but it does not explicitly link the session to a DIIV album; 35 only mentions DIIV's album generally.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 945,
+      "completion_tokens": 6656,
+      "total_tokens": 7601,
+      "cost": 0.00413535,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00413535,
+        "upstream_inference_prompt_cost": 0.00014175,
+        "upstream_inference_completions_cost": 0.0039936
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6515,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Novita",
+    "endpoint_id": "gen-1795537122-w6fZMQ3bO5p5cMOnVJX1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 46.531,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    156,
+    35,
+    134,
+    51,
+    110
+  ]
+}

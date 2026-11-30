@@ -1,0 +1,127 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04063"
+  },
+  "cache_key_hash": "8fb4f503bd58132d042348fd0d1e411439fe22a8c205108957316f682c3d3689",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Dick Parsons",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Dick Parsons, already a director on the board since 1991",
+        "text": "Dick Parsons was already a director on the board since 1991."
+      },
+      {
+        "context_anchor": "Dick Parsons",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "was hired as Time Warner president in 1995",
+        "text": "Dick Parsons was hired as Time Warner president in 1995."
+      },
+      {
+        "context_anchor": "the division operational heads",
+        "entities_resolved": false,
+        "id": "sc3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "the division operational heads continued to report directly to Chairman and CEO Gerald Levin",
+        "text": "The division operational heads continued to report directly to Gerald Levin."
+      },
+      {
+        "context_anchor": "Gerald Levin",
+        "entities_resolved": false,
+        "id": "sc4",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Chairman and CEO Gerald Levin",
+        "text": "Gerald Levin was Chairman and CEO."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Dick Parsons",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Dick Parsons, already a director on the board since 1991",
+          "text": "Dick Parsons was already a director on the board since 1991."
+        },
+        {
+          "context_anchor": "Dick Parsons",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "was hired as Time Warner president in 1995",
+          "text": "Dick Parsons was hired as Time Warner president in 1995."
+        },
+        {
+          "context_anchor": "the division operational heads",
+          "entities_resolved": false,
+          "id": "sc3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "the division operational heads continued to report directly to Chairman and CEO Gerald Levin",
+          "text": "The division operational heads continued to report directly to Gerald Levin."
+        },
+        {
+          "context_anchor": "Gerald Levin",
+          "entities_resolved": false,
+          "id": "sc4",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Chairman and CEO Gerald Levin",
+          "text": "Gerald Levin was Chairman and CEO."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Dick Parsons\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"Dick Parsons, already a director on the board since 1991\",\n      \"text\": \"Dick Parsons was already a director on the board since 1991.\"\n    },\n    {\n      \"context_anchor\": \"Dick Parsons\",\n      \"entities_resolved\": false,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"was hired as Time Warner president in 1995\",\n      \"text\": \"Dick Parsons was hired as Time Warner president in 1995.\"\n    },\n    {\n      \"context_anchor\": \"the division operational heads\",\n      \"entities_resolved\": false,\n      \"id\": \"sc3\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"the division operational heads continued to report directly to Chairman and CEO Gerald Levin\",\n      \"text\": \"The division operational heads continued to report directly to Gerald Levin.\"\n    },\n    {\n      \"context_anchor\": \"Gerald Levin\",\n      \"entities_resolved\": false,\n      \"id\": \"sc4\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"Chairman and CEO Gerald Levin\",\n      \"text\": \"Gerald Levin was Chairman and CEO.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 129,
+      "completion_tokens": 9996,
+      "total_tokens": 10125,
+      "cost": 0.005674311,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005674311,
+        "upstream_inference_prompt_cost": 6.579e-06,
+        "upstream_inference_completions_cost": 0.005667732
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9663,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795599824-6jjhDpcgbOl45IR4Bbwj",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 45.716,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

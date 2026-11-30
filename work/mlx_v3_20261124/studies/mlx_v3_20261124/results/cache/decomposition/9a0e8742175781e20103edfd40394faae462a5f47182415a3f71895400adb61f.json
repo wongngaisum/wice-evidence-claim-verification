@@ -1,0 +1,143 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01523"
+  },
+  "cache_key_hash": "9a0e8742175781e20103edfd40394faae462a5f47182415a3f71895400adb61f",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "On August 10, Smith was hired",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "TEMPORAL",
+        "source_span": "On August 10, Smith was hired",
+        "text": "Smith was hired on August 10."
+      },
+      {
+        "context_anchor": "Smith was hired to replace Tony Stewart",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "CAUSAL",
+        "source_span": "Smith was hired to replace Tony Stewart",
+        "text": "Smith was hired to replace Tony Stewart."
+      },
+      {
+        "context_anchor": "Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen",
+        "entities_resolved": false,
+        "id": "sc3",
+        "logical_relation": "CONDITIONAL",
+        "source_span": "Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen",
+        "text": "Smith was hired in the Cheez-It 355 at The Glen."
+      },
+      {
+        "context_anchor": "Stewart hit and killed a driver during a sprint car race the previous day",
+        "entities_resolved": false,
+        "id": "sc4",
+        "logical_relation": "CAUSAL",
+        "source_span": "Stewart hit and killed a driver during a sprint car race the previous day",
+        "text": "Stewart hit and killed a driver during a sprint car race the previous day."
+      },
+      {
+        "context_anchor": "Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen after Stewart hit and killed a driver during a sprint car race the previous day",
+        "entities_resolved": false,
+        "id": "sc5",
+        "logical_relation": "TEMPORAL",
+        "source_span": "Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen after Stewart hit and killed a driver during a sprint car race the previous day",
+        "text": "Smith was hired after Stewart hit and killed a driver during a sprint car race the previous day."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "On August 10, Smith was hired",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "TEMPORAL",
+          "source_span": "On August 10, Smith was hired",
+          "text": "Smith was hired on August 10."
+        },
+        {
+          "context_anchor": "Smith was hired to replace Tony Stewart",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "CAUSAL",
+          "source_span": "Smith was hired to replace Tony Stewart",
+          "text": "Smith was hired to replace Tony Stewart."
+        },
+        {
+          "context_anchor": "Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen",
+          "entities_resolved": false,
+          "id": "sc3",
+          "logical_relation": "CONDITIONAL",
+          "source_span": "Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen",
+          "text": "Smith was hired in the Cheez-It 355 at The Glen."
+        },
+        {
+          "context_anchor": "Stewart hit and killed a driver during a sprint car race the previous day",
+          "entities_resolved": false,
+          "id": "sc4",
+          "logical_relation": "CAUSAL",
+          "source_span": "Stewart hit and killed a driver during a sprint car race the previous day",
+          "text": "Stewart hit and killed a driver during a sprint car race the previous day."
+        },
+        {
+          "context_anchor": "Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen after Stewart hit and killed a driver during a sprint car race the previous day",
+          "entities_resolved": false,
+          "id": "sc5",
+          "logical_relation": "TEMPORAL",
+          "source_span": "Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen after Stewart hit and killed a driver during a sprint car race the previous day",
+          "text": "Smith was hired after Stewart hit and killed a driver during a sprint car race the previous day."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"On August 10, Smith was hired\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc1\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"On August 10, Smith was hired\",\n      \"text\": \"Smith was hired on August 10.\"\n    },\n    {\n      \"context_anchor\": \"Smith was hired to replace Tony Stewart\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc2\",\n      \"logical_relation\": \"CAUSAL\",\n      \"source_span\": \"Smith was hired to replace Tony Stewart\",\n      \"text\": \"Smith was hired to replace Tony Stewart.\"\n    },\n    {\n      \"context_anchor\": \"Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc3\",\n      \"logical_relation\": \"CONDITIONAL\",\n      \"source_span\": \"Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen\",\n      \"text\": \"Smith was hired in the Cheez-It 355 at The Glen.\"\n    },\n    {\n      \"context_anchor\": \"Stewart hit and killed a driver during a sprint car race the previous day\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc4\",\n      \"logical_relation\": \"CAUSAL\",\n      \"source_span\": \"Stewart hit and killed a driver during a sprint car race the previous day\",\n      \"text\": \"Stewart hit and killed a driver during a sprint car race the previous day.\"\n    },\n    {\n      \"context_anchor\": \"Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen after Stewart hit and killed a driver during a sprint car race the previous day\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc5\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"Smith was hired to replace Tony Stewart in the Cheez-It 355 at The Glen after Stewart hit and killed a driver during a sprint car race the previous day\",\n      \"text\": \"Smith was hired after Stewart hit and killed a driver during a sprint car race the previous day.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 127,
+      "completion_tokens": 15958,
+      "total_tokens": 16085,
+      "cost": 0.01039683,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.01039683,
+        "upstream_inference_prompt_cost": 2.413e-05,
+        "upstream_inference_completions_cost": 0.0103727
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 15415,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795611199-5RmSETCrRMP8cL5UOUQS",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 59.73,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

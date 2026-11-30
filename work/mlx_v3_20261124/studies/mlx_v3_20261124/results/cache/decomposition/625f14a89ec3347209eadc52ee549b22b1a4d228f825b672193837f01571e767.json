@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03498"
+  },
+  "cache_key_hash": "625f14a89ec3347209eadc52ee549b22b1a4d228f825b672193837f01571e767",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The main altar houses a 17th-century fresco.",
+        "source_span": "The main altar houses a 17th-century fresco",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "The fresco is of figures interacting with the framed 13th-century icon of the Madonna (1638).",
+        "source_span": "fresco of figures interacting with the framed 13th-century icon of the Madonna (1638)",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "The fresco is painted by Mario Balassi.",
+        "source_span": "painted by Mario Balassi",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The main altar houses a 17th-century fresco.",
+          "source_span": "The main altar houses a 17th-century fresco",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "The fresco is of figures interacting with the framed 13th-century icon of the Madonna (1638).",
+          "source_span": "fresco of figures interacting with the framed 13th-century icon of the Madonna (1638)",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "The fresco is painted by Mario Balassi.",
+          "source_span": "painted by Mario Balassi",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\"subclaims\":[{\"id\": \"1\", \"text\": \"The main altar houses a 17th-century fresco.\", \"source_span\": \"The main altar houses a 17th-century fresco\", \"entities_resolved\": false, \"logical_relation\": \"CONJUNCTION\"}, {\"id\": \"2\", \"text\": \"The fresco is of figures interacting with the framed 13th-century icon of the Madonna (1638).\", \"source_span\": \"fresco of figures interacting with the framed 13th-century icon of the Madonna (1638)\", \"entities_resolved\": false, \"logical_relation\": \"CONJUNCTION\"}, {\"id\": \"3\", \"text\": \"The fresco is painted by Mario Balassi.\", \"source_span\": \"painted by Mario Balassi\", \"entities_resolved\": false, \"logical_relation\": \"CONJUNCTION\"}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 122,
+      "completion_tokens": 14290,
+      "total_tokens": 14412,
+      "cost": 0.00715964,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00715964,
+        "upstream_inference_prompt_cost": 1.464e-05,
+        "upstream_inference_completions_cost": 0.007145
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 14472,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795585333-CwHyXZeF34vcoo1ZsvIa",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 95.276,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

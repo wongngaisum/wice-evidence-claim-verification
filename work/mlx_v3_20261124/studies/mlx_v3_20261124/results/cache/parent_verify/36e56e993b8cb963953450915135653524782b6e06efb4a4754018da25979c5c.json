@@ -1,0 +1,191 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_mistral_openrouter_dev349",
+    "condition": "J5_child_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02638"
+  },
+  "cache_key_hash": "36e56e993b8cb963953450915135653524782b6e06efb4a4754018da25979c5c",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        213
+      ],
+      "rationale": "The claim is only partially established. Evidence 213 supports that she voted against the salary increase, and the child assessments indicate a 13% increase and a single dissenting vote. However, the shown evidence does not establish her membership in the Washington Health Benefit Exchange or that the vote occurred in November 2013, so the full claim is not supported.",
+      "audit": [
+        {
+          "component": "membership in Washington Health Benefit Exchange",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "voted against increasing the CEO salary",
+          "status": "supported",
+          "evidence_ids": [
+            213
+          ]
+        },
+        {
+          "component": "salary increase was 13%",
+          "status": "supported",
+          "evidence_ids": [
+            213
+          ]
+        },
+        {
+          "component": "only member who voted against",
+          "status": "partially_supported",
+          "evidence_ids": [
+            213
+          ]
+        },
+        {
+          "component": "vote occurred in November 2013",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [213], \"rationale\": \"The claim is only partially established. Evidence 213 supports that she voted against the salary increase, and the child assessments indicate a 13% increase and a single dissenting vote. However, the shown evidence does not establish her membership in the Washington Health Benefit Exchange or that the vote occurred in November 2013, so the full claim is not supported.\", \"audit\": [{\"component\": \"membership in Washington Health Benefit Exchange\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"voted against increasing the CEO salary\", \"status\": \"supported\", \"evidence_ids\": [213]}, {\"component\": \"salary increase was 13%\", \"status\": \"supported\", \"evidence_ids\": [213]}, {\"component\": \"only member who voted against\", \"status\": \"partially_supported\", \"evidence_ids\": [213]}, {\"component\": \"vote occurred in November 2013\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 697,
+      "completion_tokens": 2756,
+      "total_tokens": 3453,
+      "cost": 0.002753648,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002753648,
+        "upstream_inference_prompt_cost": 0.000107888,
+        "upstream_inference_completions_cost": 0.00264576
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2527,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Nebius",
+    "endpoint_id": "gen-1795740051-cz8QqaqZoTggGawIqq8z",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.182,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            213
+          ],
+          "rationale": "The claim is only partially established. Evidence 213 supports that she voted against the salary increase, and the child assessments indicate a 13% increase and a single dissenting vote. However, the shown evidence does not establish her membership in the Washington Health Benefit Exchange or that the vote occurred in November 2013, so the full claim is not supported.",
+          "audit": [
+            {
+              "component": "membership in Washington Health Benefit Exchange",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "voted against increasing the CEO salary",
+              "status": "supported",
+              "evidence_ids": [
+                213
+              ]
+            },
+            {
+              "component": "salary increase was 13%",
+              "status": "supported",
+              "evidence_ids": [
+                213
+              ]
+            },
+            {
+              "component": "only member who voted against",
+              "status": "partially_supported",
+              "evidence_ids": [
+                213
+              ]
+            },
+            {
+              "component": "vote occurred in November 2013",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [213], \"rationale\": \"The claim is only partially established. Evidence 213 supports that she voted against the salary increase, and the child assessments indicate a 13% increase and a single dissenting vote. However, the shown evidence does not establish her membership in the Washington Health Benefit Exchange or that the vote occurred in November 2013, so the full claim is not supported.\", \"audit\": [{\"component\": \"membership in Washington Health Benefit Exchange\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"voted against increasing the CEO salary\", \"status\": \"supported\", \"evidence_ids\": [213]}, {\"component\": \"salary increase was 13%\", \"status\": \"supported\", \"evidence_ids\": [213]}, {\"component\": \"only member who voted against\", \"status\": \"partially_supported\", \"evidence_ids\": [213]}, {\"component\": \"vote occurred in November 2013\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 697,
+          "completion_tokens": 2756,
+          "total_tokens": 3453,
+          "cost": 0.002753648,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002753648,
+            "upstream_inference_prompt_cost": 0.000107888,
+            "upstream_inference_completions_cost": 0.00264576
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2527,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Nebius",
+        "endpoint_id": "gen-1795740051-cz8QqaqZoTggGawIqq8z",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 9.182,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    213
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train43065"
+  },
+  "cache_key_hash": "08a5b79474089660657c9469972227562f4ba7dc27e5f6293e6e0635f4c84539",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The film revolves around the pressures on being successful.",
+        "source_span": "the pressures on being successful",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": true,
+        "context_anchor": "The film"
+      },
+      {
+        "id": "2",
+        "text": "The film revolves around the pressures on meeting the expectations of families, schools, and friends in Naperville and DuPage County.",
+        "source_span": "the pressures on being successful and meeting the expectations of families, schools, and friends in Naperville and DuPage County",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": true,
+        "context_anchor": "The film"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The film revolves around the pressures on being successful.",
+          "source_span": "the pressures on being successful",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": true,
+          "context_anchor": "The film"
+        },
+        {
+          "id": "2",
+          "text": "The film revolves around the pressures on meeting the expectations of families, schools, and friends in Naperville and DuPage County.",
+          "source_span": "the pressures on being successful and meeting the expectations of families, schools, and friends in Naperville and DuPage County",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": true,
+          "context_anchor": "The film"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"The film revolves around the pressures on being successful.\",\n      \"source_span\": \"the pressures on being successful\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"The film\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"The film revolves around the pressures on meeting the expectations of families, schools, and friends in Naperville and DuPage County.\",\n      \"source_span\": \"the pressures on being successful and meeting the expectations of families, schools, and friends in Naperville and DuPage County\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"The film\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 320,
+      "completion_tokens": 8374,
+      "total_tokens": 8694,
+      "cost": 0.0101448,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0101448,
+        "upstream_inference_prompt_cost": 9.6e-05,
+        "upstream_inference_completions_cost": 0.0100488
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8169,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795859651-4f6S2pY1Qkwt4BZ3gIVv",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 20.612,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00016"
+  },
+  "cache_key_hash": "2eea25f2b04802eb874c9830ce0d9663ff79ba090d2ad42635412f696dfaec01",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "In 2017, Shout! Factory released a Blu-ray edition",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "In 2017, Shout! Factory released a Blu-ray edition",
+        "text": "In 2017, Shout! Factory released a Blu-ray edition."
+      },
+      {
+        "context_anchor": "a Blu-ray edition restoring the original songs",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "a Blu-ray edition restoring the original songs",
+        "text": "The Blu-ray edition restored the original songs."
+      },
+      {
+        "context_anchor": "making this the first home media version since the original VHS release to feature a completely unaltered soundtrack",
+        "entities_resolved": true,
+        "id": "sc3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "making this the first home media version since the original VHS release to feature a completely unaltered soundtrack",
+        "text": "The Blu-ray edition was the first home media version since the original VHS release to feature a completely unaltered soundtrack."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "In 2017, Shout! Factory released a Blu-ray edition",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "In 2017, Shout! Factory released a Blu-ray edition",
+          "text": "In 2017, Shout! Factory released a Blu-ray edition."
+        },
+        {
+          "context_anchor": "a Blu-ray edition restoring the original songs",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "a Blu-ray edition restoring the original songs",
+          "text": "The Blu-ray edition restored the original songs."
+        },
+        {
+          "context_anchor": "making this the first home media version since the original VHS release to feature a completely unaltered soundtrack",
+          "entities_resolved": true,
+          "id": "sc3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "making this the first home media version since the original VHS release to feature a completely unaltered soundtrack",
+          "text": "The Blu-ray edition was the first home media version since the original VHS release to feature a completely unaltered soundtrack."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"In 2017, Shout! Factory released a Blu-ray edition\",\n      \"entities_resolved\": false,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"In 2017, Shout! Factory released a Blu-ray edition\",\n      \"text\": \"In 2017, Shout! Factory released a Blu-ray edition.\"\n    },\n    {\n      \"context_anchor\": \"a Blu-ray edition restoring the original songs\",\n      \"entities_resolved\": false,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"a Blu-ray edition restoring the original songs\",\n      \"text\": \"The Blu-ray edition restored the original songs.\"\n    },\n    {\n      \"context_anchor\": \"making this the first home media version since the original VHS release to feature a completely unaltered soundtrack\",\n      \"entities_resolved\": true,\n      \"id\": \"sc3\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"making this the first home media version since the original VHS release to feature a completely unaltered soundtrack\",\n      \"text\": \"The Blu-ray edition was the first home media version since the original VHS release to feature a completely unaltered soundtrack.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 129,
+      "completion_tokens": 9891,
+      "total_tokens": 10020,
+      "cost": 0.00645366,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00645366,
+        "upstream_inference_prompt_cost": 2.451e-05,
+        "upstream_inference_completions_cost": 0.00642915
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9573,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795665385-eUOSpGAvA9lgywNTzOTj",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 43.078,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

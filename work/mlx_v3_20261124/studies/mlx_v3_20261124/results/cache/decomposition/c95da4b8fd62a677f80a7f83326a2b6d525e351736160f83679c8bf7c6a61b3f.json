@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01543"
+  },
+  "cache_key_hash": "c95da4b8fd62a677f80a7f83326a2b6d525e351736160f83679c8bf7c6a61b3f",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "In the U.S. capital-punishment legal process, direct appeals are normally limited to just one.",
+        "source_span": "While direct appeals are normally limited to just one",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "In the U.S. capital-punishment legal process, direct appeals automatically stay the execution of the death sentence.",
+        "source_span": "and automatically stay the execution of the death sentence",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "Section 1983 lawsuits (lawsuits under 42 U.S.C. § 1983) are unlimited.",
+        "source_span": "Section 1983 lawsuits are unlimited",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "4",
+        "text": "A petitioner [unresolved antecedent: likely a death-sentenced prisoner seeking a stay, but not explicitly identified in the claim] will be granted a stay of execution in a Section 1983 lawsuit only if the court [unresolved: the court deciding the stay request] believes the petitioner has a likelihood of success on the merits [unresolved: merits of what—likely the Section 1983 claim/lawsuit].",
+        "source_span": "but the petitioner will be granted a stay of execution only if the court believes he has a likelihood of success on the merits",
+        "entities_resolved": false,
+        "logical_relation": "CONDITIONAL"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "In the U.S. capital-punishment legal process, direct appeals are normally limited to just one.",
+          "source_span": "While direct appeals are normally limited to just one",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "In the U.S. capital-punishment legal process, direct appeals automatically stay the execution of the death sentence.",
+          "source_span": "and automatically stay the execution of the death sentence",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "Section 1983 lawsuits (lawsuits under 42 U.S.C. § 1983) are unlimited.",
+          "source_span": "Section 1983 lawsuits are unlimited",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "4",
+          "text": "A petitioner [unresolved antecedent: likely a death-sentenced prisoner seeking a stay, but not explicitly identified in the claim] will be granted a stay of execution in a Section 1983 lawsuit only if the court [unresolved: the court deciding the stay request] believes the petitioner has a likelihood of success on the merits [unresolved: merits of what—likely the Section 1983 claim/lawsuit].",
+          "source_span": "but the petitioner will be granted a stay of execution only if the court believes he has a likelihood of success on the merits",
+          "entities_resolved": false,
+          "logical_relation": "CONDITIONAL"
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"1\", \"text\": \"In the U.S. capital-punishment legal process, direct appeals are normally limited to just one.\", \"source_span\": \"While direct appeals are normally limited to just one\" , \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\" }, { \"id\": \"2\", \"text\": \"In the U.S. capital-punishment legal process, direct appeals automatically stay the execution of the death sentence.\", \"source_span\": \"and automatically stay the execution of the death sentence\", \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\" }, { \"id\": \"3\", \"text\": \"Section 1983 lawsuits (lawsuits under 42 U.S.C. § 1983) are unlimited.\", \"source_span\": \"Section 1983 lawsuits are unlimited\", \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\" }, { \"id\": \"4\", \"text\": \"A petitioner [unresolved antecedent: likely a death-sentenced prisoner seeking a stay, but not explicitly identified in the claim] will be granted a stay of execution in a Section 1983 lawsuit only if the court [unresolved: the court deciding the stay request] believes the petitioner has a likelihood of success on the merits [unresolved: merits of what—likely the Section 1983 claim/lawsuit].\", \"source_span\": \"but the petitioner will be granted a stay of execution only if the court believes he has a likelihood of success on the merits\", \"entities_resolved\": false, \"logical_relation\": \"CONDITIONAL\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 267,
+      "completion_tokens": 5840,
+      "total_tokens": 6107,
+      "cost": 0.003906465,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003906465,
+        "upstream_inference_prompt_cost": 5.2065e-05,
+        "upstream_inference_completions_cost": 0.0038544
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5465,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795618143-CXCtzOGFslMLEDBgoftc",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 30.535,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

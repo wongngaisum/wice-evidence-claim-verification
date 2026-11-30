@@ -1,0 +1,142 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_L3_openrouter_dev349",
+    "condition": "J6_L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04175"
+  },
+  "cache_key_hash": "7ef34171b4875cf0b15fe88b4b3bd3f71dba891f3952e4dd5ea62424dcc4407e",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        16,
+        12,
+        13,
+        19
+      ],
+      "rationale": "Evidence [16] supports that it aired in Australia from March 4th, and [12] places this in early 2019. Evidence [13] supports a Netflix release on March 6th, 2019, but explicitly says around the world excluding Australia, while [19] says Netflix Australia would not have it until at least the end of 2019. Therefore the March 4 Australia airing is supported, but the 'worldwide on Netflix' part is not fully supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[16,12,13,19],\"rationale\":\"Evidence [16] supports that it aired in Australia from March 4th, and [12] places this in early 2019. Evidence [13] supports a Netflix release on March 6th, 2019, but explicitly says around the world excluding Australia, while [19] says Netflix Australia would not have it until at least the end of 2019. Therefore the March 4 Australia airing is supported, but the 'worldwide on Netflix' part is not fully supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 695,
+      "completion_tokens": 1851,
+      "total_tokens": 2546,
+      "cost": 0.001157865,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001157865,
+        "upstream_inference_prompt_cost": 4.7265e-05,
+        "upstream_inference_completions_cost": 0.0011106
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1725,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795735589-j96bKf7MNyK9k5YYkUhL",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.453,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            16,
+            12,
+            13,
+            19
+          ],
+          "rationale": "Evidence [16] supports that it aired in Australia from March 4th, and [12] places this in early 2019. Evidence [13] supports a Netflix release on March 6th, 2019, but explicitly says around the world excluding Australia, while [19] says Netflix Australia would not have it until at least the end of 2019. Therefore the March 4 Australia airing is supported, but the 'worldwide on Netflix' part is not fully supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[16,12,13,19],\"rationale\":\"Evidence [16] supports that it aired in Australia from March 4th, and [12] places this in early 2019. Evidence [13] supports a Netflix release on March 6th, 2019, but explicitly says around the world excluding Australia, while [19] says Netflix Australia would not have it until at least the end of 2019. Therefore the March 4 Australia airing is supported, but the 'worldwide on Netflix' part is not fully supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 695,
+          "completion_tokens": 1851,
+          "total_tokens": 2546,
+          "cost": 0.001157865,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001157865,
+            "upstream_inference_prompt_cost": 4.7265e-05,
+            "upstream_inference_completions_cost": 0.0011106
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1725,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795735589-j96bKf7MNyK9k5YYkUhL",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 10.453,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    29,
+    30,
+    31,
+    12,
+    13,
+    14,
+    11,
+    17,
+    18,
+    19,
+    15,
+    16
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04007"
+  },
+  "cache_key_hash": "83eecbbb4e039228437e04d6d45104d4c44d50ccc059999ecb7a3e0dbfa88624",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Ly graduated with distinction in 1991.",
+        "source_span": "Ly graduated with distinction in 1991",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "2",
+        "text": "Ly graduated in 1991 with a Bachelor of Science in Symbolic Systems.",
+        "source_span": "Ly graduated with distinction in 1991 with a Bachelor of Science in Symbolic Systems",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "3",
+        "text": "Ly graduated in 1991 as a member of the Phi Beta Kappa Society.",
+        "source_span": "Ly graduated with distinction in 1991 with a Bachelor of Science in Symbolic Systems and as a member of the Phi Beta Kappa Society",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Ly graduated with distinction in 1991.",
+          "source_span": "Ly graduated with distinction in 1991",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "2",
+          "text": "Ly graduated in 1991 with a Bachelor of Science in Symbolic Systems.",
+          "source_span": "Ly graduated with distinction in 1991 with a Bachelor of Science in Symbolic Systems",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "3",
+          "text": "Ly graduated in 1991 as a member of the Phi Beta Kappa Society.",
+          "source_span": "Ly graduated with distinction in 1991 with a Bachelor of Science in Symbolic Systems and as a member of the Phi Beta Kappa Society",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"Ly graduated with distinction in 1991.\",\n      \"source_span\": \"Ly graduated with distinction in 1991\"\n    ,\n    \"entities_resolved\": true\n    ,\n    \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"Ly graduated in 1991 with a Bachelor of Science in Symbolic Systems.\",\n      \"source_span\": \"Ly graduated with distinction in 1991 with a Bachelor of Science in Symbolic Systems\"\n    ,\n    \"entities_resolved\": true\n    ,\n    \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"Ly graduated in 1991 as a member of the Phi Beta Kappa Society.\",\n      \"source_span\": \"Ly graduated with distinction in 1991 with a Bachelor of Science in Symbolic Systems and as a member of the Phi Beta Kappa Society\"\n    ,\n    \"entities_resolved\": true\n    ,\n    \"logical_relation\": \"SINGLE\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 117,
+      "completion_tokens": 7622,
+      "total_tokens": 7739,
+      "cost": 0.004585251,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004585251,
+        "upstream_inference_prompt_cost": 1.2051e-05,
+        "upstream_inference_completions_cost": 0.0045732
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7368,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795599419-bQJinv7s6PMRk5gciPLn",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 47.685,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

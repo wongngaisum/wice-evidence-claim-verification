@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01883"
+  },
+  "cache_key_hash": "86b9d2029b32679fa7486cfa76ab9ed86731246873edea37e6337d6d541a44a2",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "The specific band covered the song 'Iron Maiden'",
+          "evidence_ids": [],
+          "status": "not_supported"
+        },
+        {
+          "component": "The cover appeared on Kerrang!'s 'Maiden Heaven' tribute album",
+          "evidence_ids": [
+            5,
+            27,
+            30
+          ],
+          "status": "partially_supported"
+        },
+        {
+          "component": "The song 'Iron Maiden' is by the band Iron Maiden",
+          "evidence_ids": [
+            5
+          ],
+          "status": "partially_supported"
+        },
+        {
+          "component": "The cover was released the same year",
+          "evidence_ids": [],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        5,
+        24,
+        27,
+        30
+      ],
+      "label": "not_supported",
+      "rationale": "Evidence shows Kerrang!'s 'Maiden Heaven' featured bands covering Iron Maiden tracks, but it never names the band, the song 'Iron Maiden,' the full album title, or the year."
+    },
+    "raw": "{\"audit\":[{\"component\":\"The specific band covered the song 'Iron Maiden'\",\"evidence_ids\":[],\"status\":\"not_supported\"},{\"component\":\"The cover appeared on Kerrang!'s 'Maiden Heaven' tribute album\",\"evidence_ids\":[5,27,30],\"status\":\"partially_supported\"},{\"component\":\"The song 'Iron Maiden' is by the band Iron Maiden\",\"evidence_ids\":[5],\"status\":\"partially_supported\"},{\"component\":\"The cover was released the same year\",\"evidence_ids\":[],\"status\":\"not_supported\"}],\"evidence_ids\":[5,24,27,30],\"label\":\"not_supported\",\"rationale\":\"Evidence shows Kerrang!'s 'Maiden Heaven' featured bands covering Iron Maiden tracks, but it never names the band, the song 'Iron Maiden,' the full album title, or the year.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1135,
+      "completion_tokens": 2125,
+      "total_tokens": 3260,
+      "cost": 0.000450335652,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000450335652,
+        "upstream_inference_prompt_cost": 1.9385652e-05,
+        "upstream_inference_completions_cost": 0.00043095
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1943,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Baidu",
+    "endpoint_id": "gen-1795537341-0KQwJ78q7dfUjmJx1Dn2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.497,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    27,
+    28,
+    5,
+    24,
+    30
+  ]
+}

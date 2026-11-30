@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03525"
+  },
+  "cache_key_hash": "92c56dc0aa4babd6b3076f1a2f84d62867f971b27748dd8fe131d27dc569b261",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The company referred to in the parent claim (antecedent unresolved in supplied context) expanded its space at 4 Times Square to 180,000 square feet (17,000 m²; parent writes \"17,000 m\").",
+        "source_span": "The company expanded to 180,000 square feet (17,000 m)",
+        "entities_resolved": false,
+        "logical_relation": "CONDITIONAL"
+      },
+      {
+        "id": "2",
+        "text": "The expansion in subclaim 1 occurred in May 2019.",
+        "source_span": "in May 2019",
+        "entities_resolved": false,
+        "logical_relation": "CONDITIONAL"
+      },
+      {
+        "id": "3",
+        "text": "The company referred to in the parent claim (antecedent unresolved in supplied context) leased the entire 28th floor of 4 Times Square.",
+        "source_span": "by leasing the entire 28th floor",
+        "entities_resolved": false,
+        "logical_relation": "CONDITIONAL"
+      },
+      {
+        "id": "4",
+        "text": "The leasing in subclaim 3 was the means by which the expansion in subclaim 1 occurred.",
+        "source_span": "by leasing",
+        "entities_resolved": false,
+        "logical_relation": "CONDITIONAL"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The company referred to in the parent claim (antecedent unresolved in supplied context) expanded its space at 4 Times Square to 180,000 square feet (17,000 m²; parent writes \"17,000 m\").",
+          "source_span": "The company expanded to 180,000 square feet (17,000 m)",
+          "entities_resolved": false,
+          "logical_relation": "CONDITIONAL"
+        },
+        {
+          "id": "2",
+          "text": "The expansion in subclaim 1 occurred in May 2019.",
+          "source_span": "in May 2019",
+          "entities_resolved": false,
+          "logical_relation": "CONDITIONAL"
+        },
+        {
+          "id": "3",
+          "text": "The company referred to in the parent claim (antecedent unresolved in supplied context) leased the entire 28th floor of 4 Times Square.",
+          "source_span": "by leasing the entire 28th floor",
+          "entities_resolved": false,
+          "logical_relation": "CONDITIONAL"
+        },
+        {
+          "id": "4",
+          "text": "The leasing in subclaim 3 was the means by which the expansion in subclaim 1 occurred.",
+          "source_span": "by leasing",
+          "entities_resolved": false,
+          "logical_relation": "CONDITIONAL"
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"1\", \"text\": \"The company referred to in the parent claim (antecedent unresolved in supplied context) expanded its space at 4 Times Square to 180,000 square feet (17,000 m²; parent writes \\\"17,000 m\\\").\" , \"source_span\": \"The company expanded to 180,000 square feet (17,000 m)\" , \"entities_resolved\": false, \"logical_relation\": \"CONDITIONAL\" }, { \"id\": \"2\", \"text\": \"The expansion in subclaim 1 occurred in May 2019.\" , \"source_span\": \"in May 2019\" , \"entities_resolved\": false, \"logical_relation\": \"CONDITIONAL\" }, { \"id\": \"3\", \"text\": \"The company referred to in the parent claim (antecedent unresolved in supplied context) leased the entire 28th floor of 4 Times Square.\" , \"source_span\": \"by leasing the entire 28th floor\" , \"entities_resolved\": false, \"logical_relation\": \"CONDITIONAL\" }, { \"id\": \"4\", \"text\": \"The leasing in subclaim 3 was the means by which the expansion in subclaim 1 occurred.\" , \"source_span\": \"by leasing\" , \"entities_resolved\": false, \"logical_relation\": \"CONDITIONAL\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 495,
+      "completion_tokens": 10010,
+      "total_tokens": 10505,
+      "cost": 0.007106,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.007106,
+        "upstream_inference_prompt_cost": 9.9e-05,
+        "upstream_inference_completions_cost": 0.007007
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9694,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795624668-PCFYqQ6JC6dfdONFOxgg",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 49.95,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

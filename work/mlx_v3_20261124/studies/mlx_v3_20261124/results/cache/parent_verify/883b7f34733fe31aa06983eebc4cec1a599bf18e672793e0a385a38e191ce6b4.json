@@ -1,0 +1,95 @@
+{
+  "cache_key_hash": "883b7f34733fe31aa06983eebc4cec1a599bf18e672793e0a385a38e191ce6b4",
+  "cache_key": {
+    "experiment_id": "J3_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J3_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02821"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        24
+      ],
+      "rationale": "Evidence 24 establishes that the company acquired Ashdown Investment Trust for a consideration of c. £66 million, supporting the acquisition and price components. However, no shown evidence establishes that the acquisition occurred in 1986. The child decomposition preserves the original components, and the parent claim is therefore only partially supported by the supplied evidence.",
+      "audit": [
+        {
+          "component": "acquisition of Ashdown Investment Trust",
+          "status": "supported",
+          "evidence_ids": [
+            24
+          ]
+        },
+        {
+          "component": "consideration of £66 million",
+          "status": "supported",
+          "evidence_ids": [
+            24
+          ]
+        },
+        {
+          "component": "acquisition occurred in 1986",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[24],\"rationale\":\"Evidence 24 establishes that the company acquired Ashdown Investment Trust for a consideration of c. £66 million, supporting the acquisition and price components. However, no shown evidence establishes that the acquisition occurred in 1986. The child decomposition preserves the original components, and the parent claim is therefore only partially supported by the supplied evidence.\"\t,\"audit\":[{\"component\":\"acquisition of Ashdown Investment Trust\",\"status\":\"supported\",\"evidence_ids\":[24]},{\"component\":\"consideration of £66 million\",\"status\":\"supported\",\"evidence_ids\":[24]},{\"component\":\"acquisition occurred in 1986\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 710,
+      "completion_tokens": 379,
+      "total_tokens": 1089,
+      "cost": 0.00059292,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00059292,
+        "upstream_inference_prompt_cost": 0.00013812,
+        "upstream_inference_completions_cost": 0.0004548
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 228,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Venice",
+    "endpoint_id": "gen-1795734145-oJwoIeAf6Pryy0y7G4cV",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.679,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    24,
+    52,
+    17,
+    55,
+    16
+  ]
+}

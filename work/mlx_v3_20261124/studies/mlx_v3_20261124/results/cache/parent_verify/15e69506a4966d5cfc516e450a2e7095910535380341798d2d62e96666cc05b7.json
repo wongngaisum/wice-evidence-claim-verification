@@ -1,0 +1,99 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03525"
+  },
+  "cache_key_hash": "15e69506a4966d5cfc516e450a2e7095910535380341798d2d62e96666cc05b7",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        9
+      ],
+      "rationale": "Evidence [9] supports a lease on the 28th floor bringing total space to 180,000 sq ft. It does not establish May 2019, the entire-floor detail, or the 17,000 m² conversion.",
+      "audit": [
+        {
+          "component": "Leased space on the 28th floor and total reached 180,000 sq ft",
+          "status": "supported",
+          "evidence_ids": [
+            9
+          ]
+        },
+        {
+          "component": "May 2019 timing",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Leasing the entire 28th floor",
+          "status": "not_supported",
+          "evidence_ids": [
+            9
+          ]
+        },
+        {
+          "component": "17,000 m² conversion",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [9], \"rationale\": \"Evidence [9] supports a lease on the 28th floor bringing total space to 180,000 sq ft. It does not establish May 2019, the entire-floor detail, or the 17,000 m² conversion.\", \"audit\": [ { \"component\": \"Leased space on the 28th floor and total reached 180,000 sq ft\", \"status\": \"supported\", \"evidence_ids\": [9] }, { \"component\": \"May 2019 timing\", \"status\": \"not_supported\", \"evidence_ids\": [] }, { \"component\": \"Leasing the entire 28th floor\", \"status\": \"not_supported\", \"evidence_ids\": [9] }, { \"component\": \"17,000 m² conversion\", \"status\": \"not_supported\", \"evidence_ids\": [] } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 490,
+      "completion_tokens": 3600,
+      "total_tokens": 4090,
+      "cost": 0.00221047,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00221047,
+        "upstream_inference_prompt_cost": 5.047e-05,
+        "upstream_inference_completions_cost": 0.00216
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3402,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795534623-BbN3ohtxn6oATjAR6orB",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 25.731,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    9,
+    13,
+    11,
+    12,
+    10
+  ]
+}

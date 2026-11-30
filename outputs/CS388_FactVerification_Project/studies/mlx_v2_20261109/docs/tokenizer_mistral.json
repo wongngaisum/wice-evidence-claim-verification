@@ -1,0 +1,43 @@
+{
+  "model": {
+    "repo": "mlx-community/Mistral-7B-Instruct-v0.3-4bit",
+    "revision": "a4b8f870474b0eb527f466a03fbc187830d271f5",
+    "path": "/Users/wongngaisum/Documents/Codex/2026-11-04/autonomous-research-and-implementation-task-cs388-2/outputs/CS388_FactVerification_Project/models/mlx_v2/mistral",
+    "parameters_billion": 7,
+    "license": "apache-2.0",
+    "quantization": {
+      "group_size": 64,
+      "bits": 4
+    },
+    "hashes": {
+      "model.safetensors": "d7182d886f93a9efa73d6d556ee33ffe839a4e09e15965eeef46f295ab5b503d",
+      "tokenizer_config.json": "e8fbcfef34d855dba2c7f1d91a2c5470cf493d00ecfd06488ce21e45325bc8ae",
+      "special_tokens_map.json": "6fa06efa2785e450051989a6f8fb4416b10149ded485ddd3f127a40734f5cfd0",
+      "config.json": "efc145d2f53d6d6ef2639be0556b4ecf6faac6cf8a7199ad2b7bb5ebcf443bdd",
+      "tokenizer.json": "e553af6fff7d7ad76e830608b218c5c0b0822998d5a1a96099a74cd3c1cb1a49",
+      "tokenizer.model": "37f00374dea48658ee8f5d0f21895b9bc55cb0103939607c8185bfd1c6ca1f89",
+      "README.md": "22112370a61fd1cb3b22946979100f3b74fd3d45f6c445393ebd7a8d744f70d6",
+      "model.safetensors.index.json": "525940738b16d210fdfd692a24752d050c15a50cbe208dd82b06204d640d687b"
+    },
+    "lineage": null,
+    "model_type": "mistral"
+  },
+  "versions": {
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.22.1",
+    "tokenizers": "0.23.3"
+  },
+  "chat_template": {
+    "default": "{{bos_token}}{% for message in messages %}{% if (message['role'] == 'user') != (loop.index0 % 2 == 0) %}{{ raise_exception('Conversation roles must alternate user/assistant/user/assistant/...') }}{% endif %}{% if message['role'] == 'user' %}{{ ' [INST] ' + message['content'] + ' [/INST]' }}{% elif message['role'] == 'assistant' %}{{ ' ' + message['content'] + ' ' + eos_token}}{% else %}{{ raise_exception('Only user and assistant roles are supported!') }}{% endif %}{% endfor %}",
+    "tool_use": "{{bos_token}}{% set user_messages = messages | selectattr('role', 'equalto', 'user') | list %}{% for message in messages %}{% if message['role'] == 'user' %}{% if message == user_messages[-1] %}{% if tools %}{{'[AVAILABLE_TOOLS]'+ tools|string + '[/AVAILABLE_TOOLS]'}}{% endif %}{{ '[INST]' + message['content'] + '[/INST]' }}{% else %}{{ '[INST]' + message['content'] + '[/INST]' }}{% endif %}{% elif message['role'] == 'assistant' %}{{ ' ' + message['content'] + ' ' + eos_token}}{% elif message['role'] == 'tool_results' %}{{'[TOOL_RESULTS]' + message['content']|string + '[/TOOL_RESULTS]'}}{% elif message['role'] == 'tool_calls' %}{{'[TOOL_CALLS]' + message['content']|string + eos_token}}{% endif %}{% endfor %}"
+  },
+  "bos_token": "<s>",
+  "eos_token": "</s>",
+  "eos_token_ids": [
+    2
+  ],
+  "user_only_messages": true,
+  "enable_thinking": "not applicable",
+  "device": "Device(gpu, 0)"
+}

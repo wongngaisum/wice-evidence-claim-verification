@@ -1,0 +1,92 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03793"
+  },
+  "cache_key_hash": "22a4d80b1e9c914cac4933cfad5685e87bee2e8d77882a73a8e94f1f8e6ac006",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        17
+      ],
+      "rationale": "Evidence 17 shows Washington had one tooth left by 1789, but no evidence states it was given as a gift/keepsake to John Greenwood.",
+      "audit": [
+        {
+          "component": "Washington had a last tooth",
+          "status": "supported",
+          "evidence_ids": [
+            17
+          ]
+        },
+        {
+          "component": "The last tooth was given as a gift and keepsake",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The recipient was his dentist John Greenwood",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [17],\n  \"rationale\": \"Evidence 17 shows Washington had one tooth left by 1789, but no evidence states it was given as a gift/keepsake to John Greenwood.\",\n  \"audit\": [\n    {\n      \"component\": \"Washington had a last tooth\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [17]\n    },\n    {\n      \"component\": \"The last tooth was given as a gift and keepsake\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"The recipient was his dentist John Greenwood\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 380,
+      "completion_tokens": 3432,
+      "total_tokens": 3812,
+      "cost": 0.00233922,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00233922,
+        "upstream_inference_prompt_cost": 7.41e-05,
+        "upstream_inference_completions_cost": 0.00226512
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3266,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795535023-twhdzkGZi6YnGhcQ4dJ6",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 19.024,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    17,
+    32,
+    16,
+    31,
+    8
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02563"
+  },
+  "cache_key_hash": "0995e51778155bf0e003ebba4269d3c83a034c7bddb176653bebe78b18562521",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [],
+      "rationale": "Evidence [18], [22], [6], [9], [10] discusses the Peabody Museum generally but never mentions Tozzer Library, volume counts, or the first acquired book.",
+      "audit": [
+        {
+          "component": "The Tozzer Library holds over 260,000 volumes.",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The Tozzer Library includes the first book acquired by the Peabody Museum Library.",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"not_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"Evidence [18], [22], [6], [9], [10] discusses the Peabody Museum generally but never mentions Tozzer Library, volume counts, or the first acquired book.\",\n  \"audit\": [\n    {\n      \"component\": \"The Tozzer Library holds over 260,000 volumes.\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"The Tozzer Library includes the first book acquired by the Peabody Museum Library.\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 392,
+      "completion_tokens": 825,
+      "total_tokens": 1217,
+      "cost": 0.00062094,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00062094,
+        "upstream_inference_prompt_cost": 7.644e-05,
+        "upstream_inference_completions_cost": 0.0005445
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 673,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795533614-8MEISuL39NIxtilmfWZ1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.27,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    18,
+    22,
+    6,
+    9,
+    10
+  ]
+}

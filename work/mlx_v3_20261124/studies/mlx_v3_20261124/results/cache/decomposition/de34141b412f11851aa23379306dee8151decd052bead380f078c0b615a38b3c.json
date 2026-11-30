@@ -1,0 +1,116 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02758"
+  },
+  "cache_key_hash": "de34141b412f11851aa23379306dee8151decd052bead380f078c0b615a38b3c",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "S1",
+        "text": "The term \"echolocation\" was coined by Donald Griffin in 1944.",
+        "source_span": "The term \"echolocation\" was coined by zoologist Donald Griffin in 1944",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "The term \"echolocation\" is explicitly quoted and matches the claim title/section context."
+      },
+      {
+        "id": "S2",
+        "text": "Donald Griffin was a zoologist.",
+        "source_span": "zoologist Donald Griffin",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "Donald Griffin is named in the parent claim; the descriptor \"zoologist\" is split out as a separate verifiable fact."
+      },
+      {
+        "id": "S3",
+        "text": "Reports of blind humans being able to locate silent objects date back to 1749.",
+        "source_span": "reports of blind humans being able to locate silent objects date back to 1749",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": true,
+        "context_anchor": "The claim title/section supplies human echolocation context, but the source/identity of \"reports,\" the specific population of \"blind humans,\" and the nature of \"silent objects\" are not specified."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "S1",
+          "text": "The term \"echolocation\" was coined by Donald Griffin in 1944.",
+          "source_span": "The term \"echolocation\" was coined by zoologist Donald Griffin in 1944",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "The term \"echolocation\" is explicitly quoted and matches the claim title/section context."
+        },
+        {
+          "id": "S2",
+          "text": "Donald Griffin was a zoologist.",
+          "source_span": "zoologist Donald Griffin",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "Donald Griffin is named in the parent claim; the descriptor \"zoologist\" is split out as a separate verifiable fact."
+        },
+        {
+          "id": "S3",
+          "text": "Reports of blind humans being able to locate silent objects date back to 1749.",
+          "source_span": "reports of blind humans being able to locate silent objects date back to 1749",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": true,
+          "context_anchor": "The claim title/section supplies human echolocation context, but the source/identity of \"reports,\" the specific population of \"blind humans,\" and the nature of \"silent objects\" are not specified."
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"S1\", \"text\": \"The term \\\"echolocation\\\" was coined by Donald Griffin in 1944.\", \"source_span\": \"The term \\\"echolocation\\\" was coined by zoologist Donald Griffin in 1944\", \"entities_resolved\": true, \"logical_relation\": \"SINGLE\", \"unresolved_reference\": false, \"context_anchor\": \"The term \\\"echolocation\\\" is explicitly quoted and matches the claim title/section context.\" }, { \"id\": \"S2\", \"text\": \"Donald Griffin was a zoologist.\", \"source_span\": \"zoologist Donald Griffin\", \"entities_resolved\": true, \"logical_relation\": \"SINGLE\", \"unresolved_reference\": false, \"context_anchor\": \"Donald Griffin is named in the parent claim; the descriptor \\\"zoologist\\\" is split out as a separate verifiable fact.\" }, { \"id\": \"S3\", \"text\": \"Reports of blind humans being able to locate silent objects date back to 1749.\", \"source_span\": \"reports of blind humans being able to locate silent objects date back to 1749\", \"entities_resolved\": false, \"logical_relation\": \"SINGLE\", \"unresolved_reference\": true, \"context_anchor\": \"The claim title/section supplies human echolocation context, but the source/identity of \\\"reports,\\\" the specific population of \\\"blind humans,\\\" and the nature of \\\"silent objects\\\" are not specified.\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 385,
+      "completion_tokens": 5350,
+      "total_tokens": 5735,
+      "cost": 0.004290087,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 231,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004290087,
+        "upstream_inference_prompt_cost": 1.0087e-05,
+        "upstream_inference_completions_cost": 0.00428
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5011,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "OpenInference",
+    "endpoint_id": "gen-1795537658-6Lu1K0zMaLbxelSh78jM",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 29.129,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

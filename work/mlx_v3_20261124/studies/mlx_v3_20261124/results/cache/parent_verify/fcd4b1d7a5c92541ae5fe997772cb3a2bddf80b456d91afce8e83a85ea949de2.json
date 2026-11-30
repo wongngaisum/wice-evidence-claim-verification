@@ -1,0 +1,153 @@
+{
+  "cache_key": {
+    "experiment_id": "J4_openrouter_dev349",
+    "condition": "J4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04117"
+  },
+  "cache_key_hash": "fcd4b1d7a5c92541ae5fe997772cb3a2bddf80b456d91afce8e83a85ea949de2",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The decomposition preserves the claim's factual components: stepping down in December to take up the post, the post being advisor to the Saudi Arabia national football team, and the post being financially lucrative. The first two subclaims are supported, but the financial-lucrative component is not supported by the shown evidence. Therefore the parent claim is only partially supported.",
+      "audit": [
+        {
+          "component": "stepped down in December to take up the post",
+          "status": "supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "post as advisor to the Saudi Arabia national football team",
+          "status": "supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "post was financially lucrative",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[],\"rationale\":\"The decomposition preserves the claim's factual components: stepping down in December to take up the post, the post being advisor to the Saudi Arabia national football team, and the post being financially lucrative. The first two subclaims are supported, but the financial-lucrative component is not supported by the shown evidence. Therefore the parent claim is only partially supported.\",\"audit\":[{\"component\":\"stepped down in December to take up the post\",\"status\":\"supported\",\"evidence_ids\":[]},{\"component\":\"post as advisor to the Saudi Arabia national football team\",\"status\":\"supported\",\"evidence_ids\":[]},{\"component\":\"post was financially lucrative\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 551,
+      "completion_tokens": 686,
+      "total_tokens": 1237,
+      "cost": 0.000455148,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000455148,
+        "upstream_inference_prompt_cost": 4.3548e-05,
+        "upstream_inference_completions_cost": 0.0004116
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 530,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795706475-RHYybEWTCd2pVssXRRUQ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.509,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The decomposition preserves the claim's factual components: stepping down in December to take up the post, the post being advisor to the Saudi Arabia national football team, and the post being financially lucrative. The first two subclaims are supported, but the financial-lucrative component is not supported by the shown evidence. Therefore the parent claim is only partially supported.",
+          "audit": [
+            {
+              "component": "stepped down in December to take up the post",
+              "status": "supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "post as advisor to the Saudi Arabia national football team",
+              "status": "supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "post was financially lucrative",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[],\"rationale\":\"The decomposition preserves the claim's factual components: stepping down in December to take up the post, the post being advisor to the Saudi Arabia national football team, and the post being financially lucrative. The first two subclaims are supported, but the financial-lucrative component is not supported by the shown evidence. Therefore the parent claim is only partially supported.\",\"audit\":[{\"component\":\"stepped down in December to take up the post\",\"status\":\"supported\",\"evidence_ids\":[]},{\"component\":\"post as advisor to the Saudi Arabia national football team\",\"status\":\"supported\",\"evidence_ids\":[]},{\"component\":\"post was financially lucrative\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 551,
+          "completion_tokens": 686,
+          "total_tokens": 1237,
+          "cost": 0.000455148,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 266,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000455148,
+            "upstream_inference_prompt_cost": 4.3548e-05,
+            "upstream_inference_completions_cost": 0.0004116
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 530,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795706475-RHYybEWTCd2pVssXRRUQ",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.509,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

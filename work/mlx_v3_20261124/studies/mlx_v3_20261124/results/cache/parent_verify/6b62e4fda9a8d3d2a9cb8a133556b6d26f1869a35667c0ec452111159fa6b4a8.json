@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04077"
+  },
+  "cache_key_hash": "6b62e4fda9a8d3d2a9cb8a133556b6d26f1869a35667c0ec452111159fa6b4a8",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        4,
+        6
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [4] establishes that Ron Bakir won the Gold Coast Young Entrepreneur of the Year Award for 2013. Evidence [6] describes his success with HomeCorp Group, including developing over 1500 residential lots and turning over $500 million. However, the shown evidence does not explicitly establish that the award was given 'due to' his success with HomeCorp, so the causal part of the claim is not fully supported."
+    },
+    "raw": "{\"evidence_ids\": [4, 6], \"label\": \"partially_supported\", \"rationale\": \"Evidence [4] establishes that Ron Bakir won the Gold Coast Young Entrepreneur of the Year Award for 2013. Evidence [6] describes his success with HomeCorp Group, including developing over 1500 residential lots and turning over $500 million. However, the shown evidence does not explicitly establish that the award was given 'due to' his success with HomeCorp, so the causal part of the claim is not fully supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 575,
+      "completion_tokens": 813,
+      "total_tokens": 1388,
+      "cost": 0.00057405,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00057405,
+        "upstream_inference_prompt_cost": 8.625e-05,
+        "upstream_inference_completions_cost": 0.0004878
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 698,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Novita",
+    "endpoint_id": "gen-1795539928-CSlsWUVPHFXcF45FyGZM",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.489,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    4,
+    6,
+    8,
+    14,
+    2
+  ]
+}

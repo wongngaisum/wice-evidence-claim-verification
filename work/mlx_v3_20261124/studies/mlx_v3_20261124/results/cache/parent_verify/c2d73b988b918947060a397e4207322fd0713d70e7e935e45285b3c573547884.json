@@ -1,0 +1,103 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_dev349",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00328"
+  },
+  "cache_key_hash": "c2d73b988b918947060a397e4207322fd0713d70e7e935e45285b3c573547884",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        0,
+        3,
+        6,
+        7,
+        9
+      ],
+      "rationale": "The evidence establishes that former Congresswoman Liz Patterson died at age 78, and the timestamps show November 10, 2018. However, the claim names 'Paterson' while the evidence names 'Patterson,' and the evidence does not explicitly state the death date as November 10, 2018; it only shows article timestamps for that date. Thus, the age and death are supported, but the exact name and explicit death date are not fully established by the shown evidence.",
+      "audit": [
+        {
+          "component": "Paterson died",
+          "status": "partially_supported",
+          "evidence_ids": [
+            0,
+            3
+          ]
+        },
+        {
+          "component": "on November 10, 2018",
+          "status": "partially_supported",
+          "evidence_ids": [
+            6,
+            7
+          ]
+        },
+        {
+          "component": "at the age of 78",
+          "status": "supported",
+          "evidence_ids": [
+            3,
+            9
+          ]
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [0, 3, 6, 7, 9],\n  \"rationale\": \"The evidence establishes that former Congresswoman Liz Patterson died at age 78, and the timestamps show November 10, 2018. However, the claim names 'Paterson' while the evidence names 'Patterson,' and the evidence does not explicitly state the death date as November 10, 2018; it only shows article timestamps for that date. Thus, the age and death are supported, but the exact name and explicit death date are not fully established by the shown evidence.\",\n  \"audit\": [\n    {\n      \"component\": \"Paterson died\",\n      \"status\": \"partially_supported\",\n      \"evidence_ids\": [0, 3]\n    },\n    {\n      \"component\": \"on November 10, 2018\",\n      \"status\": \"partially_supported\",\n      \"evidence_ids\": [6, 7]\n    },\n    {\n      \"component\": \"at the age of 78\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [3, 9]\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 485,
+      "completion_tokens": 3342,
+      "total_tokens": 3827,
+      "cost": 0.00408102,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00408102,
+        "upstream_inference_prompt_cost": 7.062e-05,
+        "upstream_inference_completions_cost": 0.0040104
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3086,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Venice",
+    "endpoint_id": "gen-1795528187-SDdvJOYi6B4bw42KLnxm",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 13.619,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    6,
+    7,
+    9,
+    3,
+    0
+  ]
+}

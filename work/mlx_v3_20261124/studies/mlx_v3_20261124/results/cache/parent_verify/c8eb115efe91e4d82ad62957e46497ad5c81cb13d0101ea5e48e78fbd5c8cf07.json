@@ -1,0 +1,129 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_confirmation200",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train13772"
+  },
+  "cache_key_hash": "c8eb115efe91e4d82ad62957e46497ad5c81cb13d0101ea5e48e78fbd5c8cf07",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        51
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence 51 supports that she served as director of nutrition for WebMD and contributed to WebMD Magazine, but it does not establish the 2003 start date, weekly features/columns, recipe development, Weight Loss Clinic oversight, or nutrition expert role."
+    },
+    "raw": "{\"evidence_ids\": [51], \"label\": \"partially_supported\" \n  , \"rationale\": \"Evidence 51 supports that she served as director of nutrition for WebMD and contributed to WebMD Magazine, but it does not establish the 2003 start date, weekly features/columns, recipe development, Weight Loss Clinic oversight, or nutrition expert role.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 316,
+      "completion_tokens": 614,
+      "total_tokens": 930,
+      "cost": 0.00036003,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00036003,
+        "upstream_inference_prompt_cost": 1.1892e-05,
+        "upstream_inference_completions_cost": 0.000348138
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 536,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795857896-gLR6wZX7S5gYSxhC4AzL",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.578,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            51
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence 51 supports that she served as director of nutrition for WebMD and contributed to WebMD Magazine, but it does not establish the 2003 start date, weekly features/columns, recipe development, Weight Loss Clinic oversight, or nutrition expert role."
+        },
+        "raw": "{\"evidence_ids\": [51], \"label\": \"partially_supported\" \n  , \"rationale\": \"Evidence 51 supports that she served as director of nutrition for WebMD and contributed to WebMD Magazine, but it does not establish the 2003 start date, weekly features/columns, recipe development, Weight Loss Clinic oversight, or nutrition expert role.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 316,
+          "completion_tokens": 614,
+          "total_tokens": 930,
+          "cost": 0.00036003,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00036003,
+            "upstream_inference_prompt_cost": 1.1892e-05,
+            "upstream_inference_completions_cost": 0.000348138
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 536,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795857896-gLR6wZX7S5gYSxhC4AzL",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.578,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    51,
+    66,
+    31,
+    95,
+    61
+  ]
+}

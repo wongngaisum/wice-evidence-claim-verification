@@ -1,0 +1,134 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_L3_openrouter_dev349",
+    "condition": "J6_L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01108"
+  },
+  "cache_key_hash": "2a785e907e905bef422770e7a450420df8869ba54a88dbb6d4ebb52e54f7d048",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        7,
+        8
+      ],
+      "label": "supported",
+      "rationale": "Evidence [7] states the speaker lives in Leicestershire with their wife and two children, and [8] states the speaker is a keen tennis player. Together these first-person statements establish all factual components of the parent claim for the same subject."
+    },
+    "raw": "{\"evidence_ids\": [7, 8], \"label\": \"supported\", \"rationale\": \"Evidence [7] states the speaker lives in Leicestershire with their wife and two children, and [8] states the speaker is a keen tennis player. Together these first-person statements establish all factual components of the parent claim for the same subject.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 658,
+      "completion_tokens": 2672,
+      "total_tokens": 3330,
+      "cost": 0.001839036,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001839036,
+        "upstream_inference_prompt_cost": 0.000102236,
+        "upstream_inference_completions_cost": 0.0017368
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2599,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795735372-8TCuqZq9JgAzSF3z3ThD",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.296,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            7,
+            8
+          ],
+          "label": "supported",
+          "rationale": "Evidence [7] states the speaker lives in Leicestershire with their wife and two children, and [8] states the speaker is a keen tennis player. Together these first-person statements establish all factual components of the parent claim for the same subject."
+        },
+        "raw": "{\"evidence_ids\": [7, 8], \"label\": \"supported\", \"rationale\": \"Evidence [7] states the speaker lives in Leicestershire with their wife and two children, and [8] states the speaker is a keen tennis player. Together these first-person statements establish all factual components of the parent claim for the same subject.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 658,
+          "completion_tokens": 2672,
+          "total_tokens": 3330,
+          "cost": 0.001839036,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001839036,
+            "upstream_inference_prompt_cost": 0.000102236,
+            "upstream_inference_completions_cost": 0.0017368
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2599,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795735372-8TCuqZq9JgAzSF3z3ThD",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 8.296,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    10
+  ]
+}

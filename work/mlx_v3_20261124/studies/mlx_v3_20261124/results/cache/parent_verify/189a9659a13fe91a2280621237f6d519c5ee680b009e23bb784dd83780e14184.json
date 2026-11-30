@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_mistral_openrouter_dev349",
+    "condition": "J5_child_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00287"
+  },
+  "cache_key_hash": "189a9659a13fe91a2280621237f6d519c5ee680b009e23bb784dd83780e14184",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The parent claim combines two prohibition components: tobacco is not allowed and alcohol is not allowed. The child assessments preserve both components, but each is only partially established: tobacco evidence is mixed, with some opposing and others growing/using it, and alcohol evidence shows prohibition by New Order Amish while also noting some moderate use. Therefore, some but not all of the parent claim's factual content is supported. No integer evidence IDs were supplied in the input to cite."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The parent claim combines two prohibition components: tobacco is not allowed and alcohol is not allowed. The child assessments preserve both components, but each is only partially established: tobacco evidence is mixed, with some opposing and others growing/using it, and alcohol evidence shows prohibition by New Order Amish while also noting some moderate use. Therefore, some but not all of the parent claim's factual content is supported. No integer evidence IDs were supplied in the input to cite.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 351,
+      "completion_tokens": 2028,
+      "total_tokens": 2379,
+      "cost": 0.001252953,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001252953,
+        "upstream_inference_prompt_cost": 3.6153e-05,
+        "upstream_inference_completions_cost": 0.0012168
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1910,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795739932-NtuoDsN6opx8gxGEPrMt",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 12.923,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The parent claim combines two prohibition components: tobacco is not allowed and alcohol is not allowed. The child assessments preserve both components, but each is only partially established: tobacco evidence is mixed, with some opposing and others growing/using it, and alcohol evidence shows prohibition by New Order Amish while also noting some moderate use. Therefore, some but not all of the parent claim's factual content is supported. No integer evidence IDs were supplied in the input to cite."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The parent claim combines two prohibition components: tobacco is not allowed and alcohol is not allowed. The child assessments preserve both components, but each is only partially established: tobacco evidence is mixed, with some opposing and others growing/using it, and alcohol evidence shows prohibition by New Order Amish while also noting some moderate use. Therefore, some but not all of the parent claim's factual content is supported. No integer evidence IDs were supplied in the input to cite.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 351,
+          "completion_tokens": 2028,
+          "total_tokens": 2379,
+          "cost": 0.001252953,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001252953,
+            "upstream_inference_prompt_cost": 3.6153e-05,
+            "upstream_inference_completions_cost": 0.0012168
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1910,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795739932-NtuoDsN6opx8gxGEPrMt",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 12.923,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

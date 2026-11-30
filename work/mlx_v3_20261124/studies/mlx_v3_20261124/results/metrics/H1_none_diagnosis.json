@@ -1,0 +1,987 @@
+{
+  "coverage": {
+    "parents": 34,
+    "valid_parent": 27,
+    "children": 101,
+    "valid_child": 90,
+    "category_counts": {
+      "ok": 90,
+      "output_truncation_or_reasoning_only": 11
+    },
+    "parents_all_children_failed": 7
+  },
+  "detailed": [
+    {
+      "parent_id": "dev01296",
+      "gold": "supported",
+      "parent_prediction": null,
+      "n_children": 3,
+      "child_failures": [
+        [
+          "dev01296-1",
+          "output_truncation_or_reasoning_only"
+        ]
+      ],
+      "children": [
+        {
+          "child_id": "dev01296-0",
+          "text": "Winslet teamed with Lancôme in 2018.",
+          "prediction": "partially_supported",
+          "finish_reason": "stop",
+          "provider": "Relace",
+          "validation_error": null,
+          "json_ok": true,
+          "schema_ok": true,
+          "semantic_ok": true,
+          "validation_errors": [],
+          "has_parsed_label": true,
+          "parsed_label": "partially_supported",
+          "attempts": [
+            {
+              "ok": true,
+              "attempt": 0
+            }
+          ],
+          "prompt_tokens": 310,
+          "completion_tokens": 348,
+          "reasoning_tokens": 328,
+          "raw_present": true
+        },
+        {
+          "child_id": "dev01296-1",
+          "text": "Winslet teamed with the National Literacy Trust in 2018.",
+          "prediction": null,
+          "finish_reason": "error",
+          "provider": null,
+          "validation_error": "empty message content (finish_reason=length, reasoning_tokens=2211); raise max_output_tokens_openrouter",
+          "json_ok": false,
+          "schema_ok": false,
+          "semantic_ok": false,
+          "validation_errors": [
+            "missing parsed object"
+          ],
+          "has_parsed_label": false,
+          "parsed_label": null,
+          "attempts": [
+            {
+              "ok": false,
+              "attempt": 0,
+              "error": "empty message content (finish_reason=length, reasoning_tokens=2211); raise max_output_tokens_openrouter"
+            }
+          ],
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null,
+          "raw_present": false
+        },
+        {
+          "child_id": "dev01296-2",
+          "text": "The programme aims to educate underprivileged women in the UK.",
+          "prediction": "supported",
+          "finish_reason": "stop",
+          "provider": "River",
+          "validation_error": null,
+          "json_ok": true,
+          "schema_ok": true,
+          "semantic_ok": true,
+          "validation_errors": [],
+          "has_parsed_label": true,
+          "parsed_label": "supported",
+          "attempts": [
+            {
+              "ok": true,
+              "attempt": 0
+            }
+          ],
+          "prompt_tokens": 312,
+          "completion_tokens": 417,
+          "reasoning_tokens": 375,
+          "raw_present": true
+        }
+      ],
+      "child_categories": {
+        "dev01296-0": "ok",
+        "dev01296-1": "output_truncation_or_reasoning_only",
+        "dev01296-2": "ok"
+      }
+    },
+    {
+      "parent_id": "dev02256",
+      "gold": "partially_supported",
+      "parent_prediction": null,
+      "n_children": 3,
+      "child_failures": [
+        [
+          "dev02256-0",
+          "output_truncation_or_reasoning_only"
+        ],
+        [
+          "dev02256-1",
+          "output_truncation_or_reasoning_only"
+        ],
+        [
+          "dev02256-2",
+          "output_truncation_or_reasoning_only"
+        ]
+      ],
+      "children": [
+        {
+          "child_id": "dev02256-0",
+          "text": "She has directed and created many works for The TEAM.",
+          "prediction": null,
+          "finish_reason": "error",
+          "provider": null,
+          "validation_error": "empty message content (finish_reason=length, reasoning_tokens=2048); raise max_output_tokens_openrouter",
+          "json_ok": false,
+          "schema_ok": false,
+          "semantic_ok": false,
+          "validation_errors": [
+            "missing parsed object"
+          ],
+          "has_parsed_label": false,
+          "parsed_label": null,
+          "attempts": [
+            {
+              "ok": false,
+              "attempt": 0,
+              "error": "empty message content (finish_reason=length, reasoning_tokens=2048); raise max_output_tokens_openrouter"
+            }
+          ],
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null,
+          "raw_present": false
+        },
+        {
+          "child_id": "dev02256-1",
+          "text": "She has directed and created award-winning and internationally touring plays.",
+          "prediction": null,
+          "finish_reason": "error",
+          "provider": null,
+          "validation_error": "empty message content (finish_reason=length, reasoning_tokens=2321); raise max_output_tokens_openrouter",
+          "json_ok": false,
+          "schema_ok": false,
+          "semantic_ok": false,
+          "validation_errors": [
+            "missing parsed object"
+          ],
+          "has_parsed_label": false,
+          "parsed_label": null,
+          "attempts": [
+            {
+              "ok": false,
+              "attempt": 0,
+              "error": "empty message content (finish_reason=length, reasoning_tokens=2321); raise max_output_tokens_openrouter"
+            }
+          ],
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null,
+          "raw_present": false
+        },
+        {
+          "child_id": "dev02256-2",
+          "text": "Some of the plays she has directed and created are \"Roosevelvis\", \"Mission Drift\" and \"Architecting\".",
+          "prediction": null,
+          "finish_reason": "error",
+          "provider": null,
+          "validation_error": "empty message content (finish_reason=length, reasoning_tokens=2048); raise max_output_tokens_openrouter",
+          "json_ok": false,
+          "schema_ok": false,
+          "semantic_ok": false,
+          "validation_errors": [
+            "missing parsed object"
+          ],
+          "has_parsed_label": false,
+          "parsed_label": null,
+          "attempts": [
+            {
+              "ok": false,
+              "attempt": 0,
+              "error": "empty message content (finish_reason=length, reasoning_tokens=2048); raise max_output_tokens_openrouter"
+            }
+          ],
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null,
+          "raw_present": false
+        }
+      ],
+      "child_categories": {
+        "dev02256-0": "output_truncation_or_reasoning_only",
+        "dev02256-1": "output_truncation_or_reasoning_only",
+        "dev02256-2": "output_truncation_or_reasoning_only"
+      }
+    },
+    {
+      "parent_id": "dev03134",
+      "gold": "supported",
+      "parent_prediction": "not_supported",
+      "n_children": 2,
+      "child_failures": [],
+      "children": [
+        {
+          "child_id": "dev03134-0",
+          "text": "The firm has been acquired by Dignity Health.",
+          "prediction": "not_supported",
+          "finish_reason": "stop",
+          "provider": "Reka",
+          "validation_error": null,
+          "json_ok": true,
+          "schema_ok": true,
+          "semantic_ok": true,
+          "validation_errors": [],
+          "has_parsed_label": true,
+          "parsed_label": "not_supported",
+          "attempts": [
+            {
+              "ok": true,
+              "attempt": 0
+            }
+          ],
+          "prompt_tokens": 350,
+          "completion_tokens": 419,
+          "reasoning_tokens": 375,
+          "raw_present": true
+        },
+        {
+          "child_id": "dev03134-1",
+          "text": "The firm has acquired dozens of occupational health and urgent care centers across the U.S.",
+          "prediction": "not_supported",
+          "finish_reason": "stop",
+          "provider": "OpenInference",
+          "validation_error": null,
+          "json_ok": true,
+          "schema_ok": true,
+          "semantic_ok": true,
+          "validation_errors": [],
+          "has_parsed_label": true,
+          "parsed_label": "not_supported",
+          "attempts": [
+            {
+              "ok": true,
+              "attempt": 0
+            }
+          ],
+          "prompt_tokens": 487,
+          "completion_tokens": 409,
+          "reasoning_tokens": 367,
+          "raw_present": true
+        }
+      ],
+      "child_categories": {
+        "dev03134-0": "ok",
+        "dev03134-1": "ok"
+      }
+    },
+    {
+      "parent_id": "dev03134",
+      "gold": "supported",
+      "parent_prediction": null,
+      "n_children": 2,
+      "child_failures": [
+        [
+          "dev03134-1",
+          "output_truncation_or_reasoning_only"
+        ]
+      ],
+      "children": [
+        {
+          "child_id": "dev03134-0",
+          "text": "The firm has been acquired by Dignity Health.",
+          "prediction": "not_supported",
+          "finish_reason": "stop",
+          "provider": "River",
+          "validation_error": null,
+          "json_ok": true,
+          "schema_ok": true,
+          "semantic_ok": true,
+          "validation_errors": [],
+          "has_parsed_label": true,
+          "parsed_label": "not_supported",
+          "attempts": [
+            {
+              "ok": true,
+              "attempt": 0
+            }
+          ],
+          "prompt_tokens": 350,
+          "completion_tokens": 874,
+          "reasoning_tokens": 826,
+          "raw_present": true
+        },
+        {
+          "child_id": "dev03134-1",
+          "text": "The firm has acquired dozens of occupational health and urgent care centers across the U.S.",
+          "prediction": null,
+          "finish_reason": "error",
+          "provider": null,
+          "validation_error": "empty message content (finish_reason=length, reasoning_tokens=2048); raise max_output_tokens_openrouter",
+          "json_ok": false,
+          "schema_ok": false,
+          "semantic_ok": false,
+          "validation_errors": [
+            "missing parsed object"
+          ],
+          "has_parsed_label": false,
+          "parsed_label": null,
+          "attempts": [
+            {
+              "ok": false,
+              "attempt": 0,
+              "error": "empty message content (finish_reason=length, reasoning_tokens=2048); raise max_output_tokens_openrouter"
+            }
+          ],
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null,
+          "raw_present": false
+        }
+      ],
+      "child_categories": {
+        "dev03134-0": "ok",
+        "dev03134-1": "output_truncation_or_reasoning_only"
+      }
+    },
+    {
+      "parent_id": "dev03529",
+      "gold": "partially_supported",
+      "parent_prediction": null,
+      "n_children": 5,
+      "child_failures": [
+        [
+          "dev03529-0",
+          "output_truncation_or_reasoning_only"
+        ]
+      ],
+      "children": [
+        {
+          "child_id": "dev03529-0",
+          "text": "In 2014, Evans was involved in a debate with Michael Gove.",
+          "prediction": null,
+          "finish_reason": "error",
+          "provider": null,
+          "validation_error": "empty message content (finish_reason=length, reasoning_tokens=2048); raise max_output_tokens_openrouter",
+          "json_ok": false,
+          "schema_ok": false,
+          "semantic_ok": false,
+          "validation_errors": [
+            "missing parsed object"
+          ],
+          "has_parsed_label": false,
+          "parsed_label": null,
+          "attempts": [
+            {
+              "ok": false,
+              "attempt": 0,
+              "error": "empty message content (finish_reason=length, reasoning_tokens=2048); raise max_output_tokens_openrouter"
+            }
+          ],
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null,
+          "raw_present": false
+        },
+        {
+          "child_id": "dev03529-1",
+          "text": "Michael Gove is in the British education secretary.",
+          "prediction": "supported",
+          "finish_reason": "stop",
+          "provider": "Wafer",
+          "validation_error": null,
+          "json_ok": true,
+          "schema_ok": true,
+          "semantic_ok": true,
+          "validation_errors": [],
+          "has_parsed_label": true,
+          "parsed_label": "supported",
+          "attempts": [
+            {
+              "ok": true,
+              "attempt": 0
+            }
+          ],
+          "prompt_tokens": 444,
+          "completion_tokens": 333,
+          "reasoning_tokens": 293,
+          "raw_present": true
+        },
+        {
+          "child_id": "dev03529-2",
+          "text": "The debate was about the content and style of history teaching.",
+          "prediction": "supported",
+          "finish_reason": "stop",
+          "provider": "Fireworks",
+          "validation_error": null,
+          "json_ok": true,
+          "schema_ok": true,
+          "semantic_ok": true,
+          "validation_errors": [],
+          "has_parsed_label": true,
+          "parsed_label": "supported",
+          "attempts": [
+            {
+              "ok": true,
+              "attempt": 0
+            }
+          ],
+          "prompt_tokens": 548,
+          "completion_tokens": 1458,
+          "reasoning_tokens": 1416,
+          "raw_present": true
+        },
+        {
+          "child_id": "dev03529-3",
+          "text": "The debate was about how the curriculum is structured.",
+          "prediction": "supported",
+          "finish_reason": "stop",
+          "provider": "Together",
+          "validation_error": null,
+          "json_ok": true,
+          "schema_ok": true,
+          "semantic_ok": true,
+          "validation_errors": [],
+          "has_parsed_label": true,
+          "parsed_label": "supported",
+          "attempts": [
+            {
+              "ok": true,
+              "attempt": 0
+            }
+          ],
+          "prompt_tokens": 444,
+          "completion_tokens": 405,
+          "reasoning_tokens": 364,
+          "raw_present": true
+        },
+        {
+          "child_id": "dev03529-4",
+          "text": "The debate was about how the First World War should be portrayed.",
+          "prediction": "supported",
+          "finish_reason": "stop",
+          "provider": "River",
+          "validation_error": null,
+          "json_ok": true,
+          "schema_ok": true,
+          "semantic_ok": true,
+          "validation_errors": [],
+          "has_parsed_label": true,
+          "parsed_label": "supported",
+          "attempts": [
+            {
+              "ok": true,
+              "attempt": 0
+            }
+          ],
+          "prompt_tokens": 447,
+          "completion_tokens": 833,
+          "reasoning_tokens": 786,
+          "raw_present": true
+        }
+      ],
+      "child_categories": {
+        "dev03529-0": "output_truncation_or_reasoning_only",
+        "dev03529-1": "ok",
+        "dev03529-2": "ok",
+        "dev03529-3": "ok",
+        "dev03529-4": "ok"
+      }
+    },
+    {
+      "parent_id": "dev03529",
+      "gold": "partially_supported",
+      "parent_prediction": null,
+      "n_children": 5,
+      "child_failures": [
+        [
+          "dev03529-0",
+          "output_truncation_or_reasoning_only"
+        ],
+        [
+          "dev03529-2",
+          "output_truncation_or_reasoning_only"
+        ]
+      ],
+      "children": [
+        {
+          "child_id": "dev03529-0",
+          "text": "In 2014, Evans was involved in a debate with Michael Gove.",
+          "prediction": null,
+          "finish_reason": "error",
+          "provider": null,
+          "validation_error": "empty message content (finish_reason=length, reasoning_tokens=2048); raise max_output_tokens_openrouter",
+          "json_ok": false,
+          "schema_ok": false,
+          "semantic_ok": false,
+          "validation_errors": [
+            "missing parsed object"
+          ],
+          "has_parsed_label": false,
+          "parsed_label": null,
+          "attempts": [
+            {
+              "ok": false,
+              "attempt": 0,
+              "error": "empty message content (finish_reason=length, reasoning_tokens=2048); raise max_output_tokens_openrouter"
+            }
+          ],
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null,
+          "raw_present": false
+        },
+        {
+          "child_id": "dev03529-1",
+          "text": "Michael Gove is in the British education secretary.",
+          "prediction": "supported",
+          "finish_reason": "stop",
+          "provider": "Ionstream",
+          "validation_error": null,
+          "json_ok": true,
+          "schema_ok": true,
+          "semantic_ok": true,
+          "validation_errors": [],
+          "has_parsed_label": true,
+          "parsed_label": "supported",
+          "attempts": [
+            {
+              "ok": true,
+              "attempt": 0
+            }
+          ],
+          "prompt_tokens": 444,
+          "completion_tokens": 226,
+          "reasoning_tokens": 196,
+          "raw_present": true
+        },
+        {
+          "child_id": "dev03529-2",
+          "text": "The debate was about the content and style of history teaching.",
+          "prediction": null,
+          "finish_reason": "error",
+          "provider": null,
+          "validation_error": "empty message content (finish_reason=length, reasoning_tokens=2048); raise max_output_tokens_openrouter",
+          "json_ok": false,
+          "schema_ok": false,
+          "semantic_ok": false,
+          "validation_errors": [
+            "missing parsed object"
+          ],
+          "has_parsed_label": false,
+          "parsed_label": null,
+          "attempts": [
+            {
+              "ok": false,
+              "attempt": 0,
+              "error": "empty message content (finish_reason=length, reasoning_tokens=2048); raise max_output_tokens_openrouter"
+            }
+          ],
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null,
+          "raw_present": false
+        },
+        {
+          "child_id": "dev03529-3",
+          "text": "The debate was about how the curriculum is structured.",
+          "prediction": "partially_supported",
+          "finish_reason": "stop",
+          "provider": "Ionstream",
+          "validation_error": null,
+          "json_ok": true,
+          "schema_ok": true,
+          "semantic_ok": true,
+          "validation_errors": [],
+          "has_parsed_label": true,
+          "parsed_label": "partially_supported",
+          "attempts": [
+            {
+              "ok": true,
+              "attempt": 0
+            }
+          ],
+          "prompt_tokens": 444,
+          "completion_tokens": 1683,
+          "reasoning_tokens": 1638,
+          "raw_present": true
+        },
+        {
+          "child_id": "dev03529-4",
+          "text": "The debate was about how the First World War should be portrayed.",
+          "prediction": "supported",
+          "finish_reason": "stop",
+          "provider": "InferenceNet",
+          "validation_error": null,
+          "json_ok": true,
+          "schema_ok": true,
+          "semantic_ok": true,
+          "validation_errors": [],
+          "has_parsed_label": true,
+          "parsed_label": "supported",
+          "attempts": [
+            {
+              "ok": true,
+              "attempt": 0
+            }
+          ],
+          "prompt_tokens": 447,
+          "completion_tokens": 476,
+          "reasoning_tokens": 424,
+          "raw_present": true
+        }
+      ],
+      "child_categories": {
+        "dev03529-0": "output_truncation_or_reasoning_only",
+        "dev03529-1": "ok",
+        "dev03529-2": "output_truncation_or_reasoning_only",
+        "dev03529-3": "ok",
+        "dev03529-4": "ok"
+      }
+    },
+    {
+      "parent_id": "dev03672",
+      "gold": "partially_supported",
+      "parent_prediction": null,
+      "n_children": 6,
+      "child_failures": [
+        [
+          "dev03672-3",
+          "output_truncation_or_reasoning_only"
+        ]
+      ],
+      "children": [
+        {
+          "child_id": "dev03672-0",
+          "text": "He attended the Skowhegan School of Painting and Sculpture in Skowhegan, Maine in 1966.",
+          "prediction": "not_supported",
+          "finish_reason": "stop",
+          "provider": "River",
+          "validation_error": null,
+          "json_ok": true,
+          "schema_ok": true,
+          "semantic_ok": true,
+          "validation_errors": [],
+          "has_parsed_label": true,
+          "parsed_label": "not_supported",
+          "attempts": [
+            {
+              "ok": true,
+              "attempt": 0
+            }
+          ],
+          "prompt_tokens": 356,
+          "completion_tokens": 1449,
+          "reasoning_tokens": 1396,
+          "raw_present": true
+        },
+        {
+          "child_id": "dev03672-1",
+          "text": "He attended the New York Studio School in New York in 1967.",
+          "prediction": "supported",
+          "finish_reason": "stop",
+          "provider": "Parasail",
+          "validation_error": null,
+          "json_ok": true,
+          "schema_ok": true,
+          "semantic_ok": true,
+          "validation_errors": [],
+          "has_parsed_label": true,
+          "parsed_label": "supported",
+          "attempts": [
+            {
+              "ok": true,
+              "attempt": 0
+            }
+          ],
+          "prompt_tokens": 448,
+          "completion_tokens": 328,
+          "reasoning_tokens": 279,
+          "raw_present": true
+        },
+        {
+          "child_id": "dev03672-2",
+          "text": "He studied with Milton Resnick at the New York Studio School.",
+          "prediction": "supported",
+          "finish_reason": "stop",
+          "provider": "Reka",
+          "validation_error": null,
+          "json_ok": true,
+          "schema_ok": true,
+          "semantic_ok": true,
+          "validation_errors": [],
+          "has_parsed_label": true,
+          "parsed_label": "supported",
+          "attempts": [
+            {
+              "ok": true,
+              "attempt": 0
+            }
+          ],
+          "prompt_tokens": 344,
+          "completion_tokens": 1257,
+          "reasoning_tokens": 1215,
+          "raw_present": true
+        },
+        {
+          "child_id": "dev03672-3",
+          "text": "He studied with Mercedes Matter at the New York Studio School.",
+          "prediction": null,
+          "finish_reason": "error",
+          "provider": null,
+          "validation_error": "empty message content (finish_reason=length, reasoning_tokens=2246); raise max_output_tokens_openrouter",
+          "json_ok": false,
+          "schema_ok": false,
+          "semantic_ok": false,
+          "validation_errors": [
+            "missing parsed object"
+          ],
+          "has_parsed_label": false,
+          "parsed_label": null,
+          "attempts": [
+            {
+              "ok": false,
+              "attempt": 0,
+              "error": "empty message content (finish_reason=length, reasoning_tokens=2246); raise max_output_tokens_openrouter"
+            }
+          ],
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null,
+          "raw_present": false
+        },
+        {
+          "child_id": "dev03672-4",
+          "text": "He studied with Esteban Vicente at the New York Studio School.",
+          "prediction": "partially_supported",
+          "finish_reason": "stop",
+          "provider": "Relace",
+          "validation_error": null,
+          "json_ok": true,
+          "schema_ok": true,
+          "semantic_ok": true,
+          "validation_errors": [],
+          "has_parsed_label": true,
+          "parsed_label": "partially_supported",
+          "attempts": [
+            {
+              "ok": true,
+              "attempt": 0
+            }
+          ],
+          "prompt_tokens": 344,
+          "completion_tokens": 1616,
+          "reasoning_tokens": 1598,
+          "raw_present": true
+        },
+        {
+          "child_id": "dev03672-5",
+          "text": "He was on a Rockefeller Foundation Fellowship in 1967.",
+          "prediction": "not_supported",
+          "finish_reason": "stop",
+          "provider": "Fireworks",
+          "validation_error": null,
+          "json_ok": true,
+          "schema_ok": true,
+          "semantic_ok": true,
+          "validation_errors": [],
+          "has_parsed_label": true,
+          "parsed_label": "not_supported",
+          "attempts": [
+            {
+              "ok": true,
+              "attempt": 0
+            }
+          ],
+          "prompt_tokens": 445,
+          "completion_tokens": 569,
+          "reasoning_tokens": 523,
+          "raw_present": true
+        }
+      ],
+      "child_categories": {
+        "dev03672-0": "ok",
+        "dev03672-1": "ok",
+        "dev03672-2": "ok",
+        "dev03672-3": "output_truncation_or_reasoning_only",
+        "dev03672-4": "ok",
+        "dev03672-5": "ok"
+      }
+    },
+    {
+      "parent_id": "dev03672",
+      "gold": "partially_supported",
+      "parent_prediction": null,
+      "n_children": 6,
+      "child_failures": [
+        [
+          "dev03672-0",
+          "output_truncation_or_reasoning_only"
+        ],
+        [
+          "dev03672-3",
+          "output_truncation_or_reasoning_only"
+        ]
+      ],
+      "children": [
+        {
+          "child_id": "dev03672-0",
+          "text": "He attended the Skowhegan School of Painting and Sculpture in Skowhegan, Maine in 1966.",
+          "prediction": null,
+          "finish_reason": "error",
+          "provider": null,
+          "validation_error": "empty message content (finish_reason=length, reasoning_tokens=2048); raise max_output_tokens_openrouter",
+          "json_ok": false,
+          "schema_ok": false,
+          "semantic_ok": false,
+          "validation_errors": [
+            "missing parsed object"
+          ],
+          "has_parsed_label": false,
+          "parsed_label": null,
+          "attempts": [
+            {
+              "ok": false,
+              "attempt": 0,
+              "error": "empty message content (finish_reason=length, reasoning_tokens=2048); raise max_output_tokens_openrouter"
+            }
+          ],
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null,
+          "raw_present": false
+        },
+        {
+          "child_id": "dev03672-1",
+          "text": "He attended the New York Studio School in New York in 1967.",
+          "prediction": "supported",
+          "finish_reason": "stop",
+          "provider": "Cohere",
+          "validation_error": null,
+          "json_ok": true,
+          "schema_ok": true,
+          "semantic_ok": true,
+          "validation_errors": [],
+          "has_parsed_label": true,
+          "parsed_label": "supported",
+          "attempts": [
+            {
+              "ok": true,
+              "attempt": 0
+            }
+          ],
+          "prompt_tokens": 346,
+          "completion_tokens": 510,
+          "reasoning_tokens": 472,
+          "raw_present": true
+        },
+        {
+          "child_id": "dev03672-2",
+          "text": "He studied with Milton Resnick at the New York Studio School.",
+          "prediction": "supported",
+          "finish_reason": "stop",
+          "provider": "Ionstream",
+          "validation_error": null,
+          "json_ok": true,
+          "schema_ok": true,
+          "semantic_ok": true,
+          "validation_errors": [],
+          "has_parsed_label": true,
+          "parsed_label": "supported",
+          "attempts": [
+            {
+              "ok": true,
+              "attempt": 0
+            }
+          ],
+          "prompt_tokens": 344,
+          "completion_tokens": 393,
+          "reasoning_tokens": 351,
+          "raw_present": true
+        },
+        {
+          "child_id": "dev03672-3",
+          "text": "He studied with Mercedes Matter at the New York Studio School.",
+          "prediction": null,
+          "finish_reason": "error",
+          "provider": null,
+          "validation_error": "empty message content (finish_reason=length, reasoning_tokens=2048); raise max_output_tokens_openrouter",
+          "json_ok": false,
+          "schema_ok": false,
+          "semantic_ok": false,
+          "validation_errors": [
+            "missing parsed object"
+          ],
+          "has_parsed_label": false,
+          "parsed_label": null,
+          "attempts": [
+            {
+              "ok": false,
+              "attempt": 0,
+              "error": "empty message content (finish_reason=length, reasoning_tokens=2048); raise max_output_tokens_openrouter"
+            }
+          ],
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null,
+          "raw_present": false
+        },
+        {
+          "child_id": "dev03672-4",
+          "text": "He studied with Esteban Vicente at the New York Studio School.",
+          "prediction": "supported",
+          "finish_reason": "stop",
+          "provider": "Relace",
+          "validation_error": null,
+          "json_ok": true,
+          "schema_ok": true,
+          "semantic_ok": true,
+          "validation_errors": [],
+          "has_parsed_label": true,
+          "parsed_label": "supported",
+          "attempts": [
+            {
+              "ok": true,
+              "attempt": 0
+            }
+          ],
+          "prompt_tokens": 344,
+          "completion_tokens": 1782,
+          "reasoning_tokens": 1795,
+          "raw_present": true
+        },
+        {
+          "child_id": "dev03672-5",
+          "text": "He was on a Rockefeller Foundation Fellowship in 1967.",
+          "prediction": "not_supported",
+          "finish_reason": "stop",
+          "provider": "Relace",
+          "validation_error": null,
+          "json_ok": true,
+          "schema_ok": true,
+          "semantic_ok": true,
+          "validation_errors": [],
+          "has_parsed_label": true,
+          "parsed_label": "not_supported",
+          "attempts": [
+            {
+              "ok": true,
+              "attempt": 0
+            }
+          ],
+          "prompt_tokens": 343,
+          "completion_tokens": 455,
+          "reasoning_tokens": 489,
+          "raw_present": true
+        }
+      ],
+      "child_categories": {
+        "dev03672-0": "output_truncation_or_reasoning_only",
+        "dev03672-1": "ok",
+        "dev03672-2": "ok",
+        "dev03672-3": "output_truncation_or_reasoning_only",
+        "dev03672-4": "ok",
+        "dev03672-5": "ok"
+      }
+    }
+  ]
+}

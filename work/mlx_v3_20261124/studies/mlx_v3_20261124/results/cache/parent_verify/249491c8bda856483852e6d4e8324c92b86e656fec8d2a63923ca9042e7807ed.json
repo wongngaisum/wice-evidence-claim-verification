@@ -1,0 +1,157 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev04471"
+  },
+  "cache_key_hash": "249491c8bda856483852e6d4e8324c92b86e656fec8d2a63923ca9042e7807ed",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        17
+      ],
+      "rationale": "The child subclaims decompose the parent claim into two factual components: (1) Wellington was chosen for its central location, and (2) Parliament officially sat in Wellington for the first time in 1865. Evidence [17] supports the movement of Parliament to Wellington but does not address the reason for choosing Wellington (central location) or the specific year 1865. Thus, the parent claim is only partially supported by the provided evidence, as one component (central location) lacks support entirely, while the other (first sitting in Wellington) is supported in principle but lacks the specific year.",
+      "audit": [
+        {
+          "component": "Wellington was chosen for its central location",
+          "status": "not_supported",
+          "evidence_ids": [
+            17
+          ]
+        },
+        {
+          "component": "Parliament officially sat in Wellington for the first time in 1865",
+          "status": "partially_supported",
+          "evidence_ids": [
+            17
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [17], \"rationale\": \"The child subclaims decompose the parent claim into two factual components: (1) Wellington was chosen for its central location, and (2) Parliament officially sat in Wellington for the first time in 1865. Evidence [17] supports the movement of Parliament to Wellington but does not address the reason for choosing Wellington (central location) or the specific year 1865. Thus, the parent claim is only partially supported by the provided evidence, as one component (central location) lacks support entirely, while the other (first sitting in Wellington) is supported in principle but lacks the specific year.\", \"audit\": [{\"component\": \"Wellington was chosen for its central location\", \"status\": \"not_supported\", \"evidence_ids\": [17]}, {\"component\": \"Parliament officially sat in Wellington for the first time in 1865\", \"status\": \"partially_supported\", \"evidence_ids\": [17]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 374,
+      "completion_tokens": 224,
+      "total_tokens": 598,
+      "cost": 0.00018282,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 180,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00018282,
+        "upstream_inference_prompt_cost": 3.498e-05,
+        "upstream_inference_completions_cost": 0.00014784
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738141-y3tNiEydTqkgMWqgAN8n",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 1.926,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            17
+          ],
+          "rationale": "The child subclaims decompose the parent claim into two factual components: (1) Wellington was chosen for its central location, and (2) Parliament officially sat in Wellington for the first time in 1865. Evidence [17] supports the movement of Parliament to Wellington but does not address the reason for choosing Wellington (central location) or the specific year 1865. Thus, the parent claim is only partially supported by the provided evidence, as one component (central location) lacks support entirely, while the other (first sitting in Wellington) is supported in principle but lacks the specific year.",
+          "audit": [
+            {
+              "component": "Wellington was chosen for its central location",
+              "status": "not_supported",
+              "evidence_ids": [
+                17
+              ]
+            },
+            {
+              "component": "Parliament officially sat in Wellington for the first time in 1865",
+              "status": "partially_supported",
+              "evidence_ids": [
+                17
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [17], \"rationale\": \"The child subclaims decompose the parent claim into two factual components: (1) Wellington was chosen for its central location, and (2) Parliament officially sat in Wellington for the first time in 1865. Evidence [17] supports the movement of Parliament to Wellington but does not address the reason for choosing Wellington (central location) or the specific year 1865. Thus, the parent claim is only partially supported by the provided evidence, as one component (central location) lacks support entirely, while the other (first sitting in Wellington) is supported in principle but lacks the specific year.\", \"audit\": [{\"component\": \"Wellington was chosen for its central location\", \"status\": \"not_supported\", \"evidence_ids\": [17]}, {\"component\": \"Parliament officially sat in Wellington for the first time in 1865\", \"status\": \"partially_supported\", \"evidence_ids\": [17]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 374,
+          "completion_tokens": 224,
+          "total_tokens": 598,
+          "cost": 0.00018282,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 180,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00018282,
+            "upstream_inference_prompt_cost": 3.498e-05,
+            "upstream_inference_completions_cost": 0.00014784
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738141-y3tNiEydTqkgMWqgAN8n",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 1.926,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    17
+  ]
+}

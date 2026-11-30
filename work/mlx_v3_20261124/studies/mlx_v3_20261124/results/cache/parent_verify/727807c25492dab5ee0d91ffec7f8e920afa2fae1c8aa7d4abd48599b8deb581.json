@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J2_openrouter_dev349",
+    "condition": "J2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01418"
+  },
+  "cache_key_hash": "727807c25492dab5ee0d91ffec7f8e920afa2fae1c8aa7d4abd48599b8deb581",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        200
+      ],
+      "label": "not_supported",
+      "rationale": "The decomposition preserves both factual components: a world premiere at Cannes and the date May 19, 2016. The shown evidence does not establish a Cannes world premiere; evidence 200 instead indicates a world premiere at Venice, and no evidence establishes the May 19, 2016 date. Thus the parent claim is not supported by the supplied evidence."
+    },
+    "raw": "{\"evidence_ids\": [200], \"label\": \"not_supported\", \"rationale\": \"The decomposition preserves both factual components: a world premiere at Cannes and the date May 19, 2016. The shown evidence does not establish a Cannes world premiere; evidence 200 instead indicates a world premiere at Venice, and no evidence establishes the May 19, 2016 date. Thus the parent claim is not supported by the supplied evidence.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 385,
+      "completion_tokens": 1086,
+      "total_tokens": 1471,
+      "cost": 0.000756266,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000756266,
+        "upstream_inference_prompt_cost": 5.0366e-05,
+        "upstream_inference_completions_cost": 0.0007059
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 991,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795707203-he8PXwLqwuWn0dYtLfmE",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.449,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            200
+          ],
+          "label": "not_supported",
+          "rationale": "The decomposition preserves both factual components: a world premiere at Cannes and the date May 19, 2016. The shown evidence does not establish a Cannes world premiere; evidence 200 instead indicates a world premiere at Venice, and no evidence establishes the May 19, 2016 date. Thus the parent claim is not supported by the supplied evidence."
+        },
+        "raw": "{\"evidence_ids\": [200], \"label\": \"not_supported\", \"rationale\": \"The decomposition preserves both factual components: a world premiere at Cannes and the date May 19, 2016. The shown evidence does not establish a Cannes world premiere; evidence 200 instead indicates a world premiere at Venice, and no evidence establishes the May 19, 2016 date. Thus the parent claim is not supported by the supplied evidence.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 385,
+          "completion_tokens": 1086,
+          "total_tokens": 1471,
+          "cost": 0.000756266,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000756266,
+            "upstream_inference_prompt_cost": 5.0366e-05,
+            "upstream_inference_completions_cost": 0.0007059
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 991,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795707203-he8PXwLqwuWn0dYtLfmE",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.449,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    200
+  ]
+}

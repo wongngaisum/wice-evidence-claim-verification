@@ -1,0 +1,159 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev02563"
+  },
+  "cache_key_hash": "092262bfc6fe1c514cfc773c8c0a2fce361d5f84e500df2a5002cad5b9696d7d",
+  "prediction": null,
+  "success": false,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": false,
+    "errors": [
+      "cited evidence {1, 2} not in presented set set()"
+    ]
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "rationale": "Both child subclaims fail to be supported by the provided evidence. The first subclaim (Tozzer library holding over 260,000 volumes) is not addressed in the evidence, which only discusses Peabody Museum collections without mentioning the Tozzer library or volume counts. The second subclaim (Tozzer library holding the first book acquired by the Peabody Museum Library) is also not supported, as the evidence does not mention the Tozzer library or the first book acquired by the Peabody Museum Library. Thus, neither factual component of the parent claim is established by the cited evidence.",
+      "audit": [
+        {
+          "component": "The Tozzer library itself holds over 260,000 volumes.",
+          "status": "not_supported",
+          "evidence_ids": [
+            1
+          ]
+        },
+        {
+          "component": "The Tozzer library itself holds the first book acquired by the Peabody Museum Library.",
+          "status": "not_supported",
+          "evidence_ids": [
+            2
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [1, 2], \"rationale\": \"Both child subclaims fail to be supported by the provided evidence. The first subclaim (Tozzer library holding over 260,000 volumes) is not addressed in the evidence, which only discusses Peabody Museum collections without mentioning the Tozzer library or volume counts. The second subclaim (Tozzer library holding the first book acquired by the Peabody Museum Library) is also not supported, as the evidence does not mention the Tozzer library or the first book acquired by the Peabody Museum Library. Thus, neither factual component of the parent claim is established by the cited evidence.\", \"audit\": [{\"component\": \"The Tozzer library itself holds over 260,000 volumes.\", \"status\": \"not_supported\", \"evidence_ids\": [1]}, {\"component\": \"The Tozzer library itself holds the first book acquired by the Peabody Museum Library.\", \"status\": \"not_supported\", \"evidence_ids\": [2]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 388,
+      "completion_tokens": 236,
+      "total_tokens": 624,
+      "cost": 0.0001998,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001998,
+        "upstream_inference_prompt_cost": 5.82e-05,
+        "upstream_inference_completions_cost": 0.0001416
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795741320-bNSmxvqi4h9GANJXJizy",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 1.788,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            1,
+            2
+          ],
+          "rationale": "Both child subclaims fail to be supported by the provided evidence. The first subclaim (Tozzer library holding over 260,000 volumes) is not addressed in the evidence, which only discusses Peabody Museum collections without mentioning the Tozzer library or volume counts. The second subclaim (Tozzer library holding the first book acquired by the Peabody Museum Library) is also not supported, as the evidence does not mention the Tozzer library or the first book acquired by the Peabody Museum Library. Thus, neither factual component of the parent claim is established by the cited evidence.",
+          "audit": [
+            {
+              "component": "The Tozzer library itself holds over 260,000 volumes.",
+              "status": "not_supported",
+              "evidence_ids": [
+                1
+              ]
+            },
+            {
+              "component": "The Tozzer library itself holds the first book acquired by the Peabody Museum Library.",
+              "status": "not_supported",
+              "evidence_ids": [
+                2
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [1, 2], \"rationale\": \"Both child subclaims fail to be supported by the provided evidence. The first subclaim (Tozzer library holding over 260,000 volumes) is not addressed in the evidence, which only discusses Peabody Museum collections without mentioning the Tozzer library or volume counts. The second subclaim (Tozzer library holding the first book acquired by the Peabody Museum Library) is also not supported, as the evidence does not mention the Tozzer library or the first book acquired by the Peabody Museum Library. Thus, neither factual component of the parent claim is established by the cited evidence.\", \"audit\": [{\"component\": \"The Tozzer library itself holds over 260,000 volumes.\", \"status\": \"not_supported\", \"evidence_ids\": [1]}, {\"component\": \"The Tozzer library itself holds the first book acquired by the Peabody Museum Library.\", \"status\": \"not_supported\", \"evidence_ids\": [2]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 388,
+          "completion_tokens": 236,
+          "total_tokens": 624,
+          "cost": 0.0001998,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0001998,
+            "upstream_inference_prompt_cost": 5.82e-05,
+            "upstream_inference_completions_cost": 0.0001416
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795741320-bNSmxvqi4h9GANJXJizy",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 1.788,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

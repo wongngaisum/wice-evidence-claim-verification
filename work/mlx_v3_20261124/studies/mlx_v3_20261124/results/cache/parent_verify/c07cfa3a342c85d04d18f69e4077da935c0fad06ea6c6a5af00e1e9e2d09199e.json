@@ -1,0 +1,91 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02544"
+  },
+  "cache_key_hash": "c07cfa3a342c85d04d18f69e4077da935c0fad06ea6c6a5af00e1e9e2d09199e",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        67,
+        2
+      ],
+      "rationale": "Evidence mentions a Union Judiciary Law and Supreme Court, but not the 1948 Act or founding of various court levels. Claim is unsupported by the shown subset.",
+      "audit": [
+        {
+          "component": "Various levels of courts were founded",
+          "status": "not_supported",
+          "evidence_ids": [
+            2,
+            67
+          ]
+        },
+        {
+          "component": "Founded via the Union Judiciary Act, 1948",
+          "status": "not_supported",
+          "evidence_ids": [
+            67
+          ]
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"not_supported\",\n  \"evidence_ids\": [67, 2],\n  \"rationale\": \"Evidence mentions a Union Judiciary Law and Supreme Court, but not the 1948 Act or founding of various court levels. Claim is unsupported by the shown subset.\",\n  \"audit\": [\n    {\n      \"component\": \"Various levels of courts were founded\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": [2, 67]\n    },\n    {\n      \"component\": \"Founded via the Union Judiciary Act, 1948\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": [67]\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 287,
+      "completion_tokens": 740,
+      "total_tokens": 1027,
+      "cost": 0.00038964,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00038964,
+        "upstream_inference_prompt_cost": 3.444e-05,
+        "upstream_inference_completions_cost": 0.0003552
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 595,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795533608-n28Qa1rsc1ARi18YZE9Z",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.494,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    67,
+    2,
+    0,
+    18,
+    7
+  ]
+}

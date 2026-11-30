@@ -1,0 +1,135 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J6_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04478"
+  },
+  "cache_key_hash": "53081c5dd6eaeb497846bcf25d0ee2f7662621f5981bab4806fe393b516151bd",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        32,
+        35,
+        33
+      ],
+      "rationale": "All three factual components are absent from the supplied evidence. The evidence only identifies Francis Church as a music critic/musician-critic ([32], [35]) and mentions piano lessons ([33]); it does not mention BAPC, choir membership, cellist, pipe organ, Huguenot Road, church, or a purchase drive. Therefore the parent claim is not supported by the shown evidence."
+    },
+    "raw": "{\"label\":\"not_supported\",\"evidence_ids\":[32,35,33],\"rationale\":\"All three factual components are absent from the supplied evidence. The evidence only identifies Francis Church as a music critic/musician-critic ([32], [35]) and mentions piano lessons ([33]); it does not mention BAPC, choir membership, cellist, pipe organ, Huguenot Road, church, or a purchase drive. Therefore the parent claim is not supported by the shown evidence.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 653,
+      "completion_tokens": 1574,
+      "total_tokens": 2227,
+      "cost": 0.00083388,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00083388,
+        "upstream_inference_prompt_cost": 7.836e-05,
+        "upstream_inference_completions_cost": 0.00075552
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1472,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795741158-O9peBpHMRQhGQJ0Rk8X7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.21,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            32,
+            35,
+            33
+          ],
+          "rationale": "All three factual components are absent from the supplied evidence. The evidence only identifies Francis Church as a music critic/musician-critic ([32], [35]) and mentions piano lessons ([33]); it does not mention BAPC, choir membership, cellist, pipe organ, Huguenot Road, church, or a purchase drive. Therefore the parent claim is not supported by the shown evidence."
+        },
+        "raw": "{\"label\":\"not_supported\",\"evidence_ids\":[32,35,33],\"rationale\":\"All three factual components are absent from the supplied evidence. The evidence only identifies Francis Church as a music critic/musician-critic ([32], [35]) and mentions piano lessons ([33]); it does not mention BAPC, choir membership, cellist, pipe organ, Huguenot Road, church, or a purchase drive. Therefore the parent claim is not supported by the shown evidence.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 653,
+          "completion_tokens": 1574,
+          "total_tokens": 2227,
+          "cost": 0.00083388,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00083388,
+            "upstream_inference_prompt_cost": 7.836e-05,
+            "upstream_inference_completions_cost": 0.00075552
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1472,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "River",
+        "endpoint_id": "gen-1795741158-O9peBpHMRQhGQJ0Rk8X7",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 8.21,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    30,
+    32,
+    35,
+    33,
+    39,
+    31,
+    42
+  ]
+}

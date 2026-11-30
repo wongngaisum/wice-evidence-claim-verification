@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_openrouter_dev349",
+    "condition": "J3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01296"
+  },
+  "cache_key_hash": "a81e3640b94c74ee64d2b961ef1b6bedc99266fd974a1821acb4ee7c5ef8af14",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        5,
+        10
+      ],
+      "rationale": "Evidence [5] shows Kate Winslet and Lancôme launched a UK literacy programme, and [10] shows Lancôme and the National Literacy Trust partnered to launch a programme helping disadvantaged young women in the UK develop literacy skills. However, the shown evidence does not establish the 2018 date or that Winslet personally teamed with the National Literacy Trust. Thus some but not all factual components of the parent claim are supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[5,10],\"rationale\":\"Evidence [5] shows Kate Winslet and Lancôme launched a UK literacy programme, and [10] shows Lancôme and the National Literacy Trust partnered to launch a programme helping disadvantaged young women in the UK develop literacy skills. However, the shown evidence does not establish the 2018 date or that Winslet personally teamed with the National Literacy Trust. Thus some but not all factual components of the parent claim are supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1102,
+      "completion_tokens": 1250,
+      "total_tokens": 2352,
+      "cost": 0.000985043,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 227,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000985043,
+        "upstream_inference_prompt_cost": 4.7543e-05,
+        "upstream_inference_completions_cost": 0.0009375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1146,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "OpenInference",
+    "endpoint_id": "gen-1795707607-qwHslBVFgdY3FvRx7Ssf",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 12.107,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            5,
+            10
+          ],
+          "rationale": "Evidence [5] shows Kate Winslet and Lancôme launched a UK literacy programme, and [10] shows Lancôme and the National Literacy Trust partnered to launch a programme helping disadvantaged young women in the UK develop literacy skills. However, the shown evidence does not establish the 2018 date or that Winslet personally teamed with the National Literacy Trust. Thus some but not all factual components of the parent claim are supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[5,10],\"rationale\":\"Evidence [5] shows Kate Winslet and Lancôme launched a UK literacy programme, and [10] shows Lancôme and the National Literacy Trust partnered to launch a programme helping disadvantaged young women in the UK develop literacy skills. However, the shown evidence does not establish the 2018 date or that Winslet personally teamed with the National Literacy Trust. Thus some but not all factual components of the parent claim are supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 1102,
+          "completion_tokens": 1250,
+          "total_tokens": 2352,
+          "cost": 0.000985043,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 227,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000985043,
+            "upstream_inference_prompt_cost": 4.7543e-05,
+            "upstream_inference_completions_cost": 0.0009375
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1146,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "OpenInference",
+        "endpoint_id": "gen-1795707607-qwHslBVFgdY3FvRx7Ssf",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 12.107,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    0,
+    5,
+    10,
+    18,
+    25
+  ]
+}

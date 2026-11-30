@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J2_openrouter_dev349",
+    "condition": "J2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02618"
+  },
+  "cache_key_hash": "f4f5a28d2b17847ab71721abdccc015e1a08769798a81a207b3fe0e923c72722",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        50,
+        31
+      ],
+      "rationale": "The parent claim combines two assertions. Evidence 50 supports that the movement was fraying and attributes this to public scrutiny after Charlottesville, which partially supports the attribution/backlash element. However, no cited evidence establishes that the collapse was seen in other alt-right groups, and evidence 31 only links the rally to white supremacists and Nazi salutes rather than widespread public backlash. Thus some but not all factual content is established."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[50,31],\"rationale\":\"The parent claim combines two assertions. Evidence 50 supports that the movement was fraying and attributes this to public scrutiny after Charlottesville, which partially supports the attribution/backlash element. However, no cited evidence establishes that the collapse was seen in other alt-right groups, and evidence 31 only links the rally to white supremacists and Nazi salutes rather than widespread public backlash. Thus some but not all factual content is established.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 715,
+      "completion_tokens": 920,
+      "total_tokens": 1635,
+      "cost": 0.000210106884,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000210106884,
+        "upstream_inference_prompt_cost": 2.3530884e-05,
+        "upstream_inference_completions_cost": 0.000186576
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 812,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Baidu",
+    "endpoint_id": "gen-1795707305-GbbDPua8nqPCdsV6x9C6",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.302,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            50,
+            31
+          ],
+          "rationale": "The parent claim combines two assertions. Evidence 50 supports that the movement was fraying and attributes this to public scrutiny after Charlottesville, which partially supports the attribution/backlash element. However, no cited evidence establishes that the collapse was seen in other alt-right groups, and evidence 31 only links the rally to white supremacists and Nazi salutes rather than widespread public backlash. Thus some but not all factual content is established."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[50,31],\"rationale\":\"The parent claim combines two assertions. Evidence 50 supports that the movement was fraying and attributes this to public scrutiny after Charlottesville, which partially supports the attribution/backlash element. However, no cited evidence establishes that the collapse was seen in other alt-right groups, and evidence 31 only links the rally to white supremacists and Nazi salutes rather than widespread public backlash. Thus some but not all factual content is established.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 715,
+          "completion_tokens": 920,
+          "total_tokens": 1635,
+          "cost": 0.000210106884,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000210106884,
+            "upstream_inference_prompt_cost": 2.3530884e-05,
+            "upstream_inference_completions_cost": 0.000186576
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 812,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Baidu",
+        "endpoint_id": "gen-1795707305-GbbDPua8nqPCdsV6x9C6",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.302,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    31,
+    50
+  ]
+}

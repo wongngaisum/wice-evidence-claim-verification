@@ -1,0 +1,79 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02950"
+  },
+  "cache_key_hash": "e1570bc57253a7f4c6e472100de978399b67007b5054717f514809e38dbabbf8",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "The merger agreement deadline was extended on December 22, 2017.",
+        "text": "The merger agreement deadline was extended on December 22, 2017.",
+        "source_span": "On December 22, 2017, the merger agreement deadline was extended",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL",
+        "context_anchor": "NONE"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "The merger agreement deadline was extended on December 22, 2017.",
+          "text": "The merger agreement deadline was extended on December 22, 2017.",
+          "source_span": "On December 22, 2017, the merger agreement deadline was extended",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL",
+          "context_anchor": "NONE"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"The merger agreement deadline was extended on December 22, 2017.\",\n      \"text\": \"The merger agreement deadline was extended on December 22, 2017.\"\n    ,\n      \"source_span\": \"On December 22, 2017, the merger agreement deadline was extended\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"TEMPORAL\"\n    ,\n      \"context_anchor\": \"NONE\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 119,
+      "completion_tokens": 8899,
+      "total_tokens": 9018,
+      "cost": 0.005351657,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005351657,
+        "upstream_inference_prompt_cost": 1.2257e-05,
+        "upstream_inference_completions_cost": 0.0053394
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8778,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795593176-tSUP13E6oyCmnwzdvGGB",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 65.025,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

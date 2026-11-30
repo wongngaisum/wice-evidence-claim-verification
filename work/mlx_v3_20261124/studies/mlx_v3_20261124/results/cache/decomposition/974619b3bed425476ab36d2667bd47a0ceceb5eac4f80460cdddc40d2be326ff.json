@@ -1,0 +1,143 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03890"
+  },
+  "cache_key_hash": "974619b3bed425476ab36d2667bd47a0ceceb5eac4f80460cdddc40d2be326ff",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "The production company that was selected was Shine Limited",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "SINGLE",
+        "source_span": "The production company that was selected was Shine Limited",
+        "text": "The production company that was selected was Shine Limited."
+      },
+      {
+        "context_anchor": "was set up by former BSkyB executive Elisabeth Murdoch",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "SINGLE",
+        "source_span": "was set up by former BSkyB executive Elisabeth Murdoch",
+        "text": "Shine Limited was set up by Elisabeth Murdoch."
+      },
+      {
+        "context_anchor": "former BSkyB executive Elisabeth Murdoch",
+        "entities_resolved": false,
+        "id": "sc3",
+        "logical_relation": "SINGLE",
+        "source_span": "former BSkyB executive Elisabeth Murdoch",
+        "text": "Elisabeth Murdoch was a former BSkyB executive."
+      },
+      {
+        "context_anchor": "she quit as broadcaster",
+        "entities_resolved": true,
+        "id": "sc4",
+        "logical_relation": "SINGLE",
+        "source_span": "she quit as broadcaster",
+        "text": "Elisabeth Murdoch quit as broadcaster."
+      },
+      {
+        "context_anchor": "which was set up by former BSkyB executive Elisabeth Murdoch after she quit as broadcaster",
+        "entities_resolved": true,
+        "id": "sc5",
+        "logical_relation": "SINGLE",
+        "source_span": "which was set up by former BSkyB executive Elisabeth Murdoch after she quit as broadcaster",
+        "text": "Shine Limited was set up after Elisabeth Murdoch quit as broadcaster."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "The production company that was selected was Shine Limited",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "SINGLE",
+          "source_span": "The production company that was selected was Shine Limited",
+          "text": "The production company that was selected was Shine Limited."
+        },
+        {
+          "context_anchor": "was set up by former BSkyB executive Elisabeth Murdoch",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "SINGLE",
+          "source_span": "was set up by former BSkyB executive Elisabeth Murdoch",
+          "text": "Shine Limited was set up by Elisabeth Murdoch."
+        },
+        {
+          "context_anchor": "former BSkyB executive Elisabeth Murdoch",
+          "entities_resolved": false,
+          "id": "sc3",
+          "logical_relation": "SINGLE",
+          "source_span": "former BSkyB executive Elisabeth Murdoch",
+          "text": "Elisabeth Murdoch was a former BSkyB executive."
+        },
+        {
+          "context_anchor": "she quit as broadcaster",
+          "entities_resolved": true,
+          "id": "sc4",
+          "logical_relation": "SINGLE",
+          "source_span": "she quit as broadcaster",
+          "text": "Elisabeth Murdoch quit as broadcaster."
+        },
+        {
+          "context_anchor": "which was set up by former BSkyB executive Elisabeth Murdoch after she quit as broadcaster",
+          "entities_resolved": true,
+          "id": "sc5",
+          "logical_relation": "SINGLE",
+          "source_span": "which was set up by former BSkyB executive Elisabeth Murdoch after she quit as broadcaster",
+          "text": "Shine Limited was set up after Elisabeth Murdoch quit as broadcaster."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"The production company that was selected was Shine Limited\",\n      \"entities_resolved\": false,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"SINGLE\",\n      \"source_span\": \"The production company that was selected was Shine Limited\",\n      \"text\": \"The production company that was selected was Shine Limited.\"\n    },\n    {\n      \"context_anchor\": \"was set up by former BSkyB executive Elisabeth Murdoch\",\n      \"entities_resolved\": false,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"SINGLE\",\n      \"source_span\": \"was set up by former BSkyB executive Elisabeth Murdoch\",\n      \"text\": \"Shine Limited was set up by Elisabeth Murdoch.\"\n    },\n    {\n      \"context_anchor\": \"former BSkyB executive Elisabeth Murdoch\",\n      \"entities_resolved\": false,\n      \"id\": \"sc3\",\n      \"logical_relation\": \"SINGLE\",\n      \"source_span\": \"former BSkyB executive Elisabeth Murdoch\",\n      \"text\": \"Elisabeth Murdoch was a former BSkyB executive.\"\n    },\n    {\n      \"context_anchor\": \"she quit as broadcaster\",\n      \"entities_resolved\": true,\n      \"id\": \"sc4\",\n      \"logical_relation\": \"SINGLE\",\n      \"source_span\": \"she quit as broadcaster\",\n      \"text\": \"Elisabeth Murdoch quit as broadcaster.\"\n    },\n    {\n      \"context_anchor\": \"which was set up by former BSkyB executive Elisabeth Murdoch after she quit as broadcaster\",\n      \"entities_resolved\": true,\n      \"id\": \"sc5\",\n      \"logical_relation\": \"SINGLE\",\n      \"source_span\": \"which was set up by former BSkyB executive Elisabeth Murdoch after she quit as broadcaster\",\n      \"text\": \"Shine Limited was set up after Elisabeth Murdoch quit as broadcaster.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 118,
+      "completion_tokens": 12979,
+      "total_tokens": 13097,
+      "cost": 0.007365111,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.007365111,
+        "upstream_inference_prompt_cost": 6.018e-06,
+        "upstream_inference_completions_cost": 0.007359093
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 12514,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795587176-LRnXI73dLn0wds94sMzd",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 74.836,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

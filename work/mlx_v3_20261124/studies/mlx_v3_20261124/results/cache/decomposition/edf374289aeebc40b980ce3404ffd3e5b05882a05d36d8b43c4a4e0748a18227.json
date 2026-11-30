@@ -1,0 +1,105 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03281"
+  },
+  "cache_key_hash": "edf374289aeebc40b980ce3404ffd3e5b05882a05d36d8b43c4a4e0748a18227",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "It was released on June 16, 2017.",
+        "text": "It was released on June 16, 2017.",
+        "source_span": "It was released on June 16, 2017",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL"
+      },
+      {
+        "id": "It was released by Atlantic Records.",
+        "text": "It was released by Atlantic Records.",
+        "source_span": "by Atlantic Records",
+        "entities_resolved": false,
+        "logical_relation": "CAUSAL"
+      },
+      {
+        "id": "It was released as the lead single from her debut studio album \"Invasion of Privacy\" (2018).",
+        "text": "It was released as the lead single from her debut studio album \"Invasion of Privacy\" (2018).",
+        "source_span": "as the lead single from her debut studio album \"Invasion of Privacy\" (2018)",
+        "entities_resolved": false,
+        "logical_relation": "CAUSAL"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "It was released on June 16, 2017.",
+          "text": "It was released on June 16, 2017.",
+          "source_span": "It was released on June 16, 2017",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL"
+        },
+        {
+          "id": "It was released by Atlantic Records.",
+          "text": "It was released by Atlantic Records.",
+          "source_span": "by Atlantic Records",
+          "entities_resolved": false,
+          "logical_relation": "CAUSAL"
+        },
+        {
+          "id": "It was released as the lead single from her debut studio album \"Invasion of Privacy\" (2018).",
+          "text": "It was released as the lead single from her debut studio album \"Invasion of Privacy\" (2018).",
+          "source_span": "as the lead single from her debut studio album \"Invasion of Privacy\" (2018)",
+          "entities_resolved": false,
+          "logical_relation": "CAUSAL"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"It was released on June 16, 2017.\",\n      \"text\": \"It was released on June 16, 2017.\",\n      \"source_span\": \"It was released on June 16, 2017\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"TEMPORAL\"\n    },\n    {\n      \"id\":  \"It was released by Atlantic Records.\",\n      \"text\": \"It was released by Atlantic Records.\",\n      \"source_span\": \"by Atlantic Records\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CAUSAL\"\n    },\n    {\n      \"id\":  \"It was released as the lead single from her debut studio album \\\"Invasion of Privacy\\\" (2018).\",\n      \"text\": \"It was released as the lead single from her debut studio album \\\"Invasion of Privacy\\\" (2018).\",\n      \"source_span\": \"as the lead single from her debut studio album \\\"Invasion of Privacy\\\" (2018)\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CAUSAL\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 122,
+      "completion_tokens": 10634,
+      "total_tokens": 10756,
+      "cost": 0.00704223,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00704223,
+        "upstream_inference_prompt_cost": 2.379e-05,
+        "upstream_inference_completions_cost": 0.00701844
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 10361,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795680909-iaXQRhuExUrYhEclpyhM",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 52.907,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

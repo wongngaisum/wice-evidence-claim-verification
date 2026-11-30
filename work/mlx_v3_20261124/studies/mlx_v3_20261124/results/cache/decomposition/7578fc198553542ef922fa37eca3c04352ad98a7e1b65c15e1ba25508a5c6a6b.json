@@ -1,0 +1,94 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train00474"
+  },
+  "cache_key_hash": "7578fc198553542ef922fa37eca3c04352ad98a7e1b65c15e1ba25508a5c6a6b",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "In 1953, he founded the Pakistan Academy of Sciences.",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "In 1953, he founded the Pakistan Academy of Sciences",
+        "text": "In 1953, he founded the Pakistan Academy of Sciences."
+      },
+      {
+        "context_anchor": "He founded the Pakistan Academy of Sciences as a non-political think tank of distinguished scientists in the country.",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "he founded the Pakistan Academy of Sciences as a non-political think tank of distinguished scientists in the country",
+        "text": "He founded the Pakistan Academy of Sciences as a non-political think tank of distinguished scientists in the country."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "In 1953, he founded the Pakistan Academy of Sciences.",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "In 1953, he founded the Pakistan Academy of Sciences",
+          "text": "In 1953, he founded the Pakistan Academy of Sciences."
+        },
+        {
+          "context_anchor": "He founded the Pakistan Academy of Sciences as a non-political think tank of distinguished scientists in the country.",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "he founded the Pakistan Academy of Sciences as a non-political think tank of distinguished scientists in the country",
+          "text": "He founded the Pakistan Academy of Sciences as a non-political think tank of distinguished scientists in the country."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"In 1953, he founded the Pakistan Academy of Sciences.\",\n      \"entities_resolved\": false,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"In 1953, he founded the Pakistan Academy of Sciences\",\n      \"text\": \"In 1953, he founded the Pakistan Academy of Sciences.\"\n    },\n    {\n      \"context_anchor\": \"He founded the Pakistan Academy of Sciences as a non-political think tank of distinguished scientists in the country.\",\n      \"entities_resolved\": false,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"he founded the Pakistan Academy of Sciences as a non-political think tank of distinguished scientists in the country\",\n      \"text\": \"He founded the Pakistan Academy of Sciences as a non-political think tank of distinguished scientists in the country.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 113,
+      "completion_tokens": 6875,
+      "total_tokens": 6988,
+      "cost": 0.003903888,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003903888,
+        "upstream_inference_prompt_cost": 5.763e-06,
+        "upstream_inference_completions_cost": 0.003898125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6654,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795858184-qzPSK3lV2Jd8NFSCWPGx",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 22.859,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "cache_key_hash": "7829e2e7600c11f37e0fa2db44624a31784096d91a3b2cbcdb73d9f7bd424ee5",
+  "cache_key": {
+    "experiment_id": "J8_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J8_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04343"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        3,
+        8,
+        31
+      ],
+      "rationale": "The lineup/headliner component is established: evidence 3 and 8 confirm Megadeth as headliner with Lamb of God, Opeth, Arch Enemy, and Overkill. However, the claim that this was the second Gigantour and that it began in the third quarter of 2006 is not established by the shown evidence; evidence 31 only labels 'Gigantour 2006 tour dates' without dates or quarter information, and no evidence states it was the second edition. Thus some but not all factual content is supported.",
+      "audit": [
+        {
+          "component": "The second Gigantour began during the third quarter of 2006",
+          "status": "not_supported",
+          "evidence_ids": [
+            31
+          ]
+        },
+        {
+          "component": "Megadeth again headlined, this time with Lamb of God, Opeth, Arch Enemy and Overkill",
+          "status": "supported",
+          "evidence_ids": [
+            3,
+            8
+          ]
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [3, 8, 31],\n  \"rationale\": \"The lineup/headliner component is established: evidence 3 and 8 confirm Megadeth as headliner with Lamb of God, Opeth, Arch Enemy, and Overkill. However, the claim that this was the second Gigantour and that it began in the third quarter of 2006 is not established by the shown evidence; evidence 31 only labels 'Gigantour 2006 tour dates' without dates or quarter information, and no evidence states it was the second edition. Thus some but not all factual content is supported.\",\n  \"audit\": [\n    {\n      \"component\": \"The second Gigantour began during the third quarter of 2006\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": [31]\n    },\n    {\n      \"component\": \"Megadeth again headlined, this time with Lamb of God, Opeth, Arch Enemy and Overkill\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [3, 8]\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 881,
+      "completion_tokens": 1523,
+      "total_tokens": 2404,
+      "cost": 0.00201702,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00201702,
+        "upstream_inference_prompt_cost": 0.00018942,
+        "upstream_inference_completions_cost": 0.0018276
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1279,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Venice",
+    "endpoint_id": "gen-1795734840-UuiSBqMc3P7rl61tw211",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.585,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    3,
+    0,
+    8,
+    14,
+    31
+  ]
+}

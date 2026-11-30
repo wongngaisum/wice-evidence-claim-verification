@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J2_openrouter_dev349",
+    "condition": "J2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03051"
+  },
+  "cache_key_hash": "acb16531783611b8761fd7f111e298fb05f9504bb27c0d0c29fbdc3b0a03389b",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        22
+      ],
+      "rationale": "The decomposition covers all components of the parent claim. Child 0 is partially supported: evidence establishes McCrum, the list title, and an Observer blog, but not that it was a personal list in The Observer newspaper. Child 1 is not supported: no evidence mentions 'Diary' or number 35. Thus some factual content (existence of the list) is established, but the core assertion about the Diary's placement is not, making the parent claim partially supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [22],\n  \"rationale\": \"The decomposition covers all components of the parent claim. Child 0 is partially supported: evidence establishes McCrum, the list title, and an Observer blog, but not that it was a personal list in The Observer newspaper. Child 1 is not supported: no evidence mentions 'Diary' or number 35. Thus some factual content (existence of the list) is established, but the core assertion about the Diary's placement is not, making the parent claim partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 416,
+      "completion_tokens": 5717,
+      "total_tokens": 6133,
+      "cost": 0.00406206,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00406206,
+        "upstream_inference_prompt_cost": 6.016e-05,
+        "upstream_inference_completions_cost": 0.0040019
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5593,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795707347-IN32O0jix5Vu8DJfknIQ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 32.222,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            22
+          ],
+          "rationale": "The decomposition covers all components of the parent claim. Child 0 is partially supported: evidence establishes McCrum, the list title, and an Observer blog, but not that it was a personal list in The Observer newspaper. Child 1 is not supported: no evidence mentions 'Diary' or number 35. Thus some factual content (existence of the list) is established, but the core assertion about the Diary's placement is not, making the parent claim partially supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [22],\n  \"rationale\": \"The decomposition covers all components of the parent claim. Child 0 is partially supported: evidence establishes McCrum, the list title, and an Observer blog, but not that it was a personal list in The Observer newspaper. Child 1 is not supported: no evidence mentions 'Diary' or number 35. Thus some factual content (existence of the list) is established, but the core assertion about the Diary's placement is not, making the parent claim partially supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 416,
+          "completion_tokens": 5717,
+          "total_tokens": 6133,
+          "cost": 0.00406206,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00406206,
+            "upstream_inference_prompt_cost": 6.016e-05,
+            "upstream_inference_completions_cost": 0.0040019
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 5593,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Ionstream",
+        "endpoint_id": "gen-1795707347-IN32O0jix5Vu8DJfknIQ",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 32.222,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    22
+  ]
+}

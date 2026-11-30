@@ -1,0 +1,153 @@
+{
+  "cache_key": {
+    "experiment_id": "J_ungated_h4_confirmation200",
+    "condition": "J_ungated_h4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train38461",
+    "child_id": "train38461-gen-2"
+  },
+  "cache_key_hash": "d9664e1d9bf0a2bb7955adb852882d67ae5940fe11d9441ee74ec22b51d81fa4",
+  "prediction": "partially_supported",
+  "success": true,
+  "attempts": [
+    {
+      "phase": "initial",
+      "request_max_tokens": 16384,
+      "reasoning_effort": null,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 282,
+        "completion_tokens": 402,
+        "total_tokens": 684,
+        "cost": 0.00031476,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 128,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00031476,
+          "upstream_inference_prompt_cost": 3.336e-05,
+          "upstream_inference_completions_cost": 0.0002814
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 323,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Ionstream",
+      "validation_error": null,
+      "raw_response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            13,
+            11
+          ],
+          "rationale": "Evidence [13] states the Child Mind Institute was founded in 2009 by Dr. Koplewicz, and [11] identifies him as founding president. However, no supplied evidence establishes that he started it after leaving NYU."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [13, 11],\n  \"rationale\": \"Evidence [13] states the Child Mind Institute was founded in 2009 by Dr. Koplewicz, and [11] identifies him as founding president. However, no supplied evidence establishes that he started it after leaving NYU.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 282,
+          "completion_tokens": 402,
+          "total_tokens": 684,
+          "cost": 0.00031476,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00031476,
+            "upstream_inference_prompt_cost": 3.336e-05,
+            "upstream_inference_completions_cost": 0.0002814
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 323,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Ionstream",
+        "endpoint_id": "gen-1795859531-ELBpFyNtVhbKGi9xTcWa",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.68,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "failure_reasons": [],
+  "attempt_count": 1,
+  "final_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        13,
+        11
+      ],
+      "rationale": "Evidence [13] states the Child Mind Institute was founded in 2009 by Dr. Koplewicz, and [11] identifies him as founding president. However, no supplied evidence establishes that he started it after leaving NYU."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [13, 11],\n  \"rationale\": \"Evidence [13] states the Child Mind Institute was founded in 2009 by Dr. Koplewicz, and [11] identifies him as founding president. However, no supplied evidence establishes that he started it after leaving NYU.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 282,
+      "completion_tokens": 402,
+      "total_tokens": 684,
+      "cost": 0.00031476,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00031476,
+        "upstream_inference_prompt_cost": 3.336e-05,
+        "upstream_inference_completions_cost": 0.0002814
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 323,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795859531-ELBpFyNtVhbKGi9xTcWa",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.68,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "validation_status": {
+      "json_ok": true,
+      "schema_ok": true,
+      "semantic_ok": true,
+      "errors": []
+    }
+  }
+}

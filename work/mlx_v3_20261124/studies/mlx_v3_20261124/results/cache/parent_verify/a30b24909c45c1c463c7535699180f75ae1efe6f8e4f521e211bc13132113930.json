@@ -1,0 +1,166 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev03632"
+  },
+  "cache_key_hash": "a30b24909c45c1c463c7535699180f75ae1efe6f8e4f521e211bc13132113930",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        10,
+        13
+      ],
+      "rationale": "The child assessments confirm that the PECOS center is the Center for Predictive Engineering and Computational Sciences (supported by evidence [13]) and that the individual in question is associated with the University of Texas (evidence [10] places Moser at UT Austin). However, the claim that he was appointed deputy director of the PECOS center in 2009 is not supported by the evidence, which instead indicates he was PECOS Director and ICES Deputy Director. Thus, the parent claim is partially supported: the institutional affiliation and center name are established, but the specific appointment detail is not.",
+      "audit": [
+        {
+          "component": "In 2009 he was appointed deputy director of the PECOS center.",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The PECOS center is the Center for Predictive Engineering and Computational Sciences.",
+          "status": "supported",
+          "evidence_ids": [
+            13
+          ]
+        },
+        {
+          "component": "The PECOS center is at the University of Texas.",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [10, 13], \"rationale\": \"The child assessments confirm that the PECOS center is the Center for Predictive Engineering and Computational Sciences (supported by evidence [13]) and that the individual in question is associated with the University of Texas (evidence [10] places Moser at UT Austin). However, the claim that he was appointed deputy director of the PECOS center in 2009 is not supported by the evidence, which instead indicates he was PECOS Director and ICES Deputy Director. Thus, the parent claim is partially supported: the institutional affiliation and center name are established, but the specific appointment detail is not.\", \"audit\": [{\"component\": \"In 2009 he was appointed deputy director of the PECOS center.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The PECOS center is the Center for Predictive Engineering and Computational Sciences.\", \"status\": \"supported\", \"evidence_ids\": [13]}, {\"component\": \"The PECOS center is at the University of Texas.\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 479,
+      "completion_tokens": 264,
+      "total_tokens": 743,
+      "cost": 0.00020811,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00020811,
+        "upstream_inference_prompt_cost": 4.971e-05,
+        "upstream_inference_completions_cost": 0.0001584
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738125-0z11t3un4WcT0ysuin5i",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.191,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            10,
+            13
+          ],
+          "rationale": "The child assessments confirm that the PECOS center is the Center for Predictive Engineering and Computational Sciences (supported by evidence [13]) and that the individual in question is associated with the University of Texas (evidence [10] places Moser at UT Austin). However, the claim that he was appointed deputy director of the PECOS center in 2009 is not supported by the evidence, which instead indicates he was PECOS Director and ICES Deputy Director. Thus, the parent claim is partially supported: the institutional affiliation and center name are established, but the specific appointment detail is not.",
+          "audit": [
+            {
+              "component": "In 2009 he was appointed deputy director of the PECOS center.",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "The PECOS center is the Center for Predictive Engineering and Computational Sciences.",
+              "status": "supported",
+              "evidence_ids": [
+                13
+              ]
+            },
+            {
+              "component": "The PECOS center is at the University of Texas.",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [10, 13], \"rationale\": \"The child assessments confirm that the PECOS center is the Center for Predictive Engineering and Computational Sciences (supported by evidence [13]) and that the individual in question is associated with the University of Texas (evidence [10] places Moser at UT Austin). However, the claim that he was appointed deputy director of the PECOS center in 2009 is not supported by the evidence, which instead indicates he was PECOS Director and ICES Deputy Director. Thus, the parent claim is partially supported: the institutional affiliation and center name are established, but the specific appointment detail is not.\", \"audit\": [{\"component\": \"In 2009 he was appointed deputy director of the PECOS center.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The PECOS center is the Center for Predictive Engineering and Computational Sciences.\", \"status\": \"supported\", \"evidence_ids\": [13]}, {\"component\": \"The PECOS center is at the University of Texas.\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 479,
+          "completion_tokens": 264,
+          "total_tokens": 743,
+          "cost": 0.00020811,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00020811,
+            "upstream_inference_prompt_cost": 4.971e-05,
+            "upstream_inference_completions_cost": 0.0001584
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738125-0z11t3un4WcT0ysuin5i",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.191,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    10,
+    13
+  ]
+}

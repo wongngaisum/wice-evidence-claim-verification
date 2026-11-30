@@ -1,0 +1,183 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_off_openrouter_confirmation200",
+    "condition": "L2_off",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train09104"
+  },
+  "cache_key_hash": "a1fd9b41cd7465f084fcc097bfe9b59316dbc0905d6e1fc1b134ae109c292599",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [],
+      "rationale": "None of the shown evidence establishes the claim's factual content. The claim asserts a specific date (May 1, 1871), travel to Salt Lake City, a connection to mining litigation, and retention by Brigham Young as attorney and general counsel to the Church. The evidence fragments mention John D. Lee, Doc Holliday/Colorado, a former congressman/general counsel for the Church of Latter Day Saints, and staking mining claims, but none of these connect to the claimed date, Salt Lake City trip, mining litigation, or Brigham Young retaining the individual as counsel. Thus the shown evidence fails to establish the claim.",
+      "audit": [
+        {
+          "component": "May 1, 1871 date",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "went to Salt Lake City",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "connection with mining litigation",
+          "status": "not_supported",
+          "evidence_ids": [
+            90
+          ]
+        },
+        {
+          "component": "retained by Brigham Young as attorney and general counsel to the Church",
+          "status": "not_supported",
+          "evidence_ids": [
+            361,
+            392,
+            393
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [], \"rationale\": \"None of the shown evidence establishes the claim's factual content. The claim asserts a specific date (May 1, 1871), travel to Salt Lake City, a connection to mining litigation, and retention by Brigham Young as attorney and general counsel to the Church. The evidence fragments mention John D. Lee, Doc Holliday/Colorado, a former congressman/general counsel for the Church of Latter Day Saints, and staking mining claims, but none of these connect to the claimed date, Salt Lake City trip, mining litigation, or Brigham Young retaining the individual as counsel. Thus the shown evidence fails to establish the claim.\", \"audit\": [{\"component\": \"May 1, 1871 date\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"went to Salt Lake City\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"connection with mining litigation\", \"status\": \"not_supported\", \"evidence_ids\": [90]}, {\"component\": \"retained by Brigham Young as attorney and general counsel to the Church\", \"status\": \"not_supported\", \"evidence_ids\": [361, 392, 393]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 465,
+      "completion_tokens": 271,
+      "total_tokens": 736,
+      "cost": 0.000201774,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 208,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000201774,
+        "upstream_inference_prompt_cost": 3.9174e-05,
+        "upstream_inference_completions_cost": 0.0001626
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795864088-vxadFzdLUNdeBpdw5l5c",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.187,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": "none",
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "reasoning",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [],
+          "rationale": "None of the shown evidence establishes the claim's factual content. The claim asserts a specific date (May 1, 1871), travel to Salt Lake City, a connection to mining litigation, and retention by Brigham Young as attorney and general counsel to the Church. The evidence fragments mention John D. Lee, Doc Holliday/Colorado, a former congressman/general counsel for the Church of Latter Day Saints, and staking mining claims, but none of these connect to the claimed date, Salt Lake City trip, mining litigation, or Brigham Young retaining the individual as counsel. Thus the shown evidence fails to establish the claim.",
+          "audit": [
+            {
+              "component": "May 1, 1871 date",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "went to Salt Lake City",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "connection with mining litigation",
+              "status": "not_supported",
+              "evidence_ids": [
+                90
+              ]
+            },
+            {
+              "component": "retained by Brigham Young as attorney and general counsel to the Church",
+              "status": "not_supported",
+              "evidence_ids": [
+                361,
+                392,
+                393
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [], \"rationale\": \"None of the shown evidence establishes the claim's factual content. The claim asserts a specific date (May 1, 1871), travel to Salt Lake City, a connection to mining litigation, and retention by Brigham Young as attorney and general counsel to the Church. The evidence fragments mention John D. Lee, Doc Holliday/Colorado, a former congressman/general counsel for the Church of Latter Day Saints, and staking mining claims, but none of these connect to the claimed date, Salt Lake City trip, mining litigation, or Brigham Young retaining the individual as counsel. Thus the shown evidence fails to establish the claim.\", \"audit\": [{\"component\": \"May 1, 1871 date\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"went to Salt Lake City\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"connection with mining litigation\", \"status\": \"not_supported\", \"evidence_ids\": [90]}, {\"component\": \"retained by Brigham Young as attorney and general counsel to the Church\", \"status\": \"not_supported\", \"evidence_ids\": [361, 392, 393]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 465,
+          "completion_tokens": 271,
+          "total_tokens": 736,
+          "cost": 0.000201774,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 208,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000201774,
+            "upstream_inference_prompt_cost": 3.9174e-05,
+            "upstream_inference_completions_cost": 0.0001626
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795864088-vxadFzdLUNdeBpdw5l5c",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.187,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": "none",
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "reasoning",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    361,
+    747,
+    392,
+    393,
+    90
+  ]
+}

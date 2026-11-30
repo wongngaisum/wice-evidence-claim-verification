@@ -1,0 +1,174 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev00617"
+  },
+  "cache_key_hash": "0944a86156ea92e3c986b0704d739b937e8dc40f7ce609efc0cbee0cd569e450",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        11,
+        7
+      ],
+      "rationale": "The child assessments indicate that the claim 'Boss' is a dance-pop, hip hop and R&B song is partially supported. Evidence [11] supports the hip hop component by explicitly calling 'Bo$$' a hip-hop banger, and the song is established as a song. However, the dance-pop component is only partially supported, as evidence [11] does not explicitly confirm 'Bo$$' as a dance-pop song, merely describing it as a hip-hop banger. The R&B component is not supported, as evidence [7] uses 'boss status' figuratively without linking it to the song or R&B genre. Thus, not all factual components of the parent claim are established by the cited evidence.",
+      "audit": [
+        {
+          "component": "hip hop component",
+          "status": "supported",
+          "evidence_ids": [
+            11
+          ]
+        },
+        {
+          "component": "dance-pop component",
+          "status": "partially_supported",
+          "evidence_ids": [
+            11
+          ]
+        },
+        {
+          "component": "R&B component",
+          "status": "not_supported",
+          "evidence_ids": [
+            7
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [11, 7], \"rationale\": \"The child assessments indicate that the claim 'Boss' is a dance-pop, hip hop and R&B song is partially supported. Evidence [11] supports the hip hop component by explicitly calling 'Bo$$' a hip-hop banger, and the song is established as a song. However, the dance-pop component is only partially supported, as evidence [11] does not explicitly confirm 'Bo$$' as a dance-pop song, merely describing it as a hip-hop banger. The R&B component is not supported, as evidence [7] uses 'boss status' figuratively without linking it to the song or R&B genre. Thus, not all factual components of the parent claim are established by the cited evidence.\", \"audit\": [{\"component\": \"hip hop component\", \"status\": \"supported\", \"evidence_ids\": [11]}, {\"component\": \"dance-pop component\", \"status\": \"partially_supported\", \"evidence_ids\": [11]}, {\"component\": \"R&B component\", \"status\": \"not_supported\", \"evidence_ids\": [7]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 434,
+      "completion_tokens": 253,
+      "total_tokens": 687,
+      "cost": 0.000214236,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000214236,
+        "upstream_inference_prompt_cost": 4.7256e-05,
+        "upstream_inference_completions_cost": 0.00016698
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738089-bcFUdrahaMlgZrCgPSMS",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.447,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            11,
+            7
+          ],
+          "rationale": "The child assessments indicate that the claim 'Boss' is a dance-pop, hip hop and R&B song is partially supported. Evidence [11] supports the hip hop component by explicitly calling 'Bo$$' a hip-hop banger, and the song is established as a song. However, the dance-pop component is only partially supported, as evidence [11] does not explicitly confirm 'Bo$$' as a dance-pop song, merely describing it as a hip-hop banger. The R&B component is not supported, as evidence [7] uses 'boss status' figuratively without linking it to the song or R&B genre. Thus, not all factual components of the parent claim are established by the cited evidence.",
+          "audit": [
+            {
+              "component": "hip hop component",
+              "status": "supported",
+              "evidence_ids": [
+                11
+              ]
+            },
+            {
+              "component": "dance-pop component",
+              "status": "partially_supported",
+              "evidence_ids": [
+                11
+              ]
+            },
+            {
+              "component": "R&B component",
+              "status": "not_supported",
+              "evidence_ids": [
+                7
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [11, 7], \"rationale\": \"The child assessments indicate that the claim 'Boss' is a dance-pop, hip hop and R&B song is partially supported. Evidence [11] supports the hip hop component by explicitly calling 'Bo$$' a hip-hop banger, and the song is established as a song. However, the dance-pop component is only partially supported, as evidence [11] does not explicitly confirm 'Bo$$' as a dance-pop song, merely describing it as a hip-hop banger. The R&B component is not supported, as evidence [7] uses 'boss status' figuratively without linking it to the song or R&B genre. Thus, not all factual components of the parent claim are established by the cited evidence.\", \"audit\": [{\"component\": \"hip hop component\", \"status\": \"supported\", \"evidence_ids\": [11]}, {\"component\": \"dance-pop component\", \"status\": \"partially_supported\", \"evidence_ids\": [11]}, {\"component\": \"R&B component\", \"status\": \"not_supported\", \"evidence_ids\": [7]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 434,
+          "completion_tokens": 253,
+          "total_tokens": 687,
+          "cost": 0.000214236,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000214236,
+            "upstream_inference_prompt_cost": 4.7256e-05,
+            "upstream_inference_completions_cost": 0.00016698
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738089-bcFUdrahaMlgZrCgPSMS",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.447,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    7,
+    11
+  ]
+}

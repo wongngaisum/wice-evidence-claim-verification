@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02692"
+  },
+  "cache_key_hash": "189045366d7cd10083aeb25e67525e6c6bfb8db4a671d83e93104ef923e0e1fb",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "The company announced that its first store would be on located on the shores of the world-famous Doctor's Cave Beach",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "The company announced that its first store would be on located on the shores of the world-famous Doctor's Cave Beach",
+        "text": "The company announced that its first store would be on located on the shores of the world-famous Doctor's Cave Beach."
+      },
+      {
+        "context_anchor": "The company announced that its first store would be on located on the shores of the world-famous Doctor's Cave Beach, offering views of the Caribbean Sea",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "The company announced that its first store would be on located on the shores of the world-famous Doctor's Cave Beach, offering views of the Caribbean Sea",
+        "text": "The company announced that its first store would be offering views of the Caribbean Sea."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "The company announced that its first store would be on located on the shores of the world-famous Doctor's Cave Beach",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "The company announced that its first store would be on located on the shores of the world-famous Doctor's Cave Beach",
+          "text": "The company announced that its first store would be on located on the shores of the world-famous Doctor's Cave Beach."
+        },
+        {
+          "context_anchor": "The company announced that its first store would be on located on the shores of the world-famous Doctor's Cave Beach, offering views of the Caribbean Sea",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "The company announced that its first store would be on located on the shores of the world-famous Doctor's Cave Beach, offering views of the Caribbean Sea",
+          "text": "The company announced that its first store would be offering views of the Caribbean Sea."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"The company announced that its first store would be on located on the shores of the world-famous Doctor's Cave Beach\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"The company announced that its first store would be on located on the shores of the world-famous Doctor's Cave Beach\",\n      \"text\": \"The company announced that its first store would be on located on the shores of the world-famous Doctor's Cave Beach.\"\n    },\n    {\n      \"context_anchor\": \"The company announced that its first store would be on located on the shores of the world-famous Doctor's Cave Beach, offering views of the Caribbean Sea\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"The company announced that its first store would be on located on the shores of the world-famous Doctor's Cave Beach, offering views of the Caribbean Sea\",\n      \"text\": \"The company announced that its first store would be offering views of the Caribbean Sea.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 119,
+      "completion_tokens": 12503,
+      "total_tokens": 12622,
+      "cost": 0.011279475,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.011279475,
+        "upstream_inference_prompt_cost": 2.6775e-05,
+        "upstream_inference_completions_cost": 0.0112527
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 12228,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "DigitalOcean",
+    "endpoint_id": "gen-1795678217-Auf6zopUZhgc9bppqA6H",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 53.647,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

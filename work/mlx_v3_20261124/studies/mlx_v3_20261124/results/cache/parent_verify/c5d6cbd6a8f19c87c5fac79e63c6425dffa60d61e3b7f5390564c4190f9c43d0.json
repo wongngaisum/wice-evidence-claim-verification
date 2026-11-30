@@ -1,0 +1,245 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02629"
+  },
+  "cache_key_hash": "c5d6cbd6a8f19c87c5fac79e63c6425dffa60d61e3b7f5390564c4190f9c43d0",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        54,
+        42,
+        46,
+        47,
+        74
+      ],
+      "rationale": "The shown evidence establishes only part of the parent claim. Evidence [54] indicates Will Power was last year's Indianapolis 500 winner coming into the 2019 race, so it supports a 2018 Will Power win in a limited way. Evidence [42], [46], [47], and [74] establish that Simon Pagenaud won the 2019 Indianapolis 500, is from France, beat Alexander Rossi, the 2016 winner, in a close race, and that Will Power finished fifth. However, the evidence does not establish that Will Power is Australian, a former series champion, the first Australian winner, or that he won after a decade of participation. It also does not establish that Pagenaud was Will Power's Penske teammate, that Pagenaud was the first French winner, that he repeated Will Power's feat, or that the win came after a last-lap duel. Thus some factual content is supported but not all.",
+      "audit": [
+        {
+          "component": "Will Power won the Indianapolis 500 in 2018",
+          "status": "supported",
+          "evidence_ids": [
+            54
+          ]
+        },
+        {
+          "component": "Will Power is Australian and a former series champion",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Will Power was the first Australian winner after a decade of participation",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Simon Pagenaud won the Indianapolis 500 in 2019",
+          "status": "supported",
+          "evidence_ids": [
+            42,
+            46,
+            74
+          ]
+        },
+        {
+          "component": "Simon Pagenaud was Will Power's Penske teammate and repeated the feat",
+          "status": "partially_supported",
+          "evidence_ids": [
+            42,
+            46,
+            54,
+            74
+          ]
+        },
+        {
+          "component": "Simon Pagenaud was the first French winner",
+          "status": "partially_supported",
+          "evidence_ids": [
+            46,
+            74
+          ]
+        },
+        {
+          "component": "Simon Pagenaud beat 2016 winner Alexander Rossi in a last-lap duel",
+          "status": "partially_supported",
+          "evidence_ids": [
+            46,
+            47
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[54,42,46,47,74],\"rationale\":\"The shown evidence establishes only part of the parent claim. Evidence [54] indicates Will Power was last year's Indianapolis 500 winner coming into the 2019 race, so it supports a 2018 Will Power win in a limited way. Evidence [42], [46], [47], and [74] establish that Simon Pagenaud won the 2019 Indianapolis 500, is from France, beat Alexander Rossi, the 2016 winner, in a close race, and that Will Power finished fifth. However, the evidence does not establish that Will Power is Australian, a former series champion, the first Australian winner, or that he won after a decade of participation. It also does not establish that Pagenaud was Will Power's Penske teammate, that Pagenaud was the first French winner, that he repeated Will Power's feat, or that the win came after a last-lap duel. Thus some factual content is supported but not all.\",\"audit\":[{\"component\":\"Will Power won the Indianapolis 500 in 2018\",\"status\":\"supported\",\"evidence_ids\":[54]},{\"component\":\"Will Power is Australian and a former series champion\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"Will Power was the first Australian winner after a decade of participation\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"Simon Pagenaud won the Indianapolis 500 in 2019\",\"status\":\"supported\",\"evidence_ids\":[42,46,74]},{\"component\":\"Simon Pagenaud was Will Power's Penske teammate and repeated the feat\",\"status\":\"partially_supported\",\"evidence_ids\":[42,46,54,74]},{\"component\":\"Simon Pagenaud was the first French winner\",\"status\":\"partially_supported\",\"evidence_ids\":[46,74]},{\"component\":\"Simon Pagenaud beat 2016 winner Alexander Rossi in a last-lap duel\",\"status\":\"partially_supported\",\"evidence_ids\":[46,47]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1245,
+      "completion_tokens": 2996,
+      "total_tokens": 4241,
+      "cost": 0.000657990684,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000657990684,
+        "upstream_inference_prompt_cost": 5.0401884e-05,
+        "upstream_inference_completions_cost": 0.0006075888
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2569,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Baidu",
+    "endpoint_id": "gen-1795733377-xAoxKNPC1Dy4SnPLBmMZ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 17.619,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            54,
+            42,
+            46,
+            47,
+            74
+          ],
+          "rationale": "The shown evidence establishes only part of the parent claim. Evidence [54] indicates Will Power was last year's Indianapolis 500 winner coming into the 2019 race, so it supports a 2018 Will Power win in a limited way. Evidence [42], [46], [47], and [74] establish that Simon Pagenaud won the 2019 Indianapolis 500, is from France, beat Alexander Rossi, the 2016 winner, in a close race, and that Will Power finished fifth. However, the evidence does not establish that Will Power is Australian, a former series champion, the first Australian winner, or that he won after a decade of participation. It also does not establish that Pagenaud was Will Power's Penske teammate, that Pagenaud was the first French winner, that he repeated Will Power's feat, or that the win came after a last-lap duel. Thus some factual content is supported but not all.",
+          "audit": [
+            {
+              "component": "Will Power won the Indianapolis 500 in 2018",
+              "status": "supported",
+              "evidence_ids": [
+                54
+              ]
+            },
+            {
+              "component": "Will Power is Australian and a former series champion",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "Will Power was the first Australian winner after a decade of participation",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "Simon Pagenaud won the Indianapolis 500 in 2019",
+              "status": "supported",
+              "evidence_ids": [
+                42,
+                46,
+                74
+              ]
+            },
+            {
+              "component": "Simon Pagenaud was Will Power's Penske teammate and repeated the feat",
+              "status": "partially_supported",
+              "evidence_ids": [
+                42,
+                46,
+                54,
+                74
+              ]
+            },
+            {
+              "component": "Simon Pagenaud was the first French winner",
+              "status": "partially_supported",
+              "evidence_ids": [
+                46,
+                74
+              ]
+            },
+            {
+              "component": "Simon Pagenaud beat 2016 winner Alexander Rossi in a last-lap duel",
+              "status": "partially_supported",
+              "evidence_ids": [
+                46,
+                47
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[54,42,46,47,74],\"rationale\":\"The shown evidence establishes only part of the parent claim. Evidence [54] indicates Will Power was last year's Indianapolis 500 winner coming into the 2019 race, so it supports a 2018 Will Power win in a limited way. Evidence [42], [46], [47], and [74] establish that Simon Pagenaud won the 2019 Indianapolis 500, is from France, beat Alexander Rossi, the 2016 winner, in a close race, and that Will Power finished fifth. However, the evidence does not establish that Will Power is Australian, a former series champion, the first Australian winner, or that he won after a decade of participation. It also does not establish that Pagenaud was Will Power's Penske teammate, that Pagenaud was the first French winner, that he repeated Will Power's feat, or that the win came after a last-lap duel. Thus some factual content is supported but not all.\",\"audit\":[{\"component\":\"Will Power won the Indianapolis 500 in 2018\",\"status\":\"supported\",\"evidence_ids\":[54]},{\"component\":\"Will Power is Australian and a former series champion\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"Will Power was the first Australian winner after a decade of participation\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"Simon Pagenaud won the Indianapolis 500 in 2019\",\"status\":\"supported\",\"evidence_ids\":[42,46,74]},{\"component\":\"Simon Pagenaud was Will Power's Penske teammate and repeated the feat\",\"status\":\"partially_supported\",\"evidence_ids\":[42,46,54,74]},{\"component\":\"Simon Pagenaud was the first French winner\",\"status\":\"partially_supported\",\"evidence_ids\":[46,74]},{\"component\":\"Simon Pagenaud beat 2016 winner Alexander Rossi in a last-lap duel\",\"status\":\"partially_supported\",\"evidence_ids\":[46,47]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 1245,
+          "completion_tokens": 2996,
+          "total_tokens": 4241,
+          "cost": 0.000657990684,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000657990684,
+            "upstream_inference_prompt_cost": 5.0401884e-05,
+            "upstream_inference_completions_cost": 0.0006075888
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2569,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Baidu",
+        "endpoint_id": "gen-1795733377-xAoxKNPC1Dy4SnPLBmMZ",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 17.619,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    42,
+    46,
+    47,
+    54,
+    74
+  ]
+}

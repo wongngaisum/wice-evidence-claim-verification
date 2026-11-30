@@ -1,0 +1,75 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_dev349",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01893"
+  },
+  "cache_key_hash": "911fb4be75d1c5688dc8a979c4c60969dfb38c60a6172c11a3612fc426601e0a",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        101,
+        102,
+        106
+      ],
+      "rationale": "Evidence 101 states the Park is always open but some roads..., and evidence 102 states facilities are closed during winter months, together supporting the claim."
+    },
+    "raw": "{ \"label\": \"supported\" , \"evidence_ids\": [101, 102, 106] \n \t, \"rationale\": \"Evidence 101 states the Park is always open but some roads..., and evidence 102 states facilities are closed during winter months, together supporting the claim.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 247,
+      "completion_tokens": 635,
+      "total_tokens": 882,
+      "cost": 0.00043604,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00043604,
+        "upstream_inference_prompt_cost": 2.964e-05,
+        "upstream_inference_completions_cost": 0.0004064
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 571,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795528961-2N5b7h5dt8FjQp33dYXF",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.958,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    102,
+    106,
+    101,
+    99,
+    100
+  ]
+}

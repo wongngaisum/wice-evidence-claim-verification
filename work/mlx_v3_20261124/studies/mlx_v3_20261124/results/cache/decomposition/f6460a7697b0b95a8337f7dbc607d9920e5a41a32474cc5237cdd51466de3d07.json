@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00932"
+  },
+  "cache_key_hash": "f6460a7697b0b95a8337f7dbc607d9920e5a41a32474cc5237cdd51466de3d07",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "In 2014, \"Variety\" magazine reported that Rihanna had a voice role.",
+        "source_span": "In 2014, \"Variety\" magazine reported that, in addition to her voice role",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "In 2014, \"Variety\" magazine reported that Rihanna created a concept album for the film.",
+        "source_span": "In 2014, \"Variety\" magazine reported that, in addition to her voice role, Rihanna created a concept album for the film",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "In 2014, \"Variety\" magazine reported that the film was released on March 23, 2015.",
+        "source_span": "In 2014, \"Variety\" magazine reported that, in addition to her voice role, Rihanna created a concept album for the film which was released on March 23, 2015",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "In 2014, \"Variety\" magazine reported that Rihanna had a voice role.",
+          "source_span": "In 2014, \"Variety\" magazine reported that, in addition to her voice role",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "In 2014, \"Variety\" magazine reported that Rihanna created a concept album for the film.",
+          "source_span": "In 2014, \"Variety\" magazine reported that, in addition to her voice role, Rihanna created a concept album for the film",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "In 2014, \"Variety\" magazine reported that the film was released on March 23, 2015.",
+          "source_span": "In 2014, \"Variety\" magazine reported that, in addition to her voice role, Rihanna created a concept album for the film which was released on March 23, 2015",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"In 2014, \\\"Variety\\\" magazine reported that Rihanna had a voice role.\",\n      \"source_span\": \"In 2014, \\\"Variety\\\" magazine reported that, in addition to her voice role\"\n    ,\n    \"entities_resolved\":  true\n    ,\n    \"logical_relation\":  \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"In 2014, \\\"Variety\\\" magazine reported that Rihanna created a concept album for the film.\",\n      \"source_span\": \"In 2014, \\\"Variety\\\" magazine reported that, in addition to her voice role, Rihanna created a concept album for the film\"\n    ,\n    \"entities_resolved\":  true\n    ,\n    \"logical_relation\":  \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"In 2014, \\\"Variety\\\" magazine reported that the film was released on March 23, 2015.\",\n      \"source_span\": \"In 2014, \\\"Variety\\\" magazine reported that, in addition to her voice role, Rihanna created a concept album for the film which was released on March 23, 2015\"\n    ,\n    \"entities_resolved\":  true\n    ,\n    \"logical_relation\":  \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 361,
+      "completion_tokens": 11844,
+      "total_tokens": 12205,
+      "cost": 0.009484039,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 231,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.009484039,
+        "upstream_inference_prompt_cost": 8.839e-06,
+        "upstream_inference_completions_cost": 0.0094752
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 11518,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "OpenInference",
+    "endpoint_id": "gen-1795527806-Q0JohiERi0Rxzy5mEeYi",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 57.503,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

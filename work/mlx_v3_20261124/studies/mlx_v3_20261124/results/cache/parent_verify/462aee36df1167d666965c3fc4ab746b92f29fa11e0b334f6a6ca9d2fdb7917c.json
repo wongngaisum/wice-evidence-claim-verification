@@ -1,0 +1,106 @@
+{
+  "cache_key_hash": "462aee36df1167d666965c3fc4ab746b92f29fa11e0b334f6a6ca9d2fdb7917c",
+  "cache_key": {
+    "experiment_id": "J3_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J3_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04047"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        40,
+        33,
+        39
+      ],
+      "rationale": "Evidence [40] establishes that French's brother Zack gave an interview with Revolt and revealed the Coke Zoo project would drop soon; [33] and [39] support that the project is a Fetty Wap and French Montana mixtape. However, the shown evidence does not establish the specific date October 9 or the name/nickname 'Cokeboy Zack'. Thus some but not all factual components of the parent claim are supported.",
+      "audit": [
+        {
+          "component": "October 9 date",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "French Montana's brother Cokeboy Zack appeared on Revolt TV",
+          "status": "partially_supported",
+          "evidence_ids": [
+            40
+          ]
+        },
+        {
+          "component": "announced release of the mixtape Coke Zoo",
+          "status": "supported",
+          "evidence_ids": [
+            40
+          ]
+        },
+        {
+          "component": "Coke Zoo is a collaboration between French Montana and Fetty Wap",
+          "status": "supported",
+          "evidence_ids": [
+            40,
+            33,
+            39
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[40,33,39],\"rationale\":\"Evidence [40] establishes that French's brother Zack gave an interview with Revolt and revealed the Coke Zoo project would drop soon; [33] and [39] support that the project is a Fetty Wap and French Montana mixtape. However, the shown evidence does not establish the specific date October 9 or the name/nickname 'Cokeboy Zack'. Thus some but not all factual components of the parent claim are supported.\",\"audit\":[{\"component\":\"October 9 date\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"French Montana's brother Cokeboy Zack appeared on Revolt TV\",\"status\":\"partially_supported\",\"evidence_ids\":[40]},{\"component\":\"announced release of the mixtape Coke Zoo\",\"status\":\"supported\",\"evidence_ids\":[40]},{\"component\":\"Coke Zoo is a collaboration between French Montana and Fetty Wap\",\"status\":\"supported\",\"evidence_ids\":[40,33,39]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 865,
+      "completion_tokens": 2003,
+      "total_tokens": 2868,
+      "cost": 0.001292448,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001292448,
+        "upstream_inference_prompt_cost": 9.0648e-05,
+        "upstream_inference_completions_cost": 0.0012018
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1780,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795734266-TxyAOtkn4wmTn8gOAYOD",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.469,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    33,
+    40,
+    1,
+    39,
+    16
+  ]
+}

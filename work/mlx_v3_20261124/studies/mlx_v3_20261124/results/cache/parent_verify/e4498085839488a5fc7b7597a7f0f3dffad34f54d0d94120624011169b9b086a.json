@@ -1,0 +1,74 @@
+{
+  "cache_key_hash": "e4498085839488a5fc7b7597a7f0f3dffad34f54d0d94120624011169b9b086a",
+  "cache_key": {
+    "experiment_id": "J5_openrouter_dev349",
+    "condition": "J5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00328"
+  },
+  "prediction": "supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        6,
+        7,
+        8
+      ],
+      "rationale": "The parent claim decomposes into death date and age. Child0 supports the date: [8] says Patterson died Saturday, and [6][7] establish Nov 10, 2018 was Saturday. Child1 supports the age: evidence identifies Liz Patterson and states she died at age 78, matching the claim despite the minor spelling variant. All factual components are covered and supported."
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [6, 7, 8], \"rationale\": \"The parent claim decomposes into death date and age. Child0 supports the date: [8] says Patterson died Saturday, and [6][7] establish Nov 10, 2018 was Saturday. Child1 supports the age: evidence identifies Liz Patterson and states she died at age 78, matching the claim despite the minor spelling variant. All factual components are covered and supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 373,
+      "completion_tokens": 4677,
+      "total_tokens": 5050,
+      "cost": 0.003159555,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003159555,
+        "upstream_inference_prompt_cost": 7.2735e-05,
+        "upstream_inference_completions_cost": 0.00308682
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4572,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795706517-6mvB2yFNOz5sMmt6ZYmm",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 22.78,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    6,
+    7,
+    8
+  ]
+}

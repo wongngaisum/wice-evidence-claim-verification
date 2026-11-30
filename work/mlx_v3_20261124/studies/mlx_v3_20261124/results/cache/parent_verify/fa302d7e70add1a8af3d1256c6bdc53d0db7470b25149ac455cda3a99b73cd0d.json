@@ -1,0 +1,179 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev00556"
+  },
+  "cache_key_hash": "fa302d7e70add1a8af3d1256c6bdc53d0db7470b25149ac455cda3a99b73cd0d",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        145,
+        162,
+        144
+      ],
+      "rationale": "The parent claim consists of three factual components: (1) James Hartley Jones's name appears on the Ambleston War Memorial, (2) he is recorded as having enlisted at Woodstock early in World War I, and (3) he lived in the nearby hamlet of Wallis. The first component is fully supported by evidence (e.g., the memorial entry naming him). The second component is partially supported: evidence confirms enlistment at Woodstock ([145]), but the temporal qualifier 'early in World War I' lacks support, and [162] only mentions service in France in late 1916, which does not establish early enlistment. The third component is partially supported: evidence confirms residence at Wallis ([144]), but the descriptor 'nearby hamlet' is not explicitly established. Thus, the claim is partially supported overall, as not all factual components are fully grounded in the cited evidence.",
+      "audit": [
+        {
+          "component": "James Hartley Jones's name appears on the Ambleston War Memorial",
+          "status": "supported",
+          "evidence_ids": [
+            145
+          ]
+        },
+        {
+          "component": "James Hartley Jones is recorded as having enlisted at Woodstock early in World War I",
+          "status": "partially_supported",
+          "evidence_ids": [
+            145,
+            162
+          ]
+        },
+        {
+          "component": "James Hartley Jones lived in the nearby hamlet of Wallis",
+          "status": "partially_supported",
+          "evidence_ids": [
+            144
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [145, 162, 144], \"rationale\": \"The parent claim consists of three factual components: (1) James Hartley Jones's name appears on the Ambleston War Memorial, (2) he is recorded as having enlisted at Woodstock early in World War I, and (3) he lived in the nearby hamlet of Wallis. The first component is fully supported by evidence (e.g., the memorial entry naming him). The second component is partially supported: evidence confirms enlistment at Woodstock ([145]), but the temporal qualifier 'early in World War I' lacks support, and [162] only mentions service in France in late 1916, which does not establish early enlistment. The third component is partially supported: evidence confirms residence at Wallis ([144]), but the descriptor 'nearby hamlet' is not explicitly established. Thus, the claim is partially supported overall, as not all factual components are fully grounded in the cited evidence.\", \"audit\": [{\"component\": \"James Hartley Jones's name appears on the Ambleston War Memorial\", \"status\": \"supported\", \"evidence_ids\": [145]}, {\"component\": \"James Hartley Jones is recorded as having enlisted at Woodstock early in World War I\", \"status\": \"partially_supported\", \"evidence_ids\": [145, 162]}, {\"component\": \"James Hartley Jones lived in the nearby hamlet of Wallis\", \"status\": \"partially_supported\", \"evidence_ids\": [144]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 486,
+      "completion_tokens": 346,
+      "total_tokens": 832,
+      "cost": 0.00025836,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00025836,
+        "upstream_inference_prompt_cost": 5.076e-05,
+        "upstream_inference_completions_cost": 0.0002076
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738088-Of2v7dDqufB7UOUVyBxt",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.379,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            145,
+            162,
+            144
+          ],
+          "rationale": "The parent claim consists of three factual components: (1) James Hartley Jones's name appears on the Ambleston War Memorial, (2) he is recorded as having enlisted at Woodstock early in World War I, and (3) he lived in the nearby hamlet of Wallis. The first component is fully supported by evidence (e.g., the memorial entry naming him). The second component is partially supported: evidence confirms enlistment at Woodstock ([145]), but the temporal qualifier 'early in World War I' lacks support, and [162] only mentions service in France in late 1916, which does not establish early enlistment. The third component is partially supported: evidence confirms residence at Wallis ([144]), but the descriptor 'nearby hamlet' is not explicitly established. Thus, the claim is partially supported overall, as not all factual components are fully grounded in the cited evidence.",
+          "audit": [
+            {
+              "component": "James Hartley Jones's name appears on the Ambleston War Memorial",
+              "status": "supported",
+              "evidence_ids": [
+                145
+              ]
+            },
+            {
+              "component": "James Hartley Jones is recorded as having enlisted at Woodstock early in World War I",
+              "status": "partially_supported",
+              "evidence_ids": [
+                145,
+                162
+              ]
+            },
+            {
+              "component": "James Hartley Jones lived in the nearby hamlet of Wallis",
+              "status": "partially_supported",
+              "evidence_ids": [
+                144
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [145, 162, 144], \"rationale\": \"The parent claim consists of three factual components: (1) James Hartley Jones's name appears on the Ambleston War Memorial, (2) he is recorded as having enlisted at Woodstock early in World War I, and (3) he lived in the nearby hamlet of Wallis. The first component is fully supported by evidence (e.g., the memorial entry naming him). The second component is partially supported: evidence confirms enlistment at Woodstock ([145]), but the temporal qualifier 'early in World War I' lacks support, and [162] only mentions service in France in late 1916, which does not establish early enlistment. The third component is partially supported: evidence confirms residence at Wallis ([144]), but the descriptor 'nearby hamlet' is not explicitly established. Thus, the claim is partially supported overall, as not all factual components are fully grounded in the cited evidence.\", \"audit\": [{\"component\": \"James Hartley Jones's name appears on the Ambleston War Memorial\", \"status\": \"supported\", \"evidence_ids\": [145]}, {\"component\": \"James Hartley Jones is recorded as having enlisted at Woodstock early in World War I\", \"status\": \"partially_supported\", \"evidence_ids\": [145, 162]}, {\"component\": \"James Hartley Jones lived in the nearby hamlet of Wallis\", \"status\": \"partially_supported\", \"evidence_ids\": [144]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 486,
+          "completion_tokens": 346,
+          "total_tokens": 832,
+          "cost": 0.00025836,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00025836,
+            "upstream_inference_prompt_cost": 5.076e-05,
+            "upstream_inference_completions_cost": 0.0002076
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738088-Of2v7dDqufB7UOUVyBxt",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.379,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    144,
+    145,
+    162
+  ]
+}

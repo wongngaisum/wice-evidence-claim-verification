@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_scope_openrouter_dev349",
+    "condition": "J5_prompt_scope",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03957"
+  },
+  "cache_key_hash": "a7a7bf1282a0c38b7883cafd5c72bcad71672de75256bb9cc468b0f8de8e74ac",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        10,
+        5
+      ],
+      "rationale": "The date component is supported by evidence [10] and [5], but no evidence supports limited release, video-on-demand release, or Sundance Selects. The supported date child (gen-2) most affects the verdict, making the parent partially_supported rather than not_supported; the unsupported distribution and courtesy components prevent full support."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[10,5],\"rationale\":\"The date component is supported by evidence [10] and [5], but no evidence supports limited release, video-on-demand release, or Sundance Selects. The supported date child (gen-2) most affects the verdict, making the parent partially_supported rather than not_supported; the unsupported distribution and courtesy components prevent full support.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 521,
+      "completion_tokens": 1381,
+      "total_tokens": 1902,
+      "cost": 0.00075302,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00075302,
+        "upstream_inference_prompt_cost": 6.252e-05,
+        "upstream_inference_completions_cost": 0.0006905
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1440,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795738674-H2wJaQxF8BVn0lGfcRgO",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.408,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            10,
+            5
+          ],
+          "rationale": "The date component is supported by evidence [10] and [5], but no evidence supports limited release, video-on-demand release, or Sundance Selects. The supported date child (gen-2) most affects the verdict, making the parent partially_supported rather than not_supported; the unsupported distribution and courtesy components prevent full support."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[10,5],\"rationale\":\"The date component is supported by evidence [10] and [5], but no evidence supports limited release, video-on-demand release, or Sundance Selects. The supported date child (gen-2) most affects the verdict, making the parent partially_supported rather than not_supported; the unsupported distribution and courtesy components prevent full support.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 521,
+          "completion_tokens": 1381,
+          "total_tokens": 1902,
+          "cost": 0.00075302,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00075302,
+            "upstream_inference_prompt_cost": 6.252e-05,
+            "upstream_inference_completions_cost": 0.0006905
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1440,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Relace",
+        "endpoint_id": "gen-1795738674-H2wJaQxF8BVn0lGfcRgO",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 14.408,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    5,
+    10
+  ]
+}

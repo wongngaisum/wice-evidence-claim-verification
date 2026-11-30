@@ -1,0 +1,185 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03983"
+  },
+  "cache_key_hash": "03a3f6f19f291ec1bd62975fd9a4cc8e035834d55b3048f9f37b16dfab5da093",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        32
+      ],
+      "rationale": "Evidence [32] establishes that the head of the county council is elected annually by a vote at council, which supports the one-year term and election-by-council components. However, it does not establish that the head is one of the council's members, and it identifies the head as the Warden rather than the reeve. Thus only part of the parent claim is supported.",
+      "audit": [
+        {
+          "component": "head of council is one of its members",
+          "status": "not_supported",
+          "evidence_ids": [
+            32
+          ]
+        },
+        {
+          "component": "elected as reeve",
+          "status": "not_supported",
+          "evidence_ids": [
+            32
+          ]
+        },
+        {
+          "component": "for a one year term",
+          "status": "supported",
+          "evidence_ids": [
+            32
+          ]
+        },
+        {
+          "component": "by the councillors",
+          "status": "partially_supported",
+          "evidence_ids": [
+            32
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[32],\"rationale\":\"Evidence [32] establishes that the head of the county council is elected annually by a vote at council, which supports the one-year term and election-by-council components. However, it does not establish that the head is one of the council's members, and it identifies the head as the Warden rather than the reeve. Thus only part of the parent claim is supported.\",\"audit\":[{\"component\":\"head of council is one of its members\",\"status\":\"not_supported\",\"evidence_ids\":[32]},{\"component\":\"elected as reeve\",\"status\":\"not_supported\",\"evidence_ids\":[32]},{\"component\":\"for a one year term\",\"status\":\"supported\",\"evidence_ids\":[32]},{\"component\":\"by the councillors\",\"status\":\"partially_supported\",\"evidence_ids\":[32]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 616,
+      "completion_tokens": 608,
+      "total_tokens": 1224,
+      "cost": 0.000418098,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000418098,
+        "upstream_inference_prompt_cost": 5.3298e-05,
+        "upstream_inference_completions_cost": 0.0003648
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 427,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795733488-lKs35mhayY05AIdeMmBM",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.397,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            32
+          ],
+          "rationale": "Evidence [32] establishes that the head of the county council is elected annually by a vote at council, which supports the one-year term and election-by-council components. However, it does not establish that the head is one of the council's members, and it identifies the head as the Warden rather than the reeve. Thus only part of the parent claim is supported.",
+          "audit": [
+            {
+              "component": "head of council is one of its members",
+              "status": "not_supported",
+              "evidence_ids": [
+                32
+              ]
+            },
+            {
+              "component": "elected as reeve",
+              "status": "not_supported",
+              "evidence_ids": [
+                32
+              ]
+            },
+            {
+              "component": "for a one year term",
+              "status": "supported",
+              "evidence_ids": [
+                32
+              ]
+            },
+            {
+              "component": "by the councillors",
+              "status": "partially_supported",
+              "evidence_ids": [
+                32
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[32],\"rationale\":\"Evidence [32] establishes that the head of the county council is elected annually by a vote at council, which supports the one-year term and election-by-council components. However, it does not establish that the head is one of the council's members, and it identifies the head as the Warden rather than the reeve. Thus only part of the parent claim is supported.\",\"audit\":[{\"component\":\"head of council is one of its members\",\"status\":\"not_supported\",\"evidence_ids\":[32]},{\"component\":\"elected as reeve\",\"status\":\"not_supported\",\"evidence_ids\":[32]},{\"component\":\"for a one year term\",\"status\":\"supported\",\"evidence_ids\":[32]},{\"component\":\"by the councillors\",\"status\":\"partially_supported\",\"evidence_ids\":[32]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 616,
+          "completion_tokens": 608,
+          "total_tokens": 1224,
+          "cost": 0.000418098,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 266,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000418098,
+            "upstream_inference_prompt_cost": 5.3298e-05,
+            "upstream_inference_completions_cost": 0.0003648
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 427,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795733488-lKs35mhayY05AIdeMmBM",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.397,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    32
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "B0_openrouter_confirmation200",
+    "condition": "B0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train43308"
+  },
+  "cache_key_hash": "e91dbb5c8a260c69058cdf7fd726608c419f679576f244a004afc0550dc4a9d3",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [],
+      "rationale": "No source was supplied, so this prediction is based only on the claim text and prior knowledge. The claim closely matches a likely BuzzFeed review quotation attributed to Stacy Lambe, so the unseen cited source would most likely be judged as establishing the described factual components."
+    },
+    "raw": "{\"label\":\"supported\",\"evidence_ids\":[],\"rationale\":\"No source was supplied, so this prediction is based only on the claim text and prior knowledge. The claim closely matches a likely BuzzFeed review quotation attributed to Stacy Lambe, so the unseen cited source would most likely be judged as establishing the described factual components.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 234,
+      "completion_tokens": 13176,
+      "total_tokens": 13410,
+      "cost": 0.00924696,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00924696,
+        "upstream_inference_prompt_cost": 2.376e-05,
+        "upstream_inference_completions_cost": 0.0092232
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 13107,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795885873-GZ0DDsTde44ycpyCAUHZ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 42.543,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [],
+          "rationale": "No source was supplied, so this prediction is based only on the claim text and prior knowledge. The claim closely matches a likely BuzzFeed review quotation attributed to Stacy Lambe, so the unseen cited source would most likely be judged as establishing the described factual components."
+        },
+        "raw": "{\"label\":\"supported\",\"evidence_ids\":[],\"rationale\":\"No source was supplied, so this prediction is based only on the claim text and prior knowledge. The claim closely matches a likely BuzzFeed review quotation attributed to Stacy Lambe, so the unseen cited source would most likely be judged as establishing the described factual components.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 234,
+          "completion_tokens": 13176,
+          "total_tokens": 13410,
+          "cost": 0.00924696,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00924696,
+            "upstream_inference_prompt_cost": 2.376e-05,
+            "upstream_inference_completions_cost": 0.0092232
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 13107,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Ionstream",
+        "endpoint_id": "gen-1795885873-GZ0DDsTde44ycpyCAUHZ",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 42.543,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

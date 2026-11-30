@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J4_openrouter_dev349",
+    "condition": "J4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00932"
+  },
+  "cache_key_hash": "c938c04152fa6273758e0167894be01642b95bb976cbe5857c8035a2fdbce3a1",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The parent claim decomposes into three factual components: Variety reported Rihanna had a voice role, Variety reported she created a concept album for the film, and Variety reported the film was released on March 23, 2015. The child assessments show the voice-role component is not_supported, while the concept-album and release-date components are partially_supported. Thus some but not all factual content of the parent claim is established. No integer evidence IDs were provided in the input to cite."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [], \"rationale\": \"The parent claim decomposes into three factual components: Variety reported Rihanna had a voice role, Variety reported she created a concept album for the film, and Variety reported the film was released on March 23, 2015. The child assessments show the voice-role component is not_supported, while the concept-album and release-date components are partially_supported. Thus some but not all factual content of the parent claim is established. No integer evidence IDs were provided in the input to cite.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 413,
+      "completion_tokens": 6182,
+      "total_tokens": 6595,
+      "cost": 0.00400604,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00400604,
+        "upstream_inference_prompt_cost": 4.956e-05,
+        "upstream_inference_completions_cost": 0.00395648
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6058,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795706287-4Z6ocV0gSIVq66U0NAlF",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 35.087,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The parent claim decomposes into three factual components: Variety reported Rihanna had a voice role, Variety reported she created a concept album for the film, and Variety reported the film was released on March 23, 2015. The child assessments show the voice-role component is not_supported, while the concept-album and release-date components are partially_supported. Thus some but not all factual content of the parent claim is established. No integer evidence IDs were provided in the input to cite."
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [], \"rationale\": \"The parent claim decomposes into three factual components: Variety reported Rihanna had a voice role, Variety reported she created a concept album for the film, and Variety reported the film was released on March 23, 2015. The child assessments show the voice-role component is not_supported, while the concept-album and release-date components are partially_supported. Thus some but not all factual content of the parent claim is established. No integer evidence IDs were provided in the input to cite.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 413,
+          "completion_tokens": 6182,
+          "total_tokens": 6595,
+          "cost": 0.00400604,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00400604,
+            "upstream_inference_prompt_cost": 4.956e-05,
+            "upstream_inference_completions_cost": 0.00395648
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 6058,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Reka",
+        "endpoint_id": "gen-1795706287-4Z6ocV0gSIVq66U0NAlF",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 35.087,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

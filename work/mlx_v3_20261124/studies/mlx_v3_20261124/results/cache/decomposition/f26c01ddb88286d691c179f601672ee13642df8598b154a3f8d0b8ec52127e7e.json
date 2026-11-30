@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01098"
+  },
+  "cache_key_hash": "f26c01ddb88286d691c179f601672ee13642df8598b154a3f8d0b8ec52127e7e",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "The comic Swift was merged with the original Eagle comic in 1963.",
+        "source_span": "Swift in 1963",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "c2",
+        "text": "The comic Boys' World was merged with the original Eagle comic in 1964.",
+        "source_span": "Boys' World in 1964",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "c3",
+        "text": "The original Eagle comic was merged with the comic Lion in 1969.",
+        "source_span": "the Eagle itself came to an end when it was merged with Lion in 1969",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "c4",
+        "text": "The original Eagle comic came to an end in 1969.",
+        "source_span": "the Eagle itself came to an end ... in 1969",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "c5",
+        "text": "The original Eagle comic came to an end when it was merged with the comic Lion in 1969.",
+        "source_span": "the Eagle itself came to an end when it was merged with Lion in 1969",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "The comic Swift was merged with the original Eagle comic in 1963.",
+          "source_span": "Swift in 1963",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "c2",
+          "text": "The comic Boys' World was merged with the original Eagle comic in 1964.",
+          "source_span": "Boys' World in 1964",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "c3",
+          "text": "The original Eagle comic was merged with the comic Lion in 1969.",
+          "source_span": "the Eagle itself came to an end when it was merged with Lion in 1969",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "c4",
+          "text": "The original Eagle comic came to an end in 1969.",
+          "source_span": "the Eagle itself came to an end ... in 1969",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "c5",
+          "text": "The original Eagle comic came to an end when it was merged with the comic Lion in 1969.",
+          "source_span": "the Eagle itself came to an end when it was merged with Lion in 1969",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        }
+      ]
+    },
+    "raw": "{\"subclaims\": [ { \"id\": \"c1\", \"text\": \"The comic Swift was merged with the original Eagle comic in 1963.\", \"source_span\": \"Swift in 1963\", \"entities_resolved\": true, \"logical_relation\": \"SINGLE\" }, { \"id\": \"c2\", \"text\": \"The comic Boys' World was merged with the original Eagle comic in 1964.\", \"source_span\": \"Boys' World in 1964\", \"entities_resolved\": true, \"logical_relation\": \"SINGLE\" }, { \"id\": \"c3\", \"text\": \"The original Eagle comic was merged with the comic Lion in 1969.\", \"source_span\": \"the Eagle itself came to an end when it was merged with Lion in 1969\", \"entities_resolved\": true, \"logical_relation\": \"SINGLE\" }, { \"id\": \"c4\", \"text\": \"The original Eagle comic came to an end in 1969.\", \"source_span\": \"the Eagle itself came to an end ... in 1969\", \"entities_resolved\": true, \"logical_relation\": \"SINGLE\" }, { \"id\": \"c5\", \"text\": \"The original Eagle comic came to an end when it was merged with the comic Lion in 1969.\", \"source_span\": \"the Eagle itself came to an end when it was merged with Lion in 1969\", \"entities_resolved\": true, \"logical_relation\": \"SINGLE\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 260,
+      "completion_tokens": 7031,
+      "total_tokens": 7291,
+      "cost": 0.00453104,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00453104,
+        "upstream_inference_prompt_cost": 3.12e-05,
+        "upstream_inference_completions_cost": 0.00449984
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6690,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795616883-GXhmGGoaRINTf0sAHwvI",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 43.051,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

@@ -1,0 +1,141 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_L3_openrouter_dev349",
+    "condition": "J6_L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02273"
+  },
+  "cache_key_hash": "a6811bcfe25b89a3c56a16ffc6ebfb1898a65199f994a63134fcbdba47dd09a6",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        2,
+        6,
+        31
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [6] establishes that Taylor Swift won five awards, including Artist of the Year, at the 37th American Music Awards, and [2] places the event in 2009. However, the supplied evidence does not establish that she won Favorite Country Album; [31] lists other AMA wins but not that award. Thus the claim is only partially supported."
+    },
+    "raw": "{\"evidence_ids\": [2, 6, 31], \"label\": \"partially_supported\", \"rationale\": \"Evidence [6] establishes that Taylor Swift won five awards, including Artist of the Year, at the 37th American Music Awards, and [2] places the event in 2009. However, the supplied evidence does not establish that she won Favorite Country Album; [31] lists other AMA wins but not that award. Thus the claim is only partially supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 948,
+      "completion_tokens": 1215,
+      "total_tokens": 2163,
+      "cost": 0.000724581,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 384,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000724581,
+        "upstream_inference_prompt_cost": 3.5676e-05,
+        "upstream_inference_completions_cost": 0.000688905
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1111,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795735455-4OdHe7KPUhhIjbaDlMfD",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.228,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            2,
+            6,
+            31
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [6] establishes that Taylor Swift won five awards, including Artist of the Year, at the 37th American Music Awards, and [2] places the event in 2009. However, the supplied evidence does not establish that she won Favorite Country Album; [31] lists other AMA wins but not that award. Thus the claim is only partially supported."
+        },
+        "raw": "{\"evidence_ids\": [2, 6, 31], \"label\": \"partially_supported\", \"rationale\": \"Evidence [6] establishes that Taylor Swift won five awards, including Artist of the Year, at the 37th American Music Awards, and [2] places the event in 2009. However, the supplied evidence does not establish that she won Favorite Country Album; [31] lists other AMA wins but not that award. Thus the claim is only partially supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 948,
+          "completion_tokens": 1215,
+          "total_tokens": 2163,
+          "cost": 0.000724581,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 384,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000724581,
+            "upstream_inference_prompt_cost": 3.5676e-05,
+            "upstream_inference_completions_cost": 0.000688905
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1111,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795735455-4OdHe7KPUhhIjbaDlMfD",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 4.228,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    5,
+    6,
+    7,
+    30,
+    31,
+    32,
+    2,
+    3,
+    4,
+    9,
+    10,
+    11,
+    8
+  ]
+}

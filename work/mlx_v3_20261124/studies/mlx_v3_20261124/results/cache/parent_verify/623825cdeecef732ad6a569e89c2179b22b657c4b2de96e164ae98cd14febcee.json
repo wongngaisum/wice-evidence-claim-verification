@@ -1,0 +1,167 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_coverage_openrouter_dev349",
+    "condition": "J5_prompt_coverage",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00388"
+  },
+  "cache_key_hash": "623825cdeecef732ad6a569e89c2179b22b657c4b2de96e164ae98cd14febcee",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        49
+      ],
+      "rationale": "The parent claim has two role-affiliation components. Evidence [49] supports only that Phil Willmott is Chief Critic; it does not establish the 'Mind The Gap' theatre reviewer role, and it does not establish the London Box Office affiliation/descriptor. Thus some but not all factual content is supported. Child 0's partially_supported label is too strong for the 'Mind The Gap' component, while child 1's partial support is consistent with the limited evidence.",
+      "audit": [
+        {
+          "component": "chief theatre reviewer for the British satirical radio series 'Mind The Gap'",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "chief critic for the online ticketing agency London Box Office",
+          "status": "partially_supported",
+          "evidence_ids": [
+            49
+          ]
+        },
+        {
+          "component": "overall parent claim",
+          "status": "partially_supported",
+          "evidence_ids": [
+            49
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[49],\"rationale\":\"The parent claim has two role-affiliation components. Evidence [49] supports only that Phil Willmott is Chief Critic; it does not establish the 'Mind The Gap' theatre reviewer role, and it does not establish the London Box Office affiliation/descriptor. Thus some but not all factual content is supported. Child 0's partially_supported label is too strong for the 'Mind The Gap' component, while child 1's partial support is consistent with the limited evidence.\",\"audit\":[{\"component\":\"chief theatre reviewer for the British satirical radio series 'Mind The Gap'\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"chief critic for the online ticketing agency London Box Office\",\"status\":\"partially_supported\",\"evidence_ids\":[49]},{\"component\":\"overall parent claim\",\"status\":\"partially_supported\",\"evidence_ids\":[49]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 631,
+      "completion_tokens": 2548,
+      "total_tokens": 3179,
+      "cost": 0.001584348,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001584348,
+        "upstream_inference_prompt_cost": 5.5548e-05,
+        "upstream_inference_completions_cost": 0.0015288
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2350,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795738157-SVe1U8peDnvq9y8kFB45",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.224,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            49
+          ],
+          "rationale": "The parent claim has two role-affiliation components. Evidence [49] supports only that Phil Willmott is Chief Critic; it does not establish the 'Mind The Gap' theatre reviewer role, and it does not establish the London Box Office affiliation/descriptor. Thus some but not all factual content is supported. Child 0's partially_supported label is too strong for the 'Mind The Gap' component, while child 1's partial support is consistent with the limited evidence.",
+          "audit": [
+            {
+              "component": "chief theatre reviewer for the British satirical radio series 'Mind The Gap'",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "chief critic for the online ticketing agency London Box Office",
+              "status": "partially_supported",
+              "evidence_ids": [
+                49
+              ]
+            },
+            {
+              "component": "overall parent claim",
+              "status": "partially_supported",
+              "evidence_ids": [
+                49
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[49],\"rationale\":\"The parent claim has two role-affiliation components. Evidence [49] supports only that Phil Willmott is Chief Critic; it does not establish the 'Mind The Gap' theatre reviewer role, and it does not establish the London Box Office affiliation/descriptor. Thus some but not all factual content is supported. Child 0's partially_supported label is too strong for the 'Mind The Gap' component, while child 1's partial support is consistent with the limited evidence.\",\"audit\":[{\"component\":\"chief theatre reviewer for the British satirical radio series 'Mind The Gap'\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"chief critic for the online ticketing agency London Box Office\",\"status\":\"partially_supported\",\"evidence_ids\":[49]},{\"component\":\"overall parent claim\",\"status\":\"partially_supported\",\"evidence_ids\":[49]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 631,
+          "completion_tokens": 2548,
+          "total_tokens": 3179,
+          "cost": 0.001584348,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 266,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001584348,
+            "upstream_inference_prompt_cost": 5.5548e-05,
+            "upstream_inference_completions_cost": 0.0015288
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2350,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795738157-SVe1U8peDnvq9y8kFB45",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 14.224,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    49
+  ]
+}

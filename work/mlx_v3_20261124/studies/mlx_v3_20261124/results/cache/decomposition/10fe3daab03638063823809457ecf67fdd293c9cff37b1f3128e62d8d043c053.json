@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04032"
+  },
+  "cache_key_hash": "10fe3daab03638063823809457ecf67fdd293c9cff37b1f3128e62d8d043c053",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "subclaim_1",
+        "text": "Giantsopoulos returned to Canada.",
+        "source_span": "Giantsopoulos returned to Canada",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "subclaim_2",
+        "text": "Giantsopoulos signed with Cavalry FC of the Canadian Premier League on January 23, 2019.",
+        "source_span": "signed with Cavalry FC of the Canadian Premier League on January 23, 2019",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "subclaim_1",
+          "text": "Giantsopoulos returned to Canada.",
+          "source_span": "Giantsopoulos returned to Canada",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "subclaim_2",
+          "text": "Giantsopoulos signed with Cavalry FC of the Canadian Premier League on January 23, 2019.",
+          "source_span": "signed with Cavalry FC of the Canadian Premier League on January 23, 2019",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"subclaim_1\",\n      \"text\": \"Giantsopoulos returned to Canada.\",\n      \"source_span\": \"Giantsopoulos returned to Canada\"\n    ,\n    \"entities_resolved\": true\n    , \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"subclaim_2\",\n      \"text\": \"Giantsopoulos signed with Cavalry FC of the Canadian Premier League on January 23, 2019.\",\n      \"source_span\": \"signed with Cavalry FC of the Canadian Premier League on January 23, 2019\"\n    ,\n    \"entities_resolved\": true\n    , \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 112,
+      "completion_tokens": 8307,
+      "total_tokens": 8419,
+      "cost": 0.004995736,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004995736,
+        "upstream_inference_prompt_cost": 1.1536e-05,
+        "upstream_inference_completions_cost": 0.0049842
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8139,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795685474-ZH24duMrru7ZrrqMwiRv",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 49.015,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

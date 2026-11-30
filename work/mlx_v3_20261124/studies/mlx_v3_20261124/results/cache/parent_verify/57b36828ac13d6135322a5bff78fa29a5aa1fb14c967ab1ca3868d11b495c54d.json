@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_vote_qwen_mistral_openrouter_dev349",
+    "condition": "J5_child_vote_qwen_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04119"
+  },
+  "cache_key_hash": "57b36828ac13d6135322a5bff78fa29a5aa1fb14c967ab1ca3868d11b495c54d",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        17
+      ],
+      "rationale": "Evidence [17] supports that her daily SiriusXM show is titled \"The Michelle Collins Show,\" but the supplied evidence does not establish the 2018 start date. Therefore some, but not all, factual components of the parent claim are supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[17],\"rationale\":\"Evidence [17] supports that her daily SiriusXM show is titled \\\"The Michelle Collins Show,\\\" but the supplied evidence does not establish the 2018 start date. Therefore some, but not all, factual components of the parent claim are supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 484,
+      "completion_tokens": 2502,
+      "total_tokens": 2986,
+      "cost": 0.001551052,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001551052,
+        "upstream_inference_prompt_cost": 4.9852e-05,
+        "upstream_inference_completions_cost": 0.0015012
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2433,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795740482-4t0fDKrjFCbbyVqDnh93",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.193,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            17
+          ],
+          "rationale": "Evidence [17] supports that her daily SiriusXM show is titled \"The Michelle Collins Show,\" but the supplied evidence does not establish the 2018 start date. Therefore some, but not all, factual components of the parent claim are supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[17],\"rationale\":\"Evidence [17] supports that her daily SiriusXM show is titled \\\"The Michelle Collins Show,\\\" but the supplied evidence does not establish the 2018 start date. Therefore some, but not all, factual components of the parent claim are supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 484,
+          "completion_tokens": 2502,
+          "total_tokens": 2986,
+          "cost": 0.001551052,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001551052,
+            "upstream_inference_prompt_cost": 4.9852e-05,
+            "upstream_inference_completions_cost": 0.0015012
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2433,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795740482-4t0fDKrjFCbbyVqDnh93",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 15.193,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    17
+  ]
+}

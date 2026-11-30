@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "B0_openrouter_confirmation200",
+    "condition": "B0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train14916"
+  },
+  "cache_key_hash": "d12869949ae52ce0de319c784c5802c9bd843dfe9a7a6050e8b7352db6a8d3a5",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "No source was supplied, so I cannot inspect any evidence. Based only on the claim text and prior knowledge, the cited source would likely establish at most some but not all factual components of the claim."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [], \"rationale\": \"No source was supplied, so I cannot inspect any evidence. Based only on the claim text and prior knowledge, the cited source would likely establish at most some but not all factual components of the claim.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 197,
+      "completion_tokens": 13169,
+      "total_tokens": 13366,
+      "cost": 0.00923466,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00923466,
+        "upstream_inference_prompt_cost": 1.636e-05,
+        "upstream_inference_completions_cost": 0.0092183
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 13107,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795885189-kjitXLbg3ZxDBE0G97yV",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 60.365,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "No source was supplied, so I cannot inspect any evidence. Based only on the claim text and prior knowledge, the cited source would likely establish at most some but not all factual components of the claim."
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [], \"rationale\": \"No source was supplied, so I cannot inspect any evidence. Based only on the claim text and prior knowledge, the cited source would likely establish at most some but not all factual components of the claim.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 197,
+          "completion_tokens": 13169,
+          "total_tokens": 13366,
+          "cost": 0.00923466,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00923466,
+            "upstream_inference_prompt_cost": 1.636e-05,
+            "upstream_inference_completions_cost": 0.0092183
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 13107,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Ionstream",
+        "endpoint_id": "gen-1795885189-kjitXLbg3ZxDBE0G97yV",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 60.365,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

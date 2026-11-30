@@ -1,0 +1,99 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01669"
+  },
+  "cache_key_hash": "f374088f71d771f7b6c243cc080ad007c5aa660e2a5ccb6843b31582415d98e6",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        103,
+        93,
+        98,
+        100
+      ],
+      "rationale": "Evidence [103] confirms introductions and colonies in New Zealand, UAE, UK, and Japan; [93]/[98]/[100] indicate Australian distribution, but no evidence addresses greenhouses in Belgium.",
+      "audit": [
+        {
+          "component": "Widespread distribution in Australia",
+          "status": "supported",
+          "evidence_ids": [
+            93,
+            98,
+            100
+          ]
+        },
+        {
+          "component": "Inadvertent introductions led to established colonies in New Zealand, UAE, UK, and Japan",
+          "status": "supported",
+          "evidence_ids": [
+            103
+          ]
+        },
+        {
+          "component": "Established colonies in greenhouses in Belgium",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [103, 93, 98, 100],\n  \"rationale\": \"Evidence [103] confirms introductions and colonies in New Zealand, UAE, UK, and Japan; [93]/[98]/[100] indicate Australian distribution, but no evidence addresses greenhouses in Belgium.\",\n  \"audit\": [\n    {\n      \"component\": \"Widespread distribution in Australia\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [93, 98, 100]\n    },\n    {\n      \"component\": \"Inadvertent introductions led to established colonies in New Zealand, UAE, UK, and Japan\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [103]\n    },\n    {\n      \"component\": \"Established colonies in greenhouses in Belgium\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 371,
+      "completion_tokens": 967,
+      "total_tokens": 1338,
+      "cost": 0.0012717,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0012717,
+        "upstream_inference_prompt_cost": 0.0001113,
+        "upstream_inference_completions_cost": 0.0011604
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 768,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Together",
+    "endpoint_id": "gen-1795532693-6N12r0IN6N6KZ9yX1Fis",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.181,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    103,
+    93,
+    66,
+    98,
+    100
+  ]
+}

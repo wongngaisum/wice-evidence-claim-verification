@@ -1,0 +1,143 @@
+{
+  "cache_key": {
+    "experiment_id": "J8_L3_openrouter_dev349",
+    "condition": "J8_L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03583"
+  },
+  "cache_key_hash": "c7389c9cac2989eee212c4f3f297dcb45ab0f2421dcb206658977a2d3122f61f",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        128,
+        129,
+        130,
+        59
+      ],
+      "rationale": "The evidence supports that Peter Kay was a comedian and that a comedian joked about introducing the Spice Girls ([128], [129]), and [59] provides a Hyde Park concert context. However, no supplied evidence establishes that Peter Kay is British, and the fragmentary [130] does not clearly establish that Peter Kay was introducing The Who. Thus only some components of the parent claim are supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[128,129,130,59],\"rationale\":\"The evidence supports that Peter Kay was a comedian and that a comedian joked about introducing the Spice Girls ([128], [129]), and [59] provides a Hyde Park concert context. However, no supplied evidence establishes that Peter Kay is British, and the fragmentary [130] does not clearly establish that Peter Kay was introducing The Who. Thus only some components of the parent claim are supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 792,
+      "completion_tokens": 4339,
+      "total_tokens": 5131,
+      "cost": 0.002648496,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 384,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002648496,
+        "upstream_inference_prompt_cost": 4.5096e-05,
+        "upstream_inference_completions_cost": 0.0026034
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4235,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795735981-nwbhGK6dR8ACpJ7yOHyE",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 24.923,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            128,
+            129,
+            130,
+            59
+          ],
+          "rationale": "The evidence supports that Peter Kay was a comedian and that a comedian joked about introducing the Spice Girls ([128], [129]), and [59] provides a Hyde Park concert context. However, no supplied evidence establishes that Peter Kay is British, and the fragmentary [130] does not clearly establish that Peter Kay was introducing The Who. Thus only some components of the parent claim are supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[128,129,130,59],\"rationale\":\"The evidence supports that Peter Kay was a comedian and that a comedian joked about introducing the Spice Girls ([128], [129]), and [59] provides a Hyde Park concert context. However, no supplied evidence establishes that Peter Kay is British, and the fragmentary [130] does not clearly establish that Peter Kay was introducing The Who. Thus only some components of the parent claim are supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 792,
+          "completion_tokens": 4339,
+          "total_tokens": 5131,
+          "cost": 0.002648496,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 384,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002648496,
+            "upstream_inference_prompt_cost": 4.5096e-05,
+            "upstream_inference_completions_cost": 0.0026034
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 4235,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795735981-nwbhGK6dR8ACpJ7yOHyE",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 24.923,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    128,
+    129,
+    130,
+    127,
+    58,
+    59,
+    60,
+    118,
+    119,
+    120,
+    28,
+    29,
+    30
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00624"
+  },
+  "cache_key_hash": "9abedbc9228bfa79a0723a2b5ddf9dc8e6af97c3bca49e3f36f7e8830946472a",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "The school opened in fall 2016.",
+        "text": "The school opened in fall 2016.",
+        "source_span": "The school opened in fall 2016",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "The school opened with 400 9th-grade students.",
+        "text": "The school opened with 400 9th-grade students.",
+        "source_span": "The school opened in fall 2016 with 400 9th-grade students",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "The school opened in fall 2016.",
+          "text": "The school opened in fall 2016.",
+          "source_span": "The school opened in fall 2016",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "The school opened with 400 9th-grade students.",
+          "text": "The school opened with 400 9th-grade students.",
+          "source_span": "The school opened in fall 2016 with 400 9th-grade students",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"The school opened in fall 2016.\",\n      \"text\": \"The school opened in fall 2016.\",\n      \"source_span\": \"The school opened in fall 2016\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"The school opened with 400 9th-grade students.\",\n      \"text\": \"The school opened with 400 9th-grade students.\",\n      \"source_span\": \"The school opened in fall 2016 with 400 9th-grade students\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 105,
+      "completion_tokens": 5855,
+      "total_tokens": 5960,
+      "cost": 0.0037598,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0037598,
+        "upstream_inference_prompt_cost": 1.26e-05,
+        "upstream_inference_completions_cost": 0.0037472
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5682,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795526631-Ln0S5do61xW0PD4KEf4j",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 44.729,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

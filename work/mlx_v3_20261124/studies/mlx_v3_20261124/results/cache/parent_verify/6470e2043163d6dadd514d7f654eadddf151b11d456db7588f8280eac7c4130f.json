@@ -1,0 +1,173 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_vote_qwen_mistral_openrouter_dev349",
+    "condition": "J5_child_vote_qwen_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04007"
+  },
+  "cache_key_hash": "6470e2043163d6dadd514d7f654eadddf151b11d456db7588f8280eac7c4130f",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        61
+      ],
+      "rationale": "Evidence 61 establishes that Eric Ly received a B.S. in Symbolic Systems, which supports the degree component of the parent claim. However, the supplied evidence does not establish graduation with distinction, the 1991 graduation year, or membership in the Phi Beta Kappa Society. Thus some but not all factual content in the parent claim is supported.",
+      "audit": [
+        {
+          "component": "Bachelor of Science in Symbolic Systems",
+          "status": "supported",
+          "evidence_ids": [
+            61
+          ]
+        },
+        {
+          "component": "graduated with distinction",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "graduated in 1991",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "member of the Phi Beta Kappa Society",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [61],\n  \"rationale\": \"Evidence 61 establishes that Eric Ly received a B.S. in Symbolic Systems, which supports the degree component of the parent claim. However, the supplied evidence does not establish graduation with distinction, the 1991 graduation year, or membership in the Phi Beta Kappa Society. Thus some but not all factual content in the parent claim is supported.\",\n  \"audit\": [\n    {\n      \"component\": \"Bachelor of Science in Symbolic Systems\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [61]\n    },\n    {\n      \"component\": \"graduated with distinction\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"graduated in 1991\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"member of the Phi Beta Kappa Society\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 844,
+      "completion_tokens": 1280,
+      "total_tokens": 2124,
+      "cost": 0.001714192,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001714192,
+        "upstream_inference_prompt_cost": 0.000178192,
+        "upstream_inference_completions_cost": 0.001536
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1049,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795740467-45aQiD7TIfoU0uVr1L8W",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.783,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            61
+          ],
+          "rationale": "Evidence 61 establishes that Eric Ly received a B.S. in Symbolic Systems, which supports the degree component of the parent claim. However, the supplied evidence does not establish graduation with distinction, the 1991 graduation year, or membership in the Phi Beta Kappa Society. Thus some but not all factual content in the parent claim is supported.",
+          "audit": [
+            {
+              "component": "Bachelor of Science in Symbolic Systems",
+              "status": "supported",
+              "evidence_ids": [
+                61
+              ]
+            },
+            {
+              "component": "graduated with distinction",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "graduated in 1991",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "member of the Phi Beta Kappa Society",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [61],\n  \"rationale\": \"Evidence 61 establishes that Eric Ly received a B.S. in Symbolic Systems, which supports the degree component of the parent claim. However, the supplied evidence does not establish graduation with distinction, the 1991 graduation year, or membership in the Phi Beta Kappa Society. Thus some but not all factual content in the parent claim is supported.\",\n  \"audit\": [\n    {\n      \"component\": \"Bachelor of Science in Symbolic Systems\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [61]\n    },\n    {\n      \"component\": \"graduated with distinction\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"graduated in 1991\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"member of the Phi Beta Kappa Society\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    }\n  ]\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 844,
+          "completion_tokens": 1280,
+          "total_tokens": 2124,
+          "cost": 0.001714192,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001714192,
+            "upstream_inference_prompt_cost": 0.000178192,
+            "upstream_inference_completions_cost": 0.001536
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1049,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "BaseTen",
+        "endpoint_id": "gen-1795740467-45aQiD7TIfoU0uVr1L8W",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 4.783,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    61
+  ]
+}

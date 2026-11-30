@@ -1,0 +1,296 @@
+{
+  "cache_key": {
+    "experiment_id": "L1_openrouter_confirmation200",
+    "condition": "L1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train38461"
+  },
+  "cache_key_hash": "11709ae72ef2639ce6836fc3c2c26566edac3a672cf999b1e9f100786ad64eea",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        11,
+        13,
+        20
+      ],
+      "rationale": "Evidence 11 identifies Koplewicz as founding president of the Child Mind Institute, and evidence 13 says the institute was founded in 2009 by Dr. Koplewicz, Brooke Garber Neidich, and Debra Perelman. This supports that Koplewicz started the Child Mind Institute in 2009. However, evidence 20 lists NYU roles but gives no date or statement that he left NYU in 2009, so the claim that this happened after leaving NYU in 2009 is not established by the shown evidence.",
+      "audit": [
+        {
+          "component": "Koplewicz started the Child Mind Institute",
+          "status": "supported",
+          "evidence_ids": [
+            11,
+            13
+          ]
+        },
+        {
+          "component": "Koplewicz left NYU in 2009",
+          "status": "not_supported",
+          "evidence_ids": [
+            20
+          ]
+        },
+        {
+          "component": "the Child Mind Institute was started after Koplewicz left NYU in 2009",
+          "status": "not_supported",
+          "evidence_ids": [
+            20
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[11,13,20],\"rationale\":\"Evidence 11 identifies Koplewicz as founding president of the Child Mind Institute, and evidence 13 says the institute was founded in 2009 by Dr. Koplewicz, Brooke Garber Neidich, and Debra Perelman. This supports that Koplewicz started the Child Mind Institute in 2009. However, evidence 20 lists NYU roles but gives no date or statement that he left NYU in 2009, so the claim that this happened after leaving NYU in 2009 is not established by the shown evidence.\",\"audit\":[{\"component\":\"Koplewicz started the Child Mind Institute\",\"status\":\"supported\",\"evidence_ids\":[11,13]},{\"component\":\"Koplewicz left NYU in 2009\",\"status\":\"not_supported\",\"evidence_ids\":[20]},{\"component\":\"the Child Mind Institute was started after Koplewicz left NYU in 2009\",\"status\":\"not_supported\",\"evidence_ids\":[20]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 2107,
+      "completion_tokens": 1162,
+      "total_tokens": 3269,
+      "cost": 0.000329758884,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000329758884,
+        "upstream_inference_prompt_cost": 9.4105284e-05,
+        "upstream_inference_completions_cost": 0.0002356536
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 937,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Baidu",
+    "endpoint_id": "gen-1795857793-WqmS89lGPIiGCBY7nWXn",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.049,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            11,
+            13,
+            20
+          ],
+          "rationale": "Evidence 11 identifies Koplewicz as founding president of the Child Mind Institute, and evidence 13 says the institute was founded in 2009 by Dr. Koplewicz, Brooke Garber Neidich, and Debra Perelman. This supports that Koplewicz started the Child Mind Institute in 2009. However, evidence 20 lists NYU roles but gives no date or statement that he left NYU in 2009, so the claim that this happened after leaving NYU in 2009 is not established by the shown evidence.",
+          "audit": [
+            {
+              "component": "Koplewicz started the Child Mind Institute",
+              "status": "supported",
+              "evidence_ids": [
+                11,
+                13
+              ]
+            },
+            {
+              "component": "Koplewicz left NYU in 2009",
+              "status": "not_supported",
+              "evidence_ids": [
+                20
+              ]
+            },
+            {
+              "component": "the Child Mind Institute was started after Koplewicz left NYU in 2009",
+              "status": "not_supported",
+              "evidence_ids": [
+                20
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[11,13,20],\"rationale\":\"Evidence 11 identifies Koplewicz as founding president of the Child Mind Institute, and evidence 13 says the institute was founded in 2009 by Dr. Koplewicz, Brooke Garber Neidich, and Debra Perelman. This supports that Koplewicz started the Child Mind Institute in 2009. However, evidence 20 lists NYU roles but gives no date or statement that he left NYU in 2009, so the claim that this happened after leaving NYU in 2009 is not established by the shown evidence.\",\"audit\":[{\"component\":\"Koplewicz started the Child Mind Institute\",\"status\":\"supported\",\"evidence_ids\":[11,13]},{\"component\":\"Koplewicz left NYU in 2009\",\"status\":\"not_supported\",\"evidence_ids\":[20]},{\"component\":\"the Child Mind Institute was started after Koplewicz left NYU in 2009\",\"status\":\"not_supported\",\"evidence_ids\":[20]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 2107,
+          "completion_tokens": 1162,
+          "total_tokens": 3269,
+          "cost": 0.000329758884,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000329758884,
+            "upstream_inference_prompt_cost": 9.4105284e-05,
+            "upstream_inference_completions_cost": 0.0002356536
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 937,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Baidu",
+        "endpoint_id": "gen-1795857793-WqmS89lGPIiGCBY7nWXn",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 8.049,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+  ]
+}

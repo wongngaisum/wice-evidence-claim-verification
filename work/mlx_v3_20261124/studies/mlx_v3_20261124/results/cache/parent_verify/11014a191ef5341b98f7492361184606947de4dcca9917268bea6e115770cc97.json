@@ -1,0 +1,97 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03792"
+  },
+  "cache_key_hash": "11014a191ef5341b98f7492361184606947de4dcca9917268bea6e115770cc97",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        12,
+        25
+      ],
+      "rationale": "Evidence [12] directly states a federal grand jury indicted Milken in the largest Wall Street criminal action; [25] ties the indictment to the SEC civil charges.",
+      "audit": [
+        {
+          "component": "highly publicized case",
+          "status": "supported",
+          "evidence_ids": [
+            12
+          ]
+        },
+        {
+          "component": "Milken was indicted by a grand jury",
+          "status": "supported",
+          "evidence_ids": [
+            12
+          ]
+        },
+        {
+          "component": "on these charges",
+          "status": "supported",
+          "evidence_ids": [
+            25
+          ]
+        }
+      ]
+    },
+    "raw": "{ \"label\": \"supported\", \"evidence_ids\": [12, 25], \"rationale\": \"Evidence [12] directly states a federal grand jury indicted Milken in the largest Wall Street criminal action; [25] ties the indictment to the SEC civil charges.\", \"audit\": [ { \"component\": \"highly publicized case\", \"status\": \"supported\", \"evidence_ids\": [12] }, { \"component\": \"Milken was indicted by a grand jury\", \"status\": \"supported\", \"evidence_ids\": [12] }, { \"component\": \"on these charges\", \"status\": \"supported\", \"evidence_ids\": [25] } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 360,
+      "completion_tokens": 5177,
+      "total_tokens": 5537,
+      "cost": 0.00314328,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00314328,
+        "upstream_inference_prompt_cost": 3.708e-05,
+        "upstream_inference_completions_cost": 0.0031062
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5035,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795534983-PqcrLsazQRdvAtxvetUF",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 39.829,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    12,
+    25,
+    20,
+    21,
+    73
+  ]
+}

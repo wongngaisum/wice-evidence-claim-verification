@@ -1,0 +1,94 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03832"
+  },
+  "cache_key_hash": "43aec072bc629caff41ba1e09d89954c53cd7301dd1f626dd52e7c27556ab3eb",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Jan Stuart",
+        "entities_resolved": true,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "In 2014 she returned to the Freer and Sackler Galleries",
+        "text": "Jan Stuart returned to the Freer and Sackler Galleries in 2014."
+      },
+      {
+        "context_anchor": "Jan Stuart",
+        "entities_resolved": true,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "where she is currently the Melvin R. Seiden Curator of Chinese Art at the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C.",
+        "text": "Jan Stuart is currently the Melvin R. Seiden Curator of Chinese Art at the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C. [currently = as of the claim's time; exact as-of date unresolved]"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Jan Stuart",
+          "entities_resolved": true,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "In 2014 she returned to the Freer and Sackler Galleries",
+          "text": "Jan Stuart returned to the Freer and Sackler Galleries in 2014."
+        },
+        {
+          "context_anchor": "Jan Stuart",
+          "entities_resolved": true,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "where she is currently the Melvin R. Seiden Curator of Chinese Art at the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C.",
+          "text": "Jan Stuart is currently the Melvin R. Seiden Curator of Chinese Art at the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C. [currently = as of the claim's time; exact as-of date unresolved]"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Jan Stuart\",\n      \"entities_resolved\": true,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"In 2014 she returned to the Freer and Sackler Galleries\",\n      \"text\": \"Jan Stuart returned to the Freer and Sackler Galleries in 2014.\"\n    },\n    {\n      \"context_anchor\": \"Jan Stuart\",\n      \"entities_resolved\": true,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"where she is currently the Melvin R. Seiden Curator of Chinese Art at the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C.\",\n      \"text\": \"Jan Stuart is currently the Melvin R. Seiden Curator of Chinese Art at the Freer Gallery of Art and Arthur M. Sackler Gallery in Washington, D.C. [currently = as of the claim's time; exact as-of date unresolved]\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 340,
+      "completion_tokens": 7851,
+      "total_tokens": 8191,
+      "cost": 0.00516775,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00516775,
+        "upstream_inference_prompt_cost": 6.46e-05,
+        "upstream_inference_completions_cost": 0.00510315
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7605,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795661221-g2FycP9nqhZ8UG6S0orY",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 27.006,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_mistral_openrouter_dev349",
+    "condition": "J5_child_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01455"
+  },
+  "cache_key_hash": "3750996c2b59f3dc2cd4838f14baf4f6b9a54fa202821f1601be2b76f5eafee1",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        70
+      ],
+      "label": "partially_supported",
+      "rationale": "The parent claim contains three factual components: the specially created music score is by Serge Besset, it is based on \"La Follia\", and \"La Follia\" is by Arcangelo Corelli. Evidence [70] supports the Corelli attribution, but no evidence supports the Besset authorship or the score's basis on \"La Follia\". Therefore only part of the parent claim is established."
+    },
+    "raw": "{\"evidence_ids\": [70], \"label\": \"partially_supported\", \"rationale\": \"The parent claim contains three factual components: the specially created music score is by Serge Besset, it is based on \\\"La Follia\\\", and \\\"La Follia\\\" is by Arcangelo Corelli. Evidence [70] supports the Corelli attribution, but no evidence supports the Besset authorship or the score's basis on \\\"La Follia\\\". Therefore only part of the parent claim is established.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 438,
+      "completion_tokens": 2342,
+      "total_tokens": 2780,
+      "cost": 0.001582736,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001582736,
+        "upstream_inference_prompt_cost": 6.0436e-05,
+        "upstream_inference_completions_cost": 0.0015223
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2235,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795739970-UUD0GggZHoyLln0T7fxf",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.983,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            70
+          ],
+          "label": "partially_supported",
+          "rationale": "The parent claim contains three factual components: the specially created music score is by Serge Besset, it is based on \"La Follia\", and \"La Follia\" is by Arcangelo Corelli. Evidence [70] supports the Corelli attribution, but no evidence supports the Besset authorship or the score's basis on \"La Follia\". Therefore only part of the parent claim is established."
+        },
+        "raw": "{\"evidence_ids\": [70], \"label\": \"partially_supported\", \"rationale\": \"The parent claim contains three factual components: the specially created music score is by Serge Besset, it is based on \\\"La Follia\\\", and \\\"La Follia\\\" is by Arcangelo Corelli. Evidence [70] supports the Corelli attribution, but no evidence supports the Besset authorship or the score's basis on \\\"La Follia\\\". Therefore only part of the parent claim is established.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 438,
+          "completion_tokens": 2342,
+          "total_tokens": 2780,
+          "cost": 0.001582736,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001582736,
+            "upstream_inference_prompt_cost": 6.0436e-05,
+            "upstream_inference_completions_cost": 0.0015223
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2235,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795739970-UUD0GggZHoyLln0T7fxf",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 11.983,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    70
+  ]
+}

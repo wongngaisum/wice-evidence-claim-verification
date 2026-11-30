@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_scope_openrouter_dev349",
+    "condition": "J5_prompt_scope",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02849"
+  },
+  "cache_key_hash": "a2f2ab26f3a1bf0331ae0671f24f188eefad3f00f6760f6515059e701498a188",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "Child 0 most affects the verdict: the evidence supports the tour ending/cancellation, but only says the tour's end 'could mean' the Pepsi relationship ended, so the claim's conclusion/causal assertion is not fully established. Child 1 is supported because Pepsi-Cola's sponsorship is stated. Overall, some but not all factual components of the parent claim are supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[],\"rationale\":\"Child 0 most affects the verdict: the evidence supports the tour ending/cancellation, but only says the tour's end 'could mean' the Pepsi relationship ended, so the claim's conclusion/causal assertion is not fully established. Child 1 is supported because Pepsi-Cola's sponsorship is stated. Overall, some but not all factual components of the parent claim are supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 393,
+      "completion_tokens": 1527,
+      "total_tokens": 1920,
+      "cost": 0.000932359,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000932359,
+        "upstream_inference_prompt_cost": 1.6159e-05,
+        "upstream_inference_completions_cost": 0.0009162
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1431,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795738595-MPwvIvpin30EmgxNGb4s",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.78,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "Child 0 most affects the verdict: the evidence supports the tour ending/cancellation, but only says the tour's end 'could mean' the Pepsi relationship ended, so the claim's conclusion/causal assertion is not fully established. Child 1 is supported because Pepsi-Cola's sponsorship is stated. Overall, some but not all factual components of the parent claim are supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[],\"rationale\":\"Child 0 most affects the verdict: the evidence supports the tour ending/cancellation, but only says the tour's end 'could mean' the Pepsi relationship ended, so the claim's conclusion/causal assertion is not fully established. Child 1 is supported because Pepsi-Cola's sponsorship is stated. Overall, some but not all factual components of the parent claim are supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 393,
+          "completion_tokens": 1527,
+          "total_tokens": 1920,
+          "cost": 0.000932359,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000932359,
+            "upstream_inference_prompt_cost": 1.6159e-05,
+            "upstream_inference_completions_cost": 0.0009162
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1431,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795738595-MPwvIvpin30EmgxNGb4s",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 9.78,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

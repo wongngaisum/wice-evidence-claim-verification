@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04007"
+  },
+  "cache_key_hash": "76a4980756f872ffb3184adce7eeb5a8861b6bab9169e362cd38448426a471be",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Ly graduated with distinction in 1991.",
+        "source_span": "Ly graduated with distinction in 1991",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "Ly graduated with a Bachelor of Science in Symbolic Systems.",
+        "source_span": "with a Bachelor of Science in Symbolic Systems",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "Ly graduated as a member of the Phi Beta Kappa Society.",
+        "source_span": "as a member of the Phi Beta Kappa Society",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Ly graduated with distinction in 1991.",
+          "source_span": "Ly graduated with distinction in 1991",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "Ly graduated with a Bachelor of Science in Symbolic Systems.",
+          "source_span": "with a Bachelor of Science in Symbolic Systems",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "Ly graduated as a member of the Phi Beta Kappa Society.",
+          "source_span": "as a member of the Phi Beta Kappa Society",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"Ly graduated with distinction in 1991.\",\n      \"source_span\": \"Ly graduated with distinction in 1991\"\n    ,\n    \"entities_resolved\": false\n    , \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"Ly graduated with a Bachelor of Science in Symbolic Systems.\",\n      \"source_span\": \"with a Bachelor of Science in Symbolic Systems\"\n    ,\n    \"entities_resolved\": false\n    , \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"Ly graduated as a member of the Phi Beta Kappa Society.\",\n      \"source_span\": \"as a member of the Phi Beta Kappa Society\"\n    ,\n    \"entities_resolved\": false\n    , \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 117,
+      "completion_tokens": 7353,
+      "total_tokens": 7470,
+      "cost": 0.004423851,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004423851,
+        "upstream_inference_prompt_cost": 1.2051e-05,
+        "upstream_inference_completions_cost": 0.0044118
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7126,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795587952-FEkhO6QARuyApMPVZgRw",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 50.537,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

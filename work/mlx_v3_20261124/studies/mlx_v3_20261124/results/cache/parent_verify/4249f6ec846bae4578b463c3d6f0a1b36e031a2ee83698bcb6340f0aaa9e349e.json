@@ -1,0 +1,170 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev01746"
+  },
+  "cache_key_hash": "4249f6ec846bae4578b463c3d6f0a1b36e031a2ee83698bcb6340f0aaa9e349e",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        8,
+        10,
+        13,
+        4
+      ],
+      "rationale": "The child assessment for the subclaim 'The 20th International AIDS Conference was starting on 20 July' is fully supported by evidence [13] and [4], which together establish the start date as Sunday, July 20, 2014. However, the subclaim 'He was en route to Melbourne to attend the 20th International AIDS Conference' is not supported by evidence [8] or [10], as neither explicitly states that the individual (Joep) was en route to the conference. Thus, the parent claim is partially supported: the temporal component (conference start date) is established, but the component regarding the individual's en route status to attend the conference is not.",
+      "audit": [
+        {
+          "component": "He was en route to Melbourne to attend the 20th International AIDS Conference.",
+          "status": "not_supported",
+          "evidence_ids": [
+            8,
+            10
+          ]
+        },
+        {
+          "component": "The 20th International AIDS Conference was starting on 20 July.",
+          "status": "supported",
+          "evidence_ids": [
+            13,
+            4
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [8, 10, 13, 4], \"rationale\": \"The child assessment for the subclaim 'The 20th International AIDS Conference was starting on 20 July' is fully supported by evidence [13] and [4], which together establish the start date as Sunday, July 20, 2014. However, the subclaim 'He was en route to Melbourne to attend the 20th International AIDS Conference' is not supported by evidence [8] or [10], as neither explicitly states that the individual (Joep) was en route to the conference. Thus, the parent claim is partially supported: the temporal component (conference start date) is established, but the component regarding the individual's en route status to attend the conference is not.\", \"audit\": [{\"component\": \"He was en route to Melbourne to attend the 20th International AIDS Conference.\", \"status\": \"not_supported\", \"evidence_ids\": [8, 10]}, {\"component\": \"The 20th International AIDS Conference was starting on 20 July.\", \"status\": \"supported\", \"evidence_ids\": [13, 4]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 400,
+      "completion_tokens": 268,
+      "total_tokens": 668,
+      "cost": 0.00019866,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00019866,
+        "upstream_inference_prompt_cost": 3.786e-05,
+        "upstream_inference_completions_cost": 0.0001608
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738101-xYfALQJOxp57IR9InlE2",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 1.974,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            8,
+            10,
+            13,
+            4
+          ],
+          "rationale": "The child assessment for the subclaim 'The 20th International AIDS Conference was starting on 20 July' is fully supported by evidence [13] and [4], which together establish the start date as Sunday, July 20, 2014. However, the subclaim 'He was en route to Melbourne to attend the 20th International AIDS Conference' is not supported by evidence [8] or [10], as neither explicitly states that the individual (Joep) was en route to the conference. Thus, the parent claim is partially supported: the temporal component (conference start date) is established, but the component regarding the individual's en route status to attend the conference is not.",
+          "audit": [
+            {
+              "component": "He was en route to Melbourne to attend the 20th International AIDS Conference.",
+              "status": "not_supported",
+              "evidence_ids": [
+                8,
+                10
+              ]
+            },
+            {
+              "component": "The 20th International AIDS Conference was starting on 20 July.",
+              "status": "supported",
+              "evidence_ids": [
+                13,
+                4
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [8, 10, 13, 4], \"rationale\": \"The child assessment for the subclaim 'The 20th International AIDS Conference was starting on 20 July' is fully supported by evidence [13] and [4], which together establish the start date as Sunday, July 20, 2014. However, the subclaim 'He was en route to Melbourne to attend the 20th International AIDS Conference' is not supported by evidence [8] or [10], as neither explicitly states that the individual (Joep) was en route to the conference. Thus, the parent claim is partially supported: the temporal component (conference start date) is established, but the component regarding the individual's en route status to attend the conference is not.\", \"audit\": [{\"component\": \"He was en route to Melbourne to attend the 20th International AIDS Conference.\", \"status\": \"not_supported\", \"evidence_ids\": [8, 10]}, {\"component\": \"The 20th International AIDS Conference was starting on 20 July.\", \"status\": \"supported\", \"evidence_ids\": [13, 4]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 400,
+          "completion_tokens": 268,
+          "total_tokens": 668,
+          "cost": 0.00019866,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00019866,
+            "upstream_inference_prompt_cost": 3.786e-05,
+            "upstream_inference_completions_cost": 0.0001608
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738101-xYfALQJOxp57IR9InlE2",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 1.974,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    4,
+    8,
+    10,
+    13
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "B0_openrouter_confirmation200",
+    "condition": "B0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train29574"
+  },
+  "cache_key_hash": "a6fab97c93f7fba52ac6bfcb759d8851c22df20bb0cdc1ee80ebd4c2ec22d13b",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [],
+      "rationale": "No source was supplied, so this prediction is based only on the claim text and prior knowledge. The claim appears to be a specific factual statement about The Canyons hosting the Sprint Grand Prix beginning in 2010 and continuing for several years, and a cited source for that resort history would likely establish both components."
+    },
+    "raw": "{\"label\":\"supported\",\"evidence_ids\":[],\"rationale\":\"No source was supplied, so this prediction is based only on the claim text and prior knowledge. The claim appears to be a specific factual statement about The Canyons hosting the Sprint Grand Prix beginning in 2010 and continuing for several years, and a cited source for that resort history would likely establish both components.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 218,
+      "completion_tokens": 1364,
+      "total_tokens": 1582,
+      "cost": 0.000840854,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000840854,
+        "upstream_inference_prompt_cost": 2.2454e-05,
+        "upstream_inference_completions_cost": 0.0008184
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1285,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795885755-PT1js7xx11iKCC11MXBw",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.176,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [],
+          "rationale": "No source was supplied, so this prediction is based only on the claim text and prior knowledge. The claim appears to be a specific factual statement about The Canyons hosting the Sprint Grand Prix beginning in 2010 and continuing for several years, and a cited source for that resort history would likely establish both components."
+        },
+        "raw": "{\"label\":\"supported\",\"evidence_ids\":[],\"rationale\":\"No source was supplied, so this prediction is based only on the claim text and prior knowledge. The claim appears to be a specific factual statement about The Canyons hosting the Sprint Grand Prix beginning in 2010 and continuing for several years, and a cited source for that resort history would likely establish both components.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 218,
+          "completion_tokens": 1364,
+          "total_tokens": 1582,
+          "cost": 0.000840854,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000840854,
+            "upstream_inference_prompt_cost": 2.2454e-05,
+            "upstream_inference_completions_cost": 0.0008184
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1285,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795885755-PT1js7xx11iKCC11MXBw",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 8.176,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

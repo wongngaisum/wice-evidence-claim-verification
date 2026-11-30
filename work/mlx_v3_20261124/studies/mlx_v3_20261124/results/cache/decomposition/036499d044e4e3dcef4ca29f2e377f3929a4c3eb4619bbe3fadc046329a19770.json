@@ -1,0 +1,98 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00953"
+  },
+  "cache_key_hash": "036499d044e4e3dcef4ca29f2e377f3929a4c3eb4619bbe3fadc046329a19770",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "SC1",
+        "text": "Kevin Sabet was invited to speak at the Allen and Co. Sun Valley Investor's Conference.",
+        "source_span": "He was invited to speak at the Allen and Co. Sun Valley Investor's Conference",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "CLAIM_TITLE: Kevin Sabet; CLAIM_CONTEXT identifies Kevin Abraham Sabet-Sharghi as Kevin Sabet"
+      },
+      {
+        "id": "SC2",
+        "text": "The Allen and Co. Sun Valley Investor's Conference at which Kevin Sabet was invited to speak was held in 2018.",
+        "source_span": "in 2018",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "CLAIM_TITLE: Kevin Sabet; CLAIM_CONTEXT identifies Kevin Abraham Sabet-Sharghi as Kevin Sabet"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "SC1",
+          "text": "Kevin Sabet was invited to speak at the Allen and Co. Sun Valley Investor's Conference.",
+          "source_span": "He was invited to speak at the Allen and Co. Sun Valley Investor's Conference",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "CLAIM_TITLE: Kevin Sabet; CLAIM_CONTEXT identifies Kevin Abraham Sabet-Sharghi as Kevin Sabet"
+        },
+        {
+          "id": "SC2",
+          "text": "The Allen and Co. Sun Valley Investor's Conference at which Kevin Sabet was invited to speak was held in 2018.",
+          "source_span": "in 2018",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "CLAIM_TITLE: Kevin Sabet; CLAIM_CONTEXT identifies Kevin Abraham Sabet-Sharghi as Kevin Sabet"
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"SC1\", \"text\": \"Kevin Sabet was invited to speak at the Allen and Co. Sun Valley Investor's Conference.\", \"source_span\": \"He was invited to speak at the Allen and Co. Sun Valley Investor's Conference\", \"entities_resolved\": true, \"logical_relation\": \"SINGLE\", \"unresolved_reference\": false, \"context_anchor\": \"CLAIM_TITLE: Kevin Sabet; CLAIM_CONTEXT identifies Kevin Abraham Sabet-Sharghi as Kevin Sabet\" }, { \"id\": \"SC2\", \"text\": \"The Allen and Co. Sun Valley Investor's Conference at which Kevin Sabet was invited to speak was held in 2018.\", \"source_span\": \"in 2018\", \"entities_resolved\": true, \"logical_relation\": \"SINGLE\", \"unresolved_reference\": false, \"context_anchor\": \"CLAIM_TITLE: Kevin Sabet; CLAIM_CONTEXT identifies Kevin Abraham Sabet-Sharghi as Kevin Sabet\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 618,
+      "completion_tokens": 4062,
+      "total_tokens": 4680,
+      "cost": 0.003271803,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 231,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003271803,
+        "upstream_inference_prompt_cost": 2.2203e-05,
+        "upstream_inference_completions_cost": 0.0032496
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3829,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "OpenInference",
+    "endpoint_id": "gen-1795533090-yqxkFRNnGBp3i2xX17Qc",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 21.268,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

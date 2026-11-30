@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03176"
+  },
+  "cache_key_hash": "0090bd80304baf38ebc761980d5a77e95712004470e3ef70b441137d74d2635d",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "\"Merry Company on a Terrace\" (1616)",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "DISJUNCTION",
+        "source_span": "\"Merry Company on a Terrace\" (1616)",
+        "text": "\"Merry Company on a Terrace\" is dated 1616."
+      },
+      {
+        "context_anchor": "\"Merry Company on a Terrace\" (1616) is in the collection of the Mauritshuis",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "DISJUNCTION",
+        "source_span": "\"Merry Company on a Terrace\" (1616) is in the collection of the Mauritshuis",
+        "text": "\"Merry Company on a Terrace\" is in the collection of the Mauritshuis."
+      },
+      {
+        "context_anchor": "the Mauritshuis, the Hague",
+        "entities_resolved": false,
+        "id": "sc3",
+        "logical_relation": "DISJUNCTION",
+        "source_span": "the Mauritshuis, the Hague",
+        "text": "The Mauritshuis is in the Hague."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "\"Merry Company on a Terrace\" (1616)",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "DISJUNCTION",
+          "source_span": "\"Merry Company on a Terrace\" (1616)",
+          "text": "\"Merry Company on a Terrace\" is dated 1616."
+        },
+        {
+          "context_anchor": "\"Merry Company on a Terrace\" (1616) is in the collection of the Mauritshuis",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "DISJUNCTION",
+          "source_span": "\"Merry Company on a Terrace\" (1616) is in the collection of the Mauritshuis",
+          "text": "\"Merry Company on a Terrace\" is in the collection of the Mauritshuis."
+        },
+        {
+          "context_anchor": "the Mauritshuis, the Hague",
+          "entities_resolved": false,
+          "id": "sc3",
+          "logical_relation": "DISJUNCTION",
+          "source_span": "the Mauritshuis, the Hague",
+          "text": "The Mauritshuis is in the Hague."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"\\\"Merry Company on a Terrace\\\" (1616)\",\n      \"entities_resolved\": false,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"DISJUNCTION\",\n      \"source_span\": \"\\\"Merry Company on a Terrace\\\" (1616)\",\n      \"text\": \"\\\"Merry Company on a Terrace\\\" is dated 1616.\"\n    },\n    {\n      \"context_anchor\": \"\\\"Merry Company on a Terrace\\\" (1616) is in the collection of the Mauritshuis\",\n      \"entities_resolved\": false,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"DISJUNCTION\",\n      \"source_span\": \"\\\"Merry Company on a Terrace\\\" (1616) is in the collection of the Mauritshuis\",\n      \"text\": \"\\\"Merry Company on a Terrace\\\" is in the collection of the Mauritshuis.\"\n    },\n    {\n      \"context_anchor\": \"the Mauritshuis, the Hague\",\n      \"entities_resolved\": false,\n      \"id\": \"sc3\",\n      \"logical_relation\": \"DISJUNCTION\",\n      \"source_span\": \"the Mauritshuis, the Hague\",\n      \"text\": \"The Mauritshuis is in the Hague.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 113,
+      "completion_tokens": 6983,
+      "total_tokens": 7096,
+      "cost": 0.00456042,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00456042,
+        "upstream_inference_prompt_cost": 2.147e-05,
+        "upstream_inference_completions_cost": 0.00453895
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6666,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795583901-5K05wc5AWGWFYzVBrIHh",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 36.319,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

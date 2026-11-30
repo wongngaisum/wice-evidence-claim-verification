@@ -1,0 +1,158 @@
+{
+  "cache_key": {
+    "experiment_id": "L4_openrouter_dev349",
+    "condition": "L4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02300"
+  },
+  "cache_key_hash": "e6f6462ca5af00a5cb0e9f6ca83d22f4282a6b41045b2dda9f641ab7248a8659",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        46
+      ],
+      "rationale": "The evidence only mentions Robbins participating in mock trial at BC Law with others from the class of 1994; it does not establish that she received a J.D. degree from Boston College Law School in 1994."
+    },
+    "raw": "{ \"label\": \"not_supported\" , \"evidence_ids\": [46] , \"rationale\": \"The evidence only mentions Robbins participating in mock trial at BC Law with others from the class of 1994; it does not establish that she received a J.D. degree from Boston College Law School in 1994.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 485,
+      "completion_tokens": 4869,
+      "total_tokens": 5354,
+      "cost": 0.00239532,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00239532,
+        "upstream_inference_prompt_cost": 5.82e-05,
+        "upstream_inference_completions_cost": 0.00233712
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4799,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795579803-VxAvUss90vsST0S9rJny",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 29.258,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 2
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 76.068,
+        "validation_error": "Expecting ',' delimiter: line 1 column 59 (char 58)",
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "parse_retry_1",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            46
+          ],
+          "rationale": "The evidence only mentions Robbins participating in mock trial at BC Law with others from the class of 1994; it does not establish that she received a J.D. degree from Boston College Law School in 1994."
+        },
+        "raw": "{ \"label\": \"not_supported\" , \"evidence_ids\": [46] , \"rationale\": \"The evidence only mentions Robbins participating in mock trial at BC Law with others from the class of 1994; it does not establish that she received a J.D. degree from Boston College Law School in 1994.\" }",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 485,
+          "completion_tokens": 4869,
+          "total_tokens": 5354,
+          "cost": 0.00239532,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00239532,
+            "upstream_inference_prompt_cost": 5.82e-05,
+            "upstream_inference_completions_cost": 0.00233712
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 4799,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "River",
+        "endpoint_id": "gen-1795579803-VxAvUss90vsST0S9rJny",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 29.258,
+        "validation_error": null,
+        "request_max_tokens": 32768,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 2,
+  "evidence_ids_presented": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ]
+}

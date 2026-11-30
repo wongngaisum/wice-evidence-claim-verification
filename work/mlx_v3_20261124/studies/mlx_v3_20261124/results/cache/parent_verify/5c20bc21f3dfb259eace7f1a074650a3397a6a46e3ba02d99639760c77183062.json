@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J8_openrouter_dev349",
+    "condition": "J8",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00279"
+  },
+  "cache_key_hash": "5c20bc21f3dfb259eace7f1a074650a3397a6a46e3ba02d99639760c77183062",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        14,
+        60
+      ],
+      "rationale": "Evidence [14] and [60] support that the Royal Canadian Geographical Society invited Canadians to weigh in online and vote/comment on their favourite bird for a national designation. However, none of the supplied evidence states that the organization or initiative was dubbed the \"National Bird Project.\" Thus the poll/vote portion is supported, but the naming component is not, making the parent claim only partially supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [14, 60],\n  \"rationale\": \"Evidence [14] and [60] support that the Royal Canadian Geographical Society invited Canadians to weigh in online and vote/comment on their favourite bird for a national designation. However, none of the supplied evidence states that the organization or initiative was dubbed the \\\"National Bird Project.\\\" Thus the poll/vote portion is supported, but the naming component is not, making the parent claim only partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 904,
+      "completion_tokens": 2034,
+      "total_tokens": 2938,
+      "cost": 0.001313512,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001313512,
+        "upstream_inference_prompt_cost": 9.3112e-05,
+        "upstream_inference_completions_cost": 0.0012204
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1923,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795733028-eNTTh5XONJc45Vq0Wcdb",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.665,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            14,
+            60
+          ],
+          "rationale": "Evidence [14] and [60] support that the Royal Canadian Geographical Society invited Canadians to weigh in online and vote/comment on their favourite bird for a national designation. However, none of the supplied evidence states that the organization or initiative was dubbed the \"National Bird Project.\" Thus the poll/vote portion is supported, but the naming component is not, making the parent claim only partially supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [14, 60],\n  \"rationale\": \"Evidence [14] and [60] support that the Royal Canadian Geographical Society invited Canadians to weigh in online and vote/comment on their favourite bird for a national designation. However, none of the supplied evidence states that the organization or initiative was dubbed the \\\"National Bird Project.\\\" Thus the poll/vote portion is supported, but the naming component is not, making the parent claim only partially supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 904,
+          "completion_tokens": 2034,
+          "total_tokens": 2938,
+          "cost": 0.001313512,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001313512,
+            "upstream_inference_prompt_cost": 9.3112e-05,
+            "upstream_inference_completions_cost": 0.0012204
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1923,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795733028-eNTTh5XONJc45Vq0Wcdb",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 11.665,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    0,
+    4,
+    14,
+    18,
+    60
+  ]
+}

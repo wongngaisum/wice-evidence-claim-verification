@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J4_openrouter_dev349",
+    "condition": "J4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03925"
+  },
+  "cache_key_hash": "16d54efa19d474ab518d93312518c353ec0dcc7d5e680706a7f1ea2796be4b6d",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The parent claim combines two factual components: (1) Riverside Military Academy won the specified trophy in 2016, and (2) that win was its seventh consecutive. The two child subclaims cover these components without omitting scope or temporal/consecutive relations. Both child assessments are partially_supported, so the evidence establishes some but not all of the parent claim's factual content. No integer evidence IDs were provided in the input to cite."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[],\"rationale\":\"The parent claim combines two factual components: (1) Riverside Military Academy won the specified trophy in 2016, and (2) that win was its seventh consecutive. The two child subclaims cover these components without omitting scope or temporal/consecutive relations. Both child assessments are partially_supported, so the evidence establishes some but not all of the parent claim's factual content. No integer evidence IDs were provided in the input to cite.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 334,
+      "completion_tokens": 2154,
+      "total_tokens": 2488,
+      "cost": 0.001074,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001074,
+        "upstream_inference_prompt_cost": 4.008e-05,
+        "upstream_inference_completions_cost": 0.00103392
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2046,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795706450-biFrZ6DPPW7cvWRfx83X",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 13.918,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The parent claim combines two factual components: (1) Riverside Military Academy won the specified trophy in 2016, and (2) that win was its seventh consecutive. The two child subclaims cover these components without omitting scope or temporal/consecutive relations. Both child assessments are partially_supported, so the evidence establishes some but not all of the parent claim's factual content. No integer evidence IDs were provided in the input to cite."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[],\"rationale\":\"The parent claim combines two factual components: (1) Riverside Military Academy won the specified trophy in 2016, and (2) that win was its seventh consecutive. The two child subclaims cover these components without omitting scope or temporal/consecutive relations. Both child assessments are partially_supported, so the evidence establishes some but not all of the parent claim's factual content. No integer evidence IDs were provided in the input to cite.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 334,
+          "completion_tokens": 2154,
+          "total_tokens": 2488,
+          "cost": 0.001074,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001074,
+            "upstream_inference_prompt_cost": 4.008e-05,
+            "upstream_inference_completions_cost": 0.00103392
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2046,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "River",
+        "endpoint_id": "gen-1795706450-biFrZ6DPPW7cvWRfx83X",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 13.918,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

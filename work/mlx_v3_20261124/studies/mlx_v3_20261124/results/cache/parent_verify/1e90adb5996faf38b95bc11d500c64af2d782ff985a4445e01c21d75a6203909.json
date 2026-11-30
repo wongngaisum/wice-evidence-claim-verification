@@ -1,0 +1,211 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_confirmation200",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train32993"
+  },
+  "cache_key_hash": "1e90adb5996faf38b95bc11d500c64af2d782ff985a4445e01c21d75a6203909",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        44,
+        42,
+        43
+      ],
+      "rationale": "Evidence [42] and [43] establish that Northwich Victoria supporters voted to start a new club, and [44] states that current club owner Jim Rushe fell foul of the Fit and Proper Persons' Test shortly after. However, the evidence does not establish that the owner had been declared bankrupt, that this emerged on the day of the vote, or that bankruptcy was the reason he failed the test. Thus only part of the claim is supported.",
+      "audit": [
+        {
+          "component": "Northwich Victoria supporters voted to start a new club",
+          "status": "supported",
+          "evidence_ids": [
+            42,
+            43
+          ]
+        },
+        {
+          "component": "Owner Jim Rushe fell foul of the FA Fit and Proper Persons' Test",
+          "status": "supported",
+          "evidence_ids": [
+            44
+          ]
+        },
+        {
+          "component": "Owner had been declared bankrupt",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Bankruptcy emerged on the day of the vote and caused the Fit and Proper Persons' Test failure",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[44,42,43],\"rationale\":\"Evidence [42] and [43] establish that Northwich Victoria supporters voted to start a new club, and [44] states that current club owner Jim Rushe fell foul of the Fit and Proper Persons' Test shortly after. However, the evidence does not establish that the owner had been declared bankrupt, that this emerged on the day of the vote, or that bankruptcy was the reason he failed the test. Thus only part of the claim is supported.\",\"audit\":[{\"component\":\"Northwich Victoria supporters voted to start a new club\",\"status\":\"supported\",\"evidence_ids\":[42,43]},{\"component\":\"Owner Jim Rushe fell foul of the FA Fit and Proper Persons' Test\",\"status\":\"supported\",\"evidence_ids\":[44]},{\"component\":\"Owner had been declared bankrupt\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"Bankruptcy emerged on the day of the vote and caused the Fit and Proper Persons' Test failure\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 581,
+      "completion_tokens": 1049,
+      "total_tokens": 1630,
+      "cost": 0.0014331,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0014331,
+        "upstream_inference_prompt_cost": 0.0001743,
+        "upstream_inference_completions_cost": 0.0012588
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 825,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795858030-umOSCutOJBYvgMA6n779",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.238,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 2
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 48.004,
+        "validation_error": "Expecting ',' delimiter: line 1 column 57 (char 56)",
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "parse_retry_1",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            44,
+            42,
+            43
+          ],
+          "rationale": "Evidence [42] and [43] establish that Northwich Victoria supporters voted to start a new club, and [44] states that current club owner Jim Rushe fell foul of the Fit and Proper Persons' Test shortly after. However, the evidence does not establish that the owner had been declared bankrupt, that this emerged on the day of the vote, or that bankruptcy was the reason he failed the test. Thus only part of the claim is supported.",
+          "audit": [
+            {
+              "component": "Northwich Victoria supporters voted to start a new club",
+              "status": "supported",
+              "evidence_ids": [
+                42,
+                43
+              ]
+            },
+            {
+              "component": "Owner Jim Rushe fell foul of the FA Fit and Proper Persons' Test",
+              "status": "supported",
+              "evidence_ids": [
+                44
+              ]
+            },
+            {
+              "component": "Owner had been declared bankrupt",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "Bankruptcy emerged on the day of the vote and caused the Fit and Proper Persons' Test failure",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[44,42,43],\"rationale\":\"Evidence [42] and [43] establish that Northwich Victoria supporters voted to start a new club, and [44] states that current club owner Jim Rushe fell foul of the Fit and Proper Persons' Test shortly after. However, the evidence does not establish that the owner had been declared bankrupt, that this emerged on the day of the vote, or that bankruptcy was the reason he failed the test. Thus only part of the claim is supported.\",\"audit\":[{\"component\":\"Northwich Victoria supporters voted to start a new club\",\"status\":\"supported\",\"evidence_ids\":[42,43]},{\"component\":\"Owner Jim Rushe fell foul of the FA Fit and Proper Persons' Test\",\"status\":\"supported\",\"evidence_ids\":[44]},{\"component\":\"Owner had been declared bankrupt\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"Bankruptcy emerged on the day of the vote and caused the Fit and Proper Persons' Test failure\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 581,
+          "completion_tokens": 1049,
+          "total_tokens": 1630,
+          "cost": 0.0014331,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0014331,
+            "upstream_inference_prompt_cost": 0.0001743,
+            "upstream_inference_completions_cost": 0.0012588
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 825,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795858030-umOSCutOJBYvgMA6n779",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.238,
+        "validation_error": null,
+        "request_max_tokens": 32768,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 2,
+  "evidence_ids_presented": [
+    44,
+    42,
+    31,
+    43,
+    5
+  ]
+}

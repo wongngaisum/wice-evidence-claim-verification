@@ -1,0 +1,76 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00418"
+  },
+  "cache_key_hash": "783dd79b93b22030fe75accb96f2c4837fbde252de96200a5eeaac3d54df5dd4",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        6,
+        20,
+        27,
+        29
+      ],
+      "rationale": "[6][20] establish only Bondurant's identity/deanship; [27][29] do not establish the 1890 athletic-department formation. Thus some components are supported, most are not."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [6, 20, 27, 29], \"rationale\": \"[6][20] establish only Bondurant's identity/deanship; [27][29] do not establish the 1890 athletic-department formation. Thus some components are supported, most are not.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 789,
+      "completion_tokens": 2601,
+      "total_tokens": 3390,
+      "cost": 0.001593227,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001593227,
+        "upstream_inference_prompt_cost": 3.2627e-05,
+        "upstream_inference_completions_cost": 0.0015606
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2527,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795536430-fXl1X7TTSxNbPRCjKnFI",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 17.503,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    27,
+    6,
+    20,
+    0,
+    29
+  ]
+}

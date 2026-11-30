@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train28931"
+  },
+  "cache_key_hash": "8a28074e3a5d4fce90c67699a2cf08aad44a083d26f9ccd964a08c6377e3ba64",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "He is an expert on urban policy.",
+        "source_span": "He is an expert on urban policy",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "He is an expert on criminal justice policy.",
+        "source_span": "criminal justice policy",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "He is an expert on urban policy.",
+          "source_span": "He is an expert on urban policy",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "He is an expert on criminal justice policy.",
+          "source_span": "criminal justice policy",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"He is an expert on urban policy.\",\n      \"source_span\": \"He is an expert on urban policy\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"He is an expert on criminal justice policy.\",\n      \"source_span\": \"criminal justice policy\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 100,
+      "completion_tokens": 5969,
+      "total_tokens": 6069,
+      "cost": 0.00395904,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00395904,
+        "upstream_inference_prompt_cost": 1.95e-05,
+        "upstream_inference_completions_cost": 0.00393954
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5830,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795863059-sPaIMVeY2CES0FuXWa7O",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 21.724,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

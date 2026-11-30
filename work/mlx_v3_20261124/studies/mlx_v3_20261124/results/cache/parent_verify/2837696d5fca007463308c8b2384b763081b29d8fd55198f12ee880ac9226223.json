@@ -1,0 +1,135 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_openrouter_dev349",
+    "condition": "J3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03920"
+  },
+  "cache_key_hash": "2837696d5fca007463308c8b2384b763081b29d8fd55198f12ee880ac9226223",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        171,
+        69,
+        172,
+        71
+      ],
+      "label": "supported",
+      "rationale": "Evidence [171] and [69] list Australia, New Zealand, Africa, and India as part of Glossopteris's known range, supporting the claim that the fossil plant occurs in those regions. Evidence [172] states the fossil discovery proved the Permian climate was mild enough to support trees, and the samples were from Scott and Wilson's tent (Antarctica context). Evidence [71] indicates the discovery was a hint that Antarctica and other landmasses were part of one supercontinent. Thus all factual components of the parent claim are established."
+    },
+    "raw": "{\n  \"evidence_ids\": [171, 69, 172, 71],\n  \"label\": \"supported\",\n  \"rationale\": \"Evidence [171] and [69] list Australia, New Zealand, Africa, and India as part of Glossopteris's known range, supporting the claim that the fossil plant occurs in those regions. Evidence [172] states the fossil discovery proved the Permian climate was mild enough to support trees, and the samples were from Scott and Wilson's tent (Antarctica context). Evidence [71] indicates the discovery was a hint that Antarctica and other landmasses were part of one supercontinent. Thus all factual components of the parent claim are established.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1934,
+      "completion_tokens": 8355,
+      "total_tokens": 10289,
+      "cost": 0.004831695,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004831695,
+        "upstream_inference_prompt_cost": 9.441e-05,
+        "upstream_inference_completions_cost": 0.004737285
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8210,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795707896-oa5IdoLxOtLH0Gp1Tclc",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 34.331,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            171,
+            69,
+            172,
+            71
+          ],
+          "label": "supported",
+          "rationale": "Evidence [171] and [69] list Australia, New Zealand, Africa, and India as part of Glossopteris's known range, supporting the claim that the fossil plant occurs in those regions. Evidence [172] states the fossil discovery proved the Permian climate was mild enough to support trees, and the samples were from Scott and Wilson's tent (Antarctica context). Evidence [71] indicates the discovery was a hint that Antarctica and other landmasses were part of one supercontinent. Thus all factual components of the parent claim are established."
+        },
+        "raw": "{\n  \"evidence_ids\": [171, 69, 172, 71],\n  \"label\": \"supported\",\n  \"rationale\": \"Evidence [171] and [69] list Australia, New Zealand, Africa, and India as part of Glossopteris's known range, supporting the claim that the fossil plant occurs in those regions. Evidence [172] states the fossil discovery proved the Permian climate was mild enough to support trees, and the samples were from Scott and Wilson's tent (Antarctica context). Evidence [71] indicates the discovery was a hint that Antarctica and other landmasses were part of one supercontinent. Thus all factual components of the parent claim are established.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 1934,
+          "completion_tokens": 8355,
+          "total_tokens": 10289,
+          "cost": 0.004831695,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.004831695,
+            "upstream_inference_prompt_cost": 9.441e-05,
+            "upstream_inference_completions_cost": 0.004737285
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 8210,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795707896-oa5IdoLxOtLH0Gp1Tclc",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 34.331,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    69,
+    71,
+    171,
+    172,
+    173
+  ]
+}

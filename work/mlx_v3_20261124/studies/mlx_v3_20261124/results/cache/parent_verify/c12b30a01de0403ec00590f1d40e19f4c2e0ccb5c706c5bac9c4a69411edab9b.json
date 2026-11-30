@@ -1,0 +1,126 @@
+{
+  "cache_key": {
+    "experiment_id": "J2_openrouter_dev349",
+    "condition": "J2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02908"
+  },
+  "cache_key_hash": "c12b30a01de0403ec00590f1d40e19f4c2e0ccb5c706c5bac9c4a69411edab9b",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        65
+      ],
+      "label": "partially_supported",
+      "rationale": "The parent claim contains multiple factual components. Only the final component—that Neanderthals had larger cranial capacity than modern humans but were less encephalized—is supported by [65]. The claims about Homo habilis, Homo erectus, a maximum in Neanderthals, and the specific average Neanderthal brain-size range are not established by the supplied evidence. Thus, some but not all factual content is supported."
+    },
+    "raw": "{\"evidence_ids\": [65], \"label\": \"partially_supported\", \"rationale\": \"The parent claim contains multiple factual components. Only the final component—that Neanderthals had larger cranial capacity than modern humans but were less encephalized—is supported by [65]. The claims about Homo habilis, Homo erectus, a maximum in Neanderthals, and the specific average Neanderthal brain-size range are not established by the supplied evidence. Thus, some but not all factual content is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 803,
+      "completion_tokens": 1109,
+      "total_tokens": 1912,
+      "cost": 0.000669756,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000669756,
+        "upstream_inference_prompt_cost": 4.0953e-05,
+        "upstream_inference_completions_cost": 0.000628803
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1001,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795707337-qr6oxgS2SCbbEhzbQWao",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.46,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            65
+          ],
+          "label": "partially_supported",
+          "rationale": "The parent claim contains multiple factual components. Only the final component—that Neanderthals had larger cranial capacity than modern humans but were less encephalized—is supported by [65]. The claims about Homo habilis, Homo erectus, a maximum in Neanderthals, and the specific average Neanderthal brain-size range are not established by the supplied evidence. Thus, some but not all factual content is supported."
+        },
+        "raw": "{\"evidence_ids\": [65], \"label\": \"partially_supported\", \"rationale\": \"The parent claim contains multiple factual components. Only the final component—that Neanderthals had larger cranial capacity than modern humans but were less encephalized—is supported by [65]. The claims about Homo habilis, Homo erectus, a maximum in Neanderthals, and the specific average Neanderthal brain-size range are not established by the supplied evidence. Thus, some but not all factual content is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 803,
+          "completion_tokens": 1109,
+          "total_tokens": 1912,
+          "cost": 0.000669756,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000669756,
+            "upstream_inference_prompt_cost": 4.0953e-05,
+            "upstream_inference_completions_cost": 0.000628803
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1001,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795707337-qr6oxgS2SCbbEhzbQWao",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 4.46,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    65,
+    69
+  ]
+}

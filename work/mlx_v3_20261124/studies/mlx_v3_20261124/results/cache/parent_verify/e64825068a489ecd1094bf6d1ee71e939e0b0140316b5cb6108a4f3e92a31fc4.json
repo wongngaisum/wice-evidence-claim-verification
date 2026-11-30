@@ -1,0 +1,87 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01611"
+  },
+  "cache_key_hash": "e64825068a489ecd1094bf6d1ee71e939e0b0140316b5cb6108a4f3e92a31fc4",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        8
+      ],
+      "rationale": "Evidence [8] supports the palace/building dimensions: 108 m across the front, 120 m deep, and 24 m high, which correspond to the claimed 355 ft, 390 ft, and 80 ft. However, no shown evidence supports the additional claim that it contains over 830,000 sq ft (77,000 m²) of floorspace.",
+      "audit": [
+        {
+          "component": "dimensions (355 ft / 108 m across, 390 ft / 120 m deep, 80 ft / 24 m high)",
+          "status": "supported",
+          "evidence_ids": [
+            8
+          ]
+        },
+        {
+          "component": "floorspace over 830,000 sq ft (77,000 m²)",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[8],\"rationale\":\"Evidence [8] supports the palace/building dimensions: 108 m across the front, 120 m deep, and 24 m high, which correspond to the claimed 355 ft, 390 ft, and 80 ft. However, no shown evidence supports the additional claim that it contains over 830,000 sq ft (77,000 m²) of floorspace.\",\"audit\":[{\"component\":\"dimensions (355 ft / 108 m across, 390 ft / 120 m deep, 80 ft / 24 m high)\",\"status\":\"supported\",\"evidence_ids\":[8]},{\"component\":\"floorspace over 830,000 sq ft (77,000 m²)\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 902,
+      "completion_tokens": 685,
+      "total_tokens": 1587,
+      "cost": 0.0010926,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0010926,
+        "upstream_inference_prompt_cost": 0.0002706,
+        "upstream_inference_completions_cost": 0.000822
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 511,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795528609-ZHHtEKfempOzefHOUybM",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.007,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    8,
+    17,
+    11,
+    71,
+    143
+  ]
+}

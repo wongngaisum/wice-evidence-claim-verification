@@ -1,0 +1,129 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_confirmation200",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train38028"
+  },
+  "cache_key_hash": "8c1f3813d8dde813152324a89ee1dfaacb1f1ba9f019b91420b23d0071b5ad53",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        43
+      ],
+      "label": "not_supported",
+      "rationale": "Evidence 43 only states interest in California University of Pennsylvania; it does not establish that he transferred in 2007 or played for the California Vulcans."
+    },
+    "raw": "{ \"evidence_ids\": [43], \"label\": \"not_supported\" \n\t\t, \"rationale\": \"Evidence 43 only states interest in California University of Pennsylvania; it does not establish that he transferred in 2007 or played for the California Vulcans.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 360,
+      "completion_tokens": 441,
+      "total_tokens": 801,
+      "cost": 0.000264183,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000264183,
+        "upstream_inference_prompt_cost": 1.4136e-05,
+        "upstream_inference_completions_cost": 0.000250047
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 381,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795858030-4wXEWpOnUfFtY2hLCR0Y",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.183,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            43
+          ],
+          "label": "not_supported",
+          "rationale": "Evidence 43 only states interest in California University of Pennsylvania; it does not establish that he transferred in 2007 or played for the California Vulcans."
+        },
+        "raw": "{ \"evidence_ids\": [43], \"label\": \"not_supported\" \n\t\t, \"rationale\": \"Evidence 43 only states interest in California University of Pennsylvania; it does not establish that he transferred in 2007 or played for the California Vulcans.\" }",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 360,
+          "completion_tokens": 441,
+          "total_tokens": 801,
+          "cost": 0.000264183,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000264183,
+            "upstream_inference_prompt_cost": 1.4136e-05,
+            "upstream_inference_completions_cost": 0.000250047
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 381,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795858030-4wXEWpOnUfFtY2hLCR0Y",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.183,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    43,
+    46,
+    42,
+    23,
+    19
+  ]
+}

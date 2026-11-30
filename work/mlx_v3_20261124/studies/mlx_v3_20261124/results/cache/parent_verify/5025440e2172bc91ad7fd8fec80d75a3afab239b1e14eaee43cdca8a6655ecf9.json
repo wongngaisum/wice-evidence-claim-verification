@@ -1,0 +1,145 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_L3_openrouter_dev349",
+    "condition": "J6_L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02401"
+  },
+  "cache_key_hash": "5025440e2172bc91ad7fd8fec80d75a3afab239b1e14eaee43cdca8a6655ecf9",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        71,
+        66,
+        70,
+        65,
+        73,
+        74
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [71] establishes that the City of Milwaukee's Arts Board said the original search wasn't inclusive enough, and [66] dates the article to Nov 14, 2018, supporting the November timing. Evidence [70] and [65] support that the search/flag could head back to the drawing board, but they do not establish that the Arts Board said this; [73] and [74] only show Arts Board comments about outreach. Thus the parent claim is only partially supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [71, 66, 70, 65, 73, 74],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [71] establishes that the City of Milwaukee's Arts Board said the original search wasn't inclusive enough, and [66] dates the article to Nov 14, 2018, supporting the November timing. Evidence [70] and [65] support that the search/flag could head back to the drawing board, but they do not establish that the Arts Board said this; [73] and [74] only show Arts Board comments about outreach. Thus the parent claim is only partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 634,
+      "completion_tokens": 3180,
+      "total_tokens": 3814,
+      "cost": 0.002164676,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002164676,
+        "upstream_inference_prompt_cost": 9.7676e-05,
+        "upstream_inference_completions_cost": 0.002067
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3037,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795735463-JiO7ABgDe2YgCYY1XONV",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.978,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            71,
+            66,
+            70,
+            65,
+            73,
+            74
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [71] establishes that the City of Milwaukee's Arts Board said the original search wasn't inclusive enough, and [66] dates the article to Nov 14, 2018, supporting the November timing. Evidence [70] and [65] support that the search/flag could head back to the drawing board, but they do not establish that the Arts Board said this; [73] and [74] only show Arts Board comments about outreach. Thus the parent claim is only partially supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [71, 66, 70, 65, 73, 74],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [71] establishes that the City of Milwaukee's Arts Board said the original search wasn't inclusive enough, and [66] dates the article to Nov 14, 2018, supporting the November timing. Evidence [70] and [65] support that the search/flag could head back to the drawing board, but they do not establish that the Arts Board said this; [73] and [74] only show Arts Board comments about outreach. Thus the parent claim is only partially supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 634,
+          "completion_tokens": 3180,
+          "total_tokens": 3814,
+          "cost": 0.002164676,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002164676,
+            "upstream_inference_prompt_cost": 9.7676e-05,
+            "upstream_inference_completions_cost": 0.002067
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3037,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795735463-JiO7ABgDe2YgCYY1XONV",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 9.978,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    70,
+    71,
+    72,
+    69,
+    64,
+    65,
+    66,
+    0,
+    1,
+    73,
+    74
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train48068"
+  },
+  "cache_key_hash": "2ef30bdef92f061bf3d4450e9e6e20166cbafde93138611faf7ffddb10f76741",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Following these successes McIlroy was awarded the European Tour Golfer of the Year Award",
+        "entities_resolved": false,
+        "id": "subclaim_1",
+        "logical_relation": "TEMPORAL",
+        "source_span": "Following these successes McIlroy was awarded the European Tour Golfer of the Year Award",
+        "text": "Following these successes, McIlroy was awarded the European Tour Golfer of the Year Award."
+      },
+      {
+        "context_anchor": "this was his third win of the award.",
+        "entities_resolved": true,
+        "id": "subclaim_2",
+        "logical_relation": "CAUSAL",
+        "source_span": "this was his third win of the award.",
+        "text": "McIlroy's being awarded the European Tour Golfer of the Year Award was his third win of that award."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Following these successes McIlroy was awarded the European Tour Golfer of the Year Award",
+          "entities_resolved": false,
+          "id": "subclaim_1",
+          "logical_relation": "TEMPORAL",
+          "source_span": "Following these successes McIlroy was awarded the European Tour Golfer of the Year Award",
+          "text": "Following these successes, McIlroy was awarded the European Tour Golfer of the Year Award."
+        },
+        {
+          "context_anchor": "this was his third win of the award.",
+          "entities_resolved": true,
+          "id": "subclaim_2",
+          "logical_relation": "CAUSAL",
+          "source_span": "this was his third win of the award.",
+          "text": "McIlroy's being awarded the European Tour Golfer of the Year Award was his third win of that award."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Following these successes McIlroy was awarded the European Tour Golfer of the Year Award\",\n      \"entities_resolved\": false,\n      \"id\":  \"subclaim_1\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"Following these successes McIlroy was awarded the European Tour Golfer of the Year Award\",\n      \"text\": \"Following these successes, McIlroy was awarded the European Tour Golfer of the Year Award.\"\n    },\n    {\n      \"context_anchor\": \"this was his third win of the award.\",\n      \"entities_resolved\": true,\n      \"id\": \"subclaim_2\",\n      \"logical_relation\": \"CAUSAL\",\n      \"source_span\": \"this was his third win of the award.\",\n      \"text\": \"McIlroy's being awarded the European Tour Golfer of the Year Award was his third win of that award.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 115,
+      "completion_tokens": 7086,
+      "total_tokens": 7201,
+      "cost": 0.004023627,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004023627,
+        "upstream_inference_prompt_cost": 5.865e-06,
+        "upstream_inference_completions_cost": 0.004017762
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6861,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795859757-ASnWo94Imat2Ti40flSU",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 21.97,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

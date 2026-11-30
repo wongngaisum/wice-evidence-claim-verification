@@ -1,0 +1,75 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_dev349",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00953"
+  },
+  "cache_key_hash": "13593736226709068c97466b59a0c418ce957150d290db95bdcbdacb3a113616",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        10,
+        17,
+        29
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence supports that he was among those invited to the 2018 Allen & Co. Sun Valley conference, but it does not establish that he was invited to speak."
+    },
+    "raw": "{\"evidence_ids\": [10, 17, 29], \"label\": \"partially_supported\", \"rationale\": \"The evidence supports that he was among those invited to the 2018 Allen & Co. Sun Valley conference, but it does not establish that he was invited to speak.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 333,
+      "completion_tokens": 1001,
+      "total_tokens": 1334,
+      "cost": 0.000975825,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000975825,
+        "upstream_inference_prompt_cost": 7.4925e-05,
+        "upstream_inference_completions_cost": 0.0009009
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 937,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "DigitalOcean",
+    "endpoint_id": "gen-1795528465-544PupXwrmwwJdpfOWCD",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.006,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    10,
+    17,
+    12,
+    0,
+    29
+  ]
+}

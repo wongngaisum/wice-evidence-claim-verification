@@ -1,0 +1,45 @@
+{
+  "pilot_name": "stratified_dev_25",
+  "parent_manifest": "data/pilot_parent_ids_v25.json",
+  "conditions": {
+    "H1": {
+      "evidence_mode": "parent_top5_shared",
+      "decomposition": "gold_children"
+    },
+    "H2": {
+      "evidence_mode": "child_top5_per_query",
+      "decomposition": "gold_children"
+    },
+    "H3": {
+      "evidence_mode": "oracle_positive_only",
+      "decomposition": "gold_children"
+    },
+    "H4": {
+      "evidence_mode": "child_top5_per_query",
+      "decomposition": "llm_children",
+      "decomposition_context_aware": false
+    },
+    "H5": {
+      "evidence_mode": "child_top5_per_query",
+      "decomposition": "llm_children_context",
+      "decomposition_context_aware": true
+    }
+  },
+  "verifier": {
+    "prompt": "prompts/child_verifier.txt",
+    "schema": "configs/schemas/child_verdict.json",
+    "few_shot_in_prompt": false,
+    "note": "Identical child prompt across H1/H2; no gold labels in prompt"
+  },
+  "aggregation": "wice_deterministic",
+  "aggregation_inputs": "model_predicted_child_labels_only",
+  "generation_ref": "configs/protocol.json#generation",
+  "retrieval_k": 5,
+  "record_per_parent": [
+    "child_count",
+    "model_calls",
+    "input_tokens",
+    "output_tokens",
+    "evidence_sentence_count_presented"
+  ]
+}

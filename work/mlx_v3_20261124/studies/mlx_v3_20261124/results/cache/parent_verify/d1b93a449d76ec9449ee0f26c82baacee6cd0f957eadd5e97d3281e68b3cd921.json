@@ -1,0 +1,108 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01753"
+  },
+  "cache_key_hash": "d1b93a449d76ec9449ee0f26c82baacee6cd0f957eadd5e97d3281e68b3cd921",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "Shahade talked about the league",
+          "evidence_ids": [],
+          "status": "not_supported"
+        },
+        {
+          "component": "League is a worldwide team competition",
+          "evidence_ids": [
+            10
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "League uses the Scheveningen system",
+          "evidence_ids": [],
+          "status": "not_supported"
+        },
+        {
+          "component": "Lower-rated players get chance to pull upsets each week",
+          "evidence_ids": [
+            36
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "Having the chance to \"revolutionize chess\"",
+          "evidence_ids": [
+            46
+          ],
+          "status": "supported"
+        }
+      ],
+      "evidence_ids": [
+        10,
+        36,
+        46
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence supports worldwide team competition, lower-ranked weekly upsets, and \"revolutionize chess,\" but does not mention Shahade or the Scheveningen system."
+    },
+    "raw": "{\"audit\":[{\"component\":\"Shahade talked about the league\",\"evidence_ids\":[],\"status\":\"not_supported\"},{\"component\":\"League is a worldwide team competition\",\"evidence_ids\":[10],\"status\":\"supported\"},{\"component\":\"League uses the Scheveningen system\",\"evidence_ids\":[],\"status\":\"not_supported\"},{\"component\":\"Lower-rated players get chance to pull upsets each week\",\"evidence_ids\":[36],\"status\":\"supported\"},{\"component\":\"Having the chance to \\\"revolutionize chess\\\"\",\"evidence_ids\":[46],\"status\":\"supported\"}],\"evidence_ids\":[10,36,46],\"label\":\"partially_supported\",\"rationale\":\"Evidence supports worldwide team competition, lower-ranked weekly upsets, and \\\"revolutionize chess,\\\" but does not mention Shahade or the Scheveningen system.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 583,
+      "completion_tokens": 1076,
+      "total_tokens": 1659,
+      "cost": 0.00073305,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00073305,
+        "upstream_inference_prompt_cost": 8.745e-05,
+        "upstream_inference_completions_cost": 0.0006456
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 907,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Novita",
+    "endpoint_id": "gen-1795532781-SkK6koKBte8l0ay1a2rA",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.601,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    36,
+    10,
+    74,
+    117,
+    46
+  ]
+}

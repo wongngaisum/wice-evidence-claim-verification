@@ -1,0 +1,94 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03994"
+  },
+  "cache_key_hash": "f792e67b23ac516edd65e77d4abf70a1f0804396040498372dd698a5bb7b0329",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "He is a contributor to \"Forbes\" Magazine.",
+        "source_span": "He is a contributor to \"Forbes\" Magazine",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": true
+      },
+      {
+        "id": "2",
+        "text": "He publishes on all things digital in \"Forbes\" Magazine.",
+        "source_span": "He is a contributor to \"Forbes\" Magazine where publishes on all things digital",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": true
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "He is a contributor to \"Forbes\" Magazine.",
+          "source_span": "He is a contributor to \"Forbes\" Magazine",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": true
+        },
+        {
+          "id": "2",
+          "text": "He publishes on all things digital in \"Forbes\" Magazine.",
+          "source_span": "He is a contributor to \"Forbes\" Magazine where publishes on all things digital",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": true
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"He is a contributor to \\\"Forbes\\\" Magazine.\",\n      \"source_span\": \"He is a contributor to \\\"Forbes\\\" Magazine\"\n    ,\n    \"entities_resolved\": false\n    , \"logical_relation\": \"CONJUNCTION\"\n    , \"unresolved_reference\": true\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"He publishes on all things digital in \\\"Forbes\\\" Magazine.\",\n      \"source_span\": \"He is a contributor to \\\"Forbes\\\" Magazine where publishes on all things digital\"\n    ,\n    \"entities_resolved\": false\n    , \"logical_relation\": \"CONJUNCTION\"\n    , \"unresolved_reference\": true\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 105,
+      "completion_tokens": 8271,
+      "total_tokens": 8376,
+      "cost": 0.004973415,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004973415,
+        "upstream_inference_prompt_cost": 1.0815e-05,
+        "upstream_inference_completions_cost": 0.0049626
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8091,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795587919-Ea5nQklBNL9nBZbrzvQi",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 33.156,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

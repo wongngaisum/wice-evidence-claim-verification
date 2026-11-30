@@ -1,0 +1,98 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03717"
+  },
+  "cache_key_hash": "00b4c151103f93e23655a7cec7241431b309d7ff4f0baaaeb03c3900e41844e9",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Jair Bolsonaro",
+        "entities_resolved": true,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Bolsonaro was sworn in as President of the Republic on 1 January 2019",
+        "text": "Jair Bolsonaro was sworn in as President of the Republic on 1 January 2019.",
+        "unresolved_reference": false
+      },
+      {
+        "context_anchor": "Jair Bolsonaro",
+        "entities_resolved": true,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "succeeding Michel Temer",
+        "text": "Jair Bolsonaro succeeded Michel Temer as President of the Republic.",
+        "unresolved_reference": false
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Jair Bolsonaro",
+          "entities_resolved": true,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Bolsonaro was sworn in as President of the Republic on 1 January 2019",
+          "text": "Jair Bolsonaro was sworn in as President of the Republic on 1 January 2019.",
+          "unresolved_reference": false
+        },
+        {
+          "context_anchor": "Jair Bolsonaro",
+          "entities_resolved": true,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "succeeding Michel Temer",
+          "text": "Jair Bolsonaro succeeded Michel Temer as President of the Republic.",
+          "unresolved_reference": false
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Jair Bolsonaro\",\n      \"entities_resolved\": true,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"Bolsonaro was sworn in as President of the Republic on 1 January 2019\",\n      \"text\": \"Jair Bolsonaro was sworn in as President of the Republic on 1 January 2019.\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"context_anchor\": \"Jair Bolsonaro\",\n      \"entities_resolved\": true,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"succeeding Michel Temer\",\n      \"text\": \"Jair Bolsonaro succeeded Michel Temer as President of the Republic.\",\n      \"unresolved_reference\": false\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 151,
+      "completion_tokens": 5127,
+      "total_tokens": 5278,
+      "cost": 0.00336124,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00336124,
+        "upstream_inference_prompt_cost": 2.869e-05,
+        "upstream_inference_completions_cost": 0.00333255
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4915,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795626019-uDusfRPQP0dv83oMVi2c",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 22.796,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

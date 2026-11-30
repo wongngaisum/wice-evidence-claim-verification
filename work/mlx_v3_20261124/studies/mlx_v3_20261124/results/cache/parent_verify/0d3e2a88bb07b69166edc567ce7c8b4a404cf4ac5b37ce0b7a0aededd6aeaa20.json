@@ -1,0 +1,137 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_off_openrouter_confirmation200",
+    "condition": "L2_off",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train19434"
+  },
+  "cache_key_hash": "0d3e2a88bb07b69166edc567ce7c8b4a404cf4ac5b37ce0b7a0aededd6aeaa20",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        9,
+        5,
+        13,
+        0
+      ],
+      "rationale": "The evidence supports that Cardiff had 21.3 million visitors in 2017 and that tourism was up/record-setting. However, the shown evidence does not establish that Cardiff is 'the most popular visitor destination in Wales' or that it is a 'significant tourist centre' in the comparative sense claimed."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [9, 5, 13, 0]\n  ,\n  \"rationale\": \"The evidence supports that Cardiff had 21.3 million visitors in 2017 and that tourism was up/record-setting. However, the shown evidence does not establish that Cardiff is 'the most popular visitor destination in Wales' or that it is a 'significant tourist centre' in the comparative sense claimed.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 291,
+      "completion_tokens": 99,
+      "total_tokens": 390,
+      "cost": 0.00010446,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00010446,
+        "upstream_inference_prompt_cost": 3.516e-05,
+        "upstream_inference_completions_cost": 6.93e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795864096-D0CpCl0Ze664qcaAMXvL",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 1.066,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": "none",
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "reasoning",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            9,
+            5,
+            13,
+            0
+          ],
+          "rationale": "The evidence supports that Cardiff had 21.3 million visitors in 2017 and that tourism was up/record-setting. However, the shown evidence does not establish that Cardiff is 'the most popular visitor destination in Wales' or that it is a 'significant tourist centre' in the comparative sense claimed."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [9, 5, 13, 0]\n  ,\n  \"rationale\": \"The evidence supports that Cardiff had 21.3 million visitors in 2017 and that tourism was up/record-setting. However, the shown evidence does not establish that Cardiff is 'the most popular visitor destination in Wales' or that it is a 'significant tourist centre' in the comparative sense claimed.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 291,
+          "completion_tokens": 99,
+          "total_tokens": 390,
+          "cost": 0.00010446,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00010446,
+            "upstream_inference_prompt_cost": 3.516e-05,
+            "upstream_inference_completions_cost": 6.93e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Ionstream",
+        "endpoint_id": "gen-1795864096-D0CpCl0Ze664qcaAMXvL",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 1.066,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": "none",
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "reasoning",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    9,
+    25,
+    5,
+    13,
+    0
+  ]
+}

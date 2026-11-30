@@ -1,0 +1,113 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04292"
+  },
+  "cache_key_hash": "eaad51c23b4c83c062ce895a3857429d197e31f1fc7fb4c392e6746ca076909c",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "Tom Wolfe published \"The Right Stuff\" in 1979.",
+        "source_span": "In 1979 Tom Wolfe published ... in \"The Right Stuff\"",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": false
+      },
+      {
+        "id": "c2",
+        "text": "\"The Right Stuff\" contains a version of the Mercury Seven's story.",
+        "source_span": "a less sanitized version of their story in \"The Right Stuff\"",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false
+      },
+      {
+        "id": "c3",
+        "text": "The version of the Mercury Seven's story in \"The Right Stuff\" is less sanitized than [UNRESOLVED: comparison baseline].",
+        "source_span": "a less sanitized version of their story",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": true,
+        "context_anchor": "The Mercury Seven wrote first-hand accounts of their selection and preparation for the Mercury missions in the 1962 book \"We Seven\". This context supplies a candidate baseline (\"We Seven\"), but does not explicitly state that \"We Seven\" is the sanitized version being compared."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "Tom Wolfe published \"The Right Stuff\" in 1979.",
+          "source_span": "In 1979 Tom Wolfe published ... in \"The Right Stuff\"",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": false
+        },
+        {
+          "id": "c2",
+          "text": "\"The Right Stuff\" contains a version of the Mercury Seven's story.",
+          "source_span": "a less sanitized version of their story in \"The Right Stuff\"",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false
+        },
+        {
+          "id": "c3",
+          "text": "The version of the Mercury Seven's story in \"The Right Stuff\" is less sanitized than [UNRESOLVED: comparison baseline].",
+          "source_span": "a less sanitized version of their story",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": true,
+          "context_anchor": "The Mercury Seven wrote first-hand accounts of their selection and preparation for the Mercury missions in the 1962 book \"We Seven\". This context supplies a candidate baseline (\"We Seven\"), but does not explicitly state that \"We Seven\" is the sanitized version being compared."
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"c1\", \"text\": \"Tom Wolfe published \\\"The Right Stuff\\\" in 1979.\", \"source_span\": \"In 1979 Tom Wolfe published ... in \\\"The Right Stuff\\\"\", \"entities_resolved\": true, \"logical_relation\": \"TEMPORAL\", \"unresolved_reference\": false }, { \"id\": \"c2\", \"text\": \"\\\"The Right Stuff\\\" contains a version of the Mercury Seven's story.\", \"source_span\": \"a less sanitized version of their story in \\\"The Right Stuff\\\"\", \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\", \"unresolved_reference\": false }, { \"id\": \"c3\", \"text\": \"The version of the Mercury Seven's story in \\\"The Right Stuff\\\" is less sanitized than [UNRESOLVED: comparison baseline].\", \"source_span\": \"a less sanitized version of their story\", \"entities_resolved\": false, \"logical_relation\": \"CONJUNCTION\", \"unresolved_reference\": true, \"context_anchor\": \"The Mercury Seven wrote first-hand accounts of their selection and preparation for the Mercury missions in the 1962 book \\\"We Seven\\\". This context supplies a candidate baseline (\\\"We Seven\\\"), but does not explicitly state that \\\"We Seven\\\" is the sanitized version being compared.\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 348,
+      "completion_tokens": 3542,
+      "total_tokens": 3890,
+      "cost": 0.00174192,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00174192,
+        "upstream_inference_prompt_cost": 4.176e-05,
+        "upstream_inference_completions_cost": 0.00170016
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3236,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795663184-4Zhf4ytOVaRnssUJLrXV",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 19.58,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

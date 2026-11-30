@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J8_union_child_citations_openrouter_dev349",
+    "condition": "J8_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01523"
+  },
+  "cache_key_hash": "63db7f80c7cf2dc85fc73da1481dca38b2d806d80848780e21fb7339f9113634",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        12,
+        24,
+        78
+      ],
+      "rationale": "The supplied evidence establishes that Tony Stewart struck and killed a driver in a sprint car race and that this occurred a day before the Cheez-It 355 at The Glen. However, no supplied evidence mentions Smith, Smith being hired, August 10, or Smith replacing Tony Stewart in that race. Thus only part of the parent claim is supported."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [12, 24, 78], \"rationale\": \"The supplied evidence establishes that Tony Stewart struck and killed a driver in a sprint car race and that this occurred a day before the Cheez-It 355 at The Glen. However, no supplied evidence mentions Smith, Smith being hired, August 10, or Smith replacing Tony Stewart in that race. Thus only part of the parent claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 867,
+      "completion_tokens": 3303,
+      "total_tokens": 4170,
+      "cost": 0.002046781,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002046781,
+        "upstream_inference_prompt_cost": 6.4981e-05,
+        "upstream_inference_completions_cost": 0.0019818
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3203,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795733811-PUocf2l3bAZDlWABhlmf",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 20.175,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            12,
+            24,
+            78
+          ],
+          "rationale": "The supplied evidence establishes that Tony Stewart struck and killed a driver in a sprint car race and that this occurred a day before the Cheez-It 355 at The Glen. However, no supplied evidence mentions Smith, Smith being hired, August 10, or Smith replacing Tony Stewart in that race. Thus only part of the parent claim is supported."
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [12, 24, 78], \"rationale\": \"The supplied evidence establishes that Tony Stewart struck and killed a driver in a sprint car race and that this occurred a day before the Cheez-It 355 at The Glen. However, no supplied evidence mentions Smith, Smith being hired, August 10, or Smith replacing Tony Stewart in that race. Thus only part of the parent claim is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 867,
+          "completion_tokens": 3303,
+          "total_tokens": 4170,
+          "cost": 0.002046781,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002046781,
+            "upstream_inference_prompt_cost": 6.4981e-05,
+            "upstream_inference_completions_cost": 0.0019818
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3203,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795733811-PUocf2l3bAZDlWABhlmf",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 20.175,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    12,
+    24,
+    78
+  ]
+}

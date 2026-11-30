@@ -1,0 +1,137 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04121"
+  },
+  "cache_key_hash": "8e602d59f2d51d84ce2a6bf81f1b38312e4b1934b3bd919d0f903fc52d80e5a7",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "A report was published in 2016.",
+        "source_span": "A comprehensive 2016 report",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "The 2016 report was comprehensive.",
+        "source_span": "A comprehensive 2016 report",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "The 2016 report was by the Chief Public Health Officer of Canada.",
+        "source_span": "by the Chief Public Health Officer of Canada",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "4",
+        "text": "The 2016 report by the Chief Public Health Officer of Canada found that 88% of Canadians indicated that they had good or very good health.",
+        "source_span": "found that 88% of Canadians; one of the highest proportions of the population among G7 countries, indicated that they \"had good or very good health\"",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "5",
+        "text": "Canada's proportion of the population indicating good or very good health was one of the highest proportions among G7 countries.",
+        "source_span": "one of the highest proportions of the population among G7 countries",
+        "entities_resolved": false,
+        "logical_relation": "CONDITIONAL",
+        "unresolved_reference": true,
+        "context_anchor": "one of the highest proportions"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "A report was published in 2016.",
+          "source_span": "A comprehensive 2016 report",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "The 2016 report was comprehensive.",
+          "source_span": "A comprehensive 2016 report",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "The 2016 report was by the Chief Public Health Officer of Canada.",
+          "source_span": "by the Chief Public Health Officer of Canada",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "4",
+          "text": "The 2016 report by the Chief Public Health Officer of Canada found that 88% of Canadians indicated that they had good or very good health.",
+          "source_span": "found that 88% of Canadians; one of the highest proportions of the population among G7 countries, indicated that they \"had good or very good health\"",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "5",
+          "text": "Canada's proportion of the population indicating good or very good health was one of the highest proportions among G7 countries.",
+          "source_span": "one of the highest proportions of the population among G7 countries",
+          "entities_resolved": false,
+          "logical_relation": "CONDITIONAL",
+          "unresolved_reference": true,
+          "context_anchor": "one of the highest proportions"
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"1\", \"text\": \"A report was published in 2016.\", \"source_span\": \"A comprehensive 2016 report\", \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\" }, { \"id\": \"2\", \"text\": \"The 2016 report was comprehensive.\", \"source_span\": \"A comprehensive 2016 report\", \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\" }, { \"id\": \"3\", \"text\": \"The 2016 report was by the Chief Public Health Officer of Canada.\", \"source_span\": \"by the Chief Public Health Officer of Canada\", \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\" }, { \"id\": \"4\", \"text\": \"The 2016 report by the Chief Public Health Officer of Canada found that 88% of Canadians indicated that they had good or very good health.\", \"source_span\": \"found that 88% of Canadians; one of the highest proportions of the population among G7 countries, indicated that they \\\"had good or very good health\\\"\", \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\" }, { \"id\": \"5\", \"text\": \"Canada's proportion of the population indicating good or very good health was one of the highest proportions among G7 countries.\", \"source_span\": \"one of the highest proportions of the population among G7 countries\", \"entities_resolved\": false, \"logical_relation\": \"CONDITIONAL\", \"unresolved_reference\": true, \"context_anchor\": \"one of the highest proportions\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 394,
+      "completion_tokens": 10581,
+      "total_tokens": 10975,
+      "cost": 0.006389182,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.006389182,
+        "upstream_inference_prompt_cost": 4.0582e-05,
+        "upstream_inference_completions_cost": 0.0063486
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 10214,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795662767-A7sGTyIs4GiKIaUnhIqn",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 44.021,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

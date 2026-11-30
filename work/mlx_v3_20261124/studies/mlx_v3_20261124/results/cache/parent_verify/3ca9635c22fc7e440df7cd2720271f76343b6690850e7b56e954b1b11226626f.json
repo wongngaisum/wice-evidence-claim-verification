@@ -1,0 +1,89 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01935"
+  },
+  "cache_key_hash": "3ca9635c22fc7e440df7cd2720271f76343b6690850e7b56e954b1b11226626f",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "The show airs in Israel on Yes and Cellcom TV.",
+          "evidence_ids": [
+            62
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "The show airs specifically on yes Drama channel.",
+          "evidence_ids": [
+            62
+          ],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        62
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [62] confirms the show aired in Israel on Yes and Cellcom TV, but it does not specify the yes Drama channel, so only part of the claim is established."
+    },
+    "raw": "{\n  \"audit\": [\n    {\n      \"component\": \"The show airs in Israel on Yes and Cellcom TV.\",\n      \"evidence_ids\": [62],\n      \"status\": \"supported\"\n    },\n    {\n      \"component\": \"The show airs specifically on yes Drama channel.\",\n      \"evidence_ids\": [62],\n      \"status\": \"not_supported\"\n    }\n  ],\n  \"evidence_ids\": [62],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [62] confirms the show aired in Israel on Yes and Cellcom TV, but it does not specify the yes Drama channel, so only part of the claim is established.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 668,
+      "completion_tokens": 839,
+      "total_tokens": 1507,
+      "cost": 0.000492885,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000492885,
+        "upstream_inference_prompt_cost": 1.7172e-05,
+        "upstream_inference_completions_cost": 0.000475713
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 693,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795537428-tTpLw7OQlD5Pv8ysIhCh",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.896,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    62,
+    137,
+    11,
+    42,
+    0
+  ]
+}

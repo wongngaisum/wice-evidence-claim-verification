@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_coverage_openrouter_dev349",
+    "condition": "J5_prompt_coverage",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01774"
+  },
+  "cache_key_hash": "5694ae8ad39976b058eaff1fd08bb3419cca2da0af9f33c765a2b2c5b889c074",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "Mapped parent components: (1) 'she led an initiative called Lead Like A Woman' -> child0, partially_supported because the initiative is confirmed but her leadership is not; (2) 'she featured in a short film named \"Leading with Intensity\" (2019)' -> child1, partially_supported because the film is named and she is implied to have worked on it, but her featuring and the 2019 year are not confirmed; (3) 'made by an all-female cast and crew' -> child2, partially_supported because the all-female cast/crew is confirmed but the 2019 year is not. The referential phrase 'For the latter' is not independently assessed in the supplied child evidence. No integer evidence IDs were provided in the input to cite. Because some factual content is established but key components (she led, she featured, 2019) remain unestablished, the parent claim is partially_supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"Mapped parent components: (1) 'she led an initiative called Lead Like A Woman' -> child0, partially_supported because the initiative is confirmed but her leadership is not; (2) 'she featured in a short film named \\\"Leading with Intensity\\\" (2019)' -> child1, partially_supported because the film is named and she is implied to have worked on it, but her featuring and the 2019 year are not confirmed; (3) 'made by an all-female cast and crew' -> child2, partially_supported because the all-female cast/crew is confirmed but the 2019 year is not. The referential phrase 'For the latter' is not independently assessed in the supplied child evidence. No integer evidence IDs were provided in the input to cite. Because some factual content is established but key components (she led, she featured, 2019) remain unestablished, the parent claim is partially_supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 508,
+      "completion_tokens": 2415,
+      "total_tokens": 2923,
+      "cost": 0.00169296,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00169296,
+        "upstream_inference_prompt_cost": 9.906e-05,
+        "upstream_inference_completions_cost": 0.0015939
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2194,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795738218-IKqFGRB1JBNXFnkAAjPW",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.232,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "Mapped parent components: (1) 'she led an initiative called Lead Like A Woman' -> child0, partially_supported because the initiative is confirmed but her leadership is not; (2) 'she featured in a short film named \"Leading with Intensity\" (2019)' -> child1, partially_supported because the film is named and she is implied to have worked on it, but her featuring and the 2019 year are not confirmed; (3) 'made by an all-female cast and crew' -> child2, partially_supported because the all-female cast/crew is confirmed but the 2019 year is not. The referential phrase 'For the latter' is not independently assessed in the supplied child evidence. No integer evidence IDs were provided in the input to cite. Because some factual content is established but key components (she led, she featured, 2019) remain unestablished, the parent claim is partially_supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"Mapped parent components: (1) 'she led an initiative called Lead Like A Woman' -> child0, partially_supported because the initiative is confirmed but her leadership is not; (2) 'she featured in a short film named \\\"Leading with Intensity\\\" (2019)' -> child1, partially_supported because the film is named and she is implied to have worked on it, but her featuring and the 2019 year are not confirmed; (3) 'made by an all-female cast and crew' -> child2, partially_supported because the all-female cast/crew is confirmed but the 2019 year is not. The referential phrase 'For the latter' is not independently assessed in the supplied child evidence. No integer evidence IDs were provided in the input to cite. Because some factual content is established but key components (she led, she featured, 2019) remain unestablished, the parent claim is partially_supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 508,
+          "completion_tokens": 2415,
+          "total_tokens": 2923,
+          "cost": 0.00169296,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00169296,
+            "upstream_inference_prompt_cost": 9.906e-05,
+            "upstream_inference_completions_cost": 0.0015939
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2194,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795738218-IKqFGRB1JBNXFnkAAjPW",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 10.232,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

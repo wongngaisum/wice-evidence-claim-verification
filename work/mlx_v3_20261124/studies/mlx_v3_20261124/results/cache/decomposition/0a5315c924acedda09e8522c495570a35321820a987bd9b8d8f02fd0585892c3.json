@@ -1,0 +1,117 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02273"
+  },
+  "cache_key_hash": "0a5315c924acedda09e8522c495570a35321820a987bd9b8d8f02fd0585892c3",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "Taylor Swift won five American Music Awards in 2009.",
+        "source_span": "That year she won five American Music Awards",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": false,
+        "context_anchor": "2009"
+      },
+      {
+        "id": "c2",
+        "text": "Taylor Swift's 2009 American Music Awards wins included Artist of the Year.",
+        "source_span": "including Artist of the Year",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false,
+        "context_anchor": "2009"
+      },
+      {
+        "id": "c3",
+        "text": "Taylor Swift's 2009 American Music Awards wins included Favorite Country Album.",
+        "source_span": "and Favorite Country Album",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false,
+        "context_anchor": "2009"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "Taylor Swift won five American Music Awards in 2009.",
+          "source_span": "That year she won five American Music Awards",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": false,
+          "context_anchor": "2009"
+        },
+        {
+          "id": "c2",
+          "text": "Taylor Swift's 2009 American Music Awards wins included Artist of the Year.",
+          "source_span": "including Artist of the Year",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false,
+          "context_anchor": "2009"
+        },
+        {
+          "id": "c3",
+          "text": "Taylor Swift's 2009 American Music Awards wins included Favorite Country Album.",
+          "source_span": "and Favorite Country Album",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false,
+          "context_anchor": "2009"
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"c1\", \"text\": \"Taylor Swift won five American Music Awards in 2009.\", \"source_span\": \"That year she won five American Music Awards\", \"entities_resolved\": true, \"logical_relation\": \"TEMPORAL\", \"unresolved_reference\": false, \"context_anchor\": \"2009\" }, { \"id\": \"c2\", \"text\": \"Taylor Swift's 2009 American Music Awards wins included Artist of the Year.\", \"source_span\": \"including Artist of the Year\", \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\", \"unresolved_reference\": false, \"context_anchor\": \"2009\" }, { \"id\": \"c3\", \"text\": \"Taylor Swift's 2009 American Music Awards wins included Favorite Country Album.\", \"source_span\": \"and Favorite Country Album\", \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\", \"unresolved_reference\": false, \"context_anchor\": \"2009\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 362,
+      "completion_tokens": 3262,
+      "total_tokens": 3624,
+      "cost": 0.00222351,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00222351,
+        "upstream_inference_prompt_cost": 7.059e-05,
+        "upstream_inference_completions_cost": 0.00215292
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3015,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795536475-SbEK09YchzdXiqwD3uMZ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 20.258,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

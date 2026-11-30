@@ -1,0 +1,118 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train29474"
+  },
+  "cache_key_hash": "0c5139923b696d93b0dc61480c22315137751ea0f5d624b8a1830351bc600f54",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Wilhelm Weber was a German gymnast.",
+        "source_span": "was a German gymnast",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "Wilhelm Weber competed in the 1904 Summer Olympics.",
+        "source_span": "competed in the 1904 Summer Olympics",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "Wilhelm Weber was born in 1880.",
+        "source_span": "1880",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "4",
+        "text": "Wilhelm Weber died on April 28, 1963.",
+        "source_span": "April 28, 1963",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Wilhelm Weber was a German gymnast.",
+          "source_span": "was a German gymnast",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "Wilhelm Weber competed in the 1904 Summer Olympics.",
+          "source_span": "competed in the 1904 Summer Olympics",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "Wilhelm Weber was born in 1880.",
+          "source_span": "1880",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "4",
+          "text": "Wilhelm Weber died on April 28, 1963.",
+          "source_span": "April 28, 1963",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"Wilhelm Weber was a German gymnast.\",\n      \"source_span\": \"was a German gymnast\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"Wilhelm Weber competed in the 1904 Summer Olympics.\",\n      \"source_span\": \"competed in the 1904 Summer Olympics\"\n    ,\n    \"entities_resolved\": true\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"Wilhelm Weber was born in 1880.\",\n      \"source_span\": \"1880\"\n    ,\n    \"entities_resolved\": true\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"4\",\n      \"text\": \"Wilhelm Weber died on April 28, 1963.\",\n      \"source_span\": \"April 28, 1963\"\n    ,\n    \"entities_resolved\": true\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 117,
+      "completion_tokens": 10198,
+      "total_tokens": 10315,
+      "cost": 0.00654076,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00654076,
+        "upstream_inference_prompt_cost": 1.404e-05,
+        "upstream_inference_completions_cost": 0.00652672
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9924,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795859254-CBdbHxh6V47uf4J0ZeGw",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 48.422,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

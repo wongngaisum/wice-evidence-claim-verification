@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J4_openrouter_dev349",
+    "condition": "J4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02788"
+  },
+  "cache_key_hash": "a2870b32073a3ef0465b54f40e9e611d0f1e66a28b0d9396834661a13abb75cd",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The parent claim combines two factual components: that she replaced James Marshall, and that this occurred on 24 July 2019. The child assessments indicate the date component is supported, but the replacement action is not supported. Therefore, only part of the claim is established by the supplied evidence. No evidence IDs were provided in the input to cite."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The parent claim combines two factual components: that she replaced James Marshall, and that this occurred on 24 July 2019. The child assessments indicate the date component is supported, but the replacement action is not supported. Therefore, only part of the claim is established by the supplied evidence. No evidence IDs were provided in the input to cite.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 303,
+      "completion_tokens": 3499,
+      "total_tokens": 3802,
+      "cost": 0.00171588,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00171588,
+        "upstream_inference_prompt_cost": 3.636e-05,
+        "upstream_inference_completions_cost": 0.00167952
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3404,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795706392-l3deFMEOrm3GAbVtc67O",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 21.407,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The parent claim combines two factual components: that she replaced James Marshall, and that this occurred on 24 July 2019. The child assessments indicate the date component is supported, but the replacement action is not supported. Therefore, only part of the claim is established by the supplied evidence. No evidence IDs were provided in the input to cite."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The parent claim combines two factual components: that she replaced James Marshall, and that this occurred on 24 July 2019. The child assessments indicate the date component is supported, but the replacement action is not supported. Therefore, only part of the claim is established by the supplied evidence. No evidence IDs were provided in the input to cite.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 303,
+          "completion_tokens": 3499,
+          "total_tokens": 3802,
+          "cost": 0.00171588,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00171588,
+            "upstream_inference_prompt_cost": 3.636e-05,
+            "upstream_inference_completions_cost": 0.00167952
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3404,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "River",
+        "endpoint_id": "gen-1795706392-l3deFMEOrm3GAbVtc67O",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 21.407,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

@@ -1,0 +1,132 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_citations_openrouter_dev349",
+    "condition": "J6_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02905"
+  },
+  "cache_key_hash": "9e00d0f1052902e0111c9777f9cd13e8bf7a5ea1592d730e5e7887df06293d8d",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        131,
+        132,
+        133
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence 131 describes an exterior panel replacement project on the dome but not that the panels were already replaced. Evidence 132 shows laser scans of the dome before work, and 133 says laser renderings were used to craft 673 panels, supporting the scan/fabrication elements, though the evidence does not explicitly establish that replacement 'required' the scan. Evidence 133 supports 673 panels but states 91 different shapes, not 93. Thus some but not all factual content is established."
+    },
+    "raw": "{\n  \"evidence_ids\": [131, 132, 133],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence 131 describes an exterior panel replacement project on the dome but not that the panels were already replaced. Evidence 132 shows laser scans of the dome before work, and 133 says laser renderings were used to craft 673 panels, supporting the scan/fabrication elements, though the evidence does not explicitly establish that replacement 'required' the scan. Evidence 133 supports 673 panels but states 91 different shapes, not 93. Thus some but not all factual content is established.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 715,
+      "completion_tokens": 3179,
+      "total_tokens": 3894,
+      "cost": 0.002179416,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002179416,
+        "upstream_inference_prompt_cost": 0.000113066,
+        "upstream_inference_completions_cost": 0.00206635
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3047,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733689-XXARwZQwrUsyWMO5Wluf",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.744,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            131,
+            132,
+            133
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence 131 describes an exterior panel replacement project on the dome but not that the panels were already replaced. Evidence 132 shows laser scans of the dome before work, and 133 says laser renderings were used to craft 673 panels, supporting the scan/fabrication elements, though the evidence does not explicitly establish that replacement 'required' the scan. Evidence 133 supports 673 panels but states 91 different shapes, not 93. Thus some but not all factual content is established."
+        },
+        "raw": "{\n  \"evidence_ids\": [131, 132, 133],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence 131 describes an exterior panel replacement project on the dome but not that the panels were already replaced. Evidence 132 shows laser scans of the dome before work, and 133 says laser renderings were used to craft 673 panels, supporting the scan/fabrication elements, though the evidence does not explicitly establish that replacement 'required' the scan. Evidence 133 supports 673 panels but states 91 different shapes, not 93. Thus some but not all factual content is established.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 715,
+          "completion_tokens": 3179,
+          "total_tokens": 3894,
+          "cost": 0.002179416,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002179416,
+            "upstream_inference_prompt_cost": 0.000113066,
+            "upstream_inference_completions_cost": 0.00206635
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3047,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795733689-XXARwZQwrUsyWMO5Wluf",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 11.744,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    131,
+    132,
+    133,
+    137
+  ]
+}

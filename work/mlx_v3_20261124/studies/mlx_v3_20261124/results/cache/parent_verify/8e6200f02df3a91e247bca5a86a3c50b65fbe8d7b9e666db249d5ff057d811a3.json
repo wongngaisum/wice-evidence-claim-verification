@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00287"
+  },
+  "cache_key_hash": "8e6200f02df3a91e247bca5a86a3c50b65fbe8d7b9e666db249d5ff057d811a3",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        12,
+        13,
+        50
+      ],
+      "rationale": "Evidence [12][13] state New Order Amish oppose/prohibit tobacco and alcohol; [50] confirms they are generally “cleaner” on these substances. This establishes the claim as applied to New Order Amish.",
+      "audit": [
+        {
+          "component": "Tobacco not allowed",
+          "status": "supported",
+          "evidence_ids": [
+            12,
+            13,
+            50
+          ]
+        },
+        {
+          "component": "Alcohol not allowed",
+          "status": "supported",
+          "evidence_ids": [
+            12,
+            13,
+            50
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"supported\",\"evidence_ids\":[12,13,50],\"rationale\":\"Evidence [12][13] state New Order Amish oppose/prohibit tobacco and alcohol; [50] confirms they are generally “cleaner” on these substances. This establishes the claim as applied to New Order Amish.\",\"audit\":[{\"component\":\"Tobacco not allowed\",\"status\":\"supported\",\"evidence_ids\":[12,13,50]},{\"component\":\"Alcohol not allowed\",\"status\":\"supported\",\"evidence_ids\":[12,13,50]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 294,
+      "completion_tokens": 3074,
+      "total_tokens": 3368,
+      "cost": 0.001874682,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001874682,
+        "upstream_inference_prompt_cost": 3.0282e-05,
+        "upstream_inference_completions_cost": 0.0018444
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2962,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795531494-PERoA4VGZVVKax3kj5fB",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 39.913,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    49,
+    12,
+    13,
+    51,
+    50
+  ]
+}

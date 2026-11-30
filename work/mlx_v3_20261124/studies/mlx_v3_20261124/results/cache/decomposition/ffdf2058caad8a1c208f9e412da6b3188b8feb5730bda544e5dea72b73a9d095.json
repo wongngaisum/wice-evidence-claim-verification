@@ -1,0 +1,91 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02112"
+  },
+  "cache_key_hash": "ffdf2058caad8a1c208f9e412da6b3188b8feb5730bda544e5dea72b73a9d095",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Before Clijsters and Henin established themselves in the upper echelon of women's tennis, Dominique Van Roost was the only player in Belgian history to be ranked in the top ten of the ATP or WTA rankings.",
+        "source_span": "Before they established themselves in the upper echelon of women's tennis, Dominique Van Roost was the only player in Belgian history to be ranked in the top ten of the ATP or WTA rankings",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL"
+      },
+      {
+        "id": "2",
+        "text": "Dominique Van Roost did not achieve being ranked in the top ten of the ATP or WTA rankings until 1998 after Clijsters and Henin turned professional.",
+        "source_span": "a mark she did not achieve until 1998 after Clijsters and Henin turned professional.",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Before Clijsters and Henin established themselves in the upper echelon of women's tennis, Dominique Van Roost was the only player in Belgian history to be ranked in the top ten of the ATP or WTA rankings.",
+          "source_span": "Before they established themselves in the upper echelon of women's tennis, Dominique Van Roost was the only player in Belgian history to be ranked in the top ten of the ATP or WTA rankings",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL"
+        },
+        {
+          "id": "2",
+          "text": "Dominique Van Roost did not achieve being ranked in the top ten of the ATP or WTA rankings until 1998 after Clijsters and Henin turned professional.",
+          "source_span": "a mark she did not achieve until 1998 after Clijsters and Henin turned professional.",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"Before Clijsters and Henin established themselves in the upper echelon of women's tennis, Dominique Van Roost was the only player in Belgian history to be ranked in the top ten of the ATP or WTA rankings.\",\n      \"source_span\": \"Before they established themselves in the upper echelon of women's tennis, Dominique Van Roost was the only player in Belgian history to be ranked in the top ten of the ATP or WTA rankings\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"TEMPORAL\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"Dominique Van Roost did not achieve being ranked in the top ten of the ATP or WTA rankings until 1998 after Clijsters and Henin turned professional.\",\n      \"source_span\": \"a mark she did not achieve until 1998 after Clijsters and Henin turned professional.\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"TEMPORAL\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 150,
+      "completion_tokens": 15944,
+      "total_tokens": 16094,
+      "cost": 0.00958185,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00958185,
+        "upstream_inference_prompt_cost": 1.545e-05,
+        "upstream_inference_completions_cost": 0.0095664
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 15689,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795588161-IQmn305knlvGnu1G9fCB",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 96.237,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

@@ -1,0 +1,152 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_vote_qwen_mistral_openrouter_dev349",
+    "condition": "J5_child_vote_qwen_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00287"
+  },
+  "cache_key_hash": "c837510e535c4215fb14329781c9c1dfe3585ccf07eb5183bf6def8810182a16",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        53
+      ],
+      "rationale": "The parent claim is a conjunction about the same scoped group (New Order Amish). Evidence [53] establishes that New Order Amish prohibit both tobacco and alcohol. Additional evidence about some Amish growing/using tobacco concerns a different scope and does not undermine the New Order Amish-specific claim. Therefore all factual content is supported."
+    },
+    "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [53],\n  \"rationale\": \"The parent claim is a conjunction about the same scoped group (New Order Amish). Evidence [53] establishes that New Order Amish prohibit both tobacco and alcohol. Additional evidence about some Amish growing/using tobacco concerns a different scope and does not undermine the New Order Amish-specific claim. Therefore all factual content is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 479,
+      "completion_tokens": 11365,
+      "total_tokens": 11844,
+      "cost": 0.006868337,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.006868337,
+        "upstream_inference_prompt_cost": 4.9337e-05,
+        "upstream_inference_completions_cost": 0.006819
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 11273,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795740255-oVrUeSYuBRKUgQwmGTqz",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 60.648,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 2
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 51.859,
+        "validation_error": "empty message content (finish_reason=length, reasoning_tokens=16384)",
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "truncation_retry",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            53
+          ],
+          "rationale": "The parent claim is a conjunction about the same scoped group (New Order Amish). Evidence [53] establishes that New Order Amish prohibit both tobacco and alcohol. Additional evidence about some Amish growing/using tobacco concerns a different scope and does not undermine the New Order Amish-specific claim. Therefore all factual content is supported."
+        },
+        "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [53],\n  \"rationale\": \"The parent claim is a conjunction about the same scoped group (New Order Amish). Evidence [53] establishes that New Order Amish prohibit both tobacco and alcohol. Additional evidence about some Amish growing/using tobacco concerns a different scope and does not undermine the New Order Amish-specific claim. Therefore all factual content is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 479,
+          "completion_tokens": 11365,
+          "total_tokens": 11844,
+          "cost": 0.006868337,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.006868337,
+            "upstream_inference_prompt_cost": 4.9337e-05,
+            "upstream_inference_completions_cost": 0.006819
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 11273,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795740255-oVrUeSYuBRKUgQwmGTqz",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 60.648,
+        "validation_error": null,
+        "request_max_tokens": 32768,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 2,
+  "evidence_ids_presented": [
+    51,
+    53,
+    331,
+    336
+  ]
+}

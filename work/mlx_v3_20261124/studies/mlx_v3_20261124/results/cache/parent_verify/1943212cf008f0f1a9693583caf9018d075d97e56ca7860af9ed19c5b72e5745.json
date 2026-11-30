@@ -1,0 +1,130 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_coverage_openrouter_dev349",
+    "condition": "J5_prompt_coverage",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02657"
+  },
+  "cache_key_hash": "1943212cf008f0f1a9693583caf9018d075d97e56ca7860af9ed19c5b72e5745",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        103,
+        62
+      ],
+      "rationale": "All six components are mapped. Canoeing [103], camp-grounds [62], and fishing [62] are supported; paddleboat rentals and hiking are not established by the shown evidence. Picnicking is assessed supported but its child rationale provides no integer evidence ID. Thus some but not all factual content is supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[103,62],\"rationale\":\"All six components are mapped. Canoeing [103], camp-grounds [62], and fishing [62] are supported; paddleboat rentals and hiking are not established by the shown evidence. Picnicking is assessed supported but its child rationale provides no integer evidence ID. Thus some but not all factual content is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 839,
+      "completion_tokens": 2748,
+      "total_tokens": 3587,
+      "cost": 0.002094867,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 227,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002094867,
+        "upstream_inference_prompt_cost": 3.3867e-05,
+        "upstream_inference_completions_cost": 0.002061
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2663,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "OpenInference",
+    "endpoint_id": "gen-1795738278-Yf4FY63OX4SxCEWjxGTK",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 19.468,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            103,
+            62
+          ],
+          "rationale": "All six components are mapped. Canoeing [103], camp-grounds [62], and fishing [62] are supported; paddleboat rentals and hiking are not established by the shown evidence. Picnicking is assessed supported but its child rationale provides no integer evidence ID. Thus some but not all factual content is supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[103,62],\"rationale\":\"All six components are mapped. Canoeing [103], camp-grounds [62], and fishing [62] are supported; paddleboat rentals and hiking are not established by the shown evidence. Picnicking is assessed supported but its child rationale provides no integer evidence ID. Thus some but not all factual content is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 839,
+          "completion_tokens": 2748,
+          "total_tokens": 3587,
+          "cost": 0.002094867,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 227,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002094867,
+            "upstream_inference_prompt_cost": 3.3867e-05,
+            "upstream_inference_completions_cost": 0.002061
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2663,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "OpenInference",
+        "endpoint_id": "gen-1795738278-Yf4FY63OX4SxCEWjxGTK",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 19.468,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    62,
+    103,
+    110,
+    134
+  ]
+}

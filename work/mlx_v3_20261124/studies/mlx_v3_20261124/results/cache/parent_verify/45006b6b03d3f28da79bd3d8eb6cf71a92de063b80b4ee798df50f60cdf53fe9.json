@@ -1,0 +1,177 @@
+{
+  "cache_key": {
+    "experiment_id": "J8_parent_top5_openrouter_dev349",
+    "condition": "J8_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00279"
+  },
+  "cache_key_hash": "45006b6b03d3f28da79bd3d8eb6cf71a92de063b80b4ee798df50f60cdf53fe9",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        14,
+        60
+      ],
+      "rationale": "The evidence establishes that the Royal Canadian Geographical Society invited Canadians to weigh in online about the national bird and that online votes concerned Canadians' favourite bird. However, no supplied evidence calls the effort or organization the National Bird Project, so that factual component remains unsupported. The decomposition captures the main components, but the parent claim is only partially supported overall.",
+      "audit": [
+        {
+          "component": "organization dubbed or identified as National Bird Project",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "organization conducted an online poll",
+          "status": "supported",
+          "evidence_ids": [
+            14,
+            60
+          ]
+        },
+        {
+          "component": "online poll invited Canadians to vote for their favourite bird",
+          "status": "supported",
+          "evidence_ids": [
+            14,
+            60
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[14,60],\"rationale\":\"The evidence establishes that the Royal Canadian Geographical Society invited Canadians to weigh in online about the national bird and that online votes concerned Canadians' favourite bird. However, no supplied evidence calls the effort or organization the National Bird Project, so that factual component remains unsupported. The decomposition captures the main components, but the parent claim is only partially supported overall.\",\"audit\":[{\"component\":\"organization dubbed or identified as National Bird Project\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"organization conducted an online poll\",\"status\":\"supported\",\"evidence_ids\":[14,60]},{\"component\":\"online poll invited Canadians to vote for their favourite bird\",\"status\":\"supported\",\"evidence_ids\":[14,60]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 942,
+      "completion_tokens": 1106,
+      "total_tokens": 2048,
+      "cost": 0.000259336584,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000259336584,
+        "upstream_inference_prompt_cost": 3.5039784e-05,
+        "upstream_inference_completions_cost": 0.0002242968
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 945,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Baidu",
+    "endpoint_id": "gen-1795734713-heuuxIhwKLQuVEFTvGPm",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.507,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            14,
+            60
+          ],
+          "rationale": "The evidence establishes that the Royal Canadian Geographical Society invited Canadians to weigh in online about the national bird and that online votes concerned Canadians' favourite bird. However, no supplied evidence calls the effort or organization the National Bird Project, so that factual component remains unsupported. The decomposition captures the main components, but the parent claim is only partially supported overall.",
+          "audit": [
+            {
+              "component": "organization dubbed or identified as National Bird Project",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "organization conducted an online poll",
+              "status": "supported",
+              "evidence_ids": [
+                14,
+                60
+              ]
+            },
+            {
+              "component": "online poll invited Canadians to vote for their favourite bird",
+              "status": "supported",
+              "evidence_ids": [
+                14,
+                60
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[14,60],\"rationale\":\"The evidence establishes that the Royal Canadian Geographical Society invited Canadians to weigh in online about the national bird and that online votes concerned Canadians' favourite bird. However, no supplied evidence calls the effort or organization the National Bird Project, so that factual component remains unsupported. The decomposition captures the main components, but the parent claim is only partially supported overall.\",\"audit\":[{\"component\":\"organization dubbed or identified as National Bird Project\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"organization conducted an online poll\",\"status\":\"supported\",\"evidence_ids\":[14,60]},{\"component\":\"online poll invited Canadians to vote for their favourite bird\",\"status\":\"supported\",\"evidence_ids\":[14,60]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 942,
+          "completion_tokens": 1106,
+          "total_tokens": 2048,
+          "cost": 0.000259336584,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000259336584,
+            "upstream_inference_prompt_cost": 3.5039784e-05,
+            "upstream_inference_completions_cost": 0.0002242968
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 945,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Baidu",
+        "endpoint_id": "gen-1795734713-heuuxIhwKLQuVEFTvGPm",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 7.507,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    60,
+    14,
+    18,
+    4,
+    0
+  ]
+}

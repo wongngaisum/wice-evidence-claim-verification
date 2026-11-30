@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train12326"
+  },
+  "cache_key_hash": "b050454fae39cf2e0a7a0d5c1f95b27e79e4d60b8affc92beef8f1a5b832270b",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "On 1 July 2019, Inter Milan announced they had signed Godín.",
+        "source_span": "On 1 July 2019, Inter Milan announced they had signed Godín",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "The signing was for free.",
+        "source_span": "for free",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "The signing was on a three-year deal.",
+        "source_span": "on a three-year deal",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "On 1 July 2019, Inter Milan announced they had signed Godín.",
+          "source_span": "On 1 July 2019, Inter Milan announced they had signed Godín",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "The signing was for free.",
+          "source_span": "for free",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "The signing was on a three-year deal.",
+          "source_span": "on a three-year deal",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"On 1 July 2019, Inter Milan announced they had signed Godín.\",\n      \"source_span\": \"On 1 July 2019, Inter Milan announced they had signed Godín\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"The signing was for free.\",\n      \"source_span\": \"for free\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"The signing was on a three-year deal.\",\n      \"source_span\": \"on a three-year deal\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 112,
+      "completion_tokens": 18973,
+      "total_tokens": 19085,
+      "cost": 0.0133035,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0133035,
+        "upstream_inference_prompt_cost": 2.24e-05,
+        "upstream_inference_completions_cost": 0.0132811
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 18758,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795863110-1CIZILhnB7BOs9XYhJVQ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 79.256,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

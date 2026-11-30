@@ -1,0 +1,101 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00710"
+  },
+  "cache_key_hash": "d75b06417bcb80654d3f7f353275bf522293b9158ff60dc806e9fb44bd6f9ada",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        26,
+        21,
+        20,
+        0,
+        16
+      ],
+      "rationale": "Evidence [26] indicates Ben Davis trained with the national team as a debutant, and [21]/[20]/[0]/[16] establish that he signed a professional contract with Fulham. However, the contract is dated July 13, 2018, not 2017, and no evidence mentions a second professional contract offered in 2018. Thus only part of the claim is supported.",
+      "audit": [
+        {
+          "component": "Ben Davis was a national footballer",
+          "status": "supported",
+          "evidence_ids": [
+            26
+          ]
+        },
+        {
+          "component": "signed a professional contract with Fulham FC in 2017",
+          "status": "not_supported",
+          "evidence_ids": [
+            21,
+            20,
+            0,
+            16
+          ]
+        },
+        {
+          "component": "was offered a second professional contract in 2018",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [26, 21, 20, 0, 16],\n  \"rationale\": \"Evidence [26] indicates Ben Davis trained with the national team as a debutant, and [21]/[20]/[0]/[16] establish that he signed a professional contract with Fulham. However, the contract is dated July 13, 2018, not 2017, and no evidence mentions a second professional contract offered in 2018. Thus only part of the claim is supported.\",\n  \"audit\": [\n    {\n      \"component\": \"Ben Davis was a national footballer\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [26]\n    },\n    {\n      \"component\": \"signed a professional contract with Fulham FC in 2017\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": [21, 20, 0, 16]\n    },\n    {\n      \"component\": \"was offered a second professional contract in 2018\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 581,
+      "completion_tokens": 1715,
+      "total_tokens": 2296,
+      "cost": 0.002157292,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002157292,
+        "upstream_inference_prompt_cost": 9.9292e-05,
+        "upstream_inference_completions_cost": 0.002058
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1469,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795524133-WAgXvF3VFcM13NkjAlMa",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.596,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    21,
+    20,
+    0,
+    16,
+    26
+  ]
+}

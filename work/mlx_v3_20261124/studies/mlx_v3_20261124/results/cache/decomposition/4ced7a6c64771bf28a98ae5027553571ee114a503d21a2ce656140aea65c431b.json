@@ -1,0 +1,117 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03307"
+  },
+  "cache_key_hash": "4ced7a6c64771bf28a98ae5027553571ee114a503d21a2ce656140aea65c431b",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "sc1",
+        "text": "Robert Enke returned in January 2009.",
+        "source_span": "Upon his return in January 2009",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": false,
+        "context_anchor": "Robert Enke"
+      },
+      {
+        "id": "sc2",
+        "text": "Upon Robert Enke's return in January 2009, Robert Enke became the number one goalkeeper for the Germany national team.",
+        "source_span": "Upon his return in January 2009, he again became the number one keeper in the national team.",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": false,
+        "context_anchor": "Robert Enke"
+      },
+      {
+        "id": "sc3",
+        "text": "Robert Enke had previously been the number one goalkeeper for the Germany national team.",
+        "source_span": "again became the number one keeper",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": false,
+        "context_anchor": "Robert Enke"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "sc1",
+          "text": "Robert Enke returned in January 2009.",
+          "source_span": "Upon his return in January 2009",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": false,
+          "context_anchor": "Robert Enke"
+        },
+        {
+          "id": "sc2",
+          "text": "Upon Robert Enke's return in January 2009, Robert Enke became the number one goalkeeper for the Germany national team.",
+          "source_span": "Upon his return in January 2009, he again became the number one keeper in the national team.",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": false,
+          "context_anchor": "Robert Enke"
+        },
+        {
+          "id": "sc3",
+          "text": "Robert Enke had previously been the number one goalkeeper for the Germany national team.",
+          "source_span": "again became the number one keeper",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": false,
+          "context_anchor": "Robert Enke"
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"sc1\", \"text\": \"Robert Enke returned in January 2009.\", \"source_span\": \"Upon his return in January 2009\", \"entities_resolved\": true, \"logical_relation\": \"TEMPORAL\", \"unresolved_reference\": false, \"context_anchor\": \"Robert Enke\" }, { \"id\": \"sc2\", \"text\": \"Upon Robert Enke's return in January 2009, Robert Enke became the number one goalkeeper for the Germany national team.\", \"source_span\": \"Upon his return in January 2009, he again became the number one keeper in the national team.\", \"entities_resolved\": true, \"logical_relation\": \"TEMPORAL\", \"unresolved_reference\": false, \"context_anchor\": \"Robert Enke\" }, { \"id\": \"sc3\", \"text\": \"Robert Enke had previously been the number one goalkeeper for the Germany national team.\", \"source_span\": \"again became the number one keeper\", \"entities_resolved\": true, \"logical_relation\": \"TEMPORAL\", \"unresolved_reference\": false, \"context_anchor\": \"Robert Enke\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 345,
+      "completion_tokens": 7469,
+      "total_tokens": 7814,
+      "cost": 0.004996815,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004996815,
+        "upstream_inference_prompt_cost": 6.7275e-05,
+        "upstream_inference_completions_cost": 0.00492954
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7201,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795624188-Mh0TOvBijHMhXJN2PqmZ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 33.482,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

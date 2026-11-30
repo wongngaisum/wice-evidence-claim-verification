@@ -1,0 +1,213 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev01469"
+  },
+  "cache_key_hash": "38c96827de3d03604cc1ceba7f8332d08d94bd9244b61b1457ade951c1c3e64a",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        19,
+        61,
+        126
+      ],
+      "rationale": "The parent claim asserts multiple factual components: (1) Daktronics was founded in 1968, (2) founded by Aelred Kurtenbach and Duane Sander, (3) both founders were professors of electrical engineering at South Dakota State University (SDSU), and (4) SDSU is in Brookings, SD. The child assessments show that: (a) the founding year (1968) is supported by evidence 19, (b) the founders' names are not fully supported (only 'Al Kurtenbach' is named, not 'Aelred Kurtenbach' or 'Duane Sander'), (c) the professorship at SDSU is partially supported for Kurtenbach (evidence implies 'Al Kurtenbach' was an electrical engineering professor at SDSU, but does not explicitly state 'Aelred'), and (d) the location of SDSU in Brookings is supported. Thus, while some components are fully supported (founding year, location), others are either not supported (founders' names, Duane Sander's professorship) or only partially supported (Aelred Kurtenbach's professorship). The decomposition preserves the original factual components, and the evidence-grounded rationales justify the child labels.",
+      "audit": [
+        {
+          "component": "Daktronics was founded in 1968",
+          "status": "supported",
+          "evidence_ids": [
+            19
+          ]
+        },
+        {
+          "component": "Daktronics was founded by Aelred Kurtenbach and Duane Sander",
+          "status": "not_supported",
+          "evidence_ids": [
+            19,
+            61
+          ]
+        },
+        {
+          "component": "Aelred Kurtenbach was a professor of electrical engineering at South Dakota State University",
+          "status": "partially_supported",
+          "evidence_ids": [
+            19,
+            61
+          ]
+        },
+        {
+          "component": "Duane Sander was a professor of electrical engineering at South Dakota State University",
+          "status": "not_supported",
+          "evidence_ids": [
+            19,
+            126
+          ]
+        },
+        {
+          "component": "South Dakota State University is in Brookings, SD",
+          "status": "supported",
+          "evidence_ids": [
+            19,
+            126
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [19, 61, 126], \"rationale\": \"The parent claim asserts multiple factual components: (1) Daktronics was founded in 1968, (2) founded by Aelred Kurtenbach and Duane Sander, (3) both founders were professors of electrical engineering at South Dakota State University (SDSU), and (4) SDSU is in Brookings, SD. The child assessments show that: (a) the founding year (1968) is supported by evidence 19, (b) the founders' names are not fully supported (only 'Al Kurtenbach' is named, not 'Aelred Kurtenbach' or 'Duane Sander'), (c) the professorship at SDSU is partially supported for Kurtenbach (evidence implies 'Al Kurtenbach' was an electrical engineering professor at SDSU, but does not explicitly state 'Aelred'), and (d) the location of SDSU in Brookings is supported. Thus, while some components are fully supported (founding year, location), others are either not supported (founders' names, Duane Sander's professorship) or only partially supported (Aelred Kurtenbach's professorship). The decomposition preserves the original factual components, and the evidence-grounded rationales justify the child labels.\", \"audit\": [{\"component\": \"Daktronics was founded in 1968\", \"status\": \"supported\", \"evidence_ids\": [19]}, {\"component\": \"Daktronics was founded by Aelred Kurtenbach and Duane Sander\", \"status\": \"not_supported\", \"evidence_ids\": [19, 61]}, {\"component\": \"Aelred Kurtenbach was a professor of electrical engineering at South Dakota State University\", \"status\": \"partially_supported\", \"evidence_ids\": [19, 61]}, {\"component\": \"Duane Sander was a professor of electrical engineering at South Dakota State University\", \"status\": \"not_supported\", \"evidence_ids\": [19, 126]}, {\"component\": \"South Dakota State University is in Brookings, SD\", \"status\": \"supported\", \"evidence_ids\": [19, 126]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 683,
+      "completion_tokens": 502,
+      "total_tokens": 1185,
+      "cost": 0.00038151,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00038151,
+        "upstream_inference_prompt_cost": 8.031e-05,
+        "upstream_inference_completions_cost": 0.0003012
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738098-imTmWteayc6qYbUasF1A",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 3.1,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            19,
+            61,
+            126
+          ],
+          "rationale": "The parent claim asserts multiple factual components: (1) Daktronics was founded in 1968, (2) founded by Aelred Kurtenbach and Duane Sander, (3) both founders were professors of electrical engineering at South Dakota State University (SDSU), and (4) SDSU is in Brookings, SD. The child assessments show that: (a) the founding year (1968) is supported by evidence 19, (b) the founders' names are not fully supported (only 'Al Kurtenbach' is named, not 'Aelred Kurtenbach' or 'Duane Sander'), (c) the professorship at SDSU is partially supported for Kurtenbach (evidence implies 'Al Kurtenbach' was an electrical engineering professor at SDSU, but does not explicitly state 'Aelred'), and (d) the location of SDSU in Brookings is supported. Thus, while some components are fully supported (founding year, location), others are either not supported (founders' names, Duane Sander's professorship) or only partially supported (Aelred Kurtenbach's professorship). The decomposition preserves the original factual components, and the evidence-grounded rationales justify the child labels.",
+          "audit": [
+            {
+              "component": "Daktronics was founded in 1968",
+              "status": "supported",
+              "evidence_ids": [
+                19
+              ]
+            },
+            {
+              "component": "Daktronics was founded by Aelred Kurtenbach and Duane Sander",
+              "status": "not_supported",
+              "evidence_ids": [
+                19,
+                61
+              ]
+            },
+            {
+              "component": "Aelred Kurtenbach was a professor of electrical engineering at South Dakota State University",
+              "status": "partially_supported",
+              "evidence_ids": [
+                19,
+                61
+              ]
+            },
+            {
+              "component": "Duane Sander was a professor of electrical engineering at South Dakota State University",
+              "status": "not_supported",
+              "evidence_ids": [
+                19,
+                126
+              ]
+            },
+            {
+              "component": "South Dakota State University is in Brookings, SD",
+              "status": "supported",
+              "evidence_ids": [
+                19,
+                126
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [19, 61, 126], \"rationale\": \"The parent claim asserts multiple factual components: (1) Daktronics was founded in 1968, (2) founded by Aelred Kurtenbach and Duane Sander, (3) both founders were professors of electrical engineering at South Dakota State University (SDSU), and (4) SDSU is in Brookings, SD. The child assessments show that: (a) the founding year (1968) is supported by evidence 19, (b) the founders' names are not fully supported (only 'Al Kurtenbach' is named, not 'Aelred Kurtenbach' or 'Duane Sander'), (c) the professorship at SDSU is partially supported for Kurtenbach (evidence implies 'Al Kurtenbach' was an electrical engineering professor at SDSU, but does not explicitly state 'Aelred'), and (d) the location of SDSU in Brookings is supported. Thus, while some components are fully supported (founding year, location), others are either not supported (founders' names, Duane Sander's professorship) or only partially supported (Aelred Kurtenbach's professorship). The decomposition preserves the original factual components, and the evidence-grounded rationales justify the child labels.\", \"audit\": [{\"component\": \"Daktronics was founded in 1968\", \"status\": \"supported\", \"evidence_ids\": [19]}, {\"component\": \"Daktronics was founded by Aelred Kurtenbach and Duane Sander\", \"status\": \"not_supported\", \"evidence_ids\": [19, 61]}, {\"component\": \"Aelred Kurtenbach was a professor of electrical engineering at South Dakota State University\", \"status\": \"partially_supported\", \"evidence_ids\": [19, 61]}, {\"component\": \"Duane Sander was a professor of electrical engineering at South Dakota State University\", \"status\": \"not_supported\", \"evidence_ids\": [19, 126]}, {\"component\": \"South Dakota State University is in Brookings, SD\", \"status\": \"supported\", \"evidence_ids\": [19, 126]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 683,
+          "completion_tokens": 502,
+          "total_tokens": 1185,
+          "cost": 0.00038151,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00038151,
+            "upstream_inference_prompt_cost": 8.031e-05,
+            "upstream_inference_completions_cost": 0.0003012
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738098-imTmWteayc6qYbUasF1A",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 3.1,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    19,
+    61,
+    126
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J2_openrouter_dev349",
+    "condition": "J2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03957"
+  },
+  "cache_key_hash": "2b542f474d39cbaf76d0f2599f3779a0cc7bd79e5f485f9cc9a99cf8a57df1f6",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        10,
+        5,
+        2
+      ],
+      "label": "partially_supported",
+      "rationale": "The date component is supported: [10] indicates a February 25 opening/release, and [5] and [2] indicate the year 2015. However, the shown evidence does not establish that the release was limited, through video on demand, or courtesy of Sundance Selects. Therefore some but not all factual content of the parent claim is supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [10, 5, 2],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The date component is supported: [10] indicates a February 25 opening/release, and [5] and [2] indicate the year 2015. However, the shown evidence does not establish that the release was limited, through video on demand, or courtesy of Sundance Selects. Therefore some but not all factual content of the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 505,
+      "completion_tokens": 1480,
+      "total_tokens": 1985,
+      "cost": 0.001035166,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001035166,
+        "upstream_inference_prompt_cost": 7.3166e-05,
+        "upstream_inference_completions_cost": 0.000962
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1373,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795707430-bNEs3R7EN1yxX6k9Ij1o",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.979,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            10,
+            5,
+            2
+          ],
+          "label": "partially_supported",
+          "rationale": "The date component is supported: [10] indicates a February 25 opening/release, and [5] and [2] indicate the year 2015. However, the shown evidence does not establish that the release was limited, through video on demand, or courtesy of Sundance Selects. Therefore some but not all factual content of the parent claim is supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [10, 5, 2],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The date component is supported: [10] indicates a February 25 opening/release, and [5] and [2] indicate the year 2015. However, the shown evidence does not establish that the release was limited, through video on demand, or courtesy of Sundance Selects. Therefore some but not all factual content of the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 505,
+          "completion_tokens": 1480,
+          "total_tokens": 1985,
+          "cost": 0.001035166,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001035166,
+            "upstream_inference_prompt_cost": 7.3166e-05,
+            "upstream_inference_completions_cost": 0.000962
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1373,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795707430-bNEs3R7EN1yxX6k9Ij1o",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.979,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    2,
+    5,
+    10
+  ]
+}

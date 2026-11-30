@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_qwen_openrouter_dev349",
+    "condition": "J5_judge_qwen",
+    "model": "qwen/qwen3.8-flash",
+    "parent_id": "dev03946"
+  },
+  "cache_key_hash": "341f4d51276dbddf86eedd2acbe76765da5634eb1ab251a0f0cc7905616f6edc",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        100,
+        108
+      ],
+      "rationale": "The decomposition preserves the parent claim’s main factual components: the 2003 UCLA Asian American studies partnership, the book’s focus on 2000 U.S. Census data, and the book title. Evidence [100] and [108] support the 2000 Census-data focus and confirm the main title, but they do not establish the full subtitle or the claimed 2003 UCLA co-publication partnership. Because some but not all factual components are established, and missing evidence is not treated as contradiction, the parent claim is partially supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [100, 108],\n  \"rationale\": \"The decomposition preserves the parent claim’s main factual components: the 2003 UCLA Asian American studies partnership, the book’s focus on 2000 U.S. Census data, and the book title. Evidence [100] and [108] support the 2000 Census-data focus and confirm the main title, but they do not establish the full subtitle or the claimed 2003 UCLA co-publication partnership. Because some but not all factual components are established, and missing evidence is not treated as contradiction, the parent claim is partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 585,
+      "completion_tokens": 1087,
+      "total_tokens": 1672,
+      "cost": 0.00059864,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00059864,
+        "upstream_inference_prompt_cost": 8.775e-05,
+        "upstream_inference_completions_cost": 0.00051089
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 927,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Alibaba",
+    "endpoint_id": "gen-1795737935-U8Jw2NMOCayeT4z3e1Sf",
+    "model": "qwen/qwen3.8-flash",
+    "latency_s": 12.081,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            100,
+            108
+          ],
+          "rationale": "The decomposition preserves the parent claim’s main factual components: the 2003 UCLA Asian American studies partnership, the book’s focus on 2000 U.S. Census data, and the book title. Evidence [100] and [108] support the 2000 Census-data focus and confirm the main title, but they do not establish the full subtitle or the claimed 2003 UCLA co-publication partnership. Because some but not all factual components are established, and missing evidence is not treated as contradiction, the parent claim is partially supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [100, 108],\n  \"rationale\": \"The decomposition preserves the parent claim’s main factual components: the 2003 UCLA Asian American studies partnership, the book’s focus on 2000 U.S. Census data, and the book title. Evidence [100] and [108] support the 2000 Census-data focus and confirm the main title, but they do not establish the full subtitle or the claimed 2003 UCLA co-publication partnership. Because some but not all factual components are established, and missing evidence is not treated as contradiction, the parent claim is partially supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 585,
+          "completion_tokens": 1087,
+          "total_tokens": 1672,
+          "cost": 0.00059864,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00059864,
+            "upstream_inference_prompt_cost": 8.775e-05,
+            "upstream_inference_completions_cost": 0.00051089
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 927,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Alibaba",
+        "endpoint_id": "gen-1795737935-U8Jw2NMOCayeT4z3e1Sf",
+        "model": "qwen/qwen3.8-flash",
+        "latency_s": 12.081,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    100,
+    108
+  ]
+}

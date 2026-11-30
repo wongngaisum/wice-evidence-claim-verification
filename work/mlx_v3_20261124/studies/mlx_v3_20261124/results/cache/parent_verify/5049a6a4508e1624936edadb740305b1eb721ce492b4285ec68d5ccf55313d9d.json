@@ -1,0 +1,139 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_L3_openrouter_dev349",
+    "condition": "J3_L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03925"
+  },
+  "cache_key_hash": "5049a6a4508e1624936edadb740305b1eb721ce492b4285ec68d5ccf55313d9d",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        10,
+        11
+      ],
+      "rationale": "Evidence [11] states that Riverside Military Academy earned its seventh consecutive President's Trophy for the Atlanta Veterans' Day Parade, and [10] dates the article Dec. 11, 2016 while [11] says the parade was held “last month,” establishing the 2016 timeframe. Together they support the parent claim."
+    },
+    "raw": "{\"label\":\"supported\",\"evidence_ids\":[10,11],\"rationale\":\"Evidence [11] states that Riverside Military Academy earned its seventh consecutive President's Trophy for the Atlanta Veterans' Day Parade, and [10] dates the article Dec. 11, 2016 while [11] says the parade was held “last month,” establishing the 2016 timeframe. Together they support the parent claim.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 673,
+      "completion_tokens": 850,
+      "total_tokens": 1523,
+      "cost": 0.000542839,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 384,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000542839,
+        "upstream_inference_prompt_cost": 3.2839e-05,
+        "upstream_inference_completions_cost": 0.00051
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 766,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795735207-m5wEDGXRD0y97U3DoeIt",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.149,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            10,
+            11
+          ],
+          "rationale": "Evidence [11] states that Riverside Military Academy earned its seventh consecutive President's Trophy for the Atlanta Veterans' Day Parade, and [10] dates the article Dec. 11, 2016 while [11] says the parade was held “last month,” establishing the 2016 timeframe. Together they support the parent claim."
+        },
+        "raw": "{\"label\":\"supported\",\"evidence_ids\":[10,11],\"rationale\":\"Evidence [11] states that Riverside Military Academy earned its seventh consecutive President's Trophy for the Atlanta Veterans' Day Parade, and [10] dates the article Dec. 11, 2016 while [11] says the parade was held “last month,” establishing the 2016 timeframe. Together they support the parent claim.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 673,
+          "completion_tokens": 850,
+          "total_tokens": 1523,
+          "cost": 0.000542839,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 384,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000542839,
+            "upstream_inference_prompt_cost": 3.2839e-05,
+            "upstream_inference_completions_cost": 0.00051
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 766,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795735207-m5wEDGXRD0y97U3DoeIt",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.149,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    10,
+    11,
+    12,
+    0,
+    1,
+    2,
+    6,
+    7,
+    8,
+    9,
+    13,
+    14,
+    15
+  ]
+}

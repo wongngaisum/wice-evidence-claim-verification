@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_qwen_openrouter_dev349",
+    "condition": "J5_judge_qwen",
+    "model": "qwen/qwen3.8-flash",
+    "parent_id": "dev04331"
+  },
+  "cache_key_hash": "85eea08adc2cfe4ad6e9271d730d6672468c4943c183b13370fc9c4f29fe488a",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        24,
+        45
+      ],
+      "rationale": "The child decomposition preserves the main factual components of the parent claim: continuing downsizing, predecessor initiation of downsizing, cutting unprofitable product lines, and initiating development of two more Amiga 1000-related models. However, the cited evidence does not establish any of these components. Evidence 45 only identifies a predecessor without showing that the predecessor initiated downsizing, and evidence 24 is too vague to establish cutting unprofitable product lines. No cited evidence supports the downsizing continuation or the Amiga development claim. This is absence of support in the supplied evidence, not proof that the claim is false."
+    },
+    "raw": "{\n  \"label\": \"not_supported\",\n  \"evidence_ids\": [24, 45],\n  \"rationale\": \"The child decomposition preserves the main factual components of the parent claim: continuing downsizing, predecessor initiation of downsizing, cutting unprofitable product lines, and initiating development of two more Amiga 1000-related models. However, the cited evidence does not establish any of these components. Evidence 45 only identifies a predecessor without showing that the predecessor initiated downsizing, and evidence 24 is too vague to establish cutting unprofitable product lines. No cited evidence supports the downsizing continuation or the Amiga development claim. This is absence of support in the supplied evidence, not proof that the claim is false.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 543,
+      "completion_tokens": 812,
+      "total_tokens": 1355,
+      "cost": 0.00046309,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00046309,
+        "upstream_inference_prompt_cost": 8.145e-05,
+        "upstream_inference_completions_cost": 0.00038164
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 649,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Alibaba",
+    "endpoint_id": "gen-1795738007-rJiZA4wTb6Hwbme9wI1H",
+    "model": "qwen/qwen3.8-flash",
+    "latency_s": 8.906,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            24,
+            45
+          ],
+          "rationale": "The child decomposition preserves the main factual components of the parent claim: continuing downsizing, predecessor initiation of downsizing, cutting unprofitable product lines, and initiating development of two more Amiga 1000-related models. However, the cited evidence does not establish any of these components. Evidence 45 only identifies a predecessor without showing that the predecessor initiated downsizing, and evidence 24 is too vague to establish cutting unprofitable product lines. No cited evidence supports the downsizing continuation or the Amiga development claim. This is absence of support in the supplied evidence, not proof that the claim is false."
+        },
+        "raw": "{\n  \"label\": \"not_supported\",\n  \"evidence_ids\": [24, 45],\n  \"rationale\": \"The child decomposition preserves the main factual components of the parent claim: continuing downsizing, predecessor initiation of downsizing, cutting unprofitable product lines, and initiating development of two more Amiga 1000-related models. However, the cited evidence does not establish any of these components. Evidence 45 only identifies a predecessor without showing that the predecessor initiated downsizing, and evidence 24 is too vague to establish cutting unprofitable product lines. No cited evidence supports the downsizing continuation or the Amiga development claim. This is absence of support in the supplied evidence, not proof that the claim is false.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 543,
+          "completion_tokens": 812,
+          "total_tokens": 1355,
+          "cost": 0.00046309,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00046309,
+            "upstream_inference_prompt_cost": 8.145e-05,
+            "upstream_inference_completions_cost": 0.00038164
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 649,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Alibaba",
+        "endpoint_id": "gen-1795738007-rJiZA4wTb6Hwbme9wI1H",
+        "model": "qwen/qwen3.8-flash",
+        "latency_s": 8.906,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    24,
+    45
+  ]
+}

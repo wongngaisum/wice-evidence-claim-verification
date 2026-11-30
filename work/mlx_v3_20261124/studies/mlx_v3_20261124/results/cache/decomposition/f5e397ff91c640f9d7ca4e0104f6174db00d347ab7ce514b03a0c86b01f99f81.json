@@ -1,0 +1,98 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03973"
+  },
+  "cache_key_hash": "f5e397ff91c640f9d7ca4e0104f6174db00d347ab7ce514b03a0c86b01f99f81",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "sc1",
+        "text": "In Survivor: Game Changers, the tied-vote resolution process was changed only by removing the second ballot and proceeding directly to the deadlocked-tie procedure (open deliberation between non-tied voters); the remaining parts of the tied-vote resolution process were unchanged.",
+        "source_span": "The rest of the process remained the same",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false,
+        "context_anchor": "the tied-vote resolution process described in the preceding context"
+      },
+      {
+        "id": "sc2",
+        "text": "In Survivor: Game Changers, there were no tie votes in the season.",
+        "source_span": "(however, there turned out to be no tie votes in the season)",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false,
+        "context_anchor": "Survivor: Game Changers"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "sc1",
+          "text": "In Survivor: Game Changers, the tied-vote resolution process was changed only by removing the second ballot and proceeding directly to the deadlocked-tie procedure (open deliberation between non-tied voters); the remaining parts of the tied-vote resolution process were unchanged.",
+          "source_span": "The rest of the process remained the same",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false,
+          "context_anchor": "the tied-vote resolution process described in the preceding context"
+        },
+        {
+          "id": "sc2",
+          "text": "In Survivor: Game Changers, there were no tie votes in the season.",
+          "source_span": "(however, there turned out to be no tie votes in the season)",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false,
+          "context_anchor": "Survivor: Game Changers"
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"sc1\", \"text\": \"In Survivor: Game Changers, the tied-vote resolution process was changed only by removing the second ballot and proceeding directly to the deadlocked-tie procedure (open deliberation between non-tied voters); the remaining parts of the tied-vote resolution process were unchanged.\" , \"source_span\": \"The rest of the process remained the same\", \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\", \"unresolved_reference\": false, \"context_anchor\": \"the tied-vote resolution process described in the preceding context\" }, { \"id\": \"sc2\", \"text\": \"In Survivor: Game Changers, there were no tie votes in the season.\" , \"source_span\": \"(however, there turned out to be no tie votes in the season)\", \"entities_resolved\": true, \"logical_relation\": \"CONJUNCTION\", \"unresolved_reference\": false, \"context_anchor\": \"Survivor: Game Changers\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 408,
+      "completion_tokens": 6987,
+      "total_tokens": 7395,
+      "cost": 0.004234224,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004234224,
+        "upstream_inference_prompt_cost": 4.2024e-05,
+        "upstream_inference_completions_cost": 0.0041922
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6756,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795574661-o0ykamWi6eopggFULfvi",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 41.929,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

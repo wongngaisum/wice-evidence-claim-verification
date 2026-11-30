@@ -1,0 +1,117 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01654"
+  },
+  "cache_key_hash": "11aefb214af02cfb8ff6746747c7d29e077e4ce0bae22816e76fc7165dd0b2c0",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        12,
+        7,
+        50
+      ],
+      "rationale": "The evidence establishes that Vitaly Borker owned an online eyeglass store, threatened to stalk, maim, and murder customers, and served a three-and-a-half-year prison term; [50] also places his sentencing in 2012 before Judge Richard J. Sullivan. However, the evidence does not support the claim that he threatened rape, that he acted under a belief about Google PageRank, or that he was sentenced to four years rather than the three-and-a-half years stated in [12] and [7].",
+      "audit": [
+        {
+          "component": "Vitaly Borker owned an online eyeglass store",
+          "status": "supported",
+          "evidence_ids": [
+            12
+          ]
+        },
+        {
+          "component": "Borker threatened to murder customers",
+          "status": "supported",
+          "evidence_ids": [
+            12,
+            7
+          ]
+        },
+        {
+          "component": "Borker threatened to rape customers",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Borker acted to increase Google PageRank through negative reviews",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "In 2012, Judge Sullivan sentenced Borker",
+          "status": "partially_supported",
+          "evidence_ids": [
+            50
+          ]
+        },
+        {
+          "component": "Borker was sentenced to four years in prison",
+          "status": "not_supported",
+          "evidence_ids": [
+            12,
+            7
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [12, 7, 50], \"rationale\": \"The evidence establishes that Vitaly Borker owned an online eyeglass store, threatened to stalk, maim, and murder customers, and served a three-and-a-half-year prison term; [50] also places his sentencing in 2012 before Judge Richard J. Sullivan. However, the evidence does not support the claim that he threatened rape, that he acted under a belief about Google PageRank, or that he was sentenced to four years rather than the three-and-a-half years stated in [12] and [7].\", \"audit\": [{\"component\": \"Vitaly Borker owned an online eyeglass store\", \"status\": \"supported\", \"evidence_ids\": [12]}, {\"component\": \"Borker threatened to murder customers\", \"status\": \"supported\", \"evidence_ids\": [12, 7]}, {\"component\": \"Borker threatened to rape customers\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Borker acted to increase Google PageRank through negative reviews\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"In 2012, Judge Sullivan sentenced Borker\", \"status\": \"partially_supported\", \"evidence_ids\": [50]}, {\"component\": \"Borker was sentenced to four years in prison\", \"status\": \"not_supported\", \"evidence_ids\": [12, 7]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 930,
+      "completion_tokens": 1699,
+      "total_tokens": 2629,
+      "cost": 0.00212964,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 640,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00212964,
+        "upstream_inference_prompt_cost": 9.084e-05,
+        "upstream_inference_completions_cost": 0.0020388
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1371,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795528622-eB0e4VHr27lTRUziVUIh",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.663,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    12,
+    7,
+    50,
+    61,
+    63
+  ]
+}

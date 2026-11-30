@@ -1,0 +1,137 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03712"
+  },
+  "cache_key_hash": "9bb05b631bbcf0f2de40a9f3c6a26839fa4fd715ac192fbb03bacefaef097247",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        33,
+        31,
+        30,
+        19,
+        0
+      ],
+      "rationale": "Evidence 33 establishes that the clinics provide culturally sensitive health care in a respectful and comfortable environment, supporting quality care. Evidence 31 shows the clinics are part of the first two years' curriculum, and evidence 30/19 show UC Davis medical students volunteer and contribute at these clinics, supporting real-world clinical experience during early training."
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [33, 31, 30, 19, 0]  \n  , \"rationale\": \"Evidence 33 establishes that the clinics provide culturally sensitive health care in a respectful and comfortable environment, supporting quality care. Evidence 31 shows the clinics are part of the first two years' curriculum, and evidence 30/19 show UC Davis medical students volunteer and contribute at these clinics, supporting real-world clinical experience during early training.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 688,
+      "completion_tokens": 3422,
+      "total_tokens": 4110,
+      "cost": 0.002294376,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002294376,
+        "upstream_inference_prompt_cost": 3.5856e-05,
+        "upstream_inference_completions_cost": 0.00225852
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3320,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795575586-hBZAXEjJq4KgZmQM6SRH",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 16.755,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "evidence_ids_presented": [
+    19,
+    30,
+    33,
+    31,
+    0
+  ],
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            33,
+            31,
+            30,
+            19,
+            0
+          ],
+          "rationale": "Evidence 33 establishes that the clinics provide culturally sensitive health care in a respectful and comfortable environment, supporting quality care. Evidence 31 shows the clinics are part of the first two years' curriculum, and evidence 30/19 show UC Davis medical students volunteer and contribute at these clinics, supporting real-world clinical experience during early training."
+        },
+        "raw": "{\"label\": \"supported\", \"evidence_ids\": [33, 31, 30, 19, 0]  \n  , \"rationale\": \"Evidence 33 establishes that the clinics provide culturally sensitive health care in a respectful and comfortable environment, supporting quality care. Evidence 31 shows the clinics are part of the first two years' curriculum, and evidence 30/19 show UC Davis medical students volunteer and contribute at these clinics, supporting real-world clinical experience during early training.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 688,
+          "completion_tokens": 3422,
+          "total_tokens": 4110,
+          "cost": 0.002294376,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 512,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002294376,
+            "upstream_inference_prompt_cost": 3.5856e-05,
+            "upstream_inference_completions_cost": 0.00225852
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3320,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795575586-hBZAXEjJq4KgZmQM6SRH",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 16.755,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1
+}

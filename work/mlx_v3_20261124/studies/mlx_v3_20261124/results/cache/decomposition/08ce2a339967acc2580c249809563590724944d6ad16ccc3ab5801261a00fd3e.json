@@ -1,0 +1,117 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04217"
+  },
+  "cache_key_hash": "08ce2a339967acc2580c249809563590724944d6ad16ccc3ab5801261a00fd3e",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "There was a prospect that New Jersey would lose the New Jersey Devils.",
+        "source_span": "Staring at the prospect of losing the team",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "CLAIM_TITLE: New Jersey Devils; CLAIM_SECTION: History.:New Jersey.:1993–2000: Championship franchise."
+      },
+      {
+        "id": "c2",
+        "text": "The state of New Jersey agreed to fund a renovation of the New Jersey Devils' arena.",
+        "source_span": "the state agreed to fund a renovation of the Devils' arena",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": true,
+        "context_anchor": "CLAIM_TITLE: New Jersey Devils; CLAIM_SECTION: History.:New Jersey.:1993–2000: Championship franchise."
+      },
+      {
+        "id": "c3",
+        "text": "The state of New Jersey's agreement to fund the renovation of the New Jersey Devils' arena was made in response to the prospect of New Jersey losing the New Jersey Devils.",
+        "source_span": "Staring at the prospect of losing the team, the state agreed to fund a renovation of the Devils' arena",
+        "entities_resolved": false,
+        "logical_relation": "CAUSAL",
+        "unresolved_reference": true,
+        "context_anchor": "CLAIM_CONTEXT: The success came amid constant rumors that the team would move for the third time in its history to Nashville."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "There was a prospect that New Jersey would lose the New Jersey Devils.",
+          "source_span": "Staring at the prospect of losing the team",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "CLAIM_TITLE: New Jersey Devils; CLAIM_SECTION: History.:New Jersey.:1993–2000: Championship franchise."
+        },
+        {
+          "id": "c2",
+          "text": "The state of New Jersey agreed to fund a renovation of the New Jersey Devils' arena.",
+          "source_span": "the state agreed to fund a renovation of the Devils' arena",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": true,
+          "context_anchor": "CLAIM_TITLE: New Jersey Devils; CLAIM_SECTION: History.:New Jersey.:1993–2000: Championship franchise."
+        },
+        {
+          "id": "c3",
+          "text": "The state of New Jersey's agreement to fund the renovation of the New Jersey Devils' arena was made in response to the prospect of New Jersey losing the New Jersey Devils.",
+          "source_span": "Staring at the prospect of losing the team, the state agreed to fund a renovation of the Devils' arena",
+          "entities_resolved": false,
+          "logical_relation": "CAUSAL",
+          "unresolved_reference": true,
+          "context_anchor": "CLAIM_CONTEXT: The success came amid constant rumors that the team would move for the third time in its history to Nashville."
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"c1\", \"text\": \"There was a prospect that New Jersey would lose the New Jersey Devils.\", \"source_span\": \"Staring at the prospect of losing the team\", \"entities_resolved\": true, \"logical_relation\": \"SINGLE\", \"unresolved_reference\": false, \"context_anchor\": \"CLAIM_TITLE: New Jersey Devils; CLAIM_SECTION: History.:New Jersey.:1993–2000: Championship franchise.\" }, { \"id\": \"c2\", \"text\": \"The state of New Jersey agreed to fund a renovation of the New Jersey Devils' arena.\", \"source_span\": \"the state agreed to fund a renovation of the Devils' arena\", \"entities_resolved\": false, \"logical_relation\": \"SINGLE\", \"unresolved_reference\": true, \"context_anchor\": \"CLAIM_TITLE: New Jersey Devils; CLAIM_SECTION: History.:New Jersey.:1993–2000: Championship franchise.\" }, { \"id\": \"c3\", \"text\": \"The state of New Jersey's agreement to fund the renovation of the New Jersey Devils' arena was made in response to the prospect of New Jersey losing the New Jersey Devils.\", \"source_span\": \"Staring at the prospect of losing the team, the state agreed to fund a renovation of the Devils' arena\", \"entities_resolved\": false, \"logical_relation\": \"CAUSAL\", \"unresolved_reference\": true, \"context_anchor\": \"CLAIM_CONTEXT: The success came amid constant rumors that the team would move for the third time in its history to Nashville.\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 418,
+      "completion_tokens": 5313,
+      "total_tokens": 5731,
+      "cost": 0.003230854,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003230854,
+        "upstream_inference_prompt_cost": 4.3054e-05,
+        "upstream_inference_completions_cost": 0.0031878
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4949,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795575453-0BA6dE7o8jJcAWEFQKOU",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 27.647,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

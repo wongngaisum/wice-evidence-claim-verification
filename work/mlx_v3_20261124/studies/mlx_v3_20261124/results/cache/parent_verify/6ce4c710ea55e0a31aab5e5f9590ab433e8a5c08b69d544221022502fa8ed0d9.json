@@ -1,0 +1,129 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_openrouter_dev349",
+    "condition": "J3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04101"
+  },
+  "cache_key_hash": "6ce4c710ea55e0a31aab5e5f9590ab433e8a5c08b69d544221022502fa8ed0d9",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        7
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence 7 supports that Crosby designed the ditcher and that it was a flatcar-mounted crane for scooping out dirt to form ditches on either side of the track. However, the shown evidence does not establish that Crosby invented the ditcher or that this occurred in 1904, so only part of the parent claim is supported."
+    },
+    "raw": "{\"evidence_ids\": [7], \"label\": \"partially_supported\", \"rationale\": \"Evidence 7 supports that Crosby designed the ditcher and that it was a flatcar-mounted crane for scooping out dirt to form ditches on either side of the track. However, the shown evidence does not establish that Crosby invented the ditcher or that this occurred in 1904, so only part of the parent claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 695,
+      "completion_tokens": 1181,
+      "total_tokens": 1876,
+      "cost": 0.000876916,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000876916,
+        "upstream_inference_prompt_cost": 0.000109266,
+        "upstream_inference_completions_cost": 0.00076765
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1090,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795707943-ERM7eII9p52Oz9cjQVEp",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.646,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            7
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence 7 supports that Crosby designed the ditcher and that it was a flatcar-mounted crane for scooping out dirt to form ditches on either side of the track. However, the shown evidence does not establish that Crosby invented the ditcher or that this occurred in 1904, so only part of the parent claim is supported."
+        },
+        "raw": "{\"evidence_ids\": [7], \"label\": \"partially_supported\", \"rationale\": \"Evidence 7 supports that Crosby designed the ditcher and that it was a flatcar-mounted crane for scooping out dirt to form ditches on either side of the track. However, the shown evidence does not establish that Crosby invented the ditcher or that this occurred in 1904, so only part of the parent claim is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 695,
+          "completion_tokens": 1181,
+          "total_tokens": 1876,
+          "cost": 0.000876916,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000876916,
+            "upstream_inference_prompt_cost": 0.000109266,
+            "upstream_inference_completions_cost": 0.00076765
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1090,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795707943-ERM7eII9p52Oz9cjQVEp",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.646,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    0,
+    6,
+    7,
+    8,
+    16
+  ]
+}

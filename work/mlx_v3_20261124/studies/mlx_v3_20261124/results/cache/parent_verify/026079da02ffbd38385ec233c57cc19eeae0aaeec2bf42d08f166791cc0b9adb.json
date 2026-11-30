@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_qwen_openrouter_dev349",
+    "condition": "J5_judge_qwen",
+    "model": "qwen/qwen3.8-flash",
+    "parent_id": "dev00932"
+  },
+  "cache_key_hash": "026079da02ffbd38385ec233c57cc19eeae0aaeec2bf42d08f166791cc0b9adb",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        0,
+        12,
+        10
+      ],
+      "rationale": "The decomposition captures the main components of the parent claim: a 2014 Variety report, Rihanna’s voice role, a concept album for the film, and a March 23, 2015 release. The child rationales are evidence-grounded: the cited evidence supports some Variety/album-related content, but does not establish the voice-role component, and does not establish the reported March 23, 2015 release. Because some factual content is supported but not all, the parent claim is partially supported rather than fully supported; missing evidence is not treated as contradiction."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [0, 12, 10],\n  \"rationale\": \"The decomposition captures the main components of the parent claim: a 2014 Variety report, Rihanna’s voice role, a concept album for the film, and a March 23, 2015 release. The child rationales are evidence-grounded: the cited evidence supports some Variety/album-related content, but does not establish the voice-role component, and does not establish the reported March 23, 2015 release. Because some factual content is supported but not all, the parent claim is partially supported rather than fully supported; missing evidence is not treated as contradiction.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 564,
+      "completion_tokens": 2002,
+      "total_tokens": 2566,
+      "cost": 0.00102554,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00102554,
+        "upstream_inference_prompt_cost": 8.46e-05,
+        "upstream_inference_completions_cost": 0.00094094
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1839,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Alibaba",
+    "endpoint_id": "gen-1795737532-JrAisA0KF3wH3HhEv0zG",
+    "model": "qwen/qwen3.8-flash",
+    "latency_s": 18.495,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            0,
+            12,
+            10
+          ],
+          "rationale": "The decomposition captures the main components of the parent claim: a 2014 Variety report, Rihanna’s voice role, a concept album for the film, and a March 23, 2015 release. The child rationales are evidence-grounded: the cited evidence supports some Variety/album-related content, but does not establish the voice-role component, and does not establish the reported March 23, 2015 release. Because some factual content is supported but not all, the parent claim is partially supported rather than fully supported; missing evidence is not treated as contradiction."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [0, 12, 10],\n  \"rationale\": \"The decomposition captures the main components of the parent claim: a 2014 Variety report, Rihanna’s voice role, a concept album for the film, and a March 23, 2015 release. The child rationales are evidence-grounded: the cited evidence supports some Variety/album-related content, but does not establish the voice-role component, and does not establish the reported March 23, 2015 release. Because some factual content is supported but not all, the parent claim is partially supported rather than fully supported; missing evidence is not treated as contradiction.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 564,
+          "completion_tokens": 2002,
+          "total_tokens": 2566,
+          "cost": 0.00102554,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00102554,
+            "upstream_inference_prompt_cost": 8.46e-05,
+            "upstream_inference_completions_cost": 0.00094094
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1839,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Alibaba",
+        "endpoint_id": "gen-1795737532-JrAisA0KF3wH3HhEv0zG",
+        "model": "qwen/qwen3.8-flash",
+        "latency_s": 18.495,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    0,
+    10,
+    12
+  ]
+}

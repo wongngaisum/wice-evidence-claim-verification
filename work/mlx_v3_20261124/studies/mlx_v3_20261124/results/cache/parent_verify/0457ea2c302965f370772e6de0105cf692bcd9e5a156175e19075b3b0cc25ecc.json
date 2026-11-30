@@ -1,0 +1,105 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01275"
+  },
+  "cache_key_hash": "0457ea2c302965f370772e6de0105cf692bcd9e5a156175e19075b3b0cc25ecc",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        8,
+        0,
+        26
+      ],
+      "rationale": "Evidence [8]/[0] only says Bender welcomed a baby girl one month before election; [26] shows an earlier daughter. It does not establish three weeks, second daughter, or October 2013.",
+      "audit": [
+        {
+          "component": "Bender gave birth to a baby girl before election",
+          "status": "supported",
+          "evidence_ids": [
+            8,
+            0
+          ]
+        },
+        {
+          "component": "The baby was her second daughter",
+          "status": "partially_supported",
+          "evidence_ids": [
+            26,
+            8
+          ]
+        },
+        {
+          "component": "Birth was three weeks before election day",
+          "status": "not_supported",
+          "evidence_ids": [
+            8
+          ]
+        },
+        {
+          "component": "Birth occurred in October 2013",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [8, 0, 26],\n  \"rationale\": \"Evidence [8]/[0] only says Bender welcomed a baby girl one month before election; [26] shows an earlier daughter. It does not establish three weeks, second daughter, or October 2013.\",\n  \"audit\": [\n    {\n      \"component\": \"Bender gave birth to a baby girl before election\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [8, 0]\n    },\n    {\n      \"component\": \"The baby was her second daughter\",\n      \"status\": \"partially_supported\",\n      \"evidence_ids\": [26, 8]\n    },\n    {\n      \"component\": \"Birth was three weeks before election day\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": [8]\n    },\n    {\n      \"component\": \"Birth occurred in October 2013\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 326,
+      "completion_tokens": 2856,
+      "total_tokens": 3182,
+      "cost": 0.00186696,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00186696,
+        "upstream_inference_prompt_cost": 3.912e-05,
+        "upstream_inference_completions_cost": 0.00182784
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2629,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795532364-TpFQqp5bYVS4mqxRBHgW",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 25.042,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    8,
+    26,
+    0,
+    23,
+    45
+  ]
+}

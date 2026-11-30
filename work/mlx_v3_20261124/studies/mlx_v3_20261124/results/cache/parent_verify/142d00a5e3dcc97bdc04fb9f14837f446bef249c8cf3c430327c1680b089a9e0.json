@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_vote_qwen_mistral_openrouter_dev349",
+    "condition": "J5_child_vote_qwen_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03806"
+  },
+  "cache_key_hash": "142d00a5e3dcc97bdc04fb9f14837f446bef249c8cf3c430327c1680b089a9e0",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        31,
+        41,
+        44
+      ],
+      "rationale": "The date component is supported by the child assessment: Smith is identified as Marion Elizabeth Leane Smith, who died on 24 January 1957. However, the location component is not established: [31] places Smith in Fredericton Junction, and [41][44] concern Victor Walls, not Smith's death in Blackville, New Brunswick. Therefore only part of the parent claim is supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[31,41,44],\"rationale\":\"The date component is supported by the child assessment: Smith is identified as Marion Elizabeth Leane Smith, who died on 24 January 1957. However, the location component is not established: [31] places Smith in Fredericton Junction, and [41][44] concern Victor Walls, not Smith's death in Blackville, New Brunswick. Therefore only part of the parent claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 476,
+      "completion_tokens": 2267,
+      "total_tokens": 2743,
+      "cost": 0.0011151744,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0011151744,
+        "upstream_inference_prompt_cost": 2.70144e-05,
+        "upstream_inference_completions_cost": 0.00108816
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2163,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795740447-1BtKQYYwWoK7LS498Rz6",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.487,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            31,
+            41,
+            44
+          ],
+          "rationale": "The date component is supported by the child assessment: Smith is identified as Marion Elizabeth Leane Smith, who died on 24 January 1957. However, the location component is not established: [31] places Smith in Fredericton Junction, and [41][44] concern Victor Walls, not Smith's death in Blackville, New Brunswick. Therefore only part of the parent claim is supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[31,41,44],\"rationale\":\"The date component is supported by the child assessment: Smith is identified as Marion Elizabeth Leane Smith, who died on 24 January 1957. However, the location component is not established: [31] places Smith in Fredericton Junction, and [41][44] concern Victor Walls, not Smith's death in Blackville, New Brunswick. Therefore only part of the parent claim is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 476,
+          "completion_tokens": 2267,
+          "total_tokens": 2743,
+          "cost": 0.0011151744,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0011151744,
+            "upstream_inference_prompt_cost": 2.70144e-05,
+            "upstream_inference_completions_cost": 0.00108816
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2163,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "River",
+        "endpoint_id": "gen-1795740447-1BtKQYYwWoK7LS498Rz6",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 14.487,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    31,
+    41,
+    44
+  ]
+}

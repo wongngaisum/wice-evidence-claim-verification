@@ -1,0 +1,73 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_dev349",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03856"
+  },
+  "cache_key_hash": "fe4c694e2354a3a5dca600913c299d7e1aac21dee01db1f15196b532695661da",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        116
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence 116 establishes that Sheldon McClellan was recalled by the Wizards, but it does not establish the claim’s timing that this happened “a week later.”"
+    },
+    "raw": "{ \"evidence_ids\": [116], \"label\": \"partially_supported\" \t, \"rationale\": \"Evidence 116 establishes that Sheldon McClellan was recalled by the Wizards, but it does not establish the claim’s timing that this happened “a week later.”\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 261,
+      "completion_tokens": 353,
+      "total_tokens": 614,
+      "cost": 0.000209238,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000209238,
+        "upstream_inference_prompt_cost": 9.087e-06,
+        "upstream_inference_completions_cost": 0.000200151
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 292,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795530588-2ruELlFe6aJIVDgHTDqw",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.7,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    116,
+    122,
+    48,
+    63,
+    123
+  ]
+}

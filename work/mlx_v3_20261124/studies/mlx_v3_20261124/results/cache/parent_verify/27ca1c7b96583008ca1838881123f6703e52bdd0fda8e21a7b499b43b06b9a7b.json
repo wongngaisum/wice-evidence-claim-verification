@@ -1,0 +1,285 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev04085"
+  },
+  "cache_key_hash": "27ca1c7b96583008ca1838881123f6703e52bdd0fda8e21a7b499b43b06b9a7b",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        234,
+        236,
+        129,
+        131,
+        133,
+        60,
+        61
+      ],
+      "rationale": "The parent claim asserts multiple factual components: (1) Warshaw is a Class of 1978 graduate, (2) Warshaw joined Dewey Weber and Jim Lindberg, (3) Dewey Weber is a surfing icon and Class of 1956, (4) Jim Lindberg is a punk rock musician and Class of 1983, and (5) Dewey Weber and Jim Lindberg are among prominent MCHS alumni recognized for achievements in politics, business, science, entertainment, and sports. The child assessments show: (a) no evidence supports Warshaw's graduation or his joining Weber/Lindberg (dev04085-gen-0, dev04085-gen-1, dev04085-gen-4), (b) Weber's surfing icon status and 1956 class are supported (dev04085-gen-2, dev04085-gen-3), (c) Lindberg's punk musician status and 1983 class are supported (dev04085-gen-5, dev04085-gen-6), (d) the prominence of Weber and Lindberg as MCHS alumni is partially supported (dev04085-gen-7), and (e) the scope of achievements (missing national/international politics) is partially supported (dev04085-gen-8). Thus, the parent claim is only partially supported by the cited evidence, as key components (Warshaw's graduation and associations) lack support, while some subcomponents are supported or partially supported.",
+      "audit": [
+        {
+          "component": "Warshaw is a graduate of the Class of 1978",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Warshaw joined Dewey Weber",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Warshaw joined Jim Lindberg",
+          "status": "not_supported",
+          "evidence_ids": [
+            234,
+            236,
+            129,
+            131,
+            133
+          ]
+        },
+        {
+          "component": "Dewey Weber is a surfing icon",
+          "status": "supported",
+          "evidence_ids": [
+            60,
+            61
+          ]
+        },
+        {
+          "component": "Dewey Weber is Class of 1956",
+          "status": "supported",
+          "evidence_ids": [
+            60
+          ]
+        },
+        {
+          "component": "Jim Lindberg is a punk rock musician",
+          "status": "supported",
+          "evidence_ids": [
+            129,
+            131,
+            133
+          ]
+        },
+        {
+          "component": "Jim Lindberg is Class of 1983",
+          "status": "supported",
+          "evidence_ids": [
+            131
+          ]
+        },
+        {
+          "component": "Dewey Weber and Jim Lindberg are among prominent MCHS alumni",
+          "status": "partially_supported",
+          "evidence_ids": [
+            60,
+            61,
+            131
+          ]
+        },
+        {
+          "component": "Other prominent MCHS alumni are recognized for achievements in national and international politics, business, science, entertainment, and sports",
+          "status": "partially_supported",
+          "evidence_ids": [
+            60,
+            61
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [234, 236, 129, 131, 133, 60, 61], \"rationale\": \"The parent claim asserts multiple factual components: (1) Warshaw is a Class of 1978 graduate, (2) Warshaw joined Dewey Weber and Jim Lindberg, (3) Dewey Weber is a surfing icon and Class of 1956, (4) Jim Lindberg is a punk rock musician and Class of 1983, and (5) Dewey Weber and Jim Lindberg are among prominent MCHS alumni recognized for achievements in politics, business, science, entertainment, and sports. The child assessments show: (a) no evidence supports Warshaw's graduation or his joining Weber/Lindberg (dev04085-gen-0, dev04085-gen-1, dev04085-gen-4), (b) Weber's surfing icon status and 1956 class are supported (dev04085-gen-2, dev04085-gen-3), (c) Lindberg's punk musician status and 1983 class are supported (dev04085-gen-5, dev04085-gen-6), (d) the prominence of Weber and Lindberg as MCHS alumni is partially supported (dev04085-gen-7), and (e) the scope of achievements (missing national/international politics) is partially supported (dev04085-gen-8). Thus, the parent claim is only partially supported by the cited evidence, as key components (Warshaw's graduation and associations) lack support, while some subcomponents are supported or partially supported.\", \"audit\": [{\"component\": \"Warshaw is a graduate of the Class of 1978\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Warshaw joined Dewey Weber\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Warshaw joined Jim Lindberg\", \"status\": \"not_supported\", \"evidence_ids\": [234, 236, 129, 131, 133]}, {\"component\": \"Dewey Weber is a surfing icon\", \"status\": \"supported\", \"evidence_ids\": [60, 61]}, {\"component\": \"Dewey Weber is Class of 1956\", \"status\": \"supported\", \"evidence_ids\": [60]}, {\"component\": \"Jim Lindberg is a punk rock musician\", \"status\": \"supported\", \"evidence_ids\": [129, 131, 133]}, {\"component\": \"Jim Lindberg is Class of 1983\", \"status\": \"supported\", \"evidence_ids\": [131]}, {\"component\": \"Dewey Weber and Jim Lindberg are among prominent MCHS alumni\", \"status\": \"partially_supported\", \"evidence_ids\": [60, 61, 131]}, {\"component\": \"Other prominent MCHS alumni are recognized for achievements in national and international politics, business, science, entertainment, and sports\", \"status\": \"partially_supported\", \"evidence_ids\": [60, 61]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 912,
+      "completion_tokens": 738,
+      "total_tokens": 1650,
+      "cost": 0.000613206,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000613206,
+        "upstream_inference_prompt_cost": 0.000126126,
+        "upstream_inference_completions_cost": 0.00048708
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738135-xtrkCV8wVc6Al6rU3AGA",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 4.169,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            234,
+            236,
+            129,
+            131,
+            133,
+            60,
+            61
+          ],
+          "rationale": "The parent claim asserts multiple factual components: (1) Warshaw is a Class of 1978 graduate, (2) Warshaw joined Dewey Weber and Jim Lindberg, (3) Dewey Weber is a surfing icon and Class of 1956, (4) Jim Lindberg is a punk rock musician and Class of 1983, and (5) Dewey Weber and Jim Lindberg are among prominent MCHS alumni recognized for achievements in politics, business, science, entertainment, and sports. The child assessments show: (a) no evidence supports Warshaw's graduation or his joining Weber/Lindberg (dev04085-gen-0, dev04085-gen-1, dev04085-gen-4), (b) Weber's surfing icon status and 1956 class are supported (dev04085-gen-2, dev04085-gen-3), (c) Lindberg's punk musician status and 1983 class are supported (dev04085-gen-5, dev04085-gen-6), (d) the prominence of Weber and Lindberg as MCHS alumni is partially supported (dev04085-gen-7), and (e) the scope of achievements (missing national/international politics) is partially supported (dev04085-gen-8). Thus, the parent claim is only partially supported by the cited evidence, as key components (Warshaw's graduation and associations) lack support, while some subcomponents are supported or partially supported.",
+          "audit": [
+            {
+              "component": "Warshaw is a graduate of the Class of 1978",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "Warshaw joined Dewey Weber",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "Warshaw joined Jim Lindberg",
+              "status": "not_supported",
+              "evidence_ids": [
+                234,
+                236,
+                129,
+                131,
+                133
+              ]
+            },
+            {
+              "component": "Dewey Weber is a surfing icon",
+              "status": "supported",
+              "evidence_ids": [
+                60,
+                61
+              ]
+            },
+            {
+              "component": "Dewey Weber is Class of 1956",
+              "status": "supported",
+              "evidence_ids": [
+                60
+              ]
+            },
+            {
+              "component": "Jim Lindberg is a punk rock musician",
+              "status": "supported",
+              "evidence_ids": [
+                129,
+                131,
+                133
+              ]
+            },
+            {
+              "component": "Jim Lindberg is Class of 1983",
+              "status": "supported",
+              "evidence_ids": [
+                131
+              ]
+            },
+            {
+              "component": "Dewey Weber and Jim Lindberg are among prominent MCHS alumni",
+              "status": "partially_supported",
+              "evidence_ids": [
+                60,
+                61,
+                131
+              ]
+            },
+            {
+              "component": "Other prominent MCHS alumni are recognized for achievements in national and international politics, business, science, entertainment, and sports",
+              "status": "partially_supported",
+              "evidence_ids": [
+                60,
+                61
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [234, 236, 129, 131, 133, 60, 61], \"rationale\": \"The parent claim asserts multiple factual components: (1) Warshaw is a Class of 1978 graduate, (2) Warshaw joined Dewey Weber and Jim Lindberg, (3) Dewey Weber is a surfing icon and Class of 1956, (4) Jim Lindberg is a punk rock musician and Class of 1983, and (5) Dewey Weber and Jim Lindberg are among prominent MCHS alumni recognized for achievements in politics, business, science, entertainment, and sports. The child assessments show: (a) no evidence supports Warshaw's graduation or his joining Weber/Lindberg (dev04085-gen-0, dev04085-gen-1, dev04085-gen-4), (b) Weber's surfing icon status and 1956 class are supported (dev04085-gen-2, dev04085-gen-3), (c) Lindberg's punk musician status and 1983 class are supported (dev04085-gen-5, dev04085-gen-6), (d) the prominence of Weber and Lindberg as MCHS alumni is partially supported (dev04085-gen-7), and (e) the scope of achievements (missing national/international politics) is partially supported (dev04085-gen-8). Thus, the parent claim is only partially supported by the cited evidence, as key components (Warshaw's graduation and associations) lack support, while some subcomponents are supported or partially supported.\", \"audit\": [{\"component\": \"Warshaw is a graduate of the Class of 1978\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Warshaw joined Dewey Weber\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Warshaw joined Jim Lindberg\", \"status\": \"not_supported\", \"evidence_ids\": [234, 236, 129, 131, 133]}, {\"component\": \"Dewey Weber is a surfing icon\", \"status\": \"supported\", \"evidence_ids\": [60, 61]}, {\"component\": \"Dewey Weber is Class of 1956\", \"status\": \"supported\", \"evidence_ids\": [60]}, {\"component\": \"Jim Lindberg is a punk rock musician\", \"status\": \"supported\", \"evidence_ids\": [129, 131, 133]}, {\"component\": \"Jim Lindberg is Class of 1983\", \"status\": \"supported\", \"evidence_ids\": [131]}, {\"component\": \"Dewey Weber and Jim Lindberg are among prominent MCHS alumni\", \"status\": \"partially_supported\", \"evidence_ids\": [60, 61, 131]}, {\"component\": \"Other prominent MCHS alumni are recognized for achievements in national and international politics, business, science, entertainment, and sports\", \"status\": \"partially_supported\", \"evidence_ids\": [60, 61]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 912,
+          "completion_tokens": 738,
+          "total_tokens": 1650,
+          "cost": 0.000613206,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000613206,
+            "upstream_inference_prompt_cost": 0.000126126,
+            "upstream_inference_completions_cost": 0.00048708
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738135-xtrkCV8wVc6Al6rU3AGA",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 4.169,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    60,
+    61,
+    129,
+    131,
+    133,
+    234,
+    236
+  ]
+}

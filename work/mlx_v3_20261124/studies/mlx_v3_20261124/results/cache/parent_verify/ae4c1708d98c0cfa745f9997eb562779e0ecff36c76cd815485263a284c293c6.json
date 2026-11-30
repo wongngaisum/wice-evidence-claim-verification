@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J7_openrouter_dev349",
+    "condition": "J7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02455"
+  },
+  "cache_key_hash": "ae4c1708d98c0cfa745f9997eb562779e0ecff36c76cd815485263a284c293c6",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The child assessment supports only the enrollment-choice component: that Lecque chose Monsignor Scanlan High School rather than his local Teaneck High School. The parent claim also asserts that the school is in The Bronx and that the decision was because of its superior basketball program; neither the location nor the causal reason is covered by the child subclaim or its rationale. Thus the parent claim is only partially supported by the supplied child assessment, and no integer evidence IDs were provided in the input to cite."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [], \"rationale\": \"The child assessment supports only the enrollment-choice component: that Lecque chose Monsignor Scanlan High School rather than his local Teaneck High School. The parent claim also asserts that the school is in The Bronx and that the decision was because of its superior basketball program; neither the location nor the causal reason is covered by the child subclaim or its rationale. Thus the parent claim is only partially supported by the supplied child assessment, and no integer evidence IDs were provided in the input to cite.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 568,
+      "completion_tokens": 756,
+      "total_tokens": 1324,
+      "cost": 0.000499698,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000499698,
+        "upstream_inference_prompt_cost": 4.6098e-05,
+        "upstream_inference_completions_cost": 0.0004536
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 634,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795732939-dx1oerUSzsrsOVkDWadI",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.874,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The child assessment supports only the enrollment-choice component: that Lecque chose Monsignor Scanlan High School rather than his local Teaneck High School. The parent claim also asserts that the school is in The Bronx and that the decision was because of its superior basketball program; neither the location nor the causal reason is covered by the child subclaim or its rationale. Thus the parent claim is only partially supported by the supplied child assessment, and no integer evidence IDs were provided in the input to cite."
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [], \"rationale\": \"The child assessment supports only the enrollment-choice component: that Lecque chose Monsignor Scanlan High School rather than his local Teaneck High School. The parent claim also asserts that the school is in The Bronx and that the decision was because of its superior basketball program; neither the location nor the causal reason is covered by the child subclaim or its rationale. Thus the parent claim is only partially supported by the supplied child assessment, and no integer evidence IDs were provided in the input to cite.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 568,
+          "completion_tokens": 756,
+          "total_tokens": 1324,
+          "cost": 0.000499698,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 266,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000499698,
+            "upstream_inference_prompt_cost": 4.6098e-05,
+            "upstream_inference_completions_cost": 0.0004536
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 634,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795732939-dx1oerUSzsrsOVkDWadI",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.874,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

@@ -1,0 +1,173 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev00004"
+  },
+  "cache_key_hash": "f0dc8bcf28e306e80f665a807f30046077203f137f814f1f2d2f082426bd4a06",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        21
+      ],
+      "rationale": "The parent claim asserts multiple factual components: (1) CBOT was the site of the creation of the first standardized futures contracts, (2) CBOT today is the largest derivatives market globally, (3) CBOT today is the most diverse derivatives market globally, and (4) CBOT generates 20% of all volume in commodities and financial futures. The child assessments demonstrate that none of these components are supported by the cited evidence. Specifically: (a) Evidence [21] only mentions commodity futures trading at CBOT in 1848 but does not establish the creation of the first standardized futures contracts; (b) no evidence supports that CBOT today is the largest or most diverse derivatives market globally; and (c) no evidence supports that CBOT generates 20% of all volume in commodities and financial futures. Since all components of the parent claim lack support from the provided evidence, the parent claim is not supported.",
+      "audit": [
+        {
+          "component": "Creation of first standardized futures contracts at CBOT",
+          "status": "not_supported",
+          "evidence_ids": [
+            21
+          ]
+        },
+        {
+          "component": "CBOT today is the largest derivatives market globally",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "CBOT today is the most diverse derivatives market globally",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "CBOT generates 20% of all volume in commodities and financial futures",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [21], \"rationale\": \"The parent claim asserts multiple factual components: (1) CBOT was the site of the creation of the first standardized futures contracts, (2) CBOT today is the largest derivatives market globally, (3) CBOT today is the most diverse derivatives market globally, and (4) CBOT generates 20% of all volume in commodities and financial futures. The child assessments demonstrate that none of these components are supported by the cited evidence. Specifically: (a) Evidence [21] only mentions commodity futures trading at CBOT in 1848 but does not establish the creation of the first standardized futures contracts; (b) no evidence supports that CBOT today is the largest or most diverse derivatives market globally; and (c) no evidence supports that CBOT generates 20% of all volume in commodities and financial futures. Since all components of the parent claim lack support from the provided evidence, the parent claim is not supported.\", \"audit\": [{\"component\": \"Creation of first standardized futures contracts at CBOT\", \"status\": \"not_supported\", \"evidence_ids\": [21]}, {\"component\": \"CBOT today is the largest derivatives market globally\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"CBOT today is the most diverse derivatives market globally\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"CBOT generates 20% of all volume in commodities and financial futures\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 567,
+      "completion_tokens": 345,
+      "total_tokens": 912,
+      "cost": 0.000321255,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000321255,
+        "upstream_inference_prompt_cost": 9.3555e-05,
+        "upstream_inference_completions_cost": 0.0002277
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795737357-AKoDiTIfOhsDKwq5QbV7",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.52,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            21
+          ],
+          "rationale": "The parent claim asserts multiple factual components: (1) CBOT was the site of the creation of the first standardized futures contracts, (2) CBOT today is the largest derivatives market globally, (3) CBOT today is the most diverse derivatives market globally, and (4) CBOT generates 20% of all volume in commodities and financial futures. The child assessments demonstrate that none of these components are supported by the cited evidence. Specifically: (a) Evidence [21] only mentions commodity futures trading at CBOT in 1848 but does not establish the creation of the first standardized futures contracts; (b) no evidence supports that CBOT today is the largest or most diverse derivatives market globally; and (c) no evidence supports that CBOT generates 20% of all volume in commodities and financial futures. Since all components of the parent claim lack support from the provided evidence, the parent claim is not supported.",
+          "audit": [
+            {
+              "component": "Creation of first standardized futures contracts at CBOT",
+              "status": "not_supported",
+              "evidence_ids": [
+                21
+              ]
+            },
+            {
+              "component": "CBOT today is the largest derivatives market globally",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "CBOT today is the most diverse derivatives market globally",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "CBOT generates 20% of all volume in commodities and financial futures",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [21], \"rationale\": \"The parent claim asserts multiple factual components: (1) CBOT was the site of the creation of the first standardized futures contracts, (2) CBOT today is the largest derivatives market globally, (3) CBOT today is the most diverse derivatives market globally, and (4) CBOT generates 20% of all volume in commodities and financial futures. The child assessments demonstrate that none of these components are supported by the cited evidence. Specifically: (a) Evidence [21] only mentions commodity futures trading at CBOT in 1848 but does not establish the creation of the first standardized futures contracts; (b) no evidence supports that CBOT today is the largest or most diverse derivatives market globally; and (c) no evidence supports that CBOT generates 20% of all volume in commodities and financial futures. Since all components of the parent claim lack support from the provided evidence, the parent claim is not supported.\", \"audit\": [{\"component\": \"Creation of first standardized futures contracts at CBOT\", \"status\": \"not_supported\", \"evidence_ids\": [21]}, {\"component\": \"CBOT today is the largest derivatives market globally\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"CBOT today is the most diverse derivatives market globally\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"CBOT generates 20% of all volume in commodities and financial futures\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 567,
+          "completion_tokens": 345,
+          "total_tokens": 912,
+          "cost": 0.000321255,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000321255,
+            "upstream_inference_prompt_cost": 9.3555e-05,
+            "upstream_inference_completions_cost": 0.0002277
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795737357-AKoDiTIfOhsDKwq5QbV7",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.52,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    21
+  ]
+}

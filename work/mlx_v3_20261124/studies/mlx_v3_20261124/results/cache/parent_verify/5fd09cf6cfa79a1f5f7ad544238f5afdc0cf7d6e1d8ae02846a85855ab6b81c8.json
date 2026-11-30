@@ -1,0 +1,116 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01863"
+  },
+  "cache_key_hash": "5fd09cf6cfa79a1f5f7ad544238f5afdc0cf7d6e1d8ae02846a85855ab6b81c8",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        20,
+        21,
+        23,
+        31,
+        95
+      ],
+      "rationale": "The evidence supports the pay disparity between Michelle Williams and Mark Wahlberg on All the Money in the World, and it supports a $2 million donation to the Time's Up Legal Defense Fund following an uproar/public shaming. However, the evidence does not establish that 'She' spoke out in support of Michelle Williams, and the 'greater awareness' wording is only indirectly supported.",
+      "audit": [
+        {
+          "component": "She spoke out in support of Michelle Williams",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Michelle Williams received lesser pay than Mark Wahlberg for All the Money in the World",
+          "status": "supported",
+          "evidence_ids": [
+            20,
+            21,
+            95
+          ]
+        },
+        {
+          "component": "The film is identified as the 2017 film All the Money in the World",
+          "status": "partially_supported",
+          "evidence_ids": [
+            20
+          ]
+        },
+        {
+          "component": "Williams said the controversy led to greater awareness about the issue",
+          "status": "partially_supported",
+          "evidence_ids": [
+            23,
+            31
+          ]
+        },
+        {
+          "component": "A donation worth $2 million was made to the Time's Up legal defense fund",
+          "status": "supported",
+          "evidence_ids": [
+            23,
+            31
+          ]
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [20, 21, 23, 31, 95],\n  \"rationale\": \"The evidence supports the pay disparity between Michelle Williams and Mark Wahlberg on All the Money in the World, and it supports a $2 million donation to the Time's Up Legal Defense Fund following an uproar/public shaming. However, the evidence does not establish that 'She' spoke out in support of Michelle Williams, and the 'greater awareness' wording is only indirectly supported.\",\n  \"audit\": [\n    {\n      \"component\": \"She spoke out in support of Michelle Williams\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"Michelle Williams received lesser pay than Mark Wahlberg for All the Money in the World\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [20, 21, 95]\n    },\n    {\n      \"component\": \"The film is identified as the 2017 film All the Money in the World\",\n      \"status\": \"partially_supported\",\n      \"evidence_ids\": [20]\n    },\n    {\n      \"component\": \"Williams said the controversy led to greater awareness about the issue\",\n      \"status\": \"partially_supported\",\n      \"evidence_ids\": [23, 31]\n    },\n    {\n      \"component\": \"A donation worth $2 million was made to the Time's Up legal defense fund\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [23, 31]\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1002,
+      "completion_tokens": 1990,
+      "total_tokens": 2992,
+      "cost": 0.002538584,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002538584,
+        "upstream_inference_prompt_cost": 0.000150584,
+        "upstream_inference_completions_cost": 0.002388
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1654,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795528715-Lh5IReDe5G9lNfY66J9V",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.833,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    20,
+    23,
+    95,
+    21,
+    31
+  ]
+}

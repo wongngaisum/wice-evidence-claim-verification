@@ -1,0 +1,151 @@
+{
+  "cache_key": {
+    "experiment_id": "J_ungated_h4_confirmation200",
+    "condition": "J_ungated_h4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train46212",
+    "child_id": "train46212-gen-1"
+  },
+  "cache_key_hash": "7c93bb020cc6fcff87ebfb2ce6378e0c998654b77d7839c68b4283ad90d27916",
+  "prediction": "partially_supported",
+  "success": true,
+  "attempts": [
+    {
+      "phase": "initial",
+      "request_max_tokens": 16384,
+      "reasoning_effort": null,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 294,
+        "completion_tokens": 1322,
+        "total_tokens": 1616,
+        "cost": 0.00088136,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00088136,
+          "upstream_inference_prompt_cost": 3.528e-05,
+          "upstream_inference_completions_cost": 0.00084608
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1234,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Reka",
+      "validation_error": null,
+      "raw_response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            86
+          ],
+          "rationale": "Evidence [86] states that Jo Johnson tweeted he \"agreed\" with the Lib Dem, which supports that Jo Johnson voiced agreement/support with a Lib Dem. However, the supplied evidence does not explicitly identify that Lib Dem as Cable, nor does it establish that Jo Johnson was a Conservative MP."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [86],\n  \"rationale\": \"Evidence [86] states that Jo Johnson tweeted he \\\"agreed\\\" with the Lib Dem, which supports that Jo Johnson voiced agreement/support with a Lib Dem. However, the supplied evidence does not explicitly identify that Lib Dem as Cable, nor does it establish that Jo Johnson was a Conservative MP.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 294,
+          "completion_tokens": 1322,
+          "total_tokens": 1616,
+          "cost": 0.00088136,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00088136,
+            "upstream_inference_prompt_cost": 3.528e-05,
+            "upstream_inference_completions_cost": 0.00084608
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1234,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Reka",
+        "endpoint_id": "gen-1795859721-vranV4Gcl4R1K5i5wyoi",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 7.866,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "failure_reasons": [],
+  "attempt_count": 1,
+  "final_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        86
+      ],
+      "rationale": "Evidence [86] states that Jo Johnson tweeted he \"agreed\" with the Lib Dem, which supports that Jo Johnson voiced agreement/support with a Lib Dem. However, the supplied evidence does not explicitly identify that Lib Dem as Cable, nor does it establish that Jo Johnson was a Conservative MP."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [86],\n  \"rationale\": \"Evidence [86] states that Jo Johnson tweeted he \\\"agreed\\\" with the Lib Dem, which supports that Jo Johnson voiced agreement/support with a Lib Dem. However, the supplied evidence does not explicitly identify that Lib Dem as Cable, nor does it establish that Jo Johnson was a Conservative MP.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 294,
+      "completion_tokens": 1322,
+      "total_tokens": 1616,
+      "cost": 0.00088136,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00088136,
+        "upstream_inference_prompt_cost": 3.528e-05,
+        "upstream_inference_completions_cost": 0.00084608
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1234,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795859721-vranV4Gcl4R1K5i5wyoi",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.866,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "validation_status": {
+      "json_ok": true,
+      "schema_ok": true,
+      "semantic_ok": true,
+      "errors": []
+    }
+  }
+}

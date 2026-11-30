@@ -1,0 +1,98 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02013"
+  },
+  "cache_key_hash": "2fade859cb547481c57fc78708e6ccb5c7bfa04198c9ce28dc6815ebdb3dea1e",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "sc1",
+        "text": "Dennis Wolf is known for his small waist.",
+        "source_span": "Wolf is known for his small waist",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false,
+        "context_anchor": "Dennis Wolf (Career section)"
+      },
+      {
+        "id": "sc2",
+        "text": "Dennis Wolf is known for his big outer quad sweep.",
+        "source_span": "big outer quad sweep",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false,
+        "context_anchor": "Dennis Wolf (Career section)"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "sc1",
+          "text": "Dennis Wolf is known for his small waist.",
+          "source_span": "Wolf is known for his small waist",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false,
+          "context_anchor": "Dennis Wolf (Career section)"
+        },
+        {
+          "id": "sc2",
+          "text": "Dennis Wolf is known for his big outer quad sweep.",
+          "source_span": "big outer quad sweep",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false,
+          "context_anchor": "Dennis Wolf (Career section)"
+        }
+      ]
+    },
+    "raw": "{\n\"subclaims\": [\n{\n\"id\": \"sc1\",\n\"text\": \"Dennis Wolf is known for his small waist.\",\n\"source_span\": \"Wolf is known for his small waist\",\n\"entities_resolved\": true,\n\"logical_relation\": \"CONJUNCTION\",\n\"unresolved_reference\": false,\n\"context_anchor\": \"Dennis Wolf (Career section)\"\n},\n{\n\"id\": \"sc2\",\n\"text\": \"Dennis Wolf is known for his big outer quad sweep.\",\n\"source_span\": \"big outer quad sweep\",\n\"entities_resolved\": true,\n\"logical_relation\": \"CONJUNCTION\",\n\"unresolved_reference\": false,\n\"context_anchor\": \"Dennis Wolf (Career section)\"\n}\n]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 330,
+      "completion_tokens": 2693,
+      "total_tokens": 3023,
+      "cost": 0.001644132,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 144,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001644132,
+        "upstream_inference_prompt_cost": 2.8332e-05,
+        "upstream_inference_completions_cost": 0.0016158
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2530,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795535401-ZaOMUGz67evN328oiCIy",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.173,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

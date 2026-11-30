@@ -1,0 +1,100 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02780"
+  },
+  "cache_key_hash": "0ccf24b5ba0dfc7d55b5d08def59c20a7a2bb465e88b339aa26fee79d2d67b99",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "Date/teams: Arsenal hosted Manchester United on 1 February 1958",
+          "evidence_ids": [
+            5
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "It was his final match in England",
+          "evidence_ids": [],
+          "status": "not_supported"
+        },
+        {
+          "component": "He scored the opening goal",
+          "evidence_ids": [
+            12
+          ],
+          "status": "not_supported"
+        },
+        {
+          "component": "United defeated Arsenal 5–4",
+          "evidence_ids": [],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        5,
+        12
+      ],
+      "label": "partially_supported",
+      "rationale": "[5] confirms Arsenal hosted Manchester United on 1 February 1958, but no evidence shows this was his final match, his opening goal, or a 5–4 United win."
+    },
+    "raw": "{\n  \"audit\": [\n    {\n      \"component\": \"Date/teams: Arsenal hosted Manchester United on 1 February 1958\",\n      \"evidence_ids\": [5],\n      \"status\": \"supported\"\n    },\n    {\n      \"component\": \"It was his final match in England\",\n      \"evidence_ids\": [],\n      \"status\": \"not_supported\"\n    },\n    {\n      \"component\": \"He scored the opening goal\",\n      \"evidence_ids\": [12],\n      \"status\": \"not_supported\"\n    },\n    {\n      \"component\": \"United defeated Arsenal 5–4\",\n      \"evidence_ids\": [],\n      \"status\": \"not_supported\"\n    }\n  ],\n  \"evidence_ids\": [5, 12],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"[5] confirms Arsenal hosted Manchester United on 1 February 1958, but no evidence shows this was his final match, his opening goal, or a 5–4 United win.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 644,
+      "completion_tokens": 7068,
+      "total_tokens": 7712,
+      "cost": 0.004023504,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004023504,
+        "upstream_inference_prompt_cost": 1.5948e-05,
+        "upstream_inference_completions_cost": 0.004007556
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6853,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795538051-9rBWgTeU9HP4w5U6huJl",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 26.875,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    5,
+    12,
+    125,
+    147,
+    146
+  ]
+}

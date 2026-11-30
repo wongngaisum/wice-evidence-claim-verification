@@ -1,0 +1,185 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev00520"
+  },
+  "cache_key_hash": "c40c0ea3956700f055cf4513273ed3bffdd47e071298e7469183341cb4bf1e17",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        16
+      ],
+      "rationale": "The child assessments indicate that the reassignment of Lagacé to the Chicago Wolves (supported by evidence [16]) and Fleury's return from the injured reserve (supported by evidence [16]) are both established. However, the temporal claim that the reassignment occurred on December 10 is not supported (evidence [16] does not mention this date), and the causal/temporal relation that the reassignment followed Fleury's return is only partially supported (evidence [16] confirms Fleury's return but does not mention any reassignment or its timing). Thus, the parent claim is partially supported by the provided evidence.",
+      "audit": [
+        {
+          "component": "Lagacé was reassigned to the Chicago Wolves",
+          "status": "supported",
+          "evidence_ids": [
+            16
+          ]
+        },
+        {
+          "component": "The reassignment occurred on December 10",
+          "status": "not_supported",
+          "evidence_ids": [
+            16
+          ]
+        },
+        {
+          "component": "Marc-André Fleury returned from the injured reserve",
+          "status": "supported",
+          "evidence_ids": [
+            16
+          ]
+        },
+        {
+          "component": "The reassignment followed Marc-André Fleury's return from the injured reserve",
+          "status": "partially_supported",
+          "evidence_ids": [
+            16
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [16], \"rationale\": \"The child assessments indicate that the reassignment of Lagacé to the Chicago Wolves (supported by evidence [16]) and Fleury's return from the injured reserve (supported by evidence [16]) are both established. However, the temporal claim that the reassignment occurred on December 10 is not supported (evidence [16] does not mention this date), and the causal/temporal relation that the reassignment followed Fleury's return is only partially supported (evidence [16] confirms Fleury's return but does not mention any reassignment or its timing). Thus, the parent claim is partially supported by the provided evidence.\", \"audit\": [{\"component\": \"Lagacé was reassigned to the Chicago Wolves\", \"status\": \"supported\", \"evidence_ids\": [16]}, {\"component\": \"The reassignment occurred on December 10\", \"status\": \"not_supported\", \"evidence_ids\": [16]}, {\"component\": \"Marc-André Fleury returned from the injured reserve\", \"status\": \"supported\", \"evidence_ids\": [16]}, {\"component\": \"The reassignment followed Marc-André Fleury's return from the injured reserve\", \"status\": \"partially_supported\", \"evidence_ids\": [16]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 503,
+      "completion_tokens": 287,
+      "total_tokens": 790,
+      "cost": 0.00022551,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00022551,
+        "upstream_inference_prompt_cost": 5.331e-05,
+        "upstream_inference_completions_cost": 0.0001722
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738088-WbPaY1fZoJ88csn5C26A",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.128,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            16
+          ],
+          "rationale": "The child assessments indicate that the reassignment of Lagacé to the Chicago Wolves (supported by evidence [16]) and Fleury's return from the injured reserve (supported by evidence [16]) are both established. However, the temporal claim that the reassignment occurred on December 10 is not supported (evidence [16] does not mention this date), and the causal/temporal relation that the reassignment followed Fleury's return is only partially supported (evidence [16] confirms Fleury's return but does not mention any reassignment or its timing). Thus, the parent claim is partially supported by the provided evidence.",
+          "audit": [
+            {
+              "component": "Lagacé was reassigned to the Chicago Wolves",
+              "status": "supported",
+              "evidence_ids": [
+                16
+              ]
+            },
+            {
+              "component": "The reassignment occurred on December 10",
+              "status": "not_supported",
+              "evidence_ids": [
+                16
+              ]
+            },
+            {
+              "component": "Marc-André Fleury returned from the injured reserve",
+              "status": "supported",
+              "evidence_ids": [
+                16
+              ]
+            },
+            {
+              "component": "The reassignment followed Marc-André Fleury's return from the injured reserve",
+              "status": "partially_supported",
+              "evidence_ids": [
+                16
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [16], \"rationale\": \"The child assessments indicate that the reassignment of Lagacé to the Chicago Wolves (supported by evidence [16]) and Fleury's return from the injured reserve (supported by evidence [16]) are both established. However, the temporal claim that the reassignment occurred on December 10 is not supported (evidence [16] does not mention this date), and the causal/temporal relation that the reassignment followed Fleury's return is only partially supported (evidence [16] confirms Fleury's return but does not mention any reassignment or its timing). Thus, the parent claim is partially supported by the provided evidence.\", \"audit\": [{\"component\": \"Lagacé was reassigned to the Chicago Wolves\", \"status\": \"supported\", \"evidence_ids\": [16]}, {\"component\": \"The reassignment occurred on December 10\", \"status\": \"not_supported\", \"evidence_ids\": [16]}, {\"component\": \"Marc-André Fleury returned from the injured reserve\", \"status\": \"supported\", \"evidence_ids\": [16]}, {\"component\": \"The reassignment followed Marc-André Fleury's return from the injured reserve\", \"status\": \"partially_supported\", \"evidence_ids\": [16]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 503,
+          "completion_tokens": 287,
+          "total_tokens": 790,
+          "cost": 0.00022551,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00022551,
+            "upstream_inference_prompt_cost": 5.331e-05,
+            "upstream_inference_completions_cost": 0.0001722
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738088-WbPaY1fZoJ88csn5C26A",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.128,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    16
+  ]
+}

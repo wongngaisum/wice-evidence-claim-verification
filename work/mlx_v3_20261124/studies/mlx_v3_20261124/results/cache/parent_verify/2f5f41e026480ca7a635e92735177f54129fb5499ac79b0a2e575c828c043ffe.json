@@ -1,0 +1,127 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04446"
+  },
+  "cache_key_hash": "2f5f41e026480ca7a635e92735177f54129fb5499ac79b0a2e575c828c043ffe",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        6
+      ],
+      "rationale": "Evidence [6] establishes that MyHeritage launched a DNA testing service, but it does not establish the 2016 launch date or that users collect samples via cheek swabs. Thus only part of the parent claim is supported by the shown evidence."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[6],\"rationale\":\"Evidence [6] establishes that MyHeritage launched a DNA testing service, but it does not establish the 2016 launch date or that users collect samples via cheek swabs. Thus only part of the parent claim is supported by the shown evidence.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 473,
+      "completion_tokens": 551,
+      "total_tokens": 1024,
+      "cost": 0.000354999,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000354999,
+        "upstream_inference_prompt_cost": 2.4399e-05,
+        "upstream_inference_completions_cost": 0.0003306
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 482,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795733533-Ty5Fdxy7NO9QJfaIgTAQ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.702,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            6
+          ],
+          "rationale": "Evidence [6] establishes that MyHeritage launched a DNA testing service, but it does not establish the 2016 launch date or that users collect samples via cheek swabs. Thus only part of the parent claim is supported by the shown evidence."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[6],\"rationale\":\"Evidence [6] establishes that MyHeritage launched a DNA testing service, but it does not establish the 2016 launch date or that users collect samples via cheek swabs. Thus only part of the parent claim is supported by the shown evidence.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 473,
+          "completion_tokens": 551,
+          "total_tokens": 1024,
+          "cost": 0.000354999,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000354999,
+            "upstream_inference_prompt_cost": 2.4399e-05,
+            "upstream_inference_completions_cost": 0.0003306
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 482,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795733533-Ty5Fdxy7NO9QJfaIgTAQ",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.702,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    0,
+    3,
+    6
+  ]
+}

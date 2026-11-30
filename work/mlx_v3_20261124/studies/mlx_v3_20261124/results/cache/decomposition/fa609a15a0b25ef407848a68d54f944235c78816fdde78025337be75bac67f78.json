@@ -1,0 +1,116 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04032"
+  },
+  "cache_key_hash": "fa609a15a0b25ef407848a68d54f944235c78816fdde78025337be75bac67f78",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Niko Giantsopoulos",
+        "entities_resolved": true,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Giantsopoulos returned to Canada",
+        "text": "Niko Giantsopoulos returned to Canada.",
+        "unresolved_reference": false
+      },
+      {
+        "context_anchor": "Niko Giantsopoulos",
+        "entities_resolved": true,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "signed with Cavalry FC of the Canadian Premier League on January 23, 2019",
+        "text": "Niko Giantsopoulos signed with Cavalry FC on January 23, 2019.",
+        "unresolved_reference": false
+      },
+      {
+        "context_anchor": "Cavalry FC",
+        "entities_resolved": true,
+        "id": "sc3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Cavalry FC of the Canadian Premier League",
+        "text": "Cavalry FC is a club in the Canadian Premier League.",
+        "unresolved_reference": false
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Niko Giantsopoulos",
+          "entities_resolved": true,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Giantsopoulos returned to Canada",
+          "text": "Niko Giantsopoulos returned to Canada.",
+          "unresolved_reference": false
+        },
+        {
+          "context_anchor": "Niko Giantsopoulos",
+          "entities_resolved": true,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "signed with Cavalry FC of the Canadian Premier League on January 23, 2019",
+          "text": "Niko Giantsopoulos signed with Cavalry FC on January 23, 2019.",
+          "unresolved_reference": false
+        },
+        {
+          "context_anchor": "Cavalry FC",
+          "entities_resolved": true,
+          "id": "sc3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Cavalry FC of the Canadian Premier League",
+          "text": "Cavalry FC is a club in the Canadian Premier League.",
+          "unresolved_reference": false
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Niko Giantsopoulos\",\n      \"entities_resolved\": true,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"Giantsopoulos returned to Canada\",\n      \"text\": \"Niko Giantsopoulos returned to Canada.\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"context_anchor\": \"Niko Giantsopoulos\",\n      \"entities_resolved\": true,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"signed with Cavalry FC of the Canadian Premier League on January 23, 2019\",\n      \"text\": \"Niko Giantsopoulos signed with Cavalry FC on January 23, 2019.\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"context_anchor\": \"Cavalry FC\",\n      \"entities_resolved\": true,\n      \"id\": \"sc3\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"Cavalry FC of the Canadian Premier League\",\n      \"text\": \"Cavalry FC is a club in the Canadian Premier League.\",\n      \"unresolved_reference\": false\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 146,
+      "completion_tokens": 2643,
+      "total_tokens": 2789,
+      "cost": 0.001506027,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001506027,
+        "upstream_inference_prompt_cost": 7.446e-06,
+        "upstream_inference_completions_cost": 0.001498581
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2349,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795662097-cqQPh1tkGK86LJ5KfCXV",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.947,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

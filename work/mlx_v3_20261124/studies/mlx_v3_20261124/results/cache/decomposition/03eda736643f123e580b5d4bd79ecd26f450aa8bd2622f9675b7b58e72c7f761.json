@@ -1,0 +1,105 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train38461"
+  },
+  "cache_key_hash": "03eda736643f123e580b5d4bd79ecd26f450aa8bd2622f9675b7b58e72c7f761",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "Koplewicz left NYU in 2009.",
+        "source_span": "leaving NYU in 2009",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "c2",
+        "text": "Koplewicz started the Child Mind Institute.",
+        "source_span": "Koplewicz started the Child Mind Institute",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "c3",
+        "text": "Koplewicz started the Child Mind Institute after leaving NYU in 2009.",
+        "source_span": "After leaving NYU in 2009 Koplewicz started the Child Mind Institute",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "Koplewicz left NYU in 2009.",
+          "source_span": "leaving NYU in 2009",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "c2",
+          "text": "Koplewicz started the Child Mind Institute.",
+          "source_span": "Koplewicz started the Child Mind Institute",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "c3",
+          "text": "Koplewicz started the Child Mind Institute after leaving NYU in 2009.",
+          "source_span": "After leaving NYU in 2009 Koplewicz started the Child Mind Institute",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"c1\",\n      \"text\": \"Koplewicz left NYU in 2009.\",\n      \"source_span\": \"leaving NYU in 2009\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"c2\",\n      \"text\": \"Koplewicz started the Child Mind Institute.\",\n      \"source_span\": \"Koplewicz started the Child Mind Institute\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"c3\",\n      \"text\": \"Koplewicz started the Child Mind Institute after leaving NYU in 2009.\",\n      \"source_span\": \"After leaving NYU in 2009 Koplewicz started the Child Mind Institute\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"TEMPORAL\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 302,
+      "completion_tokens": 3495,
+      "total_tokens": 3797,
+      "cost": 0.0042846,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0042846,
+        "upstream_inference_prompt_cost": 9.06e-05,
+        "upstream_inference_completions_cost": 0.004194
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3274,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795859515-aGsibpQz50b4HkbjNdeJ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.977,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

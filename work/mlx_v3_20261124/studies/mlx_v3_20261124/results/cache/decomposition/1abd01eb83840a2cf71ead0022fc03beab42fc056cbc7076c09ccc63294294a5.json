@@ -1,0 +1,113 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01275"
+  },
+  "cache_key_hash": "1abd01eb83840a2cf71ead0022fc03beab42fc056cbc7076c09ccc63294294a5",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "sc1",
+        "text": "Lisa Bender gave birth to her second daughter.",
+        "source_span": "Bender gave birth to her second daughter",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false
+      },
+      {
+        "id": "sc2",
+        "text": "The birth of Lisa Bender's second daughter occurred in October 2013.",
+        "source_span": "in October 2013",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": false
+      },
+      {
+        "id": "sc3",
+        "text": "The birth of Lisa Bender's second daughter occurred three weeks before [election day].",
+        "source_span": "Three weeks before election day",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": true,
+        "context_anchor": "ELECTION_DAY_UNRESOLVED"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "sc1",
+          "text": "Lisa Bender gave birth to her second daughter.",
+          "source_span": "Bender gave birth to her second daughter",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false
+        },
+        {
+          "id": "sc2",
+          "text": "The birth of Lisa Bender's second daughter occurred in October 2013.",
+          "source_span": "in October 2013",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": false
+        },
+        {
+          "id": "sc3",
+          "text": "The birth of Lisa Bender's second daughter occurred three weeks before [election day].",
+          "source_span": "Three weeks before election day",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": true,
+          "context_anchor": "ELECTION_DAY_UNRESOLVED"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"sc1\",\n      \"text\": \"Lisa Bender gave birth to her second daughter.\",\n      \"source_span\": \"Bender gave birth to her second daughter\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"id\": \"sc2\",\n      \"text\": \"The birth of Lisa Bender's second daughter occurred in October 2013.\",\n      \"source_span\": \"in October 2013\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"TEMPORAL\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"id\": \"sc3\",\n      \"text\": \"The birth of Lisa Bender's second daughter occurred three weeks before [election day].\",\n      \"source_span\": \"Three weeks before election day\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"TEMPORAL\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"ELECTION_DAY_UNRESOLVED\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 211,
+      "completion_tokens": 7689,
+      "total_tokens": 7900,
+      "cost": 0.004635133,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004635133,
+        "upstream_inference_prompt_cost": 2.1733e-05,
+        "upstream_inference_completions_cost": 0.0046134
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7426,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795617357-alWvq0hNg5vCXSwZ7eqo",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 39.803,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

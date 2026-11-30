@@ -1,0 +1,77 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02260"
+  },
+  "cache_key_hash": "a498d54f347b34e76065bcd3607a5be0d602234ffa381a4abe3e1c155ae24f9c",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        0,
+        2,
+        13,
+        33,
+        47
+      ],
+      "rationale": "Evidence establishes Fox's Medal of Honor connection and his actions on 26 December 1944 near Sommocolonia, Italy, but does not establish the 1997 award year or that the Medal of Honor is the nation's highest military decoration for valor."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [0, 2, 13, 33, 47] \n  , \"rationale\": \"Evidence establishes Fox's Medal of Honor connection and his actions on 26 December 1944 near Sommocolonia, Italy, but does not establish the 1997 award year or that the Medal of Honor is the nation's highest military decoration for valor.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 402,
+      "completion_tokens": 1100,
+      "total_tokens": 1502,
+      "cost": 0.0008504,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0008504,
+        "upstream_inference_prompt_cost": 8.04e-05,
+        "upstream_inference_completions_cost": 0.00077
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1008,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795525372-009h8iTgehrwHSr5xf6t",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.843,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    13,
+    47,
+    2,
+    33,
+    0
+  ]
+}

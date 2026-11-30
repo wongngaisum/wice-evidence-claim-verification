@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_vote_qwen_mistral_openrouter_dev349",
+    "condition": "J5_child_vote_qwen_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01841"
+  },
+  "cache_key_hash": "5e04ed0b393f94220bf5df02e073284149a00289204dca9b5591b964e1dce915",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The sole subclaim preserves the full parent claim. The child assessments consistently indicate that the shown evidence supports UK galleries and museums celebrating art at the Royal Academy, but it does not establish the causal component that 'this became an impetus' for those celebrations. Because some but not all factual content is supported, the parent claim is partially_supported. No integer evidence IDs were provided in the input."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The sole subclaim preserves the full parent claim. The child assessments consistently indicate that the shown evidence supports UK galleries and museums celebrating art at the Royal Academy, but it does not establish the causal component that 'this became an impetus' for those celebrations. Because some but not all factual content is supported, the parent claim is partially_supported. No integer evidence IDs were provided in the input.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 402,
+      "completion_tokens": 629,
+      "total_tokens": 1031,
+      "cost": 0.000394486,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000394486,
+        "upstream_inference_prompt_cost": 1.7086e-05,
+        "upstream_inference_completions_cost": 0.0003774
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 525,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795740299-WhhhBWviZfZAt8Qc7X5I",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.032,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The sole subclaim preserves the full parent claim. The child assessments consistently indicate that the shown evidence supports UK galleries and museums celebrating art at the Royal Academy, but it does not establish the causal component that 'this became an impetus' for those celebrations. Because some but not all factual content is supported, the parent claim is partially_supported. No integer evidence IDs were provided in the input."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The sole subclaim preserves the full parent claim. The child assessments consistently indicate that the shown evidence supports UK galleries and museums celebrating art at the Royal Academy, but it does not establish the causal component that 'this became an impetus' for those celebrations. Because some but not all factual content is supported, the parent claim is partially_supported. No integer evidence IDs were provided in the input.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 402,
+          "completion_tokens": 629,
+          "total_tokens": 1031,
+          "cost": 0.000394486,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000394486,
+            "upstream_inference_prompt_cost": 1.7086e-05,
+            "upstream_inference_completions_cost": 0.0003774
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 525,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795740299-WhhhBWviZfZAt8Qc7X5I",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 4.032,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

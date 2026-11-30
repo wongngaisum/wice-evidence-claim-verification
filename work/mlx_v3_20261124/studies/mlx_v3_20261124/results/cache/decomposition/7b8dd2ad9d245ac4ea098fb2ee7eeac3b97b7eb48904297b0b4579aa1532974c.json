@@ -1,0 +1,118 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02191"
+  },
+  "cache_key_hash": "7b8dd2ad9d245ac4ea098fb2ee7eeac3b97b7eb48904297b0b4579aa1532974c",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Alice in Chains toured the United States and Canada in late 2010 on the Blackdiamondskye tour.",
+        "source_span": "Alice in Chains toured the United States and Canada in late 2010 on the Blackdiamondskye tour",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "Alice in Chains toured along with Mastodon and Deftones.",
+        "source_span": "Along with Mastodon and Deftones, Alice in Chains toured",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "The Blackdiamondskye tour was an amalgam of the three bands' latest album titles.",
+        "source_span": "the Blackdiamondskye tour, an amalgam of the three bands' latest album titles",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "4",
+        "text": "The three bands' latest album titles were \"Black Gives Way to Blue\", \"Diamond Eyes\", and \"Crack the Skye\".",
+        "source_span": "the three bands' latest album titles (\"Black Gives Way to Blue\", \"Diamond Eyes\", and \"Crack the Skye\")",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Alice in Chains toured the United States and Canada in late 2010 on the Blackdiamondskye tour.",
+          "source_span": "Alice in Chains toured the United States and Canada in late 2010 on the Blackdiamondskye tour",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "Alice in Chains toured along with Mastodon and Deftones.",
+          "source_span": "Along with Mastodon and Deftones, Alice in Chains toured",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "The Blackdiamondskye tour was an amalgam of the three bands' latest album titles.",
+          "source_span": "the Blackdiamondskye tour, an amalgam of the three bands' latest album titles",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "4",
+          "text": "The three bands' latest album titles were \"Black Gives Way to Blue\", \"Diamond Eyes\", and \"Crack the Skye\".",
+          "source_span": "the three bands' latest album titles (\"Black Gives Way to Blue\", \"Diamond Eyes\", and \"Crack the Skye\")",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\"subclaims\":[{\"id\": \"1\", \"text\": \"Alice in Chains toured the United States and Canada in late 2010 on the Blackdiamondskye tour.\", \"source_span\": \"Alice in Chains toured the United States and Canada in late 2010 on the Blackdiamondskye tour\" , \"entities_resolved\": false, \"logical_relation\": \"CONJUNCTION\"}, {\"id\": \"2\", \"text\": \"Alice in Chains toured along with Mastodon and Deftones.\", \"source_span\": \"Along with Mastodon and Deftones, Alice in Chains toured\" , \"entities_resolved\": false, \"logical_relation\": \"CONJUNCTION\"}, {\"id\": \"3\", \"text\": \"The Blackdiamondskye tour was an amalgam of the three bands' latest album titles.\", \"source_span\": \"the Blackdiamondskye tour, an amalgam of the three bands' latest album titles\" , \"entities_resolved\": false, \"logical_relation\": \"CONJUNCTION\"}, {\"id\": \"4\", \"text\": \"The three bands' latest album titles were \\\"Black Gives Way to Blue\\\", \\\"Diamond Eyes\\\", and \\\"Crack the Skye\\\".\", \"source_span\": \"the three bands' latest album titles (\\\"Black Gives Way to Blue\\\", \\\"Diamond Eyes\\\", and \\\"Crack the Skye\\\")\" , \"entities_resolved\": false, \"logical_relation\": \"CONJUNCTION\"}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 152,
+      "completion_tokens": 11705,
+      "total_tokens": 11857,
+      "cost": 0.00775494,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00775494,
+        "upstream_inference_prompt_cost": 2.964e-05,
+        "upstream_inference_completions_cost": 0.0077253
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 11373,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795588519-oHrbYrZ1MpT9F0FCGKST",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 52.486,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

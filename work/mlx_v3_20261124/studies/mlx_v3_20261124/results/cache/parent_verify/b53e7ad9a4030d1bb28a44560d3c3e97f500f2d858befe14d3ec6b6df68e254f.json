@@ -1,0 +1,89 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01859"
+  },
+  "cache_key_hash": "b53e7ad9a4030d1bb28a44560d3c3e97f500f2d858befe14d3ec6b6df68e254f",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        59,
+        54
+      ],
+      "rationale": "Evidence [54] identifies Sir William Dixson as a collector of Australiana, and [59] describes his offers/bequest of pictures and Australiana collections to the library, supporting the later donation/bequest element. However, no shown evidence establishes that anyone employed William Dixson as an engineer in the late 1890s.",
+      "audit": [
+        {
+          "component": "William Dixson was employed as an engineer in the late 1890s",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "William Dixson later made a major donation/bequest of Australiana to the State Library of New South Wales",
+          "status": "supported",
+          "evidence_ids": [
+            59,
+            54
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[59,54],\"rationale\":\"Evidence [54] identifies Sir William Dixson as a collector of Australiana, and [59] describes his offers/bequest of pictures and Australiana collections to the library, supporting the later donation/bequest element. However, no shown evidence establishes that anyone employed William Dixson as an engineer in the late 1890s.\",\"audit\":[{\"component\":\"William Dixson was employed as an engineer in the late 1890s\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"William Dixson later made a major donation/bequest of Australiana to the State Library of New South Wales\",\"status\":\"supported\",\"evidence_ids\":[59,54]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1038,
+      "completion_tokens": 693,
+      "total_tokens": 1731,
+      "cost": 0.00099324,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00099324,
+        "upstream_inference_prompt_cost": 0.00016164,
+        "upstream_inference_completions_cost": 0.0008316
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 533,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Venice",
+    "endpoint_id": "gen-1795528704-q5qV674ogWjAbGB6MBmk",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.22,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    59,
+    32,
+    61,
+    54,
+    45
+  ]
+}

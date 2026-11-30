@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_coverage_openrouter_dev349",
+    "condition": "J5_prompt_coverage",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04385"
+  },
+  "cache_key_hash": "82f28b42848f6e36a2ffd7ffddaf1cb16a5538e4034b7fe933bd23cbab694a2b",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        30
+      ],
+      "rationale": "The parent claim combines two factual components: a Canadian nickel is primarily made of steel, and it costs less than face value to produce as of 2013. The material-composition component is not supported by the cited evidence. The cost component is supported by [30], but the 2013 date is not established. Therefore, only part of the parent claim is supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [30],\n  \"rationale\": \"The parent claim combines two factual components: a Canadian nickel is primarily made of steel, and it costs less than face value to produce as of 2013. The material-composition component is not supported by the cited evidence. The cost component is supported by [30], but the 2013 date is not established. Therefore, only part of the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 419,
+      "completion_tokens": 1853,
+      "total_tokens": 2272,
+      "cost": 0.0013809,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0013809,
+        "upstream_inference_prompt_cost": 8.38e-05,
+        "upstream_inference_completions_cost": 0.0012971
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1750,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795738412-nhjgySTTlZ4NcBuQMRxz",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.509,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            30
+          ],
+          "rationale": "The parent claim combines two factual components: a Canadian nickel is primarily made of steel, and it costs less than face value to produce as of 2013. The material-composition component is not supported by the cited evidence. The cost component is supported by [30], but the 2013 date is not established. Therefore, only part of the parent claim is supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [30],\n  \"rationale\": \"The parent claim combines two factual components: a Canadian nickel is primarily made of steel, and it costs less than face value to produce as of 2013. The material-composition component is not supported by the cited evidence. The cost component is supported by [30], but the 2013 date is not established. Therefore, only part of the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 419,
+          "completion_tokens": 1853,
+          "total_tokens": 2272,
+          "cost": 0.0013809,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0013809,
+            "upstream_inference_prompt_cost": 8.38e-05,
+            "upstream_inference_completions_cost": 0.0012971
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1750,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Ionstream",
+        "endpoint_id": "gen-1795738412-nhjgySTTlZ4NcBuQMRxz",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 10.509,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    30
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_coverage_openrouter_dev349",
+    "condition": "J5_prompt_coverage",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02252"
+  },
+  "cache_key_hash": "2f2deb32c64565a72a2d2a5b448da3912e2b7f3e14797309ebd84d6bcb52c94e",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        22
+      ],
+      "rationale": "Parent components map to the children as follows: Child 0 covers the 'expedition found several new strains of extremophile microorganisms in the lake's waters' component and is not_supported by the shown evidence. Child 1 covers the 'including a chemolithotroph' component and is partially_supported: [22] confirms one chemolithotroph from Lake Untersee but not several new strains. Child 2 covers 'metabolises hydrogen' and is supported: [22] states the microbe eats hydrogen. No parent factual component is left uncovered. Because [22] supports the chemolithotroph/hydrogen part but the shown evidence does not establish several new lake strains, the parent claim is only partially_supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [22],\n  \"rationale\": \"Parent components map to the children as follows: Child 0 covers the 'expedition found several new strains of extremophile microorganisms in the lake's waters' component and is not_supported by the shown evidence. Child 1 covers the 'including a chemolithotroph' component and is partially_supported: [22] confirms one chemolithotroph from Lake Untersee but not several new strains. Child 2 covers 'metabolises hydrogen' and is supported: [22] states the microbe eats hydrogen. No parent factual component is left uncovered. Because [22] supports the chemolithotroph/hydrogen part but the shown evidence does not establish several new lake strains, the parent claim is only partially_supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 485,
+      "completion_tokens": 2399,
+      "total_tokens": 2884,
+      "cost": 0.001452875,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 384,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001452875,
+        "upstream_inference_prompt_cost": 1.3475e-05,
+        "upstream_inference_completions_cost": 0.0014394
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2224,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795738241-YfgD28sdiCpDbP6obMaY",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.512,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            22
+          ],
+          "rationale": "Parent components map to the children as follows: Child 0 covers the 'expedition found several new strains of extremophile microorganisms in the lake's waters' component and is not_supported by the shown evidence. Child 1 covers the 'including a chemolithotroph' component and is partially_supported: [22] confirms one chemolithotroph from Lake Untersee but not several new strains. Child 2 covers 'metabolises hydrogen' and is supported: [22] states the microbe eats hydrogen. No parent factual component is left uncovered. Because [22] supports the chemolithotroph/hydrogen part but the shown evidence does not establish several new lake strains, the parent claim is only partially_supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [22],\n  \"rationale\": \"Parent components map to the children as follows: Child 0 covers the 'expedition found several new strains of extremophile microorganisms in the lake's waters' component and is not_supported by the shown evidence. Child 1 covers the 'including a chemolithotroph' component and is partially_supported: [22] confirms one chemolithotroph from Lake Untersee but not several new strains. Child 2 covers 'metabolises hydrogen' and is supported: [22] states the microbe eats hydrogen. No parent factual component is left uncovered. Because [22] supports the chemolithotroph/hydrogen part but the shown evidence does not establish several new lake strains, the parent claim is only partially_supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 485,
+          "completion_tokens": 2399,
+          "total_tokens": 2884,
+          "cost": 0.001452875,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 384,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001452875,
+            "upstream_inference_prompt_cost": 1.3475e-05,
+            "upstream_inference_completions_cost": 0.0014394
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2224,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795738241-YfgD28sdiCpDbP6obMaY",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 14.512,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    14,
+    22,
+    58
+  ]
+}

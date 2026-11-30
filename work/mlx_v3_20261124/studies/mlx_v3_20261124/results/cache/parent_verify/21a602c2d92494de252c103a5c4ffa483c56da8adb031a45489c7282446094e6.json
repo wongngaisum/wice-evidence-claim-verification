@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_parent_top5_openrouter_dev349",
+    "condition": "J3_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00704"
+  },
+  "cache_key_hash": "21a602c2d92494de252c103a5c4ffa483c56da8adb031a45489c7282446094e6",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        7,
+        23,
+        24
+      ],
+      "rationale": "Evidence 23 describes a halftime medley of shortened songs, and evidence 24 links Runaway Baby with a reference to The Isley Brothers' \"Shout\" and James Brown-derived choreography. Evidence 7 refers to a Super Bowl halftime show but does not specify Super Bowl XLVIII. Thus the shown evidence supports much of the claim but not the specific XLVIII attribution."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[7,23,24],\"rationale\":\"Evidence 23 describes a halftime medley of shortened songs, and evidence 24 links Runaway Baby with a reference to The Isley Brothers' \\\"Shout\\\" and James Brown-derived choreography. Evidence 7 refers to a Super Bowl halftime show but does not specify Super Bowl XLVIII. Thus the shown evidence supports much of the claim but not the specific XLVIII attribution.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 863,
+      "completion_tokens": 1231,
+      "total_tokens": 2094,
+      "cost": 0.000958365,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 227,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000958365,
+        "upstream_inference_prompt_cost": 3.5115e-05,
+        "upstream_inference_completions_cost": 0.00092325
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1131,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "OpenInference",
+    "endpoint_id": "gen-1795733975-TSz7W7irFZRPhPQSVhIz",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.131,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            7,
+            23,
+            24
+          ],
+          "rationale": "Evidence 23 describes a halftime medley of shortened songs, and evidence 24 links Runaway Baby with a reference to The Isley Brothers' \"Shout\" and James Brown-derived choreography. Evidence 7 refers to a Super Bowl halftime show but does not specify Super Bowl XLVIII. Thus the shown evidence supports much of the claim but not the specific XLVIII attribution."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[7,23,24],\"rationale\":\"Evidence 23 describes a halftime medley of shortened songs, and evidence 24 links Runaway Baby with a reference to The Isley Brothers' \\\"Shout\\\" and James Brown-derived choreography. Evidence 7 refers to a Super Bowl halftime show but does not specify Super Bowl XLVIII. Thus the shown evidence supports much of the claim but not the specific XLVIII attribution.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 863,
+          "completion_tokens": 1231,
+          "total_tokens": 2094,
+          "cost": 0.000958365,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 227,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000958365,
+            "upstream_inference_prompt_cost": 3.5115e-05,
+            "upstream_inference_completions_cost": 0.00092325
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1131,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "OpenInference",
+        "endpoint_id": "gen-1795733975-TSz7W7irFZRPhPQSVhIz",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 9.131,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    7,
+    23,
+    24,
+    3,
+    0
+  ]
+}

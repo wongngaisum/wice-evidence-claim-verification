@@ -1,0 +1,142 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J6_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00292"
+  },
+  "cache_key_hash": "f8fe3276eb9c2bce5ee8421ea0e9d636da0adc7183b9fa1461253f600617ac79",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        27,
+        28,
+        30
+      ],
+      "rationale": "Evidence [27] and [30] support that Le Fondre signed/put pen to paper on a permanent Bolton Wanderers deal for the next two seasons, and [28] gives the date 6 June 2017. However, [30] also states the deal was subject to a medical, and no supplied evidence mentions an option of an extension. Thus only part of the parent claim is established."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [27, 28, 30],\n  \"rationale\": \"Evidence [27] and [30] support that Le Fondre signed/put pen to paper on a permanent Bolton Wanderers deal for the next two seasons, and [28] gives the date 6 June 2017. However, [30] also states the deal was subject to a medical, and no supplied evidence mentions an option of an extension. Thus only part of the parent claim is established.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 855,
+      "completion_tokens": 3030,
+      "total_tokens": 3885,
+      "cost": 0.001906065,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001906065,
+        "upstream_inference_prompt_cost": 8.8065e-05,
+        "upstream_inference_completions_cost": 0.001818
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2914,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795740896-dBjEnzG3NjerAlxYMTEs",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 19.065,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            27,
+            28,
+            30
+          ],
+          "rationale": "Evidence [27] and [30] support that Le Fondre signed/put pen to paper on a permanent Bolton Wanderers deal for the next two seasons, and [28] gives the date 6 June 2017. However, [30] also states the deal was subject to a medical, and no supplied evidence mentions an option of an extension. Thus only part of the parent claim is established."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [27, 28, 30],\n  \"rationale\": \"Evidence [27] and [30] support that Le Fondre signed/put pen to paper on a permanent Bolton Wanderers deal for the next two seasons, and [28] gives the date 6 June 2017. However, [30] also states the deal was subject to a medical, and no supplied evidence mentions an option of an extension. Thus only part of the parent claim is established.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 855,
+          "completion_tokens": 3030,
+          "total_tokens": 3885,
+          "cost": 0.001906065,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001906065,
+            "upstream_inference_prompt_cost": 8.8065e-05,
+            "upstream_inference_completions_cost": 0.001818
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2914,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795740896-dBjEnzG3NjerAlxYMTEs",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 19.065,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    27,
+    0,
+    80,
+    17,
+    30,
+    28,
+    52,
+    2,
+    38,
+    71,
+    33,
+    32,
+    13,
+    41
+  ]
+}

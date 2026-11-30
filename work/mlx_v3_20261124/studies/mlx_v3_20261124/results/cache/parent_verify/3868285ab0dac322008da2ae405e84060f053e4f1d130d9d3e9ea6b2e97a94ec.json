@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04292"
+  },
+  "cache_key_hash": "3868285ab0dac322008da2ae405e84060f053e4f1d130d9d3e9ea6b2e97a94ec",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "Tom Wolfe associated with The Right Stuff",
+          "evidence_ids": [
+            30
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "1979 date",
+          "evidence_ids": [
+            28
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "less sanitized version of their story",
+          "evidence_ids": [],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        30,
+        28
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence identifies Tom Wolfe's The Right Stuff and a 1979 date, but does not establish a less sanitized version of their story."
+    },
+    "raw": "{ \"audit\": [{\"component\": \"Tom Wolfe associated with The Right Stuff\", \"evidence_ids\": [30] , \"status\": \"supported\"}, {\"component\": \"1979 date\", \"evidence_ids\": [28], \"status\": \"supported\"}, {\"component\": \"less sanitized version of their story\", \"evidence_ids\": [], \"status\": \"not_supported\"}], \"evidence_ids\": [30, 28], \"label\": \"partially_supported\", \"rationale\": \"Evidence identifies Tom Wolfe's The Right Stuff and a 1979 date, but does not establish a less sanitized version of their story.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 640,
+      "completion_tokens": 795,
+      "total_tokens": 1435,
+      "cost": 0.000466509,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000466509,
+        "upstream_inference_prompt_cost": 1.5744e-05,
+        "upstream_inference_completions_cost": 0.000450765
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 661,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795539391-nq9yHHPSHklSoQWgf4gB",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.15,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    30,
+    51,
+    64,
+    80,
+    28
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04478"
+  },
+  "cache_key_hash": "05f0e84323afb8e0a0dd596c7a73d5a68b2d14d707c8c2048e37378ed7bb67cb",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Francis Church was a member of the choir at Bon Air Presbyterian Church (BAPC).",
+        "source_span": "Francis Church was a BAPC choir member",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "Francis Church was a cellist.",
+        "source_span": "and a cellist",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "Francis Church led the successful drive for purchase of the original pipe organ at the Huguenot Road location of Bon Air Presbyterian Church.",
+        "source_span": "and he led the successful drive for purchase of the original pipe organ at the Huguenot Road location of the church.",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Francis Church was a member of the choir at Bon Air Presbyterian Church (BAPC).",
+          "source_span": "Francis Church was a BAPC choir member",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "Francis Church was a cellist.",
+          "source_span": "and a cellist",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "Francis Church led the successful drive for purchase of the original pipe organ at the Huguenot Road location of Bon Air Presbyterian Church.",
+          "source_span": "and he led the successful drive for purchase of the original pipe organ at the Huguenot Road location of the church.",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"Francis Church was a member of the choir at Bon Air Presbyterian Church (BAPC).\"\n    ,\n      \"source_span\": \"Francis Church was a BAPC choir member\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"Francis Church was a cellist.\"\n    ,\n      \"source_span\": \"and a cellist\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"Francis Church led the successful drive for purchase of the original pipe organ at the Huguenot Road location of Bon Air Presbyterian Church.\"\n    ,\n      \"source_span\": \"and he led the successful drive for purchase of the original pipe organ at the Huguenot Road location of the church.\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 366,
+      "completion_tokens": 6135,
+      "total_tokens": 6501,
+      "cost": 0.00412047,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00412047,
+        "upstream_inference_prompt_cost": 7.137e-05,
+        "upstream_inference_completions_cost": 0.0040491
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5885,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795663740-Fc71PP4NRACTO4Uoejij",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 28.201,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

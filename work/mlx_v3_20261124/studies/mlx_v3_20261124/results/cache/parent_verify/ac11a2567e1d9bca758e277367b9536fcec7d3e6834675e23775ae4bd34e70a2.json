@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_qwen_openrouter_dev349",
+    "condition": "J5_judge_qwen",
+    "model": "qwen/qwen3.8-flash",
+    "parent_id": "dev02311"
+  },
+  "cache_key_hash": "ac11a2567e1d9bca758e277367b9536fcec7d3e6834675e23775ae4bd34e70a2",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        86,
+        89
+      ],
+      "rationale": "The decomposition preserves the separate men's and women's components and the 2019 temporal condition. Evidence 86 supports that both volleyball teams won the National Student Cup, and 89 supports the women's team's gold, but the shown evidence does not explicitly establish 2019 for the men's team, since 'this year' is not confirmed as 2019. Therefore, the parent claim is only partially supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [86, 89],\n  \"rationale\": \"The decomposition preserves the separate men's and women's components and the 2019 temporal condition. Evidence 86 supports that both volleyball teams won the National Student Cup, and 89 supports the women's team's gold, but the shown evidence does not explicitly establish 2019 for the men's team, since 'this year' is not confirmed as 2019. Therefore, the parent claim is only partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 435,
+      "completion_tokens": 1594,
+      "total_tokens": 2029,
+      "cost": 0.00081443,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00081443,
+        "upstream_inference_prompt_cost": 6.525e-05,
+        "upstream_inference_completions_cost": 0.00074918
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1464,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Alibaba",
+    "endpoint_id": "gen-1795737697-mEzDiU4zn5I5ItQHBdJy",
+    "model": "qwen/qwen3.8-flash",
+    "latency_s": 34.396,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            86,
+            89
+          ],
+          "rationale": "The decomposition preserves the separate men's and women's components and the 2019 temporal condition. Evidence 86 supports that both volleyball teams won the National Student Cup, and 89 supports the women's team's gold, but the shown evidence does not explicitly establish 2019 for the men's team, since 'this year' is not confirmed as 2019. Therefore, the parent claim is only partially supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [86, 89],\n  \"rationale\": \"The decomposition preserves the separate men's and women's components and the 2019 temporal condition. Evidence 86 supports that both volleyball teams won the National Student Cup, and 89 supports the women's team's gold, but the shown evidence does not explicitly establish 2019 for the men's team, since 'this year' is not confirmed as 2019. Therefore, the parent claim is only partially supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 435,
+          "completion_tokens": 1594,
+          "total_tokens": 2029,
+          "cost": 0.00081443,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00081443,
+            "upstream_inference_prompt_cost": 6.525e-05,
+            "upstream_inference_completions_cost": 0.00074918
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1464,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Alibaba",
+        "endpoint_id": "gen-1795737697-mEzDiU4zn5I5ItQHBdJy",
+        "model": "qwen/qwen3.8-flash",
+        "latency_s": 34.396,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    86,
+    89
+  ]
+}

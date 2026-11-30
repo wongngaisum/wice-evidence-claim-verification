@@ -1,0 +1,94 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train09897"
+  },
+  "cache_key_hash": "a9446e9f33e1572f8a7f23be4bc80bbd404ea657e1d80acb084230c0fdb384a3",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Carl Greenwood from the \"Daily Mirror\"",
+        "entities_resolved": false,
+        "id": "،1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Carl Greenwood from the \"Daily Mirror\"",
+        "text": "Carl Greenwood is from the \"Daily Mirror\"."
+      },
+      {
+        "context_anchor": "branded James a \"creepy solicitor\" and \"evil\" character",
+        "entities_resolved": false,
+        "id": "2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "branded James a \"creepy solicitor\" and \"evil\" character",
+        "text": "Carl Greenwood branded James a \"creepy solicitor\" and \"evil\" character."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Carl Greenwood from the \"Daily Mirror\"",
+          "entities_resolved": false,
+          "id": "،1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Carl Greenwood from the \"Daily Mirror\"",
+          "text": "Carl Greenwood is from the \"Daily Mirror\"."
+        },
+        {
+          "context_anchor": "branded James a \"creepy solicitor\" and \"evil\" character",
+          "entities_resolved": false,
+          "id": "2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "branded James a \"creepy solicitor\" and \"evil\" character",
+          "text": "Carl Greenwood branded James a \"creepy solicitor\" and \"evil\" character."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Carl Greenwood from the \\\"Daily Mirror\\\"\",\n      \"entities_resolved\": false,\n      \"id\":  \"،1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"Carl Greenwood from the \\\"Daily Mirror\\\"\",\n      \"text\": \"Carl Greenwood is from the \\\"Daily Mirror\\\".\"\n    },\n    {\n      \"context_anchor\": \"branded James a \\\"creepy solicitor\\\" and \\\"evil\\\" character\",\n      \"entities_resolved\": false,\n      \"id\": \"2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"branded James a \\\"creepy solicitor\\\" and \\\"evil\\\" character\",\n      \"text\": \"Carl Greenwood branded James a \\\"creepy solicitor\\\" and \\\"evil\\\" character.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 111,
+      "completion_tokens": 10945,
+      "total_tokens": 11056,
+      "cost": 0.006211476,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.006211476,
+        "upstream_inference_prompt_cost": 5.661e-06,
+        "upstream_inference_completions_cost": 0.006205815
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 10749,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795858402-HpzBGbFsl0CvniMIGKAA",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 34.763,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J4_openrouter_dev349",
+    "condition": "J4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03748"
+  },
+  "cache_key_hash": "013e0bb309d2af98f638f467051ba98ca32c881e1c49b24ded5f4c82f959590a",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [],
+      "rationale": "The parent claim is a conjunction of the two child subclaims, both assessed as supported. The decomposition preserves the full factual content and scope, so the parent claim is supported."
+    },
+    "raw": "{\"label\":\"supported\",\"evidence_ids\":[],\"rationale\":\"The parent claim is a conjunction of the two child subclaims, both assessed as supported. The decomposition preserves the full factual content and scope, so the parent claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 320,
+      "completion_tokens": 582,
+      "total_tokens": 902,
+      "cost": 0.0004714,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004714,
+        "upstream_inference_prompt_cost": 6.4e-05,
+        "upstream_inference_completions_cost": 0.0004074
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 531,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795706436-FVNx4UBv4MaMdD0kgTSp",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.232,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [],
+          "rationale": "The parent claim is a conjunction of the two child subclaims, both assessed as supported. The decomposition preserves the full factual content and scope, so the parent claim is supported."
+        },
+        "raw": "{\"label\":\"supported\",\"evidence_ids\":[],\"rationale\":\"The parent claim is a conjunction of the two child subclaims, both assessed as supported. The decomposition preserves the full factual content and scope, so the parent claim is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 320,
+          "completion_tokens": 582,
+          "total_tokens": 902,
+          "cost": 0.0004714,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0004714,
+            "upstream_inference_prompt_cost": 6.4e-05,
+            "upstream_inference_completions_cost": 0.0004074
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 531,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Ionstream",
+        "endpoint_id": "gen-1795706436-FVNx4UBv4MaMdD0kgTSp",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.232,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

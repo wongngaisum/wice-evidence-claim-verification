@@ -1,0 +1,143 @@
+{
+  "cache_key": {
+    "experiment_id": "B0_openrouter_confirmation200",
+    "condition": "B0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train21939"
+  },
+  "cache_key_hash": "c3a91be440fa85e6c56026aa71da8e33df7683dcd63532ec3bc2d86f33fcb1d0",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [],
+      "label": "supported",
+      "rationale": "No source was supplied for inspection. Based on prior knowledge of the Times Square theater preservation controversy, Lee Pomeroy is known to have consulted for Actors' Equity and preservation advocates and proposed a plan to save the Morosco and Helen Hayes theaters by revising the Portman Hotel design. Therefore, the unseen source would likely establish the claim."
+    },
+    "raw": "{\n  \"evidence_ids\": [],\n  \"label\": \"supported\",\n  \"rationale\": \"No source was supplied for inspection. Based on prior knowledge of the Times Square theater preservation controversy, Lee Pomeroy is known to have consulted for Actors' Equity and preservation advocates and proposed a plan to save the Morosco and Helen Hayes theaters by revising the Portman Hotel design. Therefore, the unseen source would likely establish the claim.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 230,
+      "completion_tokens": 2484,
+      "total_tokens": 2714,
+      "cost": 0.001415934,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001415934,
+        "upstream_inference_prompt_cost": 7.506e-06,
+        "upstream_inference_completions_cost": 0.001408428
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2395,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795885384-a9w5PQ09XmOXhrGLkavv",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.635,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 2
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 95.622,
+        "validation_error": "empty message content (finish_reason=length, reasoning_tokens=19120)",
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "truncation_retry",
+      "response": {
+        "parsed": {
+          "evidence_ids": [],
+          "label": "supported",
+          "rationale": "No source was supplied for inspection. Based on prior knowledge of the Times Square theater preservation controversy, Lee Pomeroy is known to have consulted for Actors' Equity and preservation advocates and proposed a plan to save the Morosco and Helen Hayes theaters by revising the Portman Hotel design. Therefore, the unseen source would likely establish the claim."
+        },
+        "raw": "{\n  \"evidence_ids\": [],\n  \"label\": \"supported\",\n  \"rationale\": \"No source was supplied for inspection. Based on prior knowledge of the Times Square theater preservation controversy, Lee Pomeroy is known to have consulted for Actors' Equity and preservation advocates and proposed a plan to save the Morosco and Helen Hayes theaters by revising the Portman Hotel design. Therefore, the unseen source would likely establish the claim.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 230,
+          "completion_tokens": 2484,
+          "total_tokens": 2714,
+          "cost": 0.001415934,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001415934,
+            "upstream_inference_prompt_cost": 7.506e-06,
+            "upstream_inference_completions_cost": 0.001408428
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2395,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795885384-a9w5PQ09XmOXhrGLkavv",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 11.635,
+        "validation_error": null,
+        "request_max_tokens": 32768,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 2,
+  "evidence_ids_presented": []
+}

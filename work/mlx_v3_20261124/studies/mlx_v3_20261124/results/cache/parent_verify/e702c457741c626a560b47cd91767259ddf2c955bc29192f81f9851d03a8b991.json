@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J8_openrouter_dev349",
+    "condition": "J8",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01234"
+  },
+  "cache_key_hash": "e702c457741c626a560b47cd91767259ddf2c955bc29192f81f9851d03a8b991",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        26,
+        39
+      ],
+      "label": "not_supported",
+      "rationale": "The supplied evidence does not establish the parent claim. [26] only states that Damon Hill announced he would leave Formula One after the British Grand Prix, which is a different announcement from retiring at the end of the year after a Canadian Grand Prix crash. [39] mentions the French Grand Prix only in relation to a Honda performance tweak, not Hill failing to finish or Frentzen winning. No evidence supports the Canadian Grand Prix crash, the French Grand Prix failure, Frentzen's win, or Hill considering immediate retirement. Therefore the claim is not supported by the shown evidence."
+    },
+    "raw": "{\n  \"evidence_ids\": [26, 39],\n  \"label\": \"not_supported\",\n  \"rationale\": \"The supplied evidence does not establish the parent claim. [26] only states that Damon Hill announced he would leave Formula One after the British Grand Prix, which is a different announcement from retiring at the end of the year after a Canadian Grand Prix crash. [39] mentions the French Grand Prix only in relation to a Honda performance tweak, not Hill failing to finish or Frentzen winning. No evidence supports the Canadian Grand Prix crash, the French Grand Prix failure, Frentzen's win, or Hill considering immediate retirement. Therefore the claim is not supported by the shown evidence.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1197,
+      "completion_tokens": 9639,
+      "total_tokens": 10836,
+      "cost": 0.005522136,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005522136,
+        "upstream_inference_prompt_cost": 5.6823e-05,
+        "upstream_inference_completions_cost": 0.005465313
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9493,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733060-JAxHZXFaLHqlIX8Ax61J",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 40.274,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            26,
+            39
+          ],
+          "label": "not_supported",
+          "rationale": "The supplied evidence does not establish the parent claim. [26] only states that Damon Hill announced he would leave Formula One after the British Grand Prix, which is a different announcement from retiring at the end of the year after a Canadian Grand Prix crash. [39] mentions the French Grand Prix only in relation to a Honda performance tweak, not Hill failing to finish or Frentzen winning. No evidence supports the Canadian Grand Prix crash, the French Grand Prix failure, Frentzen's win, or Hill considering immediate retirement. Therefore the claim is not supported by the shown evidence."
+        },
+        "raw": "{\n  \"evidence_ids\": [26, 39],\n  \"label\": \"not_supported\",\n  \"rationale\": \"The supplied evidence does not establish the parent claim. [26] only states that Damon Hill announced he would leave Formula One after the British Grand Prix, which is a different announcement from retiring at the end of the year after a Canadian Grand Prix crash. [39] mentions the French Grand Prix only in relation to a Honda performance tweak, not Hill failing to finish or Frentzen winning. No evidence supports the Canadian Grand Prix crash, the French Grand Prix failure, Frentzen's win, or Hill considering immediate retirement. Therefore the claim is not supported by the shown evidence.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 1197,
+          "completion_tokens": 9639,
+          "total_tokens": 10836,
+          "cost": 0.005522136,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.005522136,
+            "upstream_inference_prompt_cost": 5.6823e-05,
+            "upstream_inference_completions_cost": 0.005465313
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 9493,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795733060-JAxHZXFaLHqlIX8Ax61J",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 40.274,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    9,
+    26,
+    38,
+    39,
+    49
+  ]
+}

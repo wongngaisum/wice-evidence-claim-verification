@@ -1,0 +1,132 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_openrouter_dev349",
+    "condition": "J6",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01935"
+  },
+  "cache_key_hash": "827f531b1d0b34ead28610fcc5605451b5bc4bed5206d87292fe274198cd0d8c",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        62
+      ],
+      "rationale": "Evidence [62] states the show aired on both Yes and Cellcom TV in Israel, which supports the Cellcom TV portion and the general Yes broadcaster claim. However, it does not specify the 'yes Drama' channel, so the full parent claim is only partially established."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [62], \"rationale\": \"Evidence [62] states the show aired on both Yes and Cellcom TV in Israel, which supports the Cellcom TV portion and the general Yes broadcaster claim. However, it does not specify the 'yes Drama' channel, so the full parent claim is only partially established.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 768,
+      "completion_tokens": 542,
+      "total_tokens": 1310,
+      "cost": 0.000401298,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000401298,
+        "upstream_inference_prompt_cost": 7.6098e-05,
+        "upstream_inference_completions_cost": 0.0003252
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 463,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795732285-uH67ongu3PLh5XInX4Pv",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.351,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            62
+          ],
+          "rationale": "Evidence [62] states the show aired on both Yes and Cellcom TV in Israel, which supports the Cellcom TV portion and the general Yes broadcaster claim. However, it does not specify the 'yes Drama' channel, so the full parent claim is only partially established."
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [62], \"rationale\": \"Evidence [62] states the show aired on both Yes and Cellcom TV in Israel, which supports the Cellcom TV portion and the general Yes broadcaster claim. However, it does not specify the 'yes Drama' channel, so the full parent claim is only partially established.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 768,
+          "completion_tokens": 542,
+          "total_tokens": 1310,
+          "cost": 0.000401298,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 266,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000401298,
+            "upstream_inference_prompt_cost": 7.6098e-05,
+            "upstream_inference_completions_cost": 0.0003252
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 463,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795732285-uH67ongu3PLh5XInX4Pv",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.351,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    0,
+    7,
+    11,
+    39,
+    42,
+    62,
+    137,
+    147
+  ]
+}

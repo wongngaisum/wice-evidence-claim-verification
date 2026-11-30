@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02986"
+  },
+  "cache_key_hash": "e1aa4ed8715caf909715a7a7346c046140b98358307ac48bcdffde4d26fe4210",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        15,
+        5
+      ],
+      "rationale": "Evidence [15] establishes Arnold's role at Media Play News. [5] supports its home-entertainment focus, but no evidence supports \"one of five Hollywood trades\" or exclusivity as the only such trade.",
+      "audit": [
+        {
+          "component": "Arnold is currently Publisher and Editorial Director of Media Play News",
+          "status": "supported",
+          "evidence_ids": [
+            15
+          ]
+        },
+        {
+          "component": "Media Play News is one of five Hollywood trades",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Media Play News is the only one dedicated to the home entertainment sector",
+          "status": "partially_supported",
+          "evidence_ids": [
+            5
+          ]
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [15, 5],\n  \"rationale\": \"Evidence [15] establishes Arnold's role at Media Play News. [5] supports its home-entertainment focus, but no evidence supports \\\"one of five Hollywood trades\\\" or exclusivity as the only such trade.\",\n  \"audit\": [\n    {\n      \"component\": \"Arnold is currently Publisher and Editorial Director of Media Play News\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [15]\n    },\n    {\n      \"component\": \"Media Play News is one of five Hollywood trades\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"Media Play News is the only one dedicated to the home entertainment sector\",\n      \"status\": \"partially_supported\",\n      \"evidence_ids\": [5]\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 338,
+      "completion_tokens": 1937,
+      "total_tokens": 2275,
+      "cost": 0.00100906,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00100906,
+        "upstream_inference_prompt_cost": 4.056e-05,
+        "upstream_inference_completions_cost": 0.0009685
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2000,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795534077-8ZLHVWe9dyOTtJtruZ7c",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 12.982,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    15,
+    17,
+    5,
+    31,
+    21
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02273"
+  },
+  "cache_key_hash": "e9c5a5782e9c7c0212ddb2b1b46580f9c2d53d2a96c98065facd94b667334efe",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        6,
+        8,
+        31
+      ],
+      "rationale": "Evidence [6] establishes that Taylor Swift won five American Music Awards that year, including Artist of the Year, and [8] supports the Artist of the Year win. However, [31] lists other AMA wins as Favorite Female Country Artist and Favorite Female Artist Pop/Rock, and does not establish that she won Favorite Country Album. Thus the claim is only partially supported by the shown evidence."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[6,8,31],\"rationale\":\"Evidence [6] establishes that Taylor Swift won five American Music Awards that year, including Artist of the Year, and [8] supports the Artist of the Year win. However, [31] lists other AMA wins as Favorite Female Country Artist and Favorite Female Artist Pop/Rock, and does not establish that she won Favorite Country Album. Thus the claim is only partially supported by the shown evidence.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 603,
+      "completion_tokens": 893,
+      "total_tokens": 1496,
+      "cost": 0.00072266,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00072266,
+        "upstream_inference_prompt_cost": 9.756e-05,
+        "upstream_inference_completions_cost": 0.0006251
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 790,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795733362-I3qKAH8ZIf4wRb5xrNNB",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.15,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            6,
+            8,
+            31
+          ],
+          "rationale": "Evidence [6] establishes that Taylor Swift won five American Music Awards that year, including Artist of the Year, and [8] supports the Artist of the Year win. However, [31] lists other AMA wins as Favorite Female Country Artist and Favorite Female Artist Pop/Rock, and does not establish that she won Favorite Country Album. Thus the claim is only partially supported by the shown evidence."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[6,8,31],\"rationale\":\"Evidence [6] establishes that Taylor Swift won five American Music Awards that year, including Artist of the Year, and [8] supports the Artist of the Year win. However, [31] lists other AMA wins as Favorite Female Country Artist and Favorite Female Artist Pop/Rock, and does not establish that she won Favorite Country Album. Thus the claim is only partially supported by the shown evidence.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 603,
+          "completion_tokens": 893,
+          "total_tokens": 1496,
+          "cost": 0.00072266,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00072266,
+            "upstream_inference_prompt_cost": 9.756e-05,
+            "upstream_inference_completions_cost": 0.0006251
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 790,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Ionstream",
+        "endpoint_id": "gen-1795733362-I3qKAH8ZIf4wRb5xrNNB",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.15,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    6,
+    8,
+    31
+  ]
+}

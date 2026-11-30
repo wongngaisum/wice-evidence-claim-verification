@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_mistral_openrouter_dev349",
+    "condition": "J5_child_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03225"
+  },
+  "cache_key_hash": "8f47bb80b63e27c0d6196eeaf37cf119ceb30b1c00fef585b27b9a81ac0370a5",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The parent claim combines two casting announcements. The Arturo Castro component is supported according to the child assessment, but the Janelle Monáe/Peg component is not supported by the provided evidence. Therefore, only part of the parent claim is established."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The parent claim combines two casting announcements. The Arturo Castro component is supported according to the child assessment, but the Janelle Monáe/Peg component is not supported by the provided evidence. Therefore, only part of the parent claim is established.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 410,
+      "completion_tokens": 1625,
+      "total_tokens": 2035,
+      "cost": 0.0008292,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0008292,
+        "upstream_inference_prompt_cost": 4.92e-05,
+        "upstream_inference_completions_cost": 0.00078
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1549,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795740077-i0lTJSquKHqMWUbwVQVY",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.917,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The parent claim combines two casting announcements. The Arturo Castro component is supported according to the child assessment, but the Janelle Monáe/Peg component is not supported by the provided evidence. Therefore, only part of the parent claim is established."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The parent claim combines two casting announcements. The Arturo Castro component is supported according to the child assessment, but the Janelle Monáe/Peg component is not supported by the provided evidence. Therefore, only part of the parent claim is established.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 410,
+          "completion_tokens": 1625,
+          "total_tokens": 2035,
+          "cost": 0.0008292,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0008292,
+            "upstream_inference_prompt_cost": 4.92e-05,
+            "upstream_inference_completions_cost": 0.00078
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1549,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "River",
+        "endpoint_id": "gen-1795740077-i0lTJSquKHqMWUbwVQVY",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 9.917,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

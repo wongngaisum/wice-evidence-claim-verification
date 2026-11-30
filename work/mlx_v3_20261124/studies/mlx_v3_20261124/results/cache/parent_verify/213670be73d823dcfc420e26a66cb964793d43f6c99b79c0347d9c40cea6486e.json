@@ -1,0 +1,140 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_mistral_openrouter_dev349",
+    "condition": "J5_child_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03051"
+  },
+  "cache_key_hash": "213670be73d823dcfc420e26a66cb964793d43f6c99b79c0347d9c40cea6486e",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        23,
+        16,
+        0,
+        22,
+        14,
+        121
+      ],
+      "rationale": "The child decomposition covers all factual components of the parent claim: McCrum as writer, the personal list title, publication in The Observer, and the Diary at number 35. The cited evidence IDs support each subclaim, and no component is left unsupported or contradicted."
+    },
+    "raw": "{\"label\":\"supported\",\"evidence_ids\":[23,16,0,22,14,121],\"rationale\":\"The child decomposition covers all factual components of the parent claim: McCrum as writer, the personal list title, publication in The Observer, and the Diary at number 35. The cited evidence IDs support each subclaim, and no component is left unsupported or contradicted.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 523,
+      "completion_tokens": 1663,
+      "total_tokens": 2186,
+      "cost": 0.000861,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000861,
+        "upstream_inference_prompt_cost": 6.276e-05,
+        "upstream_inference_completions_cost": 0.00079824
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1582,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795740074-I1SYIc0RWm6mrAUr1NFt",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.92,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            23,
+            16,
+            0,
+            22,
+            14,
+            121
+          ],
+          "rationale": "The child decomposition covers all factual components of the parent claim: McCrum as writer, the personal list title, publication in The Observer, and the Diary at number 35. The cited evidence IDs support each subclaim, and no component is left unsupported or contradicted."
+        },
+        "raw": "{\"label\":\"supported\",\"evidence_ids\":[23,16,0,22,14,121],\"rationale\":\"The child decomposition covers all factual components of the parent claim: McCrum as writer, the personal list title, publication in The Observer, and the Diary at number 35. The cited evidence IDs support each subclaim, and no component is left unsupported or contradicted.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 523,
+          "completion_tokens": 1663,
+          "total_tokens": 2186,
+          "cost": 0.000861,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000861,
+            "upstream_inference_prompt_cost": 6.276e-05,
+            "upstream_inference_completions_cost": 0.00079824
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1582,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "River",
+        "endpoint_id": "gen-1795740074-I1SYIc0RWm6mrAUr1NFt",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 10.92,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    0,
+    14,
+    16,
+    22,
+    23,
+    121
+  ]
+}

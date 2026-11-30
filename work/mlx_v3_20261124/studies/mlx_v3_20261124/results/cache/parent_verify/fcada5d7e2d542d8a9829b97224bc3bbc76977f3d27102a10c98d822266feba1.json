@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_qwen_openrouter_dev349",
+    "condition": "J5_child_qwen",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02638"
+  },
+  "cache_key_hash": "fcada5d7e2d542d8a9829b97224bc3bbc76977f3d27102a10c98d822266feba1",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The child decomposition covers the key components: membership in the Washington Health Benefit Exchange, voting against the 13% CEO salary increase, and being the only member to vote against it. The vote against the 13% increase is supported, but the membership component and the November 2013/exclusivity components are not fully established by the shown evidence. Thus some but not all factual content of the parent claim is supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The child decomposition covers the key components: membership in the Washington Health Benefit Exchange, voting against the 13% CEO salary increase, and being the only member to vote against it. The vote against the 13% increase is supported, but the membership component and the November 2013/exclusivity components are not fully established by the shown evidence. Thus some but not all factual content of the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 475,
+      "completion_tokens": 988,
+      "total_tokens": 1463,
+      "cost": 0.0013281,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0013281,
+        "upstream_inference_prompt_cost": 0.0001425,
+        "upstream_inference_completions_cost": 0.0011856
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 878,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Together",
+    "endpoint_id": "gen-1795741353-49YLvV8mGoysoiWSTsuk",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.445,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The child decomposition covers the key components: membership in the Washington Health Benefit Exchange, voting against the 13% CEO salary increase, and being the only member to vote against it. The vote against the 13% increase is supported, but the membership component and the November 2013/exclusivity components are not fully established by the shown evidence. Thus some but not all factual content of the parent claim is supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The child decomposition covers the key components: membership in the Washington Health Benefit Exchange, voting against the 13% CEO salary increase, and being the only member to vote against it. The vote against the 13% increase is supported, but the membership component and the November 2013/exclusivity components are not fully established by the shown evidence. Thus some but not all factual content of the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 475,
+          "completion_tokens": 988,
+          "total_tokens": 1463,
+          "cost": 0.0013281,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0013281,
+            "upstream_inference_prompt_cost": 0.0001425,
+            "upstream_inference_completions_cost": 0.0011856
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 878,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Together",
+        "endpoint_id": "gen-1795741353-49YLvV8mGoysoiWSTsuk",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.445,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

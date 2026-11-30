@@ -1,0 +1,126 @@
+{
+  "cache_key": {
+    "experiment_id": "L3_openrouter_dev349",
+    "condition": "L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02254"
+  },
+  "cache_key_hash": "7e2888053da5d5928b6f09245386501e2326fa96cdbe655c169bca5a85870714",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        15
+      ],
+      "rationale": "The evidence supports much of the claim: Sixty-Six Books was a Bush Theatre event [7][10][15], took place in 2011 to mark the 400th anniversary of the King James Bible [9], involved sixty-six writers [8][11], and included playwrights, poets, songwriters, and novelists of all faiths and none, from over a dozen countries and across five continents, responding to some of the oldest stories ever told [8][9]. However, the evidence does not mention Michaels contributing, nor does it establish a 24-hour performance; it instead mentions a twelve-hour vigil at Westminster Abbey [10].",
+      "audit": [
+        {
+          "component": "2011 and 400th anniversary of the King James Bible",
+          "status": "supported",
+          "evidence_ids": [
+            9
+          ]
+        },
+        {
+          "component": "Bush Theatre's Sixty-Six Books",
+          "status": "supported",
+          "evidence_ids": [
+            7,
+            10,
+            15
+          ]
+        },
+        {
+          "component": "66 playwrights, poets, songwriters, and novelists of all faiths and none, from over a dozen countries and across five continents",
+          "status": "supported",
+          "evidence_ids": [
+            8,
+            9,
+            11
+          ]
+        },
+        {
+          "component": "responding to some of the oldest stories ever told",
+          "status": "supported",
+          "evidence_ids": [
+            8
+          ]
+        },
+        {
+          "component": "Michaels contributed",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "24-hour performance",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[7,8,9,10,11,15],\"rationale\":\"The evidence supports much of the claim: Sixty-Six Books was a Bush Theatre event [7][10][15], took place in 2011 to mark the 400th anniversary of the King James Bible [9], involved sixty-six writers [8][11], and included playwrights, poets, songwriters, and novelists of all faiths and none, from over a dozen countries and across five continents, responding to some of the oldest stories ever told [8][9]. However, the evidence does not mention Michaels contributing, nor does it establish a 24-hour performance; it instead mentions a twelve-hour vigil at Westminster Abbey [10].\",\"audit\":[{\"component\":\"2011 and 400th anniversary of the King James Bible\",\"status\":\"supported\",\"evidence_ids\":[9]},{\"component\":\"Bush Theatre's Sixty-Six Books\",\"status\":\"supported\",\"evidence_ids\":[7,10,15]},{\"component\":\"66 playwrights, poets, songwriters, and novelists of all faiths and none, from over a dozen countries and across five continents\",\"status\":\"supported\",\"evidence_ids\":[8,9,11]},{\"component\":\"responding to some of the oldest stories ever told\",\"status\":\"supported\",\"evidence_ids\":[8]},{\"component\":\"Michaels contributed\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"24-hour performance\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 788,
+      "completion_tokens": 1649,
+      "total_tokens": 2437,
+      "cost": 0.001073496,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 232,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001073496,
+        "upstream_inference_prompt_cost": 8.4096e-05,
+        "upstream_inference_completions_cost": 0.0009894
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1333,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795533883-VT4bRQIVZYHxuoyZ2AAh",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.443,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    8,
+    9,
+    10,
+    14,
+    15,
+    16,
+    6,
+    7,
+    11
+  ]
+}

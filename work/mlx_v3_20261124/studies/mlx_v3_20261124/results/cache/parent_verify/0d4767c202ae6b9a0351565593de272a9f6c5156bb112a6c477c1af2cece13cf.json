@@ -1,0 +1,76 @@
+{
+  "cache_key_hash": "0d4767c202ae6b9a0351565593de272a9f6c5156bb112a6c477c1af2cece13cf",
+  "cache_key": {
+    "experiment_id": "J8_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J8_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02455"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        25,
+        22,
+        20
+      ],
+      "rationale": "Evidence [25] and [22] indicate Lecque attended/went to Monsignor Scanlan, and [20] identifies Teaneck High School as the local public school, so the choice of Scanlan over Teaneck is partially inferable. However, the parent claim's causal reason—that he chose Scanlan because of its superior basketball program—is not established; [22] only says Scanlan was a good school, and [20] describes Teaneck as having one of the best basketball programs. The Bronx location is also not established by the supplied evidence."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [25, 22, 20],\n  \"rationale\": \"Evidence [25] and [22] indicate Lecque attended/went to Monsignor Scanlan, and [20] identifies Teaneck High School as the local public school, so the choice of Scanlan over Teaneck is partially inferable. However, the parent claim's causal reason—that he chose Scanlan because of its superior basketball program—is not established; [22] only says Scanlan was a good school, and [20] describes Teaneck as having one of the best basketball programs. The Bronx location is also not established by the supplied evidence.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 540,
+      "completion_tokens": 1976,
+      "total_tokens": 2516,
+      "cost": 0.00101328,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00101328,
+        "upstream_inference_prompt_cost": 6.48e-05,
+        "upstream_inference_completions_cost": 0.00094848
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1824,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795734783-1RHXSFF0FFUbIZXQuP6A",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.881,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    25,
+    20,
+    42,
+    22,
+    45
+  ]
+}

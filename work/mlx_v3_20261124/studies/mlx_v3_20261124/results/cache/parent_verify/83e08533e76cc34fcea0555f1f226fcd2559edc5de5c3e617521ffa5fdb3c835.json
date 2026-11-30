@@ -1,0 +1,137 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_openrouter_dev349",
+    "condition": "J6",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02311"
+  },
+  "cache_key_hash": "83e08533e76cc34fcea0555f1f226fcd2559edc5de5c3e617521ffa5fdb3c835",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        86,
+        89,
+        85,
+        87,
+        82
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence supports that both the men's and women's volleyball teams won/took the National Student Cup in the relevant season: [86] says both teams took the Volleyball England National Student Cup this year, [89] indicates the women's first gold and the men's title run, and [85]/[87] support a national finals clean sweep. However, the supplied evidence does not explicitly establish that this occurred in 2019; it only says 'this year' and refers back to 2018. Therefore the 2019 temporal component is not fully supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [86, 89, 85, 87, 82],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The evidence supports that both the men's and women's volleyball teams won/took the National Student Cup in the relevant season: [86] says both teams took the Volleyball England National Student Cup this year, [89] indicates the women's first gold and the men's title run, and [85]/[87] support a national finals clean sweep. However, the supplied evidence does not explicitly establish that this occurred in 2019; it only says 'this year' and refers back to 2018. Therefore the 2019 temporal component is not fully supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 698,
+      "completion_tokens": 1144,
+      "total_tokens": 1842,
+      "cost": 0.000853436,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000853436,
+        "upstream_inference_prompt_cost": 0.000109836,
+        "upstream_inference_completions_cost": 0.0007436
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 989,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795732318-wGJ0xlALBqZdFqvtPrBd",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.129,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            86,
+            89,
+            85,
+            87,
+            82
+          ],
+          "label": "partially_supported",
+          "rationale": "The evidence supports that both the men's and women's volleyball teams won/took the National Student Cup in the relevant season: [86] says both teams took the Volleyball England National Student Cup this year, [89] indicates the women's first gold and the men's title run, and [85]/[87] support a national finals clean sweep. However, the supplied evidence does not explicitly establish that this occurred in 2019; it only says 'this year' and refers back to 2018. Therefore the 2019 temporal component is not fully supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [86, 89, 85, 87, 82],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The evidence supports that both the men's and women's volleyball teams won/took the National Student Cup in the relevant season: [86] says both teams took the Volleyball England National Student Cup this year, [89] indicates the women's first gold and the men's title run, and [85]/[87] support a national finals clean sweep. However, the supplied evidence does not explicitly establish that this occurred in 2019; it only says 'this year' and refers back to 2018. Therefore the 2019 temporal component is not fully supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 698,
+          "completion_tokens": 1144,
+          "total_tokens": 1842,
+          "cost": 0.000853436,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000853436,
+            "upstream_inference_prompt_cost": 0.000109836,
+            "upstream_inference_completions_cost": 0.0007436
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 989,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795732318-wGJ0xlALBqZdFqvtPrBd",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 4.129,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    82,
+    85,
+    86,
+    87,
+    89
+  ]
+}

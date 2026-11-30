@@ -1,0 +1,177 @@
+{
+  "cache_key": {
+    "experiment_id": "H2_openrouter_dev349",
+    "condition": "H2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01296",
+    "child_id": "dev01296-1"
+  },
+  "cache_key_hash": "3b2419f7384d85504633e8a696249bb2f6da39a8521a9a1d48a94d535ee3be01",
+  "prediction": "not_supported",
+  "success": true,
+  "attempts": [
+    {
+      "phase": "initial",
+      "request_max_tokens": 4096,
+      "reasoning_effort": null,
+      "finish_reason": "error",
+      "usage": {},
+      "provider": null,
+      "validation_error": "empty message content (finish_reason=length, reasoning_tokens=4451)",
+      "raw_response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 31.209,
+        "validation_error": "empty message content (finish_reason=length, reasoning_tokens=4451)",
+        "request_max_tokens": 4096,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "truncation_retry",
+      "request_max_tokens": 8192,
+      "reasoning_effort": null,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 397,
+        "completion_tokens": 545,
+        "total_tokens": 942,
+        "cost": 0.000348918,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000348918,
+          "upstream_inference_prompt_cost": 2.1918e-05,
+          "upstream_inference_completions_cost": 0.000327
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 504,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Novita",
+      "validation_error": null,
+      "raw_response": {
+        "parsed": {
+          "evidence_ids": [],
+          "label": "not_supported",
+          "rationale": "No evidence shows Winslet directly teamed with the National Literacy Trust or that this occurred in 2018."
+        },
+        "raw": "{\"evidence_ids\": [], \"label\": \"not_supported\", \"rationale\": \"No evidence shows Winslet directly teamed with the National Literacy Trust or that this occurred in 2018.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 397,
+          "completion_tokens": 545,
+          "total_tokens": 942,
+          "cost": 0.000348918,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000348918,
+            "upstream_inference_prompt_cost": 2.1918e-05,
+            "upstream_inference_completions_cost": 0.000327
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 504,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Novita",
+        "endpoint_id": "gen-1795523519-8IB4zW2cG7q8zounIE4p",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.596,
+        "validation_error": null,
+        "request_max_tokens": 8192,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "failure_reasons": [],
+  "attempt_count": 2,
+  "final_response": {
+    "parsed": {
+      "evidence_ids": [],
+      "label": "not_supported",
+      "rationale": "No evidence shows Winslet directly teamed with the National Literacy Trust or that this occurred in 2018."
+    },
+    "raw": "{\"evidence_ids\": [], \"label\": \"not_supported\", \"rationale\": \"No evidence shows Winslet directly teamed with the National Literacy Trust or that this occurred in 2018.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 397,
+      "completion_tokens": 545,
+      "total_tokens": 942,
+      "cost": 0.000348918,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000348918,
+        "upstream_inference_prompt_cost": 2.1918e-05,
+        "upstream_inference_completions_cost": 0.000327
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 504,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Novita",
+    "endpoint_id": "gen-1795523519-8IB4zW2cG7q8zounIE4p",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.596,
+    "validation_error": null,
+    "request_max_tokens": 8192,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "validation_status": {
+      "json_ok": true,
+      "schema_ok": true,
+      "semantic_ok": true,
+      "errors": []
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01275"
+  },
+  "cache_key_hash": "c0f264f7780d7aa69ba3082052949805c1c24263455b6c43ab7c711aa9f3a93b",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        8,
+        26
+      ],
+      "rationale": "The birth of a daughter before election is supported, but exact timing/date and second-daughter detail are not."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [8, 26], \"rationale\": \"The birth of a daughter before election is supported, but exact timing/date and second-daughter detail are not.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 688,
+      "completion_tokens": 2743,
+      "total_tokens": 3431,
+      "cost": 0.001668024,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001668024,
+        "upstream_inference_prompt_cost": 2.2224e-05,
+        "upstream_inference_completions_cost": 0.0016458
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2692,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795536908-Y6gncIaTNpswNUTBK8TF",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 23.121,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    8,
+    26,
+    0,
+    23,
+    45
+  ]
+}

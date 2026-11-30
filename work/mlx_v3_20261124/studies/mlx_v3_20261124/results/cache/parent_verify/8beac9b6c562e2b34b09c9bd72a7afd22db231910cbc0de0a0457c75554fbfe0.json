@@ -1,0 +1,106 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00028"
+  },
+  "cache_key_hash": "8beac9b6c562e2b34b09c9bd72a7afd22db231910cbc0de0a0457c75554fbfe0",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "DNC planned 12 primary debates, first in June",
+          "evidence_ids": [
+            9,
+            7,
+            0
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "Tom Perez is DNC chairman",
+          "evidence_ids": [
+            11
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "Announced on December 20, 2018",
+          "evidence_ids": [],
+          "status": "not_supported"
+        },
+        {
+          "component": "Debates begin in June 2019",
+          "evidence_ids": [
+            9
+          ],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        9,
+        7,
+        0,
+        11
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [9][11] shows DNC planned 12 primary debates starting June and Perez is DNC chair, but not the Dec. 20, 2018 announcement or June 2019 year."
+    },
+    "raw": "{\n  \"audit\": [\n    {\"component\": \"DNC planned 12 primary debates, first in June\", \"evidence_ids\": [9, 7, 0], \"status\": \"supported\"},\n    {\"component\": \"Tom Perez is DNC chairman\", \"evidence_ids\": [11], \"status\": \"supported\"},\n    {\"component\": \"Announced on December 20, 2018\", \"evidence_ids\": [], \"status\": \"not_supported\"},\n    {\"component\": \"Debates begin in June 2019\", \"evidence_ids\": [9], \"status\": \"not_supported\"}\n  ],\n  \"evidence_ids\": [9, 7, 0, 11],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [9][11] shows DNC planned 12 primary debates starting June and Perez is DNC chair, but not the Dec. 20, 2018 announcement or June 2019 year.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 785,
+      "completion_tokens": 1311,
+      "total_tokens": 2096,
+      "cost": 0.000910164,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000910164,
+        "upstream_inference_prompt_cost": 5.8014e-05,
+        "upstream_inference_completions_cost": 0.00085215
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1104,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795535982-iPCW6ZblPzFVn9qJhTy7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.852,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    9,
+    7,
+    0,
+    11,
+    15
+  ]
+}

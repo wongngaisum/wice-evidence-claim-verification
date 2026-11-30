@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_vote_qwen_mistral_openrouter_dev349",
+    "condition": "J5_child_vote_qwen_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03019"
+  },
+  "cache_key_hash": "d39519fa2dd5dcdeb02ba7fb63c11d6ca8e4129375261f8d5e8038827ae2f2de",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        24
+      ],
+      "rationale": "Both decomposed subclaims are supported by evidence [24]: it establishes that Mark England was Team GB Chef de Mission for the Rio 2016 Olympic Games and that his appointment was on 29 April 2014. The decomposition preserves the original claim's role, event, and appointment-date components, so the parent claim is fully supported."
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [24], \"rationale\": \"Both decomposed subclaims are supported by evidence [24]: it establishes that Mark England was Team GB Chef de Mission for the Rio 2016 Olympic Games and that his appointment was on 29 April 2014. The decomposition preserves the original claim's role, event, and appointment-date components, so the parent claim is fully supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 488,
+      "completion_tokens": 650,
+      "total_tokens": 1138,
+      "cost": 0.000475008,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000475008,
+        "upstream_inference_prompt_cost": 4.6008e-05,
+        "upstream_inference_completions_cost": 0.000429
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 562,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795740386-BZ3N5cMtkcD8oYvAWRr8",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.073,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            24
+          ],
+          "rationale": "Both decomposed subclaims are supported by evidence [24]: it establishes that Mark England was Team GB Chef de Mission for the Rio 2016 Olympic Games and that his appointment was on 29 April 2014. The decomposition preserves the original claim's role, event, and appointment-date components, so the parent claim is fully supported."
+        },
+        "raw": "{\"label\": \"supported\", \"evidence_ids\": [24], \"rationale\": \"Both decomposed subclaims are supported by evidence [24]: it establishes that Mark England was Team GB Chef de Mission for the Rio 2016 Olympic Games and that his appointment was on 29 April 2014. The decomposition preserves the original claim's role, event, and appointment-date components, so the parent claim is fully supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 488,
+          "completion_tokens": 650,
+          "total_tokens": 1138,
+          "cost": 0.000475008,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000475008,
+            "upstream_inference_prompt_cost": 4.6008e-05,
+            "upstream_inference_completions_cost": 0.000429
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 562,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795740386-BZ3N5cMtkcD8oYvAWRr8",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.073,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    24
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_qwen_openrouter_dev349",
+    "condition": "J5_child_qwen",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03292"
+  },
+  "cache_key_hash": "02182530bdfaa6fc027a25ef6307b8e7f434722796f9b6c62b447ffe0dc9c2cc",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        107,
+        47,
+        102
+      ],
+      "label": "partially_supported",
+      "rationale": "The decomposition preserves the main factual components. The age/identity component is supported by [107][47][102]. However, the Best Actress category is not explicitly established, and the evidence supports 'youngest actress' rather than the broader 'youngest performer' for five Oscar nominations. Therefore, some but not all factual content in the parent claim is established."
+    },
+    "raw": "{\n  \"evidence_ids\": [107, 47, 102],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The decomposition preserves the main factual components. The age/identity component is supported by [107][47][102]. However, the Best Actress category is not explicitly established, and the evidence supports 'youngest actress' rather than the broader 'youngest performer' for five Oscar nominations. Therefore, some but not all factual content in the parent claim is established.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 423,
+      "completion_tokens": 2288,
+      "total_tokens": 2711,
+      "cost": 0.001522002,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001522002,
+        "upstream_inference_prompt_cost": 3.4802e-05,
+        "upstream_inference_completions_cost": 0.0014872
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2183,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795739800-HwOkEAckmmArvyfWGQX4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.676,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            107,
+            47,
+            102
+          ],
+          "label": "partially_supported",
+          "rationale": "The decomposition preserves the main factual components. The age/identity component is supported by [107][47][102]. However, the Best Actress category is not explicitly established, and the evidence supports 'youngest actress' rather than the broader 'youngest performer' for five Oscar nominations. Therefore, some but not all factual content in the parent claim is established."
+        },
+        "raw": "{\n  \"evidence_ids\": [107, 47, 102],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The decomposition preserves the main factual components. The age/identity component is supported by [107][47][102]. However, the Best Actress category is not explicitly established, and the evidence supports 'youngest actress' rather than the broader 'youngest performer' for five Oscar nominations. Therefore, some but not all factual content in the parent claim is established.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 423,
+          "completion_tokens": 2288,
+          "total_tokens": 2711,
+          "cost": 0.001522002,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001522002,
+            "upstream_inference_prompt_cost": 3.4802e-05,
+            "upstream_inference_completions_cost": 0.0014872
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2183,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795739800-HwOkEAckmmArvyfWGQX4",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 8.676,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    47,
+    102,
+    107
+  ]
+}

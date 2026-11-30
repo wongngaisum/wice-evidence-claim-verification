@@ -1,0 +1,101 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00316"
+  },
+  "cache_key_hash": "e11b5ef255c571d88ccb2ff3e78dc2688a1ae78646690a4a4143f9d476e38524",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        20
+      ],
+      "rationale": "Evidence [20] confirms a wife Mildred of 69 years who died late last year, but not surname Schmidt, Grants Pass, or exact date 16 Nov 2012.",
+      "audit": [
+        {
+          "component": "Married to wife for 69 years",
+          "status": "supported",
+          "evidence_ids": [
+            20
+          ]
+        },
+        {
+          "component": "Wife named Mildred Schmidt",
+          "status": "partially_supported",
+          "evidence_ids": [
+            20
+          ]
+        },
+        {
+          "component": "Wife of Grants Pass, Oregon",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Death on 16 November 2012",
+          "status": "partially_supported",
+          "evidence_ids": [
+            20
+          ]
+        }
+      ]
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [20], \"rationale\": \"Evidence [20] confirms a wife Mildred of 69 years who died late last year, but not surname Schmidt, Grants Pass, or exact date 16 Nov 2012.\", \"audit\": [ { \"component\": \"Married to wife for 69 years\", \"status\": \"supported\", \"evidence_ids\": [20] }, { \"component\": \"Wife named Mildred Schmidt\", \"status\": \"partially_supported\", \"evidence_ids\": [20] }, { \"component\": \"Wife of Grants Pass, Oregon\", \"status\": \"not_supported\", \"evidence_ids\": [] }, { \"component\": \"Death on 16 November 2012\", \"status\": \"partially_supported\", \"evidence_ids\": [20] } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 365,
+      "completion_tokens": 4636,
+      "total_tokens": 5001,
+      "cost": 0.0023618,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0023618,
+        "upstream_inference_prompt_cost": 4.38e-05,
+        "upstream_inference_completions_cost": 0.002318
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4182,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795531561-5V4oaoZa50gWUX0VQxWA",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 55.525,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    20,
+    250,
+    83,
+    251,
+    153
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train05653"
+  },
+  "cache_key_hash": "59c5b1ba4156f419697a75ad63b537b48db0c1b816bb923286df4ac04977794c",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "She is a beauty pageant winner from India.",
+        "source_span": "She is the first beauty pageant winner from India",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "She won this title.",
+        "source_span": "to win this title",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "No beauty pageant winner from India won this title before She did.",
+        "source_span": "first beauty pageant winner from India to win this title",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "She is a beauty pageant winner from India.",
+          "source_span": "She is the first beauty pageant winner from India",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "She won this title.",
+          "source_span": "to win this title",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "No beauty pageant winner from India won this title before She did.",
+          "source_span": "first beauty pageant winner from India to win this title",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"She is a beauty pageant winner from India.\",\n      \"source_span\": \"She is the first beauty pageant winner from India\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"She won this title.\",\n      \"source_span\": \"to win this title\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"No beauty pageant winner from India won this title before She did.\",\n      \"source_span\": \"first beauty pageant winner from India to win this title\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 103,
+      "completion_tokens": 10742,
+      "total_tokens": 10845,
+      "cost": 0.007109805,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.007109805,
+        "upstream_inference_prompt_cost": 2.0085e-05,
+        "upstream_inference_completions_cost": 0.00708972
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 10526,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795858284-7N9lWtavnfkGSHm7RkwW",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 44.222,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

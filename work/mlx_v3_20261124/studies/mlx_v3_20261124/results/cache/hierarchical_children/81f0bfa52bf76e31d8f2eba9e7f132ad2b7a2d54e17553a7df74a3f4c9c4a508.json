@@ -1,0 +1,153 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "condition": "H5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01340",
+    "child_id": "dev01340-gen-2"
+  },
+  "cache_key_hash": "81f0bfa52bf76e31d8f2eba9e7f132ad2b7a2d54e17553a7df74a3f4c9c4a508",
+  "prediction": "partially_supported",
+  "success": true,
+  "attempts": [
+    {
+      "phase": "initial",
+      "request_max_tokens": 16384,
+      "reasoning_effort": null,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 442,
+        "completion_tokens": 763,
+        "total_tokens": 1205,
+        "cost": 0.0010482,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0010482,
+          "upstream_inference_prompt_cost": 0.0001326,
+          "upstream_inference_completions_cost": 0.0009156
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 704,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Parasail",
+      "validation_error": null,
+      "raw_response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            60,
+            75
+          ],
+          "rationale": "Evidence [60] contains the quoted praise for \"Style\"; [75] mentions Annie Zaleski but does not establish she authored or made the praise."
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [60, 75], \"rationale\": \"Evidence [60] contains the quoted praise for \\\"Style\\\"; [75] mentions Annie Zaleski but does not establish she authored or made the praise.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 442,
+          "completion_tokens": 763,
+          "total_tokens": 1205,
+          "cost": 0.0010482,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0010482,
+            "upstream_inference_prompt_cost": 0.0001326,
+            "upstream_inference_completions_cost": 0.0009156
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 704,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Parasail",
+        "endpoint_id": "gen-1795617639-bNfxL3Y4EeW6lyS2tQhj",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 4.213,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "failure_reasons": [],
+  "attempt_count": 1,
+  "final_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        60,
+        75
+      ],
+      "rationale": "Evidence [60] contains the quoted praise for \"Style\"; [75] mentions Annie Zaleski but does not establish she authored or made the praise."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [60, 75], \"rationale\": \"Evidence [60] contains the quoted praise for \\\"Style\\\"; [75] mentions Annie Zaleski but does not establish she authored or made the praise.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 442,
+      "completion_tokens": 763,
+      "total_tokens": 1205,
+      "cost": 0.0010482,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0010482,
+        "upstream_inference_prompt_cost": 0.0001326,
+        "upstream_inference_completions_cost": 0.0009156
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 704,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795617639-bNfxL3Y4EeW6lyS2tQhj",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.213,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "validation_status": {
+      "json_ok": true,
+      "schema_ok": true,
+      "semantic_ok": true,
+      "errors": []
+    }
+  }
+}

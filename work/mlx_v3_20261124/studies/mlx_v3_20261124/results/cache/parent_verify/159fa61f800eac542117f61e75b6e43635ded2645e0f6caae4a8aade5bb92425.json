@@ -1,0 +1,134 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_openrouter_dev349",
+    "condition": "J6",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00710"
+  },
+  "cache_key_hash": "159fa61f800eac542117f61e75b6e43635ded2645e0f6caae4a8aade5bb92425",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        26,
+        21,
+        20
+      ],
+      "rationale": "The evidence supports that Ben Davis trained with the national team [26] and signed a professional contract with Fulham in 2018 [21], but it does not establish a 2017 signing or that he was offered a second professional contract in 2018. Therefore, only part of the parent claim is supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [26, 21, 20],\n  \"rationale\": \"The evidence supports that Ben Davis trained with the national team [26] and signed a professional contract with Fulham in 2018 [21], but it does not establish a 2017 signing or that he was offered a second professional contract in 2018. Therefore, only part of the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 959,
+      "completion_tokens": 2715,
+      "total_tokens": 3674,
+      "cost": 0.00185268,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00185268,
+        "upstream_inference_prompt_cost": 0.00011508,
+        "upstream_inference_completions_cost": 0.0017376
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2617,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795732221-Zq8VXWa6wde0xc6yjT01",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 21.667,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            26,
+            21,
+            20
+          ],
+          "rationale": "The evidence supports that Ben Davis trained with the national team [26] and signed a professional contract with Fulham in 2018 [21], but it does not establish a 2017 signing or that he was offered a second professional contract in 2018. Therefore, only part of the parent claim is supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [26, 21, 20],\n  \"rationale\": \"The evidence supports that Ben Davis trained with the national team [26] and signed a professional contract with Fulham in 2018 [21], but it does not establish a 2017 signing or that he was offered a second professional contract in 2018. Therefore, only part of the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 959,
+          "completion_tokens": 2715,
+          "total_tokens": 3674,
+          "cost": 0.00185268,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00185268,
+            "upstream_inference_prompt_cost": 0.00011508,
+            "upstream_inference_completions_cost": 0.0017376
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2617,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Reka",
+        "endpoint_id": "gen-1795732221-Zq8VXWa6wde0xc6yjT01",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 21.667,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    0,
+    16,
+    20,
+    21,
+    24,
+    26
+  ]
+}

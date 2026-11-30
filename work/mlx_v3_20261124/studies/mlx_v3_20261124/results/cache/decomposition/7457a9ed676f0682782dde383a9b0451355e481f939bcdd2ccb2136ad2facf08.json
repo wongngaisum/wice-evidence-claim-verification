@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00126"
+  },
+  "cache_key_hash": "7457a9ed676f0682782dde383a9b0451355e481f939bcdd2ccb2136ad2facf08",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Mad Love's reputation has grown over the years.",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Mad Love's reputation has grown over the years",
+        "text": "Mad Love's reputation has grown over the years."
+      },
+      {
+        "context_anchor": "It is viewed in a more positive light by modern film critics.",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "it is viewed in a more positive light by modern film critics",
+        "text": "It is viewed in a more positive light by modern film critics."
+      },
+      {
+        "context_anchor": "It is gaining the status of cult classic.",
+        "entities_resolved": false,
+        "id": "sc3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "gaining the status of cult classic",
+        "text": "It is gaining the status of cult classic."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Mad Love's reputation has grown over the years.",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Mad Love's reputation has grown over the years",
+          "text": "Mad Love's reputation has grown over the years."
+        },
+        {
+          "context_anchor": "It is viewed in a more positive light by modern film critics.",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "it is viewed in a more positive light by modern film critics",
+          "text": "It is viewed in a more positive light by modern film critics."
+        },
+        {
+          "context_anchor": "It is gaining the status of cult classic.",
+          "entities_resolved": false,
+          "id": "sc3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "gaining the status of cult classic",
+          "text": "It is gaining the status of cult classic."
+        }
+      ]
+    },
+    "raw": " {\n    \"subclaims\": [\n      {\n        \"context_anchor\": \"Mad Love's reputation has grown over the years.\",\n        \"entities_resolved\": false,\n        \"id\": \"sc1\",\n        \"logical_relation\": \"CONJUNCTION\",\n        \"source_span\": \"Mad Love's reputation has grown over the years\"\n     , \"text\": \"Mad Love's reputation has grown over the years.\"},\n      {\n        \"context_anchor\": \"It is viewed in a more positive light by modern film critics.\",\n        \"entities_resolved\": false,\n        \"id\": \"sc2\",\n        \"logical_relation\": \"CONJUNCTION\",\n        \"source_span\": \"it is viewed in a more positive light by modern film critics\"\n      , \"text\": \"It is viewed in a more positive light by modern film critics.\"},\n      {\n        \"context_anchor\": \"It is gaining the status of cult classic.\",\n        \"entities_resolved\": false,\n        \"id\": \"sc3\",\n        \"logical_relation\": \"CONJUNCTION\",\n        \"source_span\": \"gaining the status of cult classic\"\n      , \"text\": \"It is gaining the status of cult classic.\"}\n    ]\n  }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 121,
+      "completion_tokens": 8147,
+      "total_tokens": 8268,
+      "cost": 0.00462552,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00462552,
+        "upstream_inference_prompt_cost": 6.171e-06,
+        "upstream_inference_completions_cost": 0.004619349
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7871,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795579055-XRoRv2gT4TvhjJvfhEQr",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 43.466,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

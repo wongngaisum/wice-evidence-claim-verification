@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J8_union_child_citations_openrouter_dev349",
+    "condition": "J8_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02041"
+  },
+  "cache_key_hash": "5ec434caa4977fe9f7e8b1755e9b40f42d9b4156f1da3b3c562d0e841c98c71f",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        33,
+        34
+      ],
+      "rationale": "Evidence [33] establishes that each team may have only three players enter the midfield area on draws, and [34] supports that remaining players must stay behind the restraining line until possession is established. However, the claim says 'only 3 players' without specifying 'per team'; as written it could mean only three total, which the evidence does not establish. Therefore, the claim is partially supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [33, 34],\n  \"rationale\": \"Evidence [33] establishes that each team may have only three players enter the midfield area on draws, and [34] supports that remaining players must stay behind the restraining line until possession is established. However, the claim says 'only 3 players' without specifying 'per team'; as written it could mean only three total, which the evidence does not establish. Therefore, the claim is partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 427,
+      "completion_tokens": 2436,
+      "total_tokens": 2863,
+      "cost": 0.00161028,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00161028,
+        "upstream_inference_prompt_cost": 5.124e-05,
+        "upstream_inference_completions_cost": 0.00155904
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2325,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795733834-W7QCQvjTPWmS0tdqUWVF",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 16.304,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            33,
+            34
+          ],
+          "rationale": "Evidence [33] establishes that each team may have only three players enter the midfield area on draws, and [34] supports that remaining players must stay behind the restraining line until possession is established. However, the claim says 'only 3 players' without specifying 'per team'; as written it could mean only three total, which the evidence does not establish. Therefore, the claim is partially supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [33, 34],\n  \"rationale\": \"Evidence [33] establishes that each team may have only three players enter the midfield area on draws, and [34] supports that remaining players must stay behind the restraining line until possession is established. However, the claim says 'only 3 players' without specifying 'per team'; as written it could mean only three total, which the evidence does not establish. Therefore, the claim is partially supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 427,
+          "completion_tokens": 2436,
+          "total_tokens": 2863,
+          "cost": 0.00161028,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00161028,
+            "upstream_inference_prompt_cost": 5.124e-05,
+            "upstream_inference_completions_cost": 0.00155904
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2325,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Reka",
+        "endpoint_id": "gen-1795733834-W7QCQvjTPWmS0tdqUWVF",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 16.304,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    33,
+    34
+  ]
+}

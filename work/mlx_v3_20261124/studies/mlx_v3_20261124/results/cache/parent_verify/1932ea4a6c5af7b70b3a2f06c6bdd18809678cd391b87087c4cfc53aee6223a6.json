@@ -1,0 +1,92 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00888"
+  },
+  "cache_key_hash": "1932ea4a6c5af7b70b3a2f06c6bdd18809678cd391b87087c4cfc53aee6223a6",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        197
+      ],
+      "rationale": "No evidence describes playoffs, first-round games, or a loss to the Fort Wayne Daisies; [197] only lists Fort Wayne among 1954 teams.",
+      "audit": [
+        {
+          "component": "The team advanced to the playoffs",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The team lost in the first round",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The loss was to the Fort Wayne Daisies",
+          "status": "not_supported",
+          "evidence_ids": [
+            197
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [197], \"rationale\": \"No evidence describes playoffs, first-round games, or a loss to the Fort Wayne Daisies; [197] only lists Fort Wayne among 1954 teams.\", \"audit\": [{\"component\": \"The team advanced to the playoffs\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The team lost in the first round\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The loss was to the Fort Wayne Daisies\", \"status\": \"not_supported\", \"evidence_ids\": [197]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 361,
+      "completion_tokens": 537,
+      "total_tokens": 898,
+      "cost": 0.000424815,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000424815,
+        "upstream_inference_prompt_cost": 7.0395e-05,
+        "upstream_inference_completions_cost": 0.00035442
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 394,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795532175-ypv6rHSWp0uUmB7dqafT",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.491,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    197,
+    159,
+    41,
+    179,
+    94
+  ]
+}

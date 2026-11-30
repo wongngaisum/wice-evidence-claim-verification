@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_qwen_openrouter_dev349",
+    "condition": "J5_judge_qwen",
+    "model": "qwen/qwen3.8-flash",
+    "parent_id": "dev02319"
+  },
+  "cache_key_hash": "24cd27de3ec65487c19faf78bb512bf122bc1f2c640a851b91594852d28c8cf4",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        6,
+        8,
+        11
+      ],
+      "rationale": "The parent claim is established by the cited evidence: evidence [6] supports that Velvet Revolver and remaining Alice in Chains members joined forces for a run of gigs, and that the run included U.S. and Canadian gigs; evidence [11] also supports the U.S. gigs; evidence [8] supports that the trek ran from August through October, with the article context placing it in 2007. Child 2's partially_supported label appears to stem from an overly strict reading of the subclaim as requiring the entire run to be in Canada, but the parent claim only requires that the run included Canadian gigs, which evidence [6] establishes."
+    },
+    "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [6, 8, 11],\n  \"rationale\": \"The parent claim is established by the cited evidence: evidence [6] supports that Velvet Revolver and remaining Alice in Chains members joined forces for a run of gigs, and that the run included U.S. and Canadian gigs; evidence [11] also supports the U.S. gigs; evidence [8] supports that the trek ran from August through October, with the article context placing it in 2007. Child 2's partially_supported label appears to stem from an overly strict reading of the subclaim as requiring the entire run to be in Canada, but the parent claim only requires that the run included Canadian gigs, which evidence [6] establishes.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 554,
+      "completion_tokens": 1262,
+      "total_tokens": 1816,
+      "cost": 0.00067624,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00067624,
+        "upstream_inference_prompt_cost": 8.31e-05,
+        "upstream_inference_completions_cost": 0.00059314
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1090,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Alibaba",
+    "endpoint_id": "gen-1795737702-sTO2dV7jQa505XbfLvA3",
+    "model": "qwen/qwen3.8-flash",
+    "latency_s": 29.152,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            6,
+            8,
+            11
+          ],
+          "rationale": "The parent claim is established by the cited evidence: evidence [6] supports that Velvet Revolver and remaining Alice in Chains members joined forces for a run of gigs, and that the run included U.S. and Canadian gigs; evidence [11] also supports the U.S. gigs; evidence [8] supports that the trek ran from August through October, with the article context placing it in 2007. Child 2's partially_supported label appears to stem from an overly strict reading of the subclaim as requiring the entire run to be in Canada, but the parent claim only requires that the run included Canadian gigs, which evidence [6] establishes."
+        },
+        "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [6, 8, 11],\n  \"rationale\": \"The parent claim is established by the cited evidence: evidence [6] supports that Velvet Revolver and remaining Alice in Chains members joined forces for a run of gigs, and that the run included U.S. and Canadian gigs; evidence [11] also supports the U.S. gigs; evidence [8] supports that the trek ran from August through October, with the article context placing it in 2007. Child 2's partially_supported label appears to stem from an overly strict reading of the subclaim as requiring the entire run to be in Canada, but the parent claim only requires that the run included Canadian gigs, which evidence [6] establishes.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 554,
+          "completion_tokens": 1262,
+          "total_tokens": 1816,
+          "cost": 0.00067624,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00067624,
+            "upstream_inference_prompt_cost": 8.31e-05,
+            "upstream_inference_completions_cost": 0.00059314
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1090,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Alibaba",
+        "endpoint_id": "gen-1795737702-sTO2dV7jQa505XbfLvA3",
+        "model": "qwen/qwen3.8-flash",
+        "latency_s": 29.152,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    6,
+    8,
+    11
+  ]
+}

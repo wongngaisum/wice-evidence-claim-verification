@@ -1,0 +1,140 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_openrouter_dev349",
+    "condition": "J6",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02466"
+  },
+  "cache_key_hash": "0de047189cc29590be4169fce62632927740b71962422f80c405775ed42e0e57",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        9,
+        11,
+        12,
+        19
+      ],
+      "rationale": "Evidence [9] and [11] establish that Sarah Palin is a former governor, and [9] also establishes she was the 2008 GOP vice presidential nominee. However, the shown evidence does not establish that Laura Ingraham is a Fox News host or that either Palin or Ingraham is considering a primary challenge to Murkowski. [12] only shows Palin tweeting a 2022 hint mentioning Murkowski, and [19] refers to Mark Levin, not Laura Ingraham. Thus only some factual components of the parent claim are supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[9,11,12,19],\"rationale\":\"Evidence [9] and [11] establish that Sarah Palin is a former governor, and [9] also establishes she was the 2008 GOP vice presidential nominee. However, the shown evidence does not establish that Laura Ingraham is a Fox News host or that either Palin or Ingraham is considering a primary challenge to Murkowski. [12] only shows Palin tweeting a 2022 hint mentioning Murkowski, and [19] refers to Mark Levin, not Laura Ingraham. Thus only some factual components of the parent claim are supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1178,
+      "completion_tokens": 1928,
+      "total_tokens": 3106,
+      "cost": 0.00156216,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00156216,
+        "upstream_inference_prompt_cost": 0.00021256,
+        "upstream_inference_completions_cost": 0.0013496
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1787,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795732325-LnWAAkqrAhOn9iL2syCl",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.171,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            9,
+            11,
+            12,
+            19
+          ],
+          "rationale": "Evidence [9] and [11] establish that Sarah Palin is a former governor, and [9] also establishes she was the 2008 GOP vice presidential nominee. However, the shown evidence does not establish that Laura Ingraham is a Fox News host or that either Palin or Ingraham is considering a primary challenge to Murkowski. [12] only shows Palin tweeting a 2022 hint mentioning Murkowski, and [19] refers to Mark Levin, not Laura Ingraham. Thus only some factual components of the parent claim are supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[9,11,12,19],\"rationale\":\"Evidence [9] and [11] establish that Sarah Palin is a former governor, and [9] also establishes she was the 2008 GOP vice presidential nominee. However, the shown evidence does not establish that Laura Ingraham is a Fox News host or that either Palin or Ingraham is considering a primary challenge to Murkowski. [12] only shows Palin tweeting a 2022 hint mentioning Murkowski, and [19] refers to Mark Levin, not Laura Ingraham. Thus only some factual components of the parent claim are supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 1178,
+          "completion_tokens": 1928,
+          "total_tokens": 3106,
+          "cost": 0.00156216,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00156216,
+            "upstream_inference_prompt_cost": 0.00021256,
+            "upstream_inference_completions_cost": 0.0013496
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1787,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Ionstream",
+        "endpoint_id": "gen-1795732325-LnWAAkqrAhOn9iL2syCl",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 10.171,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    0,
+    3,
+    4,
+    9,
+    11,
+    12,
+    17,
+    18,
+    19,
+    28
+  ]
+}

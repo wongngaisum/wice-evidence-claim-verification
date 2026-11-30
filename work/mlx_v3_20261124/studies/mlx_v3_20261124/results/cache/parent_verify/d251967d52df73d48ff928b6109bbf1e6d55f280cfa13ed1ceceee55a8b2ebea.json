@@ -1,0 +1,126 @@
+{
+  "cache_key": {
+    "experiment_id": "J7_openrouter_dev349",
+    "condition": "J7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00003"
+  },
+  "cache_key_hash": "d251967d52df73d48ff928b6109bbf1e6d55f280cfa13ed1ceceee55a8b2ebea",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        30
+      ],
+      "rationale": "Evidence [30] supports that the film is wordless and that it involves a young woman who discovers a python in her apartment and has a strange erotic experience. However, no supplied evidence identifies Marilyn Castonguay as starring in the film as that woman, so the parent claim is only partially supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [30],\n  \"rationale\": \"Evidence [30] supports that the film is wordless and that it involves a young woman who discovers a python in her apartment and has a strange erotic experience. However, no supplied evidence identifies Marilyn Castonguay as starring in the film as that woman, so the parent claim is only partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 488,
+      "completion_tokens": 439,
+      "total_tokens": 927,
+      "cost": 0.0006732,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006732,
+        "upstream_inference_prompt_cost": 0.0001464,
+        "upstream_inference_completions_cost": 0.0005268
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 350,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Together",
+    "endpoint_id": "gen-1795732879-dq5CBRzGYr2A0MXA4C2b",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 1.395,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            30
+          ],
+          "rationale": "Evidence [30] supports that the film is wordless and that it involves a young woman who discovers a python in her apartment and has a strange erotic experience. However, no supplied evidence identifies Marilyn Castonguay as starring in the film as that woman, so the parent claim is only partially supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [30],\n  \"rationale\": \"Evidence [30] supports that the film is wordless and that it involves a young woman who discovers a python in her apartment and has a strange erotic experience. However, no supplied evidence identifies Marilyn Castonguay as starring in the film as that woman, so the parent claim is only partially supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 488,
+          "completion_tokens": 439,
+          "total_tokens": 927,
+          "cost": 0.0006732,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0006732,
+            "upstream_inference_prompt_cost": 0.0001464,
+            "upstream_inference_completions_cost": 0.0005268
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 350,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Together",
+        "endpoint_id": "gen-1795732879-dq5CBRzGYr2A0MXA4C2b",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 1.395,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    20,
+    30
+  ]
+}

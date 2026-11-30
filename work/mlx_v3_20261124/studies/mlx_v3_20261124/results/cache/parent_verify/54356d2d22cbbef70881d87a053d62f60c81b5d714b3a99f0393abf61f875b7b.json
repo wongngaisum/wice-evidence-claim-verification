@@ -1,0 +1,174 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev03128"
+  },
+  "cache_key_hash": "54356d2d22cbbef70881d87a053d62f60c81b5d714b3a99f0393abf61f875b7b",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        15,
+        7
+      ],
+      "rationale": "The parent claim asserts three factual components: (1) administration by Sarpanch under the Constitution of India and Panchyati Raaj Act, (2) Sarpanch being an elected representative, and (3) the village being under the government of Haryana. All three components are directly supported by the cited evidence: Evidence 15 explicitly states that Gagsina village is administered by the Sarpanch under the Constitution and Panchyati Raaj Act and that the Sarpanch is the elected representative of the village, covering the first two components. Evidence 7 establishes that Gagsina is in Karnal district, Haryana, thereby placing the village under the jurisdiction of Haryana's government, addressing the third component. No gaps or contradictions are present in the evidence relative to the parent claim.",
+      "audit": [
+        {
+          "component": "As per constitution of India and Panchyati Raaj Act, the area is administrated by Sarpanch (Head of Village).",
+          "status": "supported",
+          "evidence_ids": [
+            15
+          ]
+        },
+        {
+          "component": "Sarpanch (Head of Village) is elected representative of village.",
+          "status": "supported",
+          "evidence_ids": [
+            15
+          ]
+        },
+        {
+          "component": "The village is under the government of Haryana.",
+          "status": "supported",
+          "evidence_ids": [
+            7
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [15, 7], \"rationale\": \"The parent claim asserts three factual components: (1) administration by Sarpanch under the Constitution of India and Panchyati Raaj Act, (2) Sarpanch being an elected representative, and (3) the village being under the government of Haryana. All three components are directly supported by the cited evidence: Evidence 15 explicitly states that Gagsina village is administered by the Sarpanch under the Constitution and Panchyati Raaj Act and that the Sarpanch is the elected representative of the village, covering the first two components. Evidence 7 establishes that Gagsina is in Karnal district, Haryana, thereby placing the village under the jurisdiction of Haryana's government, addressing the third component. No gaps or contradictions are present in the evidence relative to the parent claim.\", \"audit\": [{\"component\": \"As per constitution of India and Panchyati Raaj Act, the area is administrated by Sarpanch (Head of Village).\", \"status\": \"supported\", \"evidence_ids\": [15]}, {\"component\": \"Sarpanch (Head of Village) is elected representative of village.\", \"status\": \"supported\", \"evidence_ids\": [15]}, {\"component\": \"The village is under the government of Haryana.\", \"status\": \"supported\", \"evidence_ids\": [7]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 488,
+      "completion_tokens": 306,
+      "total_tokens": 794,
+      "cost": 0.000258126,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000258126,
+        "upstream_inference_prompt_cost": 5.6166e-05,
+        "upstream_inference_completions_cost": 0.00020196
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738119-qhitjtfXz0gHs4DKBH0I",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.203,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            15,
+            7
+          ],
+          "rationale": "The parent claim asserts three factual components: (1) administration by Sarpanch under the Constitution of India and Panchyati Raaj Act, (2) Sarpanch being an elected representative, and (3) the village being under the government of Haryana. All three components are directly supported by the cited evidence: Evidence 15 explicitly states that Gagsina village is administered by the Sarpanch under the Constitution and Panchyati Raaj Act and that the Sarpanch is the elected representative of the village, covering the first two components. Evidence 7 establishes that Gagsina is in Karnal district, Haryana, thereby placing the village under the jurisdiction of Haryana's government, addressing the third component. No gaps or contradictions are present in the evidence relative to the parent claim.",
+          "audit": [
+            {
+              "component": "As per constitution of India and Panchyati Raaj Act, the area is administrated by Sarpanch (Head of Village).",
+              "status": "supported",
+              "evidence_ids": [
+                15
+              ]
+            },
+            {
+              "component": "Sarpanch (Head of Village) is elected representative of village.",
+              "status": "supported",
+              "evidence_ids": [
+                15
+              ]
+            },
+            {
+              "component": "The village is under the government of Haryana.",
+              "status": "supported",
+              "evidence_ids": [
+                7
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"supported\", \"evidence_ids\": [15, 7], \"rationale\": \"The parent claim asserts three factual components: (1) administration by Sarpanch under the Constitution of India and Panchyati Raaj Act, (2) Sarpanch being an elected representative, and (3) the village being under the government of Haryana. All three components are directly supported by the cited evidence: Evidence 15 explicitly states that Gagsina village is administered by the Sarpanch under the Constitution and Panchyati Raaj Act and that the Sarpanch is the elected representative of the village, covering the first two components. Evidence 7 establishes that Gagsina is in Karnal district, Haryana, thereby placing the village under the jurisdiction of Haryana's government, addressing the third component. No gaps or contradictions are present in the evidence relative to the parent claim.\", \"audit\": [{\"component\": \"As per constitution of India and Panchyati Raaj Act, the area is administrated by Sarpanch (Head of Village).\", \"status\": \"supported\", \"evidence_ids\": [15]}, {\"component\": \"Sarpanch (Head of Village) is elected representative of village.\", \"status\": \"supported\", \"evidence_ids\": [15]}, {\"component\": \"The village is under the government of Haryana.\", \"status\": \"supported\", \"evidence_ids\": [7]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 488,
+          "completion_tokens": 306,
+          "total_tokens": 794,
+          "cost": 0.000258126,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000258126,
+            "upstream_inference_prompt_cost": 5.6166e-05,
+            "upstream_inference_completions_cost": 0.00020196
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738119-qhitjtfXz0gHs4DKBH0I",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.203,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    7,
+    15
+  ]
+}

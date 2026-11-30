@@ -1,0 +1,103 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01841"
+  },
+  "cache_key_hash": "0b9999ab28f7826a2d73cbdd35624c7dacf00c8fe342e60816dd5f0ac6750c6d",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        11,
+        14,
+        20,
+        7
+      ],
+      "rationale": "Evidence 11 directly states UK galleries and museums are joining to celebrate 250 years of making, debating and exhibiting art at the Royal Academy; 14, 20, and 7 corroborate UK-wide institutional celebration.",
+      "audit": [
+        {
+          "component": "Galleries and museums across the UK participate",
+          "status": "supported",
+          "evidence_ids": [
+            11,
+            14,
+            20,
+            7
+          ]
+        },
+        {
+          "component": "They celebrate 'the making, debating and exhibiting art at the Royal Academy'",
+          "status": "supported",
+          "evidence_ids": [
+            11
+          ]
+        },
+        {
+          "component": "This became an impetus for that celebration",
+          "status": "supported",
+          "evidence_ids": [
+            11,
+            14
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"supported\",\"evidence_ids\":[11,14,20,7],\"rationale\":\"Evidence 11 directly states UK galleries and museums are joining to celebrate 250 years of making, debating and exhibiting art at the Royal Academy; 14, 20, and 7 corroborate UK-wide institutional celebration.\",\"audit\":[{\"component\":\"Galleries and museums across the UK participate\",\"status\":\"supported\",\"evidence_ids\":[11,14,20,7]},{\"component\":\"They celebrate 'the making, debating and exhibiting art at the Royal Academy'\",\"status\":\"supported\",\"evidence_ids\":[11]},{\"component\":\"This became an impetus for that celebration\",\"status\":\"supported\",\"evidence_ids\":[11,14]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 561,
+      "completion_tokens": 1509,
+      "total_tokens": 2070,
+      "cost": 0.000953976,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 242,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000953976,
+        "upstream_inference_prompt_cost": 4.8576e-05,
+        "upstream_inference_completions_cost": 0.0009054
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1361,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795532803-6sy2C093NSkeS1JDZujn",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.9,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    11,
+    14,
+    20,
+    55,
+    7
+  ]
+}

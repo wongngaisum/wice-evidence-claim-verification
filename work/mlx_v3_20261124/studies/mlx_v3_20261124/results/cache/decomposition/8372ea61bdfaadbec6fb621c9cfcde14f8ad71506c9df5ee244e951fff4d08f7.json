@@ -1,0 +1,127 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train24464"
+  },
+  "cache_key_hash": "8372ea61bdfaadbec6fb621c9cfcde14f8ad71506c9df5ee244e951fff4d08f7",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Theta Chi currently has 159 active chapters.",
+        "entities_resolved": false,
+        "id": "subclaim_1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Theta Chi currently has 159 active chapters",
+        "text": "Theta Chi currently has 159 active chapters."
+      },
+      {
+        "context_anchor": "Theta Chi currently has nine colonies.",
+        "entities_resolved": false,
+        "id": "subclaim_2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "nine colonies",
+        "text": "Theta Chi currently has nine colonies."
+      },
+      {
+        "context_anchor": "Theta Chi currently has active chapters and colonies across the United States and Canada.",
+        "entities_resolved": false,
+        "id": "subclaim_3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "across the United States and Canada",
+        "text": "Theta Chi currently has active chapters and colonies across the United States and Canada."
+      },
+      {
+        "context_anchor": "Theta Chi has initiated over 1.3 million members since its founding.",
+        "entities_resolved": false,
+        "id": "subclaim_4",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "has initiated over 1.3 million members since its founding",
+        "text": "Theta Chi has initiated over 1.3 million members since its founding."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Theta Chi currently has 159 active chapters.",
+          "entities_resolved": false,
+          "id": "subclaim_1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Theta Chi currently has 159 active chapters",
+          "text": "Theta Chi currently has 159 active chapters."
+        },
+        {
+          "context_anchor": "Theta Chi currently has nine colonies.",
+          "entities_resolved": false,
+          "id": "subclaim_2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "nine colonies",
+          "text": "Theta Chi currently has nine colonies."
+        },
+        {
+          "context_anchor": "Theta Chi currently has active chapters and colonies across the United States and Canada.",
+          "entities_resolved": false,
+          "id": "subclaim_3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "across the United States and Canada",
+          "text": "Theta Chi currently has active chapters and colonies across the United States and Canada."
+        },
+        {
+          "context_anchor": "Theta Chi has initiated over 1.3 million members since its founding.",
+          "entities_resolved": false,
+          "id": "subclaim_4",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "has initiated over 1.3 million members since its founding",
+          "text": "Theta Chi has initiated over 1.3 million members since its founding."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Theta Chi currently has 159 active chapters.\",\n      \"entities_resolved\": false,\n      \"id\":  \"subclaim_1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"Theta Chi currently has 159 active chapters\"\n    ,\n      \"text\": \"Theta Chi currently has 159 active chapters.\"\n    },\n    {\n      \"context_anchor\": \"Theta Chi currently has nine colonies.\",\n      \"entities_resolved\": false,\n      \"id\":  \"subclaim_2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"nine colonies\"\n    ,\n      \"text\": \"Theta Chi currently has nine colonies.\"\n    },\n    {\n      \"context_anchor\": \"Theta Chi currently has active chapters and colonies across the United States and Canada.\",\n      \"entities_resolved\": false,\n      \"id\":  \"subclaim_3\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"across the United States and Canada\"\n    ,\n      \"text\": \"Theta Chi currently has active chapters and colonies across the United States and Canada.\"\n    },\n    {\n      \"context_anchor\": \"Theta Chi has initiated over 1.3 million members since its founding.\",\n      \"entities_resolved\": false,\n      \"id\":  \"subclaim_4\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"has initiated over 1.3 million members since its founding\"\n    ,\n      \"text\": \"Theta Chi has initiated over 1.3 million members since its founding.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 120,
+      "completion_tokens": 9347,
+      "total_tokens": 9467,
+      "cost": 0.005305869,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005305869,
+        "upstream_inference_prompt_cost": 6.12e-06,
+        "upstream_inference_completions_cost": 0.005299749
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8970,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795859048-jki1SXm7swS06ou7CE0E",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 33.469,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

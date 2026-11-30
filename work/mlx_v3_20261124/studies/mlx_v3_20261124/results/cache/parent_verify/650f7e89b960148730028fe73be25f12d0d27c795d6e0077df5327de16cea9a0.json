@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_off_openrouter_confirmation200",
+    "condition": "L2_off",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train23266"
+  },
+  "cache_key_hash": "650f7e89b960148730028fe73be25f12d0d27c795d6e0077df5327de16cea9a0",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        21
+      ],
+      "rationale": "Evidence [21] explicitly describes Huerta as an army deserter who works for the Zetas drug gang, which directly establishes the claim that Huerta Montiel was an army deserter before joining Los Zetas."
+    },
+    "raw": "{ \"label\": \"supported\", \"evidence_ids\": [21] , \"rationale\": \"Evidence [21] explicitly describes Huerta as an army deserter who works for the Zetas drug gang, which directly establishes the claim that Huerta Montiel was an army deserter before joining Los Zetas.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 317,
+      "completion_tokens": 67,
+      "total_tokens": 384,
+      "cost": 7.2851e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 7.2851e-05,
+        "upstream_inference_prompt_cost": 3.2651e-05,
+        "upstream_inference_completions_cost": 4.02e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795864099-uMQ57muGUwGXS3q7A0xi",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 0.766,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": "none",
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "reasoning",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            21
+          ],
+          "rationale": "Evidence [21] explicitly describes Huerta as an army deserter who works for the Zetas drug gang, which directly establishes the claim that Huerta Montiel was an army deserter before joining Los Zetas."
+        },
+        "raw": "{ \"label\": \"supported\", \"evidence_ids\": [21] , \"rationale\": \"Evidence [21] explicitly describes Huerta as an army deserter who works for the Zetas drug gang, which directly establishes the claim that Huerta Montiel was an army deserter before joining Los Zetas.\" }",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 317,
+          "completion_tokens": 67,
+          "total_tokens": 384,
+          "cost": 7.2851e-05,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 7.2851e-05,
+            "upstream_inference_prompt_cost": 3.2651e-05,
+            "upstream_inference_completions_cost": 4.02e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795864099-uMQ57muGUwGXS3q7A0xi",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 0.766,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": "none",
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "reasoning",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    21,
+    16,
+    14,
+    32,
+    42
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "cache_key_hash": "e7c51623601ea02f5e62775ede7fd89a5f01c4084397e280b9bb9ee47c1d9d47",
+  "cache_key": {
+    "experiment_id": "J5_openrouter_dev349",
+    "condition": "J5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02628"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        68,
+        328
+      ],
+      "rationale": "Evidence 68 supports the Camden/London location via Howard's local pub being in Camden after moving to London. Evidence 328 supports that Howard lives with Cerys, that Cerys is a doctor, and that their dog is a Jack Russell named Archie. However, evidence 328 describes Cerys as Howard's girlfriend, not his wife, so the 'wife' component is not established. The child-3 'not_supported' label for living with the dog is inconsistent with the evidence cited by child 5, which indicates he lives with Cerys and their Jack Russell, Archie. Therefore the parent claim is only partially supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [68, 328],\n  \"rationale\": \"Evidence 68 supports the Camden/London location via Howard's local pub being in Camden after moving to London. Evidence 328 supports that Howard lives with Cerys, that Cerys is a doctor, and that their dog is a Jack Russell named Archie. However, evidence 328 describes Cerys as Howard's girlfriend, not his wife, so the 'wife' component is not established. The child-3 'not_supported' label for living with the dog is inconsistent with the evidence cited by child 5, which indicates he lives with Cerys and their Jack Russell, Archie. Therefore the parent claim is only partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 791,
+      "completion_tokens": 2440,
+      "total_tokens": 3231,
+      "cost": 0.003090292,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003090292,
+        "upstream_inference_prompt_cost": 0.000162292,
+        "upstream_inference_completions_cost": 0.002928
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2282,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795706677-P8uiOs0cYC6ufGS46Us9",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.721,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    68,
+    328
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J2_openrouter_dev349",
+    "condition": "J2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03990"
+  },
+  "cache_key_hash": "942b5fc53a590b4ffd4826fd529decfc54fc4921fd07f95464ce93bb3e719d10",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        8
+      ],
+      "rationale": "The 1938 usage component is directly supported by evidence [8]. However, the opening component is not fully established: the rationale for child 0 only indicates the beach officially reopens and Brian Wilkins will cut the ribbon, which does not by itself establish that the beach was officially opened by him in the past. Thus some but not all factual content is supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [8],\n  \"rationale\": \"The 1938 usage component is directly supported by evidence [8]. However, the opening component is not fully established: the rationale for child 0 only indicates the beach officially reopens and Brian Wilkins will cut the ribbon, which does not by itself establish that the beach was officially opened by him in the past. Thus some but not all factual content is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 363,
+      "completion_tokens": 8215,
+      "total_tokens": 8578,
+      "cost": 0.004966389,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004966389,
+        "upstream_inference_prompt_cost": 3.7389e-05,
+        "upstream_inference_completions_cost": 0.004929
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8114,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795707440-YUK4f6qYvdnMjZKmJNnI",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 56.46,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            8
+          ],
+          "rationale": "The 1938 usage component is directly supported by evidence [8]. However, the opening component is not fully established: the rationale for child 0 only indicates the beach officially reopens and Brian Wilkins will cut the ribbon, which does not by itself establish that the beach was officially opened by him in the past. Thus some but not all factual content is supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [8],\n  \"rationale\": \"The 1938 usage component is directly supported by evidence [8]. However, the opening component is not fully established: the rationale for child 0 only indicates the beach officially reopens and Brian Wilkins will cut the ribbon, which does not by itself establish that the beach was officially opened by him in the past. Thus some but not all factual content is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 363,
+          "completion_tokens": 8215,
+          "total_tokens": 8578,
+          "cost": 0.004966389,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.004966389,
+            "upstream_inference_prompt_cost": 3.7389e-05,
+            "upstream_inference_completions_cost": 0.004929
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 8114,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795707440-YUK4f6qYvdnMjZKmJNnI",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 56.46,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    8
+  ]
+}

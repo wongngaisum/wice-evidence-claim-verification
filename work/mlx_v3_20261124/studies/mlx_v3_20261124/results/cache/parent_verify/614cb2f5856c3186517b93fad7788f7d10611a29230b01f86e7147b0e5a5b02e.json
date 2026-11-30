@@ -1,0 +1,140 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J6_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01425"
+  },
+  "cache_key_hash": "614cb2f5856c3186517b93fad7788f7d10611a29230b01f86e7147b0e5a5b02e",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        32,
+        33,
+        17,
+        28
+      ],
+      "rationale": "The evidence supports that a broken shackle and chain are at the Statue's feet ([32], [33]) and that the Statue commemorated the abolition of slavery ([17], [28]). However, none of the supplied evidence establishes that she walks forward, so the parent claim is only partially supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[32,33,17,28],\"rationale\":\"The evidence supports that a broken shackle and chain are at the Statue's feet ([32], [33]) and that the Statue commemorated the abolition of slavery ([17], [28]). However, none of the supplied evidence establishes that she walks forward, so the parent claim is only partially supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 841,
+      "completion_tokens": 1519,
+      "total_tokens": 2360,
+      "cost": 0.002000092,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002000092,
+        "upstream_inference_prompt_cost": 0.000177292,
+        "upstream_inference_completions_cost": 0.0018228
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1432,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795740956-FhvMhiePcJASJtjbaPQm",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.836,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            32,
+            33,
+            17,
+            28
+          ],
+          "rationale": "The evidence supports that a broken shackle and chain are at the Statue's feet ([32], [33]) and that the Statue commemorated the abolition of slavery ([17], [28]). However, none of the supplied evidence establishes that she walks forward, so the parent claim is only partially supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[32,33,17,28],\"rationale\":\"The evidence supports that a broken shackle and chain are at the Statue's feet ([32], [33]) and that the Statue commemorated the abolition of slavery ([17], [28]). However, none of the supplied evidence establishes that she walks forward, so the parent claim is only partially supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 841,
+          "completion_tokens": 1519,
+          "total_tokens": 2360,
+          "cost": 0.002000092,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002000092,
+            "upstream_inference_prompt_cost": 0.000177292,
+            "upstream_inference_completions_cost": 0.0018228
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1432,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "BaseTen",
+        "endpoint_id": "gen-1795740956-FhvMhiePcJASJtjbaPQm",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.836,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    32,
+    15,
+    33,
+    26,
+    34,
+    0,
+    14,
+    28,
+    17,
+    21
+  ]
+}

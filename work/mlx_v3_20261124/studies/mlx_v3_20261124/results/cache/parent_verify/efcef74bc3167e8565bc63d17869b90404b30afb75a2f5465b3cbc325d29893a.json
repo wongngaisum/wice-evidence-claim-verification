@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J4_openrouter_dev349",
+    "condition": "J4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02401"
+  },
+  "cache_key_hash": "efcef74bc3167e8565bc63d17869b90404b30afb75a2f5465b3cbc325d29893a",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The parent claim is a conjunction fully decomposed into the two child subclaims, preserving the November temporal qualifier, the Milwaukee Arts Board attribution, and both asserted contents. Both child subclaims are assessed partially_supported, so the parent claim is partially supported overall. No integer evidence IDs were provided in the prompt to cite."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The parent claim is a conjunction fully decomposed into the two child subclaims, preserving the November temporal qualifier, the Milwaukee Arts Board attribution, and both asserted contents. Both child subclaims are assessed partially_supported, so the parent claim is partially supported overall. No integer evidence IDs were provided in the prompt to cite.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 363,
+      "completion_tokens": 2015,
+      "total_tokens": 2378,
+      "cost": 0.001246389,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001246389,
+        "upstream_inference_prompt_cost": 3.7389e-05,
+        "upstream_inference_completions_cost": 0.001209
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1925,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795706374-FH146kx78Bhb4ye4X60f",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.978,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The parent claim is a conjunction fully decomposed into the two child subclaims, preserving the November temporal qualifier, the Milwaukee Arts Board attribution, and both asserted contents. Both child subclaims are assessed partially_supported, so the parent claim is partially supported overall. No integer evidence IDs were provided in the prompt to cite."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The parent claim is a conjunction fully decomposed into the two child subclaims, preserving the November temporal qualifier, the Milwaukee Arts Board attribution, and both asserted contents. Both child subclaims are assessed partially_supported, so the parent claim is partially supported overall. No integer evidence IDs were provided in the prompt to cite.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 363,
+          "completion_tokens": 2015,
+          "total_tokens": 2378,
+          "cost": 0.001246389,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001246389,
+            "upstream_inference_prompt_cost": 3.7389e-05,
+            "upstream_inference_completions_cost": 0.001209
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1925,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795706374-FH146kx78Bhb4ye4X60f",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 9.978,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

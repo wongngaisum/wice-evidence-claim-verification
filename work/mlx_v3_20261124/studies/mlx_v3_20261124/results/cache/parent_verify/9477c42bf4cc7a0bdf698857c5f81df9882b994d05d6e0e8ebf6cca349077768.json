@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01753"
+  },
+  "cache_key_hash": "9477c42bf4cc7a0bdf698857c5f81df9882b994d05d6e0e8ebf6cca349077768",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        10,
+        36,
+        46
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence supports worldwide team competition, lower-rated players getting upset chances weekly, and revolutionizing chess, but does not establish the Scheveningen system or Shahade attribution."
+    },
+    "raw": "{\"evidence_ids\": [10, 36, 46], \"label\": \"partially_supported\", \"rationale\": \"Evidence supports worldwide team competition, lower-rated players getting upset chances weekly, and revolutionizing chess, but does not establish the Scheveningen system or Shahade attribution.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 740,
+      "completion_tokens": 2522,
+      "total_tokens": 3262,
+      "cost": 0.001688764,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001688764,
+        "upstream_inference_prompt_cost": 4.9464e-05,
+        "upstream_inference_completions_cost": 0.0016393
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2461,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795575180-MN6hpJrRkmlPb7TKSdbl",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 22.535,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "evidence_ids_presented": [
+    36,
+    10,
+    74,
+    117,
+    46
+  ],
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            10,
+            36,
+            46
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence supports worldwide team competition, lower-rated players getting upset chances weekly, and revolutionizing chess, but does not establish the Scheveningen system or Shahade attribution."
+        },
+        "raw": "{\"evidence_ids\": [10, 36, 46], \"label\": \"partially_supported\", \"rationale\": \"Evidence supports worldwide team competition, lower-rated players getting upset chances weekly, and revolutionizing chess, but does not establish the Scheveningen system or Shahade attribution.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 740,
+          "completion_tokens": 2522,
+          "total_tokens": 3262,
+          "cost": 0.001688764,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 512,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001688764,
+            "upstream_inference_prompt_cost": 4.9464e-05,
+            "upstream_inference_completions_cost": 0.0016393
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2461,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795575180-MN6hpJrRkmlPb7TKSdbl",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 22.535,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1
+}

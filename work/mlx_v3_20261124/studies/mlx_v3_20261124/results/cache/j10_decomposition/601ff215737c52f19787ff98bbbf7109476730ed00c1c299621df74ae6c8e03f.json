@@ -1,0 +1,151 @@
+{
+  "parent_id": "dev03392",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "prompt": "Decompose the original claim into a minimal set of independently verifiable statements that together preserve its entire meaning. Work from the claim alone. Never add facts. In each subclaim's text, keep the original relation explicit, including its arguments, direction, polarity, modality, attribution and scope. A relation tag alone is insufficient.\nFor a causal statement, retain the asserted link from cause to effect in one statement. Separate statements that its endpoints occurred do not cover the causal assertion. For temporal statements, keep the events and their ordering, duration, or date anchor together. Do not infer a date that the claim leaves unspecified. For conditionals, retain the antecedent and consequent together and preserve distinctions such as \"if\", \"only if\", and \"unless\". Do not assert either side as an unconditional fact. Preserve disjunctions and negation as written. Do not invent any causal, temporal or conditional link in a claim that lacks it.\nSplit independent facts where useful. If splitting would weaken or change a relation, keep the linked clause intact, even if the result is one unit. Give each unit a logical_relation tag and a verbatim, contiguous source_span from the parent. Recheck that the units jointly cover the original claim before returning JSON.\n\nCLAIM: The announcement took place in Bayamon, Puerto Rico; the future home base of Puerto Rico FC, scheduled to begin its first season at Juan Ramon Loubriel Stadium in the 2016 fall season.",
+  "response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "The announcement took place in Bayamon, Puerto Rico.",
+          "source_span": "The announcement took place in Bayamon, Puerto Rico",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": true,
+          "context_anchor": "The announcement"
+        },
+        {
+          "id": "c2",
+          "text": "Bayamon, Puerto Rico is the future home base of Puerto Rico FC.",
+          "source_span": "Bayamon, Puerto Rico; the future home base of Puerto Rico FC",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "c3",
+          "text": "Puerto Rico FC is scheduled to begin its first season at Juan Ramon Loubriel Stadium in the 2016 fall season.",
+          "source_span": "Puerto Rico FC, scheduled to begin its first season at Juan Ramon Loubriel Stadium in the 2016 fall season",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"c1\",\n      \"text\": \"The announcement took place in Bayamon, Puerto Rico.\",\n      \"source_span\": \"The announcement took place in Bayamon, Puerto Rico\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"The announcement\"\n    },\n    {\n      \"id\": \"c2\",\n      \"text\": \"Bayamon, Puerto Rico is the future home base of Puerto Rico FC.\",\n      \"source_span\": \"Bayamon, Puerto Rico; the future home base of Puerto Rico FC\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"c3\",\n      \"text\": \"Puerto Rico FC is scheduled to begin its first season at Juan Ramon Loubriel Stadium in the 2016 fall season.\",\n      \"source_span\": \"Puerto Rico FC, scheduled to begin its first season at Juan Ramon Loubriel Stadium in the 2016 fall season\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"TEMPORAL\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 525,
+      "completion_tokens": 5955,
+      "total_tokens": 6480,
+      "cost": 0.007228492,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.007228492,
+        "upstream_inference_prompt_cost": 8.2492e-05,
+        "upstream_inference_completions_cost": 0.007146
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5687,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795763489-sAkI4bVr5J5n072gNLUu",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 22.007,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "hierarchical_call_log": [
+      {
+        "phase": "initial",
+        "response": {
+          "parsed": {
+            "subclaims": [
+              {
+                "id": "c1",
+                "text": "The announcement took place in Bayamon, Puerto Rico.",
+                "source_span": "The announcement took place in Bayamon, Puerto Rico",
+                "entities_resolved": false,
+                "logical_relation": "SINGLE",
+                "unresolved_reference": true,
+                "context_anchor": "The announcement"
+              },
+              {
+                "id": "c2",
+                "text": "Bayamon, Puerto Rico is the future home base of Puerto Rico FC.",
+                "source_span": "Bayamon, Puerto Rico; the future home base of Puerto Rico FC",
+                "entities_resolved": true,
+                "logical_relation": "SINGLE"
+              },
+              {
+                "id": "c3",
+                "text": "Puerto Rico FC is scheduled to begin its first season at Juan Ramon Loubriel Stadium in the 2016 fall season.",
+                "source_span": "Puerto Rico FC, scheduled to begin its first season at Juan Ramon Loubriel Stadium in the 2016 fall season",
+                "entities_resolved": true,
+                "logical_relation": "TEMPORAL"
+              }
+            ]
+          },
+          "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"c1\",\n      \"text\": \"The announcement took place in Bayamon, Puerto Rico.\",\n      \"source_span\": \"The announcement took place in Bayamon, Puerto Rico\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"The announcement\"\n    },\n    {\n      \"id\": \"c2\",\n      \"text\": \"Bayamon, Puerto Rico is the future home base of Puerto Rico FC.\",\n      \"source_span\": \"Bayamon, Puerto Rico; the future home base of Puerto Rico FC\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"c3\",\n      \"text\": \"Puerto Rico FC is scheduled to begin its first season at Juan Ramon Loubriel Stadium in the 2016 fall season.\",\n      \"source_span\": \"Puerto Rico FC, scheduled to begin its first season at Juan Ramon Loubriel Stadium in the 2016 fall season\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"TEMPORAL\"\n    }\n  ]\n}",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 525,
+            "completion_tokens": 5955,
+            "total_tokens": 6480,
+            "cost": 0.007228492,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 256,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": 0.007228492,
+              "upstream_inference_prompt_cost": 8.2492e-05,
+              "upstream_inference_completions_cost": 0.007146
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 5687,
+              "image_tokens": 0,
+              "audio_tokens": 0
+            }
+          },
+          "provider": "BaseTen",
+          "endpoint_id": "gen-1795763489-sAkI4bVr5J5n072gNLUu",
+          "model": "deepseek/deepseek-v4.1-flash",
+          "latency_s": 22.007,
+          "validation_error": null,
+          "request_max_tokens": 16384,
+          "reasoning_effort": null,
+          "request_body_keys": [
+            "max_tokens",
+            "messages",
+            "model",
+            "provider",
+            "response_format",
+            "temperature"
+          ]
+        }
+      }
+    ],
+    "attempt_count": 1
+  },
+  "errors": [],
+  "success": true
+}

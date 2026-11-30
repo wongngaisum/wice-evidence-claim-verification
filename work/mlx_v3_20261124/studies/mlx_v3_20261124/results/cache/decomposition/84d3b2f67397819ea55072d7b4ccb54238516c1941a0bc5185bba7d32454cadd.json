@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train12831"
+  },
+  "cache_key_hash": "84d3b2f67397819ea55072d7b4ccb54238516c1941a0bc5185bba7d32454cadd",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "The design project became formally known as \"Project 92\".",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "SINGLE",
+        "source_span": "The design project became formally known as \"Project 92\"",
+        "text": "The design project became formally known as \"Project 92\"."
+      },
+      {
+        "context_anchor": "the \"92\" being next in production sequence after the Saab 91",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "SINGLE",
+        "source_span": "the \"92\" being next in production sequence after the Saab 91",
+        "text": "The \"92\" was next in production sequence after the Saab 91."
+      },
+      {
+        "context_anchor": "the Saab 91, a single engine trainer aircraft",
+        "entities_resolved": false,
+        "id": "sc3",
+        "logical_relation": "SINGLE",
+        "source_span": "the Saab 91, a single engine trainer aircraft",
+        "text": "The Saab 91 was a single engine trainer aircraft."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "The design project became formally known as \"Project 92\".",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "SINGLE",
+          "source_span": "The design project became formally known as \"Project 92\"",
+          "text": "The design project became formally known as \"Project 92\"."
+        },
+        {
+          "context_anchor": "the \"92\" being next in production sequence after the Saab 91",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "SINGLE",
+          "source_span": "the \"92\" being next in production sequence after the Saab 91",
+          "text": "The \"92\" was next in production sequence after the Saab 91."
+        },
+        {
+          "context_anchor": "the Saab 91, a single engine trainer aircraft",
+          "entities_resolved": false,
+          "id": "sc3",
+          "logical_relation": "SINGLE",
+          "source_span": "the Saab 91, a single engine trainer aircraft",
+          "text": "The Saab 91 was a single engine trainer aircraft."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"The design project became formally known as \\\"Project 92\\\".\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc1\",\n      \"logical_relation\": \"SINGLE\",\n      \"source_span\": \"The design project became formally known as \\\"Project 92\\\"\",\n      \"text\": \"The design project became formally known as \\\"Project 92\\\".\"\n    },\n    {\n      \"context_anchor\": \"the \\\"92\\\" being next in production sequence after the Saab 91\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc2\",\n      \"logical_relation\": \"SINGLE\",\n      \"source_span\": \"the \\\"92\\\" being next in production sequence after the Saab 91\",\n      \"text\": \"The \\\"92\\\" was next in production sequence after the Saab 91.\"\n    },\n    {\n      \"context_anchor\": \"the Saab 91, a single engine trainer aircraft\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc3\",\n      \"logical_relation\": \"SINGLE\",\n      \"source_span\": \"the Saab 91, a single engine trainer aircraft\",\n      \"text\": \"The Saab 91 was a single engine trainer aircraft.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 122,
+      "completion_tokens": 3949,
+      "total_tokens": 4071,
+      "cost": 0.002245305,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002245305,
+        "upstream_inference_prompt_cost": 6.222e-06,
+        "upstream_inference_completions_cost": 0.002239083
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3645,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795858570-jiGRynQeCaFRwBVItyro",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.538,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

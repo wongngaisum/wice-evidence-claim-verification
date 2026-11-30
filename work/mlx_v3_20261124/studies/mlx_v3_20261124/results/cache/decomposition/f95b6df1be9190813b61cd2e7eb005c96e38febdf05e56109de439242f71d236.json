@@ -1,0 +1,118 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train36736"
+  },
+  "cache_key_hash": "f95b6df1be9190813b61cd2e7eb005c96e38febdf05e56109de439242f71d236",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Between 2003 and 2007, Penone was involved in the production of a large scale installation of sculptures.",
+        "source_span": "Between 2003 and 2007, Penone was involved in the production of a large scale installation of sculptures",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "2",
+        "text": "The large scale installation of sculptures was for the Palazzo di Venaria.",
+        "source_span": "for the seventeenth-century Palazzo di Venaria in Piedmont",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "3",
+        "text": "The Palazzo di Venaria is in Piedmont.",
+        "source_span": "Palazzo di Venaria in Piedmont",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "4",
+        "text": "The Palazzo di Venaria is seventeenth-century.",
+        "source_span": "seventeenth-century Palazzo di Venaria",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Between 2003 and 2007, Penone was involved in the production of a large scale installation of sculptures.",
+          "source_span": "Between 2003 and 2007, Penone was involved in the production of a large scale installation of sculptures",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "2",
+          "text": "The large scale installation of sculptures was for the Palazzo di Venaria.",
+          "source_span": "for the seventeenth-century Palazzo di Venaria in Piedmont",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "3",
+          "text": "The Palazzo di Venaria is in Piedmont.",
+          "source_span": "Palazzo di Venaria in Piedmont",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "4",
+          "text": "The Palazzo di Venaria is seventeenth-century.",
+          "source_span": "seventeenth-century Palazzo di Venaria",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"Between 2003 and 2007, Penone was involved in the production of a large scale installation of sculptures.\",\n      \"source_span\": \"Between 2003 and 2007, Penone was involved in the production of a large scale installation of sculptures\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"The large scale installation of sculptures was for the Palazzo di Venaria.\",\n      \"source_span\": \"for the seventeenth-century Palazzo di Venaria in Piedmont\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"The Palazzo di Venaria is in Piedmont.\",\n      \"source_span\": \"Palazzo di Venaria in Piedmont\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"4\",\n      \"text\": \"The Palazzo di Venaria is seventeenth-century.\",\n      \"source_span\": \"seventeenth-century Palazzo di Venaria\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 326,
+      "completion_tokens": 8305,
+      "total_tokens": 8631,
+      "cost": 0.0100638,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0100638,
+        "upstream_inference_prompt_cost": 9.78e-05,
+        "upstream_inference_completions_cost": 0.009966
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8010,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795859455-okfQRlvt5C0r7Uq5td8T",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 23.307,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

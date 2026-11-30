@@ -1,0 +1,75 @@
+{
+  "cache_key_hash": "e740299a50c82283e519bc87dab48922d0c79e2ee7a9d65abcf1f90cb1776fee",
+  "cache_key": {
+    "experiment_id": "J3_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J3_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04100"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        32,
+        131
+      ],
+      "rationale": "Evidence [32] shows O'Sullivan decided to take time off from competitive snooker, and [131] shows he withdrew from the Haikou World Open. This supports part of the claim that he decided not to compete in at least that event/period. However, no supplied evidence establishes that he was the defending champion, and the withdrawal/time off does not establish that he decided not to compete for the entire year. Therefore the parent claim is only partially supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [32, 131],\n  \"rationale\": \"Evidence [32] shows O'Sullivan decided to take time off from competitive snooker, and [131] shows he withdrew from the Haikou World Open. This supports part of the claim that he decided not to compete in at least that event/period. However, no supplied evidence establishes that he was the defending champion, and the withdrawal/time off does not establish that he decided not to compete for the entire year. Therefore the parent claim is only partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 475,
+      "completion_tokens": 3109,
+      "total_tokens": 3584,
+      "cost": 0.002144565,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002144565,
+        "upstream_inference_prompt_cost": 9.2625e-05,
+        "upstream_inference_completions_cost": 0.00205194
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2983,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795734285-dqd8l0FmQrOARDQm0ZHm",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 12.46,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    29,
+    129,
+    131,
+    0,
+    32
+  ]
+}

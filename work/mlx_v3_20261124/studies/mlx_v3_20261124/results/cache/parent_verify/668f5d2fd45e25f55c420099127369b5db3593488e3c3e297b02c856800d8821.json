@@ -1,0 +1,77 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03310"
+  },
+  "cache_key_hash": "668f5d2fd45e25f55c420099127369b5db3593488e3c3e297b02c856800d8821",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        143,
+        22,
+        82,
+        0,
+        130
+      ],
+      "label": "supported",
+      "rationale": "The evidence establishes the marriage in New York in December 2012 and the son Bear being welcomed in December 2013, the next year."
+    },
+    "raw": "{\"evidence_ids\":[143,22,82,0,130],\"label\":\"supported\"  \n  ,\"rationale\":\"The evidence establishes the marriage in New York in December 2012 and the son Bear being welcomed in December 2013, the next year.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 318,
+      "completion_tokens": 653,
+      "total_tokens": 971,
+      "cost": 0.000462086,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000462086,
+        "upstream_inference_prompt_cost": 3.7636e-05,
+        "upstream_inference_completions_cost": 0.00042445
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 597,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795539058-P4KVl9cAEC5DaCtqugok",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.421,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    130,
+    143,
+    82,
+    22,
+    0
+  ]
+}

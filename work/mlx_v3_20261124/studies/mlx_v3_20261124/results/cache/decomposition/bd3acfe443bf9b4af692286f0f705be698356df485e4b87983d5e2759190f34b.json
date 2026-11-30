@@ -1,0 +1,116 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03792"
+  },
+  "cache_key_hash": "bd3acfe443bf9b4af692286f0f705be698356df485e4b87983d5e2759190f34b",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Legal career.:Boesky, Milken trials.",
+        "entities_resolved": true,
+        "id": "s1",
+        "logical_relation": "SINGLE",
+        "source_span": "Milken was indicted by a grand jury",
+        "text": "Michael Milken was indicted by a grand jury.",
+        "unresolved_reference": false
+      },
+      {
+        "context_anchor": "In 1989, Giuliani charged Milken under the RICO Act with 98 counts of racketeering and fraud.",
+        "entities_resolved": true,
+        "id": "s2",
+        "logical_relation": "SINGLE",
+        "source_span": "on these charges",
+        "text": "The charges referred to in the parent claim were 98 counts of racketeering and fraud under the RICO Act.",
+        "unresolved_reference": false
+      },
+      {
+        "context_anchor": "Rudy Giuliani Legal career.:Boesky, Milken trials.",
+        "entities_resolved": true,
+        "id": "s3",
+        "logical_relation": "SINGLE",
+        "source_span": "In a highly publicized case",
+        "text": "The case against Michael Milken was highly publicized.",
+        "unresolved_reference": false
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Legal career.:Boesky, Milken trials.",
+          "entities_resolved": true,
+          "id": "s1",
+          "logical_relation": "SINGLE",
+          "source_span": "Milken was indicted by a grand jury",
+          "text": "Michael Milken was indicted by a grand jury.",
+          "unresolved_reference": false
+        },
+        {
+          "context_anchor": "In 1989, Giuliani charged Milken under the RICO Act with 98 counts of racketeering and fraud.",
+          "entities_resolved": true,
+          "id": "s2",
+          "logical_relation": "SINGLE",
+          "source_span": "on these charges",
+          "text": "The charges referred to in the parent claim were 98 counts of racketeering and fraud under the RICO Act.",
+          "unresolved_reference": false
+        },
+        {
+          "context_anchor": "Rudy Giuliani Legal career.:Boesky, Milken trials.",
+          "entities_resolved": true,
+          "id": "s3",
+          "logical_relation": "SINGLE",
+          "source_span": "In a highly publicized case",
+          "text": "The case against Michael Milken was highly publicized.",
+          "unresolved_reference": false
+        }
+      ]
+    },
+    "raw": "{\"subclaims\":[{\"context_anchor\":\"Legal career.:Boesky, Milken trials.\",\"entities_resolved\":true,\"id\":\"s1\",\"logical_relation\":\"SINGLE\",\"source_span\":\"Milken was indicted by a grand jury\",\"text\":\"Michael Milken was indicted by a grand jury.\",\"unresolved_reference\":false},{\"context_anchor\":\"In 1989, Giuliani charged Milken under the RICO Act with 98 counts of racketeering and fraud.\",\"entities_resolved\":true,\"id\":\"s2\",\"logical_relation\":\"SINGLE\",\"source_span\":\"on these charges\",\"text\":\"The charges referred to in the parent claim were 98 counts of racketeering and fraud under the RICO Act.\",\"unresolved_reference\":false},{\"context_anchor\":\"Rudy Giuliani Legal career.:Boesky, Milken trials.\",\"entities_resolved\":true,\"id\":\"s3\",\"logical_relation\":\"SINGLE\",\"source_span\":\"In a highly publicized case\",\"text\":\"The case against Michael Milken was highly publicized.\",\"unresolved_reference\":false}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 742,
+      "completion_tokens": 2722,
+      "total_tokens": 3464,
+      "cost": 0.000576921384,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000576921384,
+        "upstream_inference_prompt_cost": 2.4899784e-05,
+        "upstream_inference_completions_cost": 0.0005520216
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2476,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Baidu",
+    "endpoint_id": "gen-1795540883-SF1FDhJQ87K6amtmWVXo",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 17.048,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

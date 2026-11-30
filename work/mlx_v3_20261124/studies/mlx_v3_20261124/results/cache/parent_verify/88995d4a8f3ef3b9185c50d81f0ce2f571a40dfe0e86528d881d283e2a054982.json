@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J2_openrouter_dev349",
+    "condition": "J2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02455"
+  },
+  "cache_key_hash": "88995d4a8f3ef3b9185c50d81f0ce2f571a40dfe0e86528d881d283e2a054982",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        42,
+        22,
+        20
+      ],
+      "rationale": "The decomposition covers the main components. Evidence 42 supports that Lecque went to/enrolled at Monsignor Scanlan, but the evidence does not establish that his reason was Scanlan's superior basketball program (22 only calls it a good school; 20 concerns Teaneck's program) or that he was originally supposed to attend Teaneck High School. Thus some but not all factual content is supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[42,22,20],\"rationale\":\"The decomposition covers the main components. Evidence 42 supports that Lecque went to/enrolled at Monsignor Scanlan, but the evidence does not establish that his reason was Scanlan's superior basketball program (22 only calls it a good school; 20 concerns Teaneck's program) or that he was originally supposed to attend Teaneck High School. Thus some but not all factual content is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 475,
+      "completion_tokens": 2276,
+      "total_tokens": 2751,
+      "cost": 0.00151364,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00151364,
+        "upstream_inference_prompt_cost": 5.7e-05,
+        "upstream_inference_completions_cost": 0.00145664
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2170,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795707297-V7DX9vwDW3PSb08G2cV7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.771,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            42,
+            22,
+            20
+          ],
+          "rationale": "The decomposition covers the main components. Evidence 42 supports that Lecque went to/enrolled at Monsignor Scanlan, but the evidence does not establish that his reason was Scanlan's superior basketball program (22 only calls it a good school; 20 concerns Teaneck's program) or that he was originally supposed to attend Teaneck High School. Thus some but not all factual content is supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[42,22,20],\"rationale\":\"The decomposition covers the main components. Evidence 42 supports that Lecque went to/enrolled at Monsignor Scanlan, but the evidence does not establish that his reason was Scanlan's superior basketball program (22 only calls it a good school; 20 concerns Teaneck's program) or that he was originally supposed to attend Teaneck High School. Thus some but not all factual content is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 475,
+          "completion_tokens": 2276,
+          "total_tokens": 2751,
+          "cost": 0.00151364,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00151364,
+            "upstream_inference_prompt_cost": 5.7e-05,
+            "upstream_inference_completions_cost": 0.00145664
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2170,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Reka",
+        "endpoint_id": "gen-1795707297-V7DX9vwDW3PSb08G2cV7",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 11.771,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    20,
+    22,
+    42
+  ]
+}

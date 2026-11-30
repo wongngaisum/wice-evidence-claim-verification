@@ -1,0 +1,108 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02126"
+  },
+  "cache_key_hash": "bbfe5ec9c976a610e82e4cd34f6218f5886b39b766b01fbed7bd33a634f8eef0",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        36,
+        28
+      ],
+      "rationale": "Evidence shows one local brewery using the People’s Flag on MKE IPA packaging [36], and businesses may fly it [28], but no evidence supports bicycles or the “since its introduction” scope.",
+      "audit": [
+        {
+          "component": "Since its introduction",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Adopted by local businesses",
+          "status": "partially_supported",
+          "evidence_ids": [
+            36,
+            28
+          ]
+        },
+        {
+          "component": "Used on commercial products",
+          "status": "supported",
+          "evidence_ids": [
+            36
+          ]
+        },
+        {
+          "component": "Bicycles",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Microbrew labels",
+          "status": "partially_supported",
+          "evidence_ids": [
+            36
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[36,28],\"rationale\":\"Evidence shows one local brewery using the People’s Flag on MKE IPA packaging [36], and businesses may fly it [28], but no evidence supports bicycles or the “since its introduction” scope.\",\"audit\":[{\"component\":\"Since its introduction\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"Adopted by local businesses\",\"status\":\"partially_supported\",\"evidence_ids\":[36,28]},{\"component\":\"Used on commercial products\",\"status\":\"supported\",\"evidence_ids\":[36]},{\"component\":\"Bicycles\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"Microbrew labels\",\"status\":\"partially_supported\",\"evidence_ids\":[36]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 329,
+      "completion_tokens": 1099,
+      "total_tokens": 1428,
+      "cost": 0.000567,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000567,
+        "upstream_inference_prompt_cost": 3.948e-05,
+        "upstream_inference_completions_cost": 0.00052752
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 939,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795533190-uB839yNkrzBVQdJyQy2t",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.499,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    51,
+    60,
+    36,
+    17,
+    28
+  ]
+}

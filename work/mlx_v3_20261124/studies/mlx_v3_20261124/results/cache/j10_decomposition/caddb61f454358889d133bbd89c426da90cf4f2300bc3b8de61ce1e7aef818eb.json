@@ -1,0 +1,147 @@
+{
+  "parent_id": "dev00003",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "prompt": "Decompose the original claim into a minimal set of independently verifiable statements that together preserve its entire meaning. Work from the claim alone. Never add facts. In each subclaim's text, keep the original relation explicit, including its arguments, direction, polarity, modality, attribution and scope. A relation tag alone is insufficient.\nFor a causal statement, retain the asserted link from cause to effect in one statement. Separate statements that its endpoints occurred do not cover the causal assertion. For temporal statements, keep the events and their ordering, duration, or date anchor together. Do not infer a date that the claim leaves unspecified. For conditionals, retain the antecedent and consequent together and preserve distinctions such as \"if\", \"only if\", and \"unless\". Do not assert either side as an unconditional fact. Preserve disjunctions and negation as written. Do not invent any causal, temporal or conditional link in a claim that lacks it.\nSplit independent facts where useful. If splitting would weaken or change a relation, keep the linked clause intact, even if the result is one unit. Give each unit a logical_relation tag and a verbatim, contiguous source_span from the parent. Recheck that the units jointly cover the original claim before returning JSON.\n\nCLAIM: Without dialogue, the film stars Marilyn Castonguay as a woman who has a strange erotic experience after unexpectedly finding a python in her apartment.",
+  "response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The film is without dialogue.",
+          "source_span": "Without dialogue, the film",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "The film stars Marilyn Castonguay as a woman.",
+          "source_span": "the film stars Marilyn Castonguay as a woman",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "The woman has a strange erotic experience after unexpectedly finding a python in her apartment.",
+          "source_span": "who has a strange erotic experience after unexpectedly finding a python in her apartment",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"The film is without dialogue.\",\n      \"source_span\": \"Without dialogue, the film\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"The film stars Marilyn Castonguay as a woman.\",\n      \"source_span\": \"the film stars Marilyn Castonguay as a woman\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"The woman has a strange erotic experience after unexpectedly finding a python in her apartment.\",\n      \"source_span\": \"who has a strange erotic experience after unexpectedly finding a python in her apartment\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 314,
+      "completion_tokens": 6962,
+      "total_tokens": 7276,
+      "cost": 0.004209542,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004209542,
+        "upstream_inference_prompt_cost": 3.2342e-05,
+        "upstream_inference_completions_cost": 0.0041772
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6746,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795762661-ITp7LwWwSf0wWOJ7Rof9",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 40.918,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "hierarchical_call_log": [
+      {
+        "phase": "initial",
+        "response": {
+          "parsed": {
+            "subclaims": [
+              {
+                "id": "1",
+                "text": "The film is without dialogue.",
+                "source_span": "Without dialogue, the film",
+                "entities_resolved": false,
+                "logical_relation": "CONJUNCTION"
+              },
+              {
+                "id": "2",
+                "text": "The film stars Marilyn Castonguay as a woman.",
+                "source_span": "the film stars Marilyn Castonguay as a woman",
+                "entities_resolved": false,
+                "logical_relation": "CONJUNCTION"
+              },
+              {
+                "id": "3",
+                "text": "The woman has a strange erotic experience after unexpectedly finding a python in her apartment.",
+                "source_span": "who has a strange erotic experience after unexpectedly finding a python in her apartment",
+                "entities_resolved": false,
+                "logical_relation": "CONJUNCTION"
+              }
+            ]
+          },
+          "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"The film is without dialogue.\",\n      \"source_span\": \"Without dialogue, the film\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"The film stars Marilyn Castonguay as a woman.\",\n      \"source_span\": \"the film stars Marilyn Castonguay as a woman\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"The woman has a strange erotic experience after unexpectedly finding a python in her apartment.\",\n      \"source_span\": \"who has a strange erotic experience after unexpectedly finding a python in her apartment\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 314,
+            "completion_tokens": 6962,
+            "total_tokens": 7276,
+            "cost": 0.004209542,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": 0.004209542,
+              "upstream_inference_prompt_cost": 3.2342e-05,
+              "upstream_inference_completions_cost": 0.0041772
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 6746,
+              "image_tokens": 0,
+              "audio_tokens": 0
+            }
+          },
+          "provider": "InferenceNet",
+          "endpoint_id": "gen-1795762661-ITp7LwWwSf0wWOJ7Rof9",
+          "model": "deepseek/deepseek-v4.1-flash",
+          "latency_s": 40.918,
+          "validation_error": null,
+          "request_max_tokens": 16384,
+          "reasoning_effort": null,
+          "request_body_keys": [
+            "max_tokens",
+            "messages",
+            "model",
+            "provider",
+            "response_format",
+            "temperature"
+          ]
+        }
+      }
+    ],
+    "attempt_count": 1
+  },
+  "errors": [],
+  "success": true
+}

@@ -1,0 +1,129 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_parent_top5_openrouter_dev349",
+    "condition": "J3_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03019"
+  },
+  "cache_key_hash": "e04b85deb31af4e85bb2d9531fa86c7bbc149bf1c8cb91f1744d4a979cb7f8eb",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        24
+      ],
+      "rationale": "Evidence [24] confirms that Mark England was appointed Team GB's Chef de Mission for the Rio 2016 Olympic Games, which supports the role component of the parent claim. However, no cited evidence establishes the specific appointment date of 29 April 2014. Therefore, only part of the parent claim is supported by the shown evidence."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[24],\"rationale\":\"Evidence [24] confirms that Mark England was appointed Team GB's Chef de Mission for the Rio 2016 Olympic Games, which supports the role component of the parent claim. However, no cited evidence establishes the specific appointment date of 29 April 2014. Therefore, only part of the parent claim is supported by the shown evidence.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 520,
+      "completion_tokens": 1053,
+      "total_tokens": 1573,
+      "cost": 0.00066104,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00066104,
+        "upstream_inference_prompt_cost": 2.924e-05,
+        "upstream_inference_completions_cost": 0.0006318
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 966,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795734169-PRtsgkDlLgsMc4WYvRbX",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.657,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            24
+          ],
+          "rationale": "Evidence [24] confirms that Mark England was appointed Team GB's Chef de Mission for the Rio 2016 Olympic Games, which supports the role component of the parent claim. However, no cited evidence establishes the specific appointment date of 29 April 2014. Therefore, only part of the parent claim is supported by the shown evidence."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[24],\"rationale\":\"Evidence [24] confirms that Mark England was appointed Team GB's Chef de Mission for the Rio 2016 Olympic Games, which supports the role component of the parent claim. However, no cited evidence establishes the specific appointment date of 29 April 2014. Therefore, only part of the parent claim is supported by the shown evidence.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 520,
+          "completion_tokens": 1053,
+          "total_tokens": 1573,
+          "cost": 0.00066104,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00066104,
+            "upstream_inference_prompt_cost": 2.924e-05,
+            "upstream_inference_completions_cost": 0.0006318
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 966,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795734169-PRtsgkDlLgsMc4WYvRbX",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.657,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    22,
+    1,
+    24,
+    25,
+    3
+  ]
+}

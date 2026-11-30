@@ -1,0 +1,73 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00316"
+  },
+  "cache_key_hash": "abe103f5a3624504bcf9713bc69604a91f401b2812c77186e29c27c85140cef2",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        20
+      ],
+      "rationale": "[20] confirms a 69-year marriage to Mildred ending in her death, but the surname, Oregon location, and exact death date are not established."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[20],\"rationale\":\"[20] confirms a 69-year marriage to Mildred ending in her death, but the surname, Oregon location, and exact death date are not established.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 954,
+      "completion_tokens": 1585,
+      "total_tokens": 2539,
+      "cost": 0.001307847,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 227,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001307847,
+        "upstream_inference_prompt_cost": 3.9847e-05,
+        "upstream_inference_completions_cost": 0.001268
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1535,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "OpenInference",
+    "endpoint_id": "gen-1795536312-6LLZKuR9AsWHzXXTvkeR",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.501,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    20,
+    250,
+    83,
+    251,
+    153
+  ]
+}

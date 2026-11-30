@@ -1,0 +1,113 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03292"
+  },
+  "cache_key_hash": "4be726f5dbc94c1cdd7efe7a6262e531ed5a53db5d3bf3cdda8d7779fd8a6dc4",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "Winslet earned another/fifth Oscar nomination",
+          "evidence_ids": [
+            105
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "Winslet is the youngest actress to earn five Oscar nominations",
+          "evidence_ids": [
+            103
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "The nomination was specifically for Best Actress",
+          "evidence_ids": [
+            40,
+            42,
+            105
+          ],
+          "status": "partially_supported"
+        },
+        {
+          "component": "Winslet was 31 at the time",
+          "evidence_ids": [],
+          "status": "not_supported"
+        },
+        {
+          "component": "Winslet was the youngest performer, not merely actress, to accrue five Oscar nominations",
+          "evidence_ids": [
+            103
+          ],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        103,
+        105,
+        40,
+        42
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [103] supports youngest actress with five Oscar nominations and [105] a fifth nomination, but age 31 and Best Actress/performer specificity are not established."
+    },
+    "raw": "{\n  \"audit\": [\n    {\n      \"component\": \"Winslet earned another/fifth Oscar nomination\",\n      \"evidence_ids\": [105],\n      \"status\": \"supported\"\n    },\n    {\n      \"component\": \"Winslet is the youngest actress to earn five Oscar nominations\",\n      \"evidence_ids\": [103],\n      \"status\": \"supported\"\n    },\n    {\n      \"component\": \"The nomination was specifically for Best Actress\",\n      \"evidence_ids\": [40, 42, 105],\n      \"status\": \"partially_supported\"\n    },\n    {\n      \"component\": \"Winslet was 31 at the time\",\n      \"evidence_ids\": [],\n      \"status\": \"not_supported\"\n    },\n    {\n      \"component\": \"Winslet was the youngest performer, not merely actress, to accrue five Oscar nominations\",\n      \"evidence_ids\": [103],\n      \"status\": \"not_supported\"\n    }\n  ],\n  \"evidence_ids\": [103, 105, 40, 42],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [103] supports youngest actress with five Oscar nominations and [105] a fifth nomination, but age 31 and Best Actress/performer specificity are not established.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 334,
+      "completion_tokens": 2632,
+      "total_tokens": 2966,
+      "cost": 0.001751476,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001751476,
+        "upstream_inference_prompt_cost": 4.0676e-05,
+        "upstream_inference_completions_cost": 0.0017108
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2362,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795534442-Q7qljP41FCTzAG7jdE36",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.526,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    103,
+    109,
+    105,
+    42,
+    40
+  ]
+}

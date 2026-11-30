@@ -1,0 +1,77 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02563"
+  },
+  "cache_key_hash": "c3ef8515539b1bf6541ecd0198b28a2d856355e54e2610581ca4f1a21f37c51a",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        18,
+        22,
+        6,
+        9,
+        10
+      ],
+      "rationale": "Evidence [18][22][6][9][10] concerns Yale Peabody Museum history and mission, not Tozzer Library holdings or the first Peabody Museum Library book. No claim component is established by the retrieved subset."
+    },
+    "raw": "{ \"label\": \"not_supported\", \"evidence_ids\": [18, 22, 6, 9, 10], \"rationale\": \"Evidence [18][22][6][9][10] concerns Yale Peabody Museum history and mission, not Tozzer Library holdings or the first Peabody Museum Library book. No claim component is established by the retrieved subset.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 754,
+      "completion_tokens": 822,
+      "total_tokens": 1576,
+      "cost": 0.000570862,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000570862,
+        "upstream_inference_prompt_cost": 7.7662e-05,
+        "upstream_inference_completions_cost": 0.0004932
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 738,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795537914-zISEimD0RMtOu817pNL4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.306,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    18,
+    22,
+    6,
+    9,
+    10
+  ]
+}

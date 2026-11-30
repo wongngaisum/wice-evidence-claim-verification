@@ -1,0 +1,116 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04169"
+  },
+  "cache_key_hash": "e2f2db3778aad375d1473b4490b21c61b2c3f5a2d26b8b37c6af8c1fd85db338",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "subclaim_1",
+        "text": "James Petiver amassed a collection.",
+        "source_span": "The collection that Petiver amassed",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "Petiver resolves to James Petiver (CLAIM_TITLE)."
+      },
+      {
+        "id": "subclaim_2",
+        "text": "The collection that James Petiver amassed was a natural history collection.",
+        "source_span": "was the largest natural history collection",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "Petiver resolves to James Petiver (CLAIM_TITLE)."
+      },
+      {
+        "id": "subclaim_3",
+        "text": "The collection that James Petiver amassed was the largest natural history collection in James Petiver's time.",
+        "source_span": "was the largest natural history collection in his time",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": true,
+        "context_anchor": "'his' resolves to James Petiver, but the exact temporal boundaries of 'his time' are not specified."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "subclaim_1",
+          "text": "James Petiver amassed a collection.",
+          "source_span": "The collection that Petiver amassed",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "Petiver resolves to James Petiver (CLAIM_TITLE)."
+        },
+        {
+          "id": "subclaim_2",
+          "text": "The collection that James Petiver amassed was a natural history collection.",
+          "source_span": "was the largest natural history collection",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "Petiver resolves to James Petiver (CLAIM_TITLE)."
+        },
+        {
+          "id": "subclaim_3",
+          "text": "The collection that James Petiver amassed was the largest natural history collection in James Petiver's time.",
+          "source_span": "was the largest natural history collection in his time",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": true,
+          "context_anchor": "'his' resolves to James Petiver, but the exact temporal boundaries of 'his time' are not specified."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"subclaim_1\",\n      \"text\": \"James Petiver amassed a collection.\",\n      \"source_span\": \"The collection that Petiver amassed\",\n      \"entities_resolved\":  true,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\":  false,\n      \"context_anchor\": \"Petiver resolves to James Petiver (CLAIM_TITLE).\"\n    },\n    {\n      \"id\":  \"subclaim_2\",\n      \"text\": \"The collection that James Petiver amassed was a natural history collection.\",\n      \"source_span\": \"was the largest natural history collection\",\n      \"entities_resolved\":  true,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\":  false,\n      \"context_anchor\": \"Petiver resolves to James Petiver (CLAIM_TITLE).\"\n    },\n    {\n      \"id\":  \"subclaim_3\",\n      \"text\": \"The collection that James Petiver amassed was the largest natural history collection in James Petiver's time.\",\n      \"source_span\": \"was the largest natural history collection in his time\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\":  true,\n      \"context_anchor\": \"'his' resolves to James Petiver, but the exact temporal boundaries of 'his time' are not specified.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 175,
+      "completion_tokens": 3852,
+      "total_tokens": 4027,
+      "cost": 0.002329225,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002329225,
+        "upstream_inference_prompt_cost": 1.8025e-05,
+        "upstream_inference_completions_cost": 0.0023112
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3518,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795662886-bdTDAhy3Fr6pmeMgG54b",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 17.363,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

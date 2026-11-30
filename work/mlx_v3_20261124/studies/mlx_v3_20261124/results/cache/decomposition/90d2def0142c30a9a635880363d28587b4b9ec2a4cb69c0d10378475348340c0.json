@@ -1,0 +1,127 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02208"
+  },
+  "cache_key_hash": "90d2def0142c30a9a635880363d28587b4b9ec2a4cb69c0d10378475348340c0",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The Festival has seen an increase of premieres and commissions in recent years.",
+        "source_span": "The Festival has seen an increase of premieres and commissions in recent years",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false
+      },
+      {
+        "id": "2",
+        "text": "The current Music Director is Donald Runnicles.",
+        "source_span": "the current Music Director Donald Runnicles",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false
+      },
+      {
+        "id": "3",
+        "text": "Donald Runnicles places importance on new works.",
+        "source_span": "the importance the current Music Director Donald Runnicles places on new works",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false
+      },
+      {
+        "id": "4",
+        "text": "The Festival has seen an increase of premieres and commissions in recent years due to the importance the current Music Director Donald Runnicles places on new works.",
+        "source_span": "The Festival has seen an increase of premieres and commissions in recent years due to the importance the current Music Director Donald Runnicles places on new works.",
+        "entities_resolved": true,
+        "logical_relation": "CAUSAL",
+        "unresolved_reference": false
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The Festival has seen an increase of premieres and commissions in recent years.",
+          "source_span": "The Festival has seen an increase of premieres and commissions in recent years",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false
+        },
+        {
+          "id": "2",
+          "text": "The current Music Director is Donald Runnicles.",
+          "source_span": "the current Music Director Donald Runnicles",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false
+        },
+        {
+          "id": "3",
+          "text": "Donald Runnicles places importance on new works.",
+          "source_span": "the importance the current Music Director Donald Runnicles places on new works",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false
+        },
+        {
+          "id": "4",
+          "text": "The Festival has seen an increase of premieres and commissions in recent years due to the importance the current Music Director Donald Runnicles places on new works.",
+          "source_span": "The Festival has seen an increase of premieres and commissions in recent years due to the importance the current Music Director Donald Runnicles places on new works.",
+          "entities_resolved": true,
+          "logical_relation": "CAUSAL",
+          "unresolved_reference": false
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"The Festival has seen an increase of premieres and commissions in recent years.\",\n      \"source_span\": \"The Festival has seen an increase of premieres and commissions in recent years\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"The current Music Director is Donald Runnicles.\",\n      \"source_span\": \"the current Music Director Donald Runnicles\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"Donald Runnicles places importance on new works.\",\n      \"source_span\": \"the importance the current Music Director Donald Runnicles places on new works\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"id\": \"4\",\n      \"text\": \"The Festival has seen an increase of premieres and commissions in recent years due to the importance the current Music Director Donald Runnicles places on new works.\",\n      \"source_span\": \"The Festival has seen an increase of premieres and commissions in recent years due to the importance the current Music Director Donald Runnicles places on new works.\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CAUSAL\",\n      \"unresolved_reference\": false\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 322,
+      "completion_tokens": 6502,
+      "total_tokens": 6824,
+      "cost": 0.007899,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.007899,
+        "upstream_inference_prompt_cost": 9.66e-05,
+        "upstream_inference_completions_cost": 0.0078024
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6142,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795580348-NLwu86BUdoelkhqSbc9J",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 16.086,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

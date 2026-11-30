@@ -1,0 +1,76 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_dev349",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02198"
+  },
+  "cache_key_hash": "7467f242544811becbbed1a552cb0df6bafcb28174fc769cd0581eaa5bf209c5",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        10,
+        56,
+        6,
+        15
+      ],
+      "rationale": "Evidence [10], [56], and [6] support that Graham was working and writing songs with Tom Watkins, but [15] does not support that Graham suggested Watkins meet the group; it says Tom suggested finding a group."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [10, 56, 6, 15] , \"rationale\": \"Evidence [10], [56], and [6] support that Graham was working and writing songs with Tom Watkins, but [15] does not support that Graham suggested Watkins meet the group; it says Tom suggested finding a group.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 325,
+      "completion_tokens": 2833,
+      "total_tokens": 3158,
+      "cost": 0.001933155,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001933155,
+        "upstream_inference_prompt_cost": 6.3375e-05,
+        "upstream_inference_completions_cost": 0.00186978
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2752,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795529186-kJK0kUeiuxBs7WRzOMYO",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.233,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    10,
+    56,
+    6,
+    15,
+    23
+  ]
+}

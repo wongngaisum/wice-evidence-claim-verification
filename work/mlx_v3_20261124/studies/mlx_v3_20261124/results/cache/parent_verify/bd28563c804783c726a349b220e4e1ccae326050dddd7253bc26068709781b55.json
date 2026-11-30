@@ -1,0 +1,135 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_off_openrouter_confirmation200",
+    "condition": "L2_off",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train24509"
+  },
+  "cache_key_hash": "bd28563c804783c726a349b220e4e1ccae326050dddd7253bc26068709781b55",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        15,
+        40,
+        362
+      ],
+      "rationale": "The shown evidence includes a Spotify Charts page reference for the global daily chart dated 2019-01-18 and a track entry, but it does not provide the specific count 8,554,577 or establish that this number counted toward the Top 200 chart. Therefore, relative to the supplied evidence, the claim is not supported."
+    },
+    "raw": "{\n  \"label\": \"not_supported\",\n  \"evidence_ids\": [15, 40, 362]\n  \n  , \"rationale\": \"The shown evidence includes a Spotify Charts page reference for the global daily chart dated 2019-01-18 and a track entry, but it does not provide the specific count 8,554,577 or establish that this number counted toward the Top 200 chart. Therefore, relative to the supplied evidence, the claim is not supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 257,
+      "completion_tokens": 102,
+      "total_tokens": 359,
+      "cost": 8.7671e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.7671e-05,
+        "upstream_inference_prompt_cost": 2.6471e-05,
+        "upstream_inference_completions_cost": 6.12e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795864099-jW9lYfkTtKZwr69H7zOz",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 1.481,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": "none",
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "reasoning",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            15,
+            40,
+            362
+          ],
+          "rationale": "The shown evidence includes a Spotify Charts page reference for the global daily chart dated 2019-01-18 and a track entry, but it does not provide the specific count 8,554,577 or establish that this number counted toward the Top 200 chart. Therefore, relative to the supplied evidence, the claim is not supported."
+        },
+        "raw": "{\n  \"label\": \"not_supported\",\n  \"evidence_ids\": [15, 40, 362]\n  \n  , \"rationale\": \"The shown evidence includes a Spotify Charts page reference for the global daily chart dated 2019-01-18 and a track entry, but it does not provide the specific count 8,554,577 or establish that this number counted toward the Top 200 chart. Therefore, relative to the supplied evidence, the claim is not supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 257,
+          "completion_tokens": 102,
+          "total_tokens": 359,
+          "cost": 8.7671e-05,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 8.7671e-05,
+            "upstream_inference_prompt_cost": 2.6471e-05,
+            "upstream_inference_completions_cost": 6.12e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795864099-jW9lYfkTtKZwr69H7zOz",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 1.481,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": "none",
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "reasoning",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    17,
+    40,
+    0,
+    15,
+    362
+  ]
+}

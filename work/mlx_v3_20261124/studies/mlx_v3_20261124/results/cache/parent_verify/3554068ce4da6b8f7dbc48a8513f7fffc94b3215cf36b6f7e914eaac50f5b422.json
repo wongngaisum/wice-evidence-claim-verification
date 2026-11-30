@@ -1,0 +1,134 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02827"
+  },
+  "cache_key_hash": "3554068ce4da6b8f7dbc48a8513f7fffc94b3215cf36b6f7e914eaac50f5b422",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        3,
+        9,
+        13,
+        47
+      ],
+      "rationale": "The identification and open-investigation components are supported: [3] and [9] state three Notts bodies were never identified, [13] describes the man's remains, and [47] indicates the case would not be fully closed. However, the June 2018 temporal qualifier is not established; [13] gives March 13, 2014, and no cited evidence supplies June 2018. Thus some but not all factual content is supported."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [3, 9, 13, 47], \"rationale\": \"The identification and open-investigation components are supported: [3] and [9] state three Notts bodies were never identified, [13] describes the man's remains, and [47] indicates the case would not be fully closed. However, the June 2018 temporal qualifier is not established; [13] gives March 13, 2014, and no cited evidence supplies June 2018. Thus some but not all factual content is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 540,
+      "completion_tokens": 3463,
+      "total_tokens": 4003,
+      "cost": 0.00250906,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00250906,
+        "upstream_inference_prompt_cost": 8.496e-05,
+        "upstream_inference_completions_cost": 0.0024241
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3335,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795733389-l7Y0467kUacYHsLwelek",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 17.246,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            3,
+            9,
+            13,
+            47
+          ],
+          "rationale": "The identification and open-investigation components are supported: [3] and [9] state three Notts bodies were never identified, [13] describes the man's remains, and [47] indicates the case would not be fully closed. However, the June 2018 temporal qualifier is not established; [13] gives March 13, 2014, and no cited evidence supplies June 2018. Thus some but not all factual content is supported."
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [3, 9, 13, 47], \"rationale\": \"The identification and open-investigation components are supported: [3] and [9] state three Notts bodies were never identified, [13] describes the man's remains, and [47] indicates the case would not be fully closed. However, the June 2018 temporal qualifier is not established; [13] gives March 13, 2014, and no cited evidence supplies June 2018. Thus some but not all factual content is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 540,
+          "completion_tokens": 3463,
+          "total_tokens": 4003,
+          "cost": 0.00250906,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00250906,
+            "upstream_inference_prompt_cost": 8.496e-05,
+            "upstream_inference_completions_cost": 0.0024241
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3335,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Ionstream",
+        "endpoint_id": "gen-1795733389-l7Y0467kUacYHsLwelek",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 17.246,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    3,
+    9,
+    13,
+    47
+  ]
+}

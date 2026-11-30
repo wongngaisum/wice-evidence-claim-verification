@@ -1,0 +1,75 @@
+{
+  "cache_key_hash": "023f38ab5871bace1dd25d44bbfb4e007a49f23acb8f0f682e5dc45506ce9fdf",
+  "cache_key": {
+    "experiment_id": "J8_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J8_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03617"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        10,
+        20
+      ],
+      "rationale": "Evidence [10] establishes that Sigmundur Davíð was unseated as Progressive Party chair, and [20] establishes that he resigned as Prime Minister in light of Panama Papers revelations, supporting the implication/scandal component. However, the evidence does not establish that the ousting occurred 'shortly after' the implication: [10] says the primary unseated him 'yesterday' while [20] says he resigned 'last April,' with no temporal proximity specified. Thus some but not all of the parent claim is supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [10, 20],\n  \"rationale\": \"Evidence [10] establishes that Sigmundur Davíð was unseated as Progressive Party chair, and [20] establishes that he resigned as Prime Minister in light of Panama Papers revelations, supporting the implication/scandal component. However, the evidence does not establish that the ousting occurred 'shortly after' the implication: [10] says the primary unseated him 'yesterday' while [20] says he resigned 'last April,' with no temporal proximity specified. Thus some but not all of the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 901,
+      "completion_tokens": 2680,
+      "total_tokens": 3581,
+      "cost": 0.003411292,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003411292,
+        "upstream_inference_prompt_cost": 0.000195292,
+        "upstream_inference_completions_cost": 0.003216
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2539,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795734821-2hFQGQUFBiX3dMmMWnZ1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.899,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    10,
+    20,
+    3,
+    7,
+    16
+  ]
+}

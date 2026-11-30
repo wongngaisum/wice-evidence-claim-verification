@@ -1,0 +1,137 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_openrouter_dev349",
+    "condition": "J3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01524"
+  },
+  "cache_key_hash": "71e0c488286c246cfffe835c20a87360b42f2a26026cae0d935cbe07dd79b9af",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        18,
+        23,
+        41,
+        13,
+        0
+      ],
+      "label": "supported",
+      "rationale": "Evidence shows Teresa Mosqueda defeated Jon Grant in the Council Position 8 race, which was citywide, and the article was published November 7, 2017. This establishes that she was elected to the Seattle City Council in 2017 to represent the at-large Position 8."
+    },
+    "raw": "{\n  \"evidence_ids\": [18, 23, 41, 13, 0],\n  \"label\": \"supported\",\n  \"rationale\": \"Evidence shows Teresa Mosqueda defeated Jon Grant in the Council Position 8 race, which was citywide, and the article was published November 7, 2017. This establishes that she was elected to the Seattle City Council in 2017 to represent the at-large Position 8.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 614,
+      "completion_tokens": 1325,
+      "total_tokens": 1939,
+      "cost": 0.000886774,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000886774,
+        "upstream_inference_prompt_cost": 2.5524e-05,
+        "upstream_inference_completions_cost": 0.00086125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1231,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795707629-LdsDdF4svJqvyIp9VxLI",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.481,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            18,
+            23,
+            41,
+            13,
+            0
+          ],
+          "label": "supported",
+          "rationale": "Evidence shows Teresa Mosqueda defeated Jon Grant in the Council Position 8 race, which was citywide, and the article was published November 7, 2017. This establishes that she was elected to the Seattle City Council in 2017 to represent the at-large Position 8."
+        },
+        "raw": "{\n  \"evidence_ids\": [18, 23, 41, 13, 0],\n  \"label\": \"supported\",\n  \"rationale\": \"Evidence shows Teresa Mosqueda defeated Jon Grant in the Council Position 8 race, which was citywide, and the article was published November 7, 2017. This establishes that she was elected to the Seattle City Council in 2017 to represent the at-large Position 8.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 614,
+          "completion_tokens": 1325,
+          "total_tokens": 1939,
+          "cost": 0.000886774,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 512,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000886774,
+            "upstream_inference_prompt_cost": 2.5524e-05,
+            "upstream_inference_completions_cost": 0.00086125
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1231,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795707629-LdsDdF4svJqvyIp9VxLI",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.481,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    0,
+    13,
+    18,
+    23,
+    41
+  ]
+}

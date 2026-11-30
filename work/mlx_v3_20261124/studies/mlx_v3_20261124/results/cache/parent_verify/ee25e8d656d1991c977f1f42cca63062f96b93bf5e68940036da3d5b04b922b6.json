@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_mistral_openrouter_dev349",
+    "condition": "J5_child_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02628"
+  },
+  "cache_key_hash": "ee25e8d656d1991c977f1f42cca63062f96b93bf5e68940036da3d5b04b922b6",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        328
+      ],
+      "label": "partially_supported",
+      "rationale": "The child assessments cover all components of the parent claim. Evidence 328 supports the dog being a Jack Russell Terrier named Archie, and child 1 reports support for Howard living with Cerys. However, the Camden residence is only partially supported (frequents Camden), Cerys being a doctor is not established by 'doctor's girlfriend' in 328, and Howard living with the dog is not established. Thus some but not all factual content is supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [328],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The child assessments cover all components of the parent claim. Evidence 328 supports the dog being a Jack Russell Terrier named Archie, and child 1 reports support for Howard living with Cerys. However, the Camden residence is only partially supported (frequents Camden), Cerys being a doctor is not established by 'doctor's girlfriend' in 328, and Howard living with the dog is not established. Thus some but not all factual content is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 573,
+      "completion_tokens": 3698,
+      "total_tokens": 4271,
+      "cost": 0.002489786,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002489786,
+        "upstream_inference_prompt_cost": 8.6086e-05,
+        "upstream_inference_completions_cost": 0.0024037
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3579,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795740051-wVuhkZVtdS8HZ0qWPGcE",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 16.185,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            328
+          ],
+          "label": "partially_supported",
+          "rationale": "The child assessments cover all components of the parent claim. Evidence 328 supports the dog being a Jack Russell Terrier named Archie, and child 1 reports support for Howard living with Cerys. However, the Camden residence is only partially supported (frequents Camden), Cerys being a doctor is not established by 'doctor's girlfriend' in 328, and Howard living with the dog is not established. Thus some but not all factual content is supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [328],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The child assessments cover all components of the parent claim. Evidence 328 supports the dog being a Jack Russell Terrier named Archie, and child 1 reports support for Howard living with Cerys. However, the Camden residence is only partially supported (frequents Camden), Cerys being a doctor is not established by 'doctor's girlfriend' in 328, and Howard living with the dog is not established. Thus some but not all factual content is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 573,
+          "completion_tokens": 3698,
+          "total_tokens": 4271,
+          "cost": 0.002489786,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002489786,
+            "upstream_inference_prompt_cost": 8.6086e-05,
+            "upstream_inference_completions_cost": 0.0024037
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3579,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795740051-wVuhkZVtdS8HZ0qWPGcE",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 16.185,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    328
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02112"
+  },
+  "cache_key_hash": "cf889a1de513eee96e2b38b48818d81e8ab1282fca9be01769bd2d0b298ad50c",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Before they established themselves in the upper echelon of women's tennis, Dominique Van Roost was the only player in Belgian history to be ranked in the top ten of the ATP or WTA rankings",
+        "entities_resolved": true,
+        "id": "sc1",
+        "logical_relation": "TEMPORAL",
+        "source_span": "Before they established themselves in the upper echelon of women's tennis, Dominique Van Roost was the only player in Belgian history to be ranked in the top ten of the ATP or WTA rankings",
+        "text": "Before Clijsters and Henin established themselves in the upper echelon of women's tennis, Dominique Van Roost was the only player in Belgian history to be ranked in the top ten of the ATP or WTA rankings."
+      },
+      {
+        "context_anchor": "a mark she did not achieve until 1998 after Clijsters and Henin turned professional",
+        "entities_resolved": true,
+        "id": "sc2",
+        "logical_relation": "TEMPORAL",
+        "source_span": "a mark she did not achieve until 1998 after Clijsters and Henin turned professional",
+        "text": "Dominique Van Roost did not achieve being ranked in the top ten of the ATP or WTA rankings until 1998 after Clijsters and Henin turned professional."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Before they established themselves in the upper echelon of women's tennis, Dominique Van Roost was the only player in Belgian history to be ranked in the top ten of the ATP or WTA rankings",
+          "entities_resolved": true,
+          "id": "sc1",
+          "logical_relation": "TEMPORAL",
+          "source_span": "Before they established themselves in the upper echelon of women's tennis, Dominique Van Roost was the only player in Belgian history to be ranked in the top ten of the ATP or WTA rankings",
+          "text": "Before Clijsters and Henin established themselves in the upper echelon of women's tennis, Dominique Van Roost was the only player in Belgian history to be ranked in the top ten of the ATP or WTA rankings."
+        },
+        {
+          "context_anchor": "a mark she did not achieve until 1998 after Clijsters and Henin turned professional",
+          "entities_resolved": true,
+          "id": "sc2",
+          "logical_relation": "TEMPORAL",
+          "source_span": "a mark she did not achieve until 1998 after Clijsters and Henin turned professional",
+          "text": "Dominique Van Roost did not achieve being ranked in the top ten of the ATP or WTA rankings until 1998 after Clijsters and Henin turned professional."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Before they established themselves in the upper echelon of women's tennis, Dominique Van Roost was the only player in Belgian history to be ranked in the top ten of the ATP or WTA rankings\",\n      \"entities_resolved\": true,\n      \"id\":  \"sc1\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"Before they established themselves in the upper echelon of women's tennis, Dominique Van Roost was the only player in Belgian history to be ranked in the top ten of the ATP or WTA rankings\",\n      \"text\": \"Before Clijsters and Henin established themselves in the upper echelon of women's tennis, Dominique Van Roost was the only player in Belgian history to be ranked in the top ten of the ATP or WTA rankings.\"\n    },\n    {\n      \"context_anchor\": \"a mark she did not achieve until 1998 after Clijsters and Henin turned professional\",\n      \"entities_resolved\": true,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"a mark she did not achieve until 1998 after Clijsters and Henin turned professional\",\n      \"text\": \"Dominique Van Roost did not achieve being ranked in the top ten of the ATP or WTA rankings until 1998 after Clijsters and Henin turned professional.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 150,
+      "completion_tokens": 15362,
+      "total_tokens": 15512,
+      "cost": 0.008717904,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.008717904,
+        "upstream_inference_prompt_cost": 7.65e-06,
+        "upstream_inference_completions_cost": 0.008710254
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 15033,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795674762-wpffLjHW91SS0xOUs4i7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 56.427,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

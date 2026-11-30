@@ -1,0 +1,107 @@
+{
+  "cache_key": {
+    "experiment_id": "L3_openrouter_dev349",
+    "condition": "L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01222"
+  },
+  "cache_key_hash": "180ab34130f56d5a840219463fdb877f981c1bc4f6621a074ca772376c495f15",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        28,
+        29,
+        71
+      ],
+      "rationale": "Evidence [29] says the speaker would often cover for James Richardson, and [28] says he took over as presenter from Richardson, with [71] adding he was asked to host Football Weekly. This supports being a regular substitute and later becoming main host. However, no evidence establishes that this happened in 2017.",
+      "audit": [
+        {
+          "component": "regular substitute presenter for James Richardson",
+          "status": "supported",
+          "evidence_ids": [
+            29
+          ]
+        },
+        {
+          "component": "became main host",
+          "status": "supported",
+          "evidence_ids": [
+            28,
+            71
+          ]
+        },
+        {
+          "component": "in 2017",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[28,29,71],\"rationale\":\"Evidence [29] says the speaker would often cover for James Richardson, and [28] says he took over as presenter from Richardson, with [71] adding he was asked to host Football Weekly. This supports being a regular substitute and later becoming main host. However, no evidence establishes that this happened in 2017.\",\"audit\":[{\"component\":\"regular substitute presenter for James Richardson\",\"status\":\"supported\",\"evidence_ids\":[29]},{\"component\":\"became main host\",\"status\":\"supported\",\"evidence_ids\":[28,71]},{\"component\":\"in 2017\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 808,
+      "completion_tokens": 598,
+      "total_tokens": 1406,
+      "cost": 0.000445896,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 232,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000445896,
+        "upstream_inference_prompt_cost": 8.7096e-05,
+        "upstream_inference_completions_cost": 0.0003588
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 449,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795532587-Iu1iNcWoRBBN3yJeKwQ8",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.415,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    27,
+    28,
+    29,
+    61,
+    62,
+    63,
+    70,
+    71,
+    72,
+    11,
+    12,
+    13,
+    24,
+    25,
+    26
+  ]
+}

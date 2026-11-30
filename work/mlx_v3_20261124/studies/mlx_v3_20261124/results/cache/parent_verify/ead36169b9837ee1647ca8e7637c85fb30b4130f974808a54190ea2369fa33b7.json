@@ -1,0 +1,74 @@
+{
+  "cache_key_hash": "ead36169b9837ee1647ca8e7637c85fb30b4130f974808a54190ea2369fa33b7",
+  "cache_key": {
+    "experiment_id": "J3_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J3_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04091"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        4
+      ],
+      "rationale": "Evidence [4] establishes that Arsenal announced club captain Per Mertesacker will become academy manager, but it does not establish that this was the start, that he departed, that he retired, or that the role was academy coach. Thus only some factual content in the parent claim is supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[4],\"rationale\":\"Evidence [4] establishes that Arsenal announced club captain Per Mertesacker will become academy manager, but it does not establish that this was the start, that he departed, that he retired, or that the role was academy coach. Thus only some factual content in the parent claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 528,
+      "completion_tokens": 3399,
+      "total_tokens": 3927,
+      "cost": 0.002057304,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 384,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002057304,
+        "upstream_inference_prompt_cost": 1.7904e-05,
+        "upstream_inference_completions_cost": 0.0020394
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3322,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795734279-07Q7TetHQ4g9JGkOm5Ke",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 19.987,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    2,
+    4,
+    0,
+    14,
+    11
+  ]
+}

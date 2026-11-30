@@ -1,0 +1,89 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00018"
+  },
+  "cache_key_hash": "a96ffc0637a862dc032df30da973cfc1a1f588edc2572f3acc98ece2fedf16a9",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "prior classification/assumption as A. swainsonii mimetes",
+          "evidence_ids": [
+            34
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "A. swainsonii mimetes is a Dusky Antechinus subspecies",
+          "evidence_ids": [
+            34
+          ],
+          "status": "supported"
+        }
+      ],
+      "evidence_ids": [
+        34
+      ],
+      "label": "supported",
+      "rationale": "Evidence 34 says A. arktos specimens were previously assumed to belong to A. swainsonii mimetes, a Dusky Antechinus subspecies, supporting the claim."
+    },
+    "raw": "{\n  \"audit\": [\n    {\n      \"component\": \"prior classification/assumption as A. swainsonii mimetes\",\n      \"evidence_ids\": [34],\n      \"status\": \"supported\"\n    },\n    {\n      \"component\": \"A. swainsonii mimetes is a Dusky Antechinus subspecies\",\n      \"evidence_ids\": [34],\n      \"status\": \"supported\"\n    }\n  ],\n  \"evidence_ids\": [34],\n  \"label\": \"supported\",\n  \"rationale\": \"Evidence 34 says A. arktos specimens were previously assumed to belong to A. swainsonii mimetes, a Dusky Antechinus subspecies, supporting the claim.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 757,
+      "completion_tokens": 2374,
+      "total_tokens": 3131,
+      "cost": 0.001367769,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001367769,
+        "upstream_inference_prompt_cost": 2.1711e-05,
+        "upstream_inference_completions_cost": 0.001346058
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2220,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795535962-JRCLCBEBQnaabbsp4xPV",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 16.093,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    34,
+    24,
+    36,
+    30,
+    37
+  ]
+}

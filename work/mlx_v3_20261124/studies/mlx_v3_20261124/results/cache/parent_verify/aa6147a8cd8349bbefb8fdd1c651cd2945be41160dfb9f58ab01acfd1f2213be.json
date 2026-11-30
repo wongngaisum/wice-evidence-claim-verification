@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_mistral_openrouter_dev349",
+    "condition": "J5_child_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03632"
+  },
+  "cache_key_hash": "aa6147a8cd8349bbefb8fdd1c651cd2945be41160dfb9f58ab01acfd1f2213be",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        13
+      ],
+      "rationale": "Evidence [13] establishes that PECOS stands for the Center for Predictive Engineering and Computational Sciences, but it does not establish the 2009 appointment as deputy director. The University of Texas location is also not explicitly established by [13]. Thus some but not all factual content in the parent claim is supported."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [13], \"rationale\": \"Evidence [13] establishes that PECOS stands for the Center for Predictive Engineering and Computational Sciences, but it does not establish the 2009 appointment as deputy director. The University of Texas location is also not explicitly established by [13]. Thus some but not all factual content in the parent claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 451,
+      "completion_tokens": 1693,
+      "total_tokens": 2144,
+      "cost": 0.001062253,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001062253,
+        "upstream_inference_prompt_cost": 4.6453e-05,
+        "upstream_inference_completions_cost": 0.0010158
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1607,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795740096-i0hdyp0yX9PUZzodWETJ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.703,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            13
+          ],
+          "rationale": "Evidence [13] establishes that PECOS stands for the Center for Predictive Engineering and Computational Sciences, but it does not establish the 2009 appointment as deputy director. The University of Texas location is also not explicitly established by [13]. Thus some but not all factual content in the parent claim is supported."
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [13], \"rationale\": \"Evidence [13] establishes that PECOS stands for the Center for Predictive Engineering and Computational Sciences, but it does not establish the 2009 appointment as deputy director. The University of Texas location is also not explicitly established by [13]. Thus some but not all factual content in the parent claim is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 451,
+          "completion_tokens": 1693,
+          "total_tokens": 2144,
+          "cost": 0.001062253,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001062253,
+            "upstream_inference_prompt_cost": 4.6453e-05,
+            "upstream_inference_completions_cost": 0.0010158
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1607,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795740096-i0hdyp0yX9PUZzodWETJ",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 9.703,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    13
+  ]
+}

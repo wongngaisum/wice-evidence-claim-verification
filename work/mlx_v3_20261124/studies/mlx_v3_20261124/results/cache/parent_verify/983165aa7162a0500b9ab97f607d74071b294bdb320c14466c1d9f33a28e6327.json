@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_parent_top5_openrouter_dev349",
+    "condition": "J3_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01892"
+  },
+  "cache_key_hash": "983165aa7162a0500b9ab97f607d74071b294bdb320c14466c1d9f33a28e6327",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        73,
+        98
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [73] establishes the 41.3% Hindu figure, but it does not establish a decrease or the year 2016. Evidence [98] shows Christian growth to 24.4% in 2011, but not that a Hindu decrease to 41.3% in 2016 was mainly caused by missionary conversion. Thus only part of the parent claim is supported."
+    },
+    "raw": "{\"evidence_ids\": [73, 98], \"label\": \"partially_supported\", \"rationale\": \"Evidence [73] establishes the 41.3% Hindu figure, but it does not establish a decrease or the year 2016. Evidence [98] shows Christian growth to 24.4% in 2011, but not that a Hindu decrease to 41.3% in 2016 was mainly caused by missionary conversion. Thus only part of the parent claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 581,
+      "completion_tokens": 2885,
+      "total_tokens": 3466,
+      "cost": 0.001652754,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 384,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001652754,
+        "upstream_inference_prompt_cost": 1.6959e-05,
+        "upstream_inference_completions_cost": 0.001635795
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2780,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795734053-lannmflNk1OO6lmpDbYQ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.766,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            73,
+            98
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [73] establishes the 41.3% Hindu figure, but it does not establish a decrease or the year 2016. Evidence [98] shows Christian growth to 24.4% in 2011, but not that a Hindu decrease to 41.3% in 2016 was mainly caused by missionary conversion. Thus only part of the parent claim is supported."
+        },
+        "raw": "{\"evidence_ids\": [73, 98], \"label\": \"partially_supported\", \"rationale\": \"Evidence [73] establishes the 41.3% Hindu figure, but it does not establish a decrease or the year 2016. Evidence [98] shows Christian growth to 24.4% in 2011, but not that a Hindu decrease to 41.3% in 2016 was mainly caused by missionary conversion. Thus only part of the parent claim is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 581,
+          "completion_tokens": 2885,
+          "total_tokens": 3466,
+          "cost": 0.001652754,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 384,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001652754,
+            "upstream_inference_prompt_cost": 1.6959e-05,
+            "upstream_inference_completions_cost": 0.001635795
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2780,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795734053-lannmflNk1OO6lmpDbYQ",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 10.766,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    73,
+    122,
+    131,
+    98,
+    124
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_qwen_openrouter_dev349",
+    "condition": "J5_judge_qwen",
+    "model": "qwen/qwen3.8-flash",
+    "parent_id": "dev02597"
+  },
+  "cache_key_hash": "e701ed0dd44c730196f62916fdcec81bb5fb3151f2fcebd2d3367411117022a3",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The child assessment covers only the private/higher-education component and omits other parent-claim components such as non-sectarian, not-for-profit, school counts, and student split. Its rationale indicates some parent-claim content may be supported (e.g., NYU being a global university/institution of higher education), but not the private status or the omitted details. No integer evidence IDs were shown to cite."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The child assessment covers only the private/higher-education component and omits other parent-claim components such as non-sectarian, not-for-profit, school counts, and student split. Its rationale indicates some parent-claim content may be supported (e.g., NYU being a global university/institution of higher education), but not the private status or the omitted details. No integer evidence IDs were shown to cite.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 368,
+      "completion_tokens": 4630,
+      "total_tokens": 4998,
+      "cost": 0.0022313,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0022313,
+        "upstream_inference_prompt_cost": 5.52e-05,
+        "upstream_inference_completions_cost": 0.0021761
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4515,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Alibaba",
+    "endpoint_id": "gen-1795737739-DQKP6pD1pSjHaUi1Nqfm",
+    "model": "qwen/qwen3.8-flash",
+    "latency_s": 108.267,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The child assessment covers only the private/higher-education component and omits other parent-claim components such as non-sectarian, not-for-profit, school counts, and student split. Its rationale indicates some parent-claim content may be supported (e.g., NYU being a global university/institution of higher education), but not the private status or the omitted details. No integer evidence IDs were shown to cite."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The child assessment covers only the private/higher-education component and omits other parent-claim components such as non-sectarian, not-for-profit, school counts, and student split. Its rationale indicates some parent-claim content may be supported (e.g., NYU being a global university/institution of higher education), but not the private status or the omitted details. No integer evidence IDs were shown to cite.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 368,
+          "completion_tokens": 4630,
+          "total_tokens": 4998,
+          "cost": 0.0022313,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0022313,
+            "upstream_inference_prompt_cost": 5.52e-05,
+            "upstream_inference_completions_cost": 0.0021761
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 4515,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Alibaba",
+        "endpoint_id": "gen-1795737739-DQKP6pD1pSjHaUi1Nqfm",
+        "model": "qwen/qwen3.8-flash",
+        "latency_s": 108.267,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

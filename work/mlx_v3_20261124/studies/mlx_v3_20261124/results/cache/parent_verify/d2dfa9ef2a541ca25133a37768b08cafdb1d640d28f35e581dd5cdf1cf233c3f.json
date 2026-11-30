@@ -1,0 +1,101 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01611"
+  },
+  "cache_key_hash": "d2dfa9ef2a541ca25133a37768b08cafdb1d640d28f35e581dd5cdf1cf233c3f",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        8
+      ],
+      "rationale": "Evidence [8] establishes the three exterior dimensions (108 m across, 120 m deep, 24 m high), but no cited evidence supports the floor area.",
+      "audit": [
+        {
+          "component": "355 ft (108 m) across the front",
+          "status": "supported",
+          "evidence_ids": [
+            8
+          ]
+        },
+        {
+          "component": "390 ft (120 m) deep",
+          "status": "supported",
+          "evidence_ids": [
+            8
+          ]
+        },
+        {
+          "component": "80 ft (24 m) high",
+          "status": "supported",
+          "evidence_ids": [
+            8
+          ]
+        },
+        {
+          "component": "over 830,000 sq ft (77,000 m²) of floorspace",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [8], \"rationale\": \"Evidence [8] establishes the three exterior dimensions (108 m across, 120 m deep, 24 m high), but no cited evidence supports the floor area.\", \"audit\": [ { \"component\": \"355 ft (108 m) across the front\", \"status\": \"supported\", \"evidence_ids\": [8] }, { \"component\": \"390 ft (120 m) deep\", \"status\": \"supported\", \"evidence_ids\": [8] }, { \"component\": \"80 ft (24 m) high\", \"status\": \"supported\", \"evidence_ids\": [8] }, { \"component\": \"over 830,000 sq ft (77,000 m²) of floorspace\", \"status\": \"not_supported\", \"evidence_ids\": [] } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 350,
+      "completion_tokens": 1053,
+      "total_tokens": 1403,
+      "cost": 0.00054744,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00054744,
+        "upstream_inference_prompt_cost": 4.2e-05,
+        "upstream_inference_completions_cost": 0.00050544
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 869,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795532638-C3tQrnvqRktualLWyJOt",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.98,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    8,
+    17,
+    11,
+    71,
+    143
+  ]
+}

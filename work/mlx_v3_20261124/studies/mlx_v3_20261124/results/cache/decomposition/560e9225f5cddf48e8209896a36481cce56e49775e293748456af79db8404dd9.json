@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04326"
+  },
+  "cache_key_hash": "560e9225f5cddf48e8209896a36481cce56e49775e293748456af79db8404dd9",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "In January 2019, Jordan moved to restore the official relations with Iraq.",
+        "source_span": "In January 2019, Jordan moved to restore the official relations with Iraq",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "The official relations with Iraq was damaged under previous Saddam's Government.",
+        "source_span": "which was damaged under previous Saddam's Government",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "The official relations with Iraq lacked of interests.",
+        "source_span": "lacked of interests",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "In January 2019, Jordan moved to restore the official relations with Iraq.",
+          "source_span": "In January 2019, Jordan moved to restore the official relations with Iraq",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "The official relations with Iraq was damaged under previous Saddam's Government.",
+          "source_span": "which was damaged under previous Saddam's Government",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "The official relations with Iraq lacked of interests.",
+          "source_span": "lacked of interests",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"In January 2019, Jordan moved to restore the official relations with Iraq.\",\n      \"source_span\": \"In January 2019, Jordan moved to restore the official relations with Iraq\"\n    ,\n    \"entities_resolved\": true\n    , \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"The official relations with Iraq was damaged under previous Saddam's Government.\",\n      \"source_span\": \"which was damaged under previous Saddam's Government\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"The official relations with Iraq lacked of interests.\",\n      \"source_span\": \"lacked of interests\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 117,
+      "completion_tokens": 9333,
+      "total_tokens": 9450,
+      "cost": 0.005611851,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005611851,
+        "upstream_inference_prompt_cost": 1.2051e-05,
+        "upstream_inference_completions_cost": 0.0055998
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9116,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795607866-L0DfDDvnehRBuoelnkWH",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 79.534,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

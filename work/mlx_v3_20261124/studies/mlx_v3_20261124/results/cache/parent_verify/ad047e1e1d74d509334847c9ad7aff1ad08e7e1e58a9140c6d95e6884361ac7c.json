@@ -1,0 +1,75 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01669"
+  },
+  "cache_key_hash": "ad047e1e1d74d509334847c9ad7aff1ad08e7e1e58a9140c6d95e6884361ac7c",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        103,
+        98,
+        100
+      ],
+      "rationale": "[103] supports established colonies in New Zealand, the United Arab Emirates, the United Kingdom, and Japan, and [98]/[100] relate to Australian distribution, but the claim’s mention of greenhouses in Belgium is not established by the shown evidence."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [103, 98, 100] , \"rationale\": \"[103] supports established colonies in New Zealand, the United Arab Emirates, the United Kingdom, and Japan, and [98]/[100] relate to Australian distribution, but the claim’s mention of greenhouses in Belgium is not established by the shown evidence.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 361,
+      "completion_tokens": 934,
+      "total_tokens": 1295,
+      "cost": 0.00049164,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00049164,
+        "upstream_inference_prompt_cost": 4.332e-05,
+        "upstream_inference_completions_cost": 0.00044832
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 850,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795524825-UkLxrKdFNnqWjnytxUFe",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.204,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    103,
+    93,
+    66,
+    98,
+    100
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train38585"
+  },
+  "cache_key_hash": "39de53aa880d42aeda68725302dfd703cf8c3c4d7f580d38d8b173b6cd80f61a",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "On 8 January 2015, Andrew Adamson is set to direct \"Inherit the Earth.\"",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "On 8 January 2015, Andrew Adamson is set to direct \"Inherit the Earth,\"",
+        "text": "On 8 January 2015, Andrew Adamson is set to direct \"Inherit the Earth.\""
+      },
+      {
+        "context_anchor": "Oren Uzeil is writing the script for \"Inherit the Earth.\"",
+        "entities_resolved": true,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "\"Inherit the Earth,\" with Oren Uzeil writing the script.",
+        "text": "Oren Uzeil is writing the script for \"Inherit the Earth.\""
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "On 8 January 2015, Andrew Adamson is set to direct \"Inherit the Earth.\"",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "On 8 January 2015, Andrew Adamson is set to direct \"Inherit the Earth,\"",
+          "text": "On 8 January 2015, Andrew Adamson is set to direct \"Inherit the Earth.\""
+        },
+        {
+          "context_anchor": "Oren Uzeil is writing the script for \"Inherit the Earth.\"",
+          "entities_resolved": true,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "\"Inherit the Earth,\" with Oren Uzeil writing the script.",
+          "text": "Oren Uzeil is writing the script for \"Inherit the Earth.\""
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"On 8 January 2015, Andrew Adamson is set to direct \\\"Inherit the Earth.\\\"\",\n      \"entities_resolved\": false,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"On 8 January 2015, Andrew Adamson is set to direct \\\"Inherit the Earth,\\\"\",\n      \"text\": \"On 8 January 2015, Andrew Adamson is set to direct \\\"Inherit the Earth.\\\"\"\n    },\n    {\n      \"context_anchor\": \"Oren Uzeil is writing the script for \\\"Inherit the Earth.\\\"\",\n      \"entities_resolved\": true,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"\\\"Inherit the Earth,\\\" with Oren Uzeil writing the script.\",\n      \"text\": \"Oren Uzeil is writing the script for \\\"Inherit the Earth.\\\"\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 120,
+      "completion_tokens": 8041,
+      "total_tokens": 8161,
+      "cost": 0.004565367,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004565367,
+        "upstream_inference_prompt_cost": 6.12e-06,
+        "upstream_inference_completions_cost": 0.004559247
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7787,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795859521-IrKqqThAzYIbUEGEfBRC",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 28.077,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

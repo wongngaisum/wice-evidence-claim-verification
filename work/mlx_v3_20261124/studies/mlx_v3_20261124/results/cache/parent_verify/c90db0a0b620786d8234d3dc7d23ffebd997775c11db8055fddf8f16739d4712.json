@@ -1,0 +1,134 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_vote_qwen_mistral_openrouter_dev349",
+    "condition": "J5_child_vote_qwen_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03919"
+  },
+  "cache_key_hash": "c90db0a0b620786d8234d3dc7d23ffebd997775c11db8055fddf8f16739d4712",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        15,
+        6,
+        11,
+        13
+      ],
+      "rationale": "The cited evidence establishes the original claim: [15] shows Upton was an original co-sponsor of the bill, [6] places the article/support in 2019, and [11] and [13] describe the bill closing the private-sale loophole by preventing unlicensed persons from transferring firearms. The possible family-transfer exemption noted by one child does not negate the bill’s general ban on private sales between individuals."
+    },
+    "raw": "{\"label\":\"supported\",\"evidence_ids\":[15,6,11,13],\"rationale\":\"The cited evidence establishes the original claim: [15] shows Upton was an original co-sponsor of the bill, [6] places the article/support in 2019, and [11] and [13] describe the bill closing the private-sale loophole by preventing unlicensed persons from transferring firearms. The possible family-transfer exemption noted by one child does not negate the bill’s general ban on private sales between individuals.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 493,
+      "completion_tokens": 958,
+      "total_tokens": 1451,
+      "cost": 0.000625579,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000625579,
+        "upstream_inference_prompt_cost": 5.0779e-05,
+        "upstream_inference_completions_cost": 0.0005748
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 846,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795740451-EHEqaV61fJgxBFfg5es1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.46,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            15,
+            6,
+            11,
+            13
+          ],
+          "rationale": "The cited evidence establishes the original claim: [15] shows Upton was an original co-sponsor of the bill, [6] places the article/support in 2019, and [11] and [13] describe the bill closing the private-sale loophole by preventing unlicensed persons from transferring firearms. The possible family-transfer exemption noted by one child does not negate the bill’s general ban on private sales between individuals."
+        },
+        "raw": "{\"label\":\"supported\",\"evidence_ids\":[15,6,11,13],\"rationale\":\"The cited evidence establishes the original claim: [15] shows Upton was an original co-sponsor of the bill, [6] places the article/support in 2019, and [11] and [13] describe the bill closing the private-sale loophole by preventing unlicensed persons from transferring firearms. The possible family-transfer exemption noted by one child does not negate the bill’s general ban on private sales between individuals.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 493,
+          "completion_tokens": 958,
+          "total_tokens": 1451,
+          "cost": 0.000625579,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000625579,
+            "upstream_inference_prompt_cost": 5.0779e-05,
+            "upstream_inference_completions_cost": 0.0005748
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 846,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795740451-EHEqaV61fJgxBFfg5es1",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.46,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    6,
+    11,
+    13,
+    15
+  ]
+}

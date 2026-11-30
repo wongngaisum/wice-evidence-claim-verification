@@ -1,0 +1,105 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01552"
+  },
+  "cache_key_hash": "1a98c68a497c54c758db5c2ff2239b58b00a8d33d21e439158027334c4b03db5",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Criticism against her for choosing to work with him occurred.",
+        "source_span": "criticism against her for choosing to work with him",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "Newton was replaced by Tate Taylor.",
+        "source_span": "Newton was replaced by Tate Taylor",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "Newton was replaced by Tate Taylor following criticism against her for choosing to work with him.",
+        "source_span": "Following criticism against her for choosing to work with him, Newton was replaced by Tate Taylor",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Criticism against her for choosing to work with him occurred.",
+          "source_span": "criticism against her for choosing to work with him",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "Newton was replaced by Tate Taylor.",
+          "source_span": "Newton was replaced by Tate Taylor",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "Newton was replaced by Tate Taylor following criticism against her for choosing to work with him.",
+          "source_span": "Following criticism against her for choosing to work with him, Newton was replaced by Tate Taylor",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"Criticism against her for choosing to work with him occurred.\",\n      \"source_span\": \"criticism against her for choosing to work with him\"\n    ,\n    \"entities_resolved\": false\n  ,\n    \"logical_relation\": \"CONJUNCTION\"\n  },\n    {\n      \"id\":  \"2\",\n      \"text\": \"Newton was replaced by Tate Taylor.\",\n      \"source_span\": \"Newton was replaced by Tate Taylor\"\n    ,\n    \"entities_resolved\": false\n  ,\n    \"logical_relation\": \"CONJUNCTION\"\n  },\n    {\n      \"id\":  \"3\",\n      \"text\": \"Newton was replaced by Tate Taylor following criticism against her for choosing to work with him.\",\n      \"source_span\": \"Following criticism against her for choosing to work with him, Newton was replaced by Tate Taylor\"\n    ,\n    \"entities_resolved\": false\n  ,\n    \"logical_relation\": \"TEMPORAL\"\n  }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 106,
+      "completion_tokens": 8263,
+      "total_tokens": 8369,
+      "cost": 0.004968718,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004968718,
+        "upstream_inference_prompt_cost": 1.0918e-05,
+        "upstream_inference_completions_cost": 0.0049578
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8030,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795529985-Tq5pYzqBBrD7XVDumbBN",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 49.838,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

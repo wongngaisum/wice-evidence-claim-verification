@@ -1,0 +1,101 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03989"
+  },
+  "cache_key_hash": "ab89de0f5d8f6432753b64832e95dbba3cbf5900e5f656926197189141b82ab7",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        0,
+        97,
+        180,
+        107,
+        174
+      ],
+      "rationale": "Evidence shows a title about top 5 coolest towns and Easton ranked 8th by Kiplinger, but never states Easton was named by Forbes in 2018.",
+      "audit": [
+        {
+          "component": "Easton was named one of America's top 5 coolest towns to buy a vacation home",
+          "status": "not_supported",
+          "evidence_ids": [
+            0,
+            97,
+            180,
+            174
+          ]
+        },
+        {
+          "component": "by Forbes",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "in 2018",
+          "status": "not_supported",
+          "evidence_ids": [
+            107
+          ]
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"not_supported\",\n  \"evidence_ids\": [0, 97, 180, 107, 174],\n  \"rationale\": \"Evidence shows a title about top 5 coolest towns and Easton ranked 8th by Kiplinger, but never states Easton was named by Forbes in 2018.\",\n  \"audit\": [\n    {\n      \"component\": \"Easton was named one of America's top 5 coolest towns to buy a vacation home\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": [0, 97, 180, 174]\n    },\n    {\n      \"component\": \"by Forbes\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"in 2018\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": [107]\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 347,
+      "completion_tokens": 1345,
+      "total_tokens": 1692,
+      "cost": 0.00090244,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00090244,
+        "upstream_inference_prompt_cost": 4.164e-05,
+        "upstream_inference_completions_cost": 0.0008608
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1147,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795535306-UGQjPJB4gsRPEXFsF3Va",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 18.664,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    0,
+    97,
+    180,
+    107,
+    174
+  ]
+}

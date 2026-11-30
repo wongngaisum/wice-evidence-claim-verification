@@ -1,0 +1,76 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01892"
+  },
+  "cache_key_hash": "c368e2383f368b723342e6c87afef345a5356922927bce47feeff9214c719b98",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        73,
+        98,
+        122,
+        131
+      ],
+      "rationale": "[73] supports the 41.3% figure for Hindus, and [98]/[122]/[131] mention Christian growth or conversion, but the evidence does not establish the 2016 timeframe, a decrease to 41.3%, or that Christian missionaries were the main cause."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [73, 98, 122, 131], \"rationale\": \"[73] supports the 41.3% figure for Hindus, and [98]/[122]/[131] mention Christian growth or conversion, but the evidence does not establish the 2016 timeframe, a decrease to 41.3%, or that Christian missionaries were the main cause.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 375,
+      "completion_tokens": 1385,
+      "total_tokens": 1760,
+      "cost": 0.000869625,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000869625,
+        "upstream_inference_prompt_cost": 3.8625e-05,
+        "upstream_inference_completions_cost": 0.000831
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1294,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795537601-60CffHPt9nyX2TaoAVMr",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 16.529,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    73,
+    122,
+    131,
+    98,
+    124
+  ]
+}

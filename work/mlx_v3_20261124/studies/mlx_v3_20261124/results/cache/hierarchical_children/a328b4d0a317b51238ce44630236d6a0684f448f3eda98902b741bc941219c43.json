@@ -1,0 +1,157 @@
+{
+  "cache_key": {
+    "experiment_id": "H1_openrouter_dev349",
+    "condition": "H1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03756",
+    "child_id": "dev03756-1"
+  },
+  "cache_key_hash": "a328b4d0a317b51238ce44630236d6a0684f448f3eda98902b741bc941219c43",
+  "prediction": "supported",
+  "success": true,
+  "attempts": [
+    {
+      "phase": "initial",
+      "request_max_tokens": 4096,
+      "reasoning_effort": null,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 380,
+        "completion_tokens": 1490,
+        "total_tokens": 1870,
+        "cost": 0.000913368,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000913368,
+          "upstream_inference_prompt_cost": 1.9368e-05,
+          "upstream_inference_completions_cost": 0.000894
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1435,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Novita",
+      "validation_error": null,
+      "raw_response": {
+        "parsed": {
+          "evidence_ids": [
+            4,
+            9,
+            12,
+            14
+          ],
+          "label": "supported",
+          "rationale": "Coal plants are disproportionately located in low-income and communities of color, causing unequal coal-plant air pollution linked to health harms."
+        },
+        "raw": "{\"evidence_ids\": [4, 9, 12, 14], \"label\": \"supported\", \"rationale\": \"Coal plants are disproportionately located in low-income and communities of color, causing unequal coal-plant air pollution linked to health harms.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 380,
+          "completion_tokens": 1490,
+          "total_tokens": 1870,
+          "cost": 0.000913368,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000913368,
+            "upstream_inference_prompt_cost": 1.9368e-05,
+            "upstream_inference_completions_cost": 0.000894
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1435,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Novita",
+        "endpoint_id": "gen-1795526019-HRIQxtkflck9edIJoOhd",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 12.276,
+        "validation_error": null,
+        "request_max_tokens": 4096,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "failure_reasons": [],
+  "attempt_count": 1,
+  "final_response": {
+    "parsed": {
+      "evidence_ids": [
+        4,
+        9,
+        12,
+        14
+      ],
+      "label": "supported",
+      "rationale": "Coal plants are disproportionately located in low-income and communities of color, causing unequal coal-plant air pollution linked to health harms."
+    },
+    "raw": "{\"evidence_ids\": [4, 9, 12, 14], \"label\": \"supported\", \"rationale\": \"Coal plants are disproportionately located in low-income and communities of color, causing unequal coal-plant air pollution linked to health harms.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 380,
+      "completion_tokens": 1490,
+      "total_tokens": 1870,
+      "cost": 0.000913368,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000913368,
+        "upstream_inference_prompt_cost": 1.9368e-05,
+        "upstream_inference_completions_cost": 0.000894
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1435,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Novita",
+    "endpoint_id": "gen-1795526019-HRIQxtkflck9edIJoOhd",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 12.276,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "validation_status": {
+      "json_ok": true,
+      "schema_ok": true,
+      "semantic_ok": true,
+      "errors": []
+    }
+  }
+}

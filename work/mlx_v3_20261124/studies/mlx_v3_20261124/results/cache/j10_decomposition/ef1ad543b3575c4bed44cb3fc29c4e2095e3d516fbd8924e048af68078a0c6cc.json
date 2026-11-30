@@ -1,0 +1,241 @@
+{
+  "parent_id": "dev01892",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "prompt": "Decompose the original claim into a minimal set of independently verifiable statements that together preserve its entire meaning. Work from the claim alone. Never add facts. In each subclaim's text, keep the original relation explicit, including its arguments, direction, polarity, modality, attribution and scope. A relation tag alone is insufficient.\nFor a causal statement, retain the asserted link from cause to effect in one statement. Separate statements that its endpoints occurred do not cover the causal assertion. For temporal statements, keep the events and their ordering, duration, or date anchor together. Do not infer a date that the claim leaves unspecified. For conditionals, retain the antecedent and consequent together and preserve distinctions such as \"if\", \"only if\", and \"unless\". Do not assert either side as an unconditional fact. Preserve disjunctions and negation as written. Do not invent any causal, temporal or conditional link in a claim that lacks it.\nSplit independent facts where useful. If splitting would weaken or change a relation, keep the linked clause intact, even if the result is one unit. Give each unit a logical_relation tag and a verbatim, contiguous source_span from the parent. Recheck that the units jointly cover the original claim before returning JSON.\n\nCLAIM: This further decreased to 41.3 % in 2016 , mainly due to the conversion of \"Hindus into Christian\" by the Christian missionaries.",
+  "response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "This further decreased to 41.3 % in 2016 , mainly due to the conversion of \"Hindus into Christian\" by the Christian missionaries.",
+          "source_span": "This further decreased to 41.3 % in 2016 , mainly due to the conversion of \"Hindus into Christian\" by the Christian missionaries.",
+          "entities_resolved": false,
+          "logical_relation": "CAUSAL",
+          "unresolved_reference": true,
+          "context_anchor": "This"
+        }
+      ]
+    },
+    "raw": "{\"subclaims\": [{\"id\": \"c1\", \"text\": \"This further decreased to 41.3 % in 2016 , mainly due to the conversion of \\\"Hindus into Christian\\\" by the Christian missionaries.\", \"source_span\": \"This further decreased to 41.3 % in 2016 , mainly due to the conversion of \\\"Hindus into Christian\\\" by the Christian missionaries.\", \"entities_resolved\": false, \"logical_relation\": \"CAUSAL\", \"unresolved_reference\": true, \"context_anchor\": \"This\"}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 551,
+      "completion_tokens": 5495,
+      "total_tokens": 6046,
+      "cost": 0.00540744,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00540744,
+        "upstream_inference_prompt_cost": 0.00013224,
+        "upstream_inference_completions_cost": 0.0052752
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5371,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Nebius",
+    "endpoint_id": "gen-1795763886-ypXrQDRE2kVDB5C1zTWH",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 29.775,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "hierarchical_call_log": [
+      {
+        "phase": "initial",
+        "response": {
+          "parsed": {
+            "subclaims": [
+              {
+                "id": "c1",
+                "text": "This further decreased to 41.3 % in 2016 , mainly due to the conversion of \"Hindus into Christian\" by the Christian missionaries.",
+                "source_span": "This further decreased to 41.3 % in 2016 , mainly due to the conversion of \"Hindus into Christian\" by the Christian missionaries.",
+                "entities_resolved": false,
+                "logical_relation": "CAUSAL",
+                "unresolved_reference": true,
+                "context_anchor": "This"
+              }
+            ]
+          },
+          "raw": "{\"subclaims\": [{\"id\": \"c1\", \"text\": \"This further decreased to 41.3 % in 2016 , mainly due to the conversion of \\\"Hindus into Christian\\\" by the Christian missionaries.\", \"source_span\": \"This further decreased to 41.3 % in 2016 , mainly due to the conversion of \\\"Hindus into Christian\\\" by the Christian missionaries.\", \"entities_resolved\": false, \"logical_relation\": \"CAUSAL\", \"unresolved_reference\": true, \"context_anchor\": \"This\"}]}",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 551,
+            "completion_tokens": 5495,
+            "total_tokens": 6046,
+            "cost": 0.00540744,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": 0.00540744,
+              "upstream_inference_prompt_cost": 0.00013224,
+              "upstream_inference_completions_cost": 0.0052752
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 5371,
+              "image_tokens": 0,
+              "audio_tokens": 0
+            }
+          },
+          "provider": "Nebius",
+          "endpoint_id": "gen-1795763886-ypXrQDRE2kVDB5C1zTWH",
+          "model": "deepseek/deepseek-v4.1-flash",
+          "latency_s": 29.775,
+          "validation_error": null,
+          "request_max_tokens": 16384,
+          "reasoning_effort": null,
+          "request_body_keys": [
+            "max_tokens",
+            "messages",
+            "model",
+            "provider",
+            "response_format",
+            "temperature"
+          ]
+        }
+      }
+    ],
+    "attempt_count": 1
+  },
+  "previous_attempts": [
+    {
+      "parsed": {
+        "subclaims": [
+          {
+            "id": "c1",
+            "text": "This further decreased to 41.3 % in 2016 , mainly due to the conversion of \"Hindus into Christian\" by the Christian missionaries.",
+            "source_span": "This further decreased to 41.3 % in 2016 , mainly due to the conversion of \"Hindus into Christian\" by the Christian missionaries.",
+            "entities_resolved": true,
+            "logical_relation": "CAUSAL",
+            "context_anchor": "This further decreased to 41.3 % in 2016 , mainly due to the conversion of \"Hindus into Christian\" by the Christian missionaries."
+          }
+        ]
+      },
+      "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"c1\",\n      \"text\": \"This further decreased to 41.3 % in 2016 , mainly due to the conversion of \\\"Hindus into Christian\\\" by the Christian missionaries.\",\n      \"source_span\": \"This further decreased to 41.3 % in 2016 , mainly due to the conversion of \\\"Hindus into Christian\\\" by the Christian missionaries.\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CAUSAL\",\n      \"context_anchor\": \"This further decreased to 41.3 % in 2016 , mainly due to the conversion of \\\"Hindus into Christian\\\" by the Christian missionaries.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 318,
+        "completion_tokens": 5944,
+        "total_tokens": 6262,
+        "cost": 0.003574834,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.003574834,
+          "upstream_inference_prompt_cost": 8.434e-06,
+          "upstream_inference_completions_cost": 0.0035664
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 5782,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "InferenceNet",
+      "endpoint_id": "gen-1795763076-t6cIABXdII75ujhq04s5",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "latency_s": 41.271,
+      "validation_error": null,
+      "request_max_tokens": 16384,
+      "reasoning_effort": null,
+      "request_body_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "provider",
+        "response_format",
+        "temperature"
+      ],
+      "hierarchical_call_log": [
+        {
+          "phase": "initial",
+          "response": {
+            "parsed": {
+              "subclaims": [
+                {
+                  "id": "c1",
+                  "text": "This further decreased to 41.3 % in 2016 , mainly due to the conversion of \"Hindus into Christian\" by the Christian missionaries.",
+                  "source_span": "This further decreased to 41.3 % in 2016 , mainly due to the conversion of \"Hindus into Christian\" by the Christian missionaries.",
+                  "entities_resolved": true,
+                  "logical_relation": "CAUSAL",
+                  "context_anchor": "This further decreased to 41.3 % in 2016 , mainly due to the conversion of \"Hindus into Christian\" by the Christian missionaries."
+                }
+              ]
+            },
+            "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"c1\",\n      \"text\": \"This further decreased to 41.3 % in 2016 , mainly due to the conversion of \\\"Hindus into Christian\\\" by the Christian missionaries.\",\n      \"source_span\": \"This further decreased to 41.3 % in 2016 , mainly due to the conversion of \\\"Hindus into Christian\\\" by the Christian missionaries.\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CAUSAL\",\n      \"context_anchor\": \"This further decreased to 41.3 % in 2016 , mainly due to the conversion of \\\"Hindus into Christian\\\" by the Christian missionaries.\"\n    }\n  ]\n}",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 318,
+              "completion_tokens": 5944,
+              "total_tokens": 6262,
+              "cost": 0.003574834,
+              "is_byok": false,
+              "prompt_tokens_details": {
+                "cached_tokens": 256,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+              },
+              "cost_details": {
+                "upstream_inference_cost": 0.003574834,
+                "upstream_inference_prompt_cost": 8.434e-06,
+                "upstream_inference_completions_cost": 0.0035664
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 5782,
+                "image_tokens": 0,
+                "audio_tokens": 0
+              }
+            },
+            "provider": "InferenceNet",
+            "endpoint_id": "gen-1795763076-t6cIABXdII75ujhq04s5",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "latency_s": 41.271,
+            "validation_error": null,
+            "request_max_tokens": 16384,
+            "reasoning_effort": null,
+            "request_body_keys": [
+              "max_tokens",
+              "messages",
+              "model",
+              "provider",
+              "response_format",
+              "temperature"
+            ]
+          }
+        }
+      ],
+      "attempt_count": 1
+    }
+  ],
+  "errors": [
+    "empty units, blank text, or source span absent from claim"
+  ],
+  "success": false
+}

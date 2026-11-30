@@ -1,0 +1,93 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01662"
+  },
+  "cache_key_hash": "5925046716a52508b1586cbbce90511193e2f0df0a1e630aa4f216af47662677",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [],
+      "rationale": "The supplied evidence [95] mentions fundraising, while [86][70][26][93] concern growth, rehab, visiting, and location; none establishes visitor counts, origins, or since-opening visitation.",
+      "audit": [
+        {
+          "component": "over half a million visitors",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "visitors from every U.S. state",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "visitors from over 100 other countries",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "since its opening",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{ \"label\": \"not_supported\", \"evidence_ids\": [], \"rationale\": \"The supplied evidence [95] mentions fundraising, while [86][70][26][93] concern growth, rehab, visiting, and location; none establishes visitor counts, origins, or since-opening visitation.\", \"audit\": [ {\"component\": \"over half a million visitors\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"visitors from every U.S. state\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"visitors from over 100 other countries\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"since its opening\", \"status\": \"not_supported\", \"evidence_ids\": []} ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 285,
+      "completion_tokens": 1660,
+      "total_tokens": 1945,
+      "cost": 0.000831,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000831,
+        "upstream_inference_prompt_cost": 3.42e-05,
+        "upstream_inference_completions_cost": 0.0007968
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1491,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795532669-PsebaYb87G6JmXjGjda3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 12.019,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    86,
+    70,
+    95,
+    26,
+    93
+  ]
+}

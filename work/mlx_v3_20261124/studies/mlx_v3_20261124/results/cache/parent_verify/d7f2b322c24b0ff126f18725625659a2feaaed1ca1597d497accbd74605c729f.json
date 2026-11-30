@@ -1,0 +1,105 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00624"
+  },
+  "cache_key_hash": "d7f2b322c24b0ff126f18725625659a2feaaed1ca1597d497accbd74605c729f",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        11,
+        42
+      ],
+      "rationale": "Evidence [11][42] shows Portola High School opened to 400 freshmen (9th graders), but no shown evidence establishes the fall 2016 date.",
+      "audit": [
+        {
+          "component": "The school opened.",
+          "status": "supported",
+          "evidence_ids": [
+            11,
+            0
+          ]
+        },
+        {
+          "component": "The opening was in fall 2016.",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "There were 400 students at opening.",
+          "status": "supported",
+          "evidence_ids": [
+            11,
+            42
+          ]
+        },
+        {
+          "component": "The students were 9th-grade/freshmen.",
+          "status": "supported",
+          "evidence_ids": [
+            11,
+            42
+          ]
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [11, 42],\n  \"rationale\": \"Evidence [11][42] shows Portola High School opened to 400 freshmen (9th graders), but no shown evidence establishes the fall 2016 date.\",\n  \"audit\": [\n    {\n      \"component\": \"The school opened.\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [11, 0]\n    },\n    {\n      \"component\": \"The opening was in fall 2016.\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"There were 400 students at opening.\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [11, 42]\n    },\n    {\n      \"component\": \"The students were 9th-grade/freshmen.\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [11, 42]\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 333,
+      "completion_tokens": 1931,
+      "total_tokens": 2264,
+      "cost": 0.001192899,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001192899,
+        "upstream_inference_prompt_cost": 3.4299e-05,
+        "upstream_inference_completions_cost": 0.0011586
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1721,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795531849-FYecSsbJjJID3oFYZbPq",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 17.086,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    11,
+    0,
+    42,
+    50,
+    32
+  ]
+}

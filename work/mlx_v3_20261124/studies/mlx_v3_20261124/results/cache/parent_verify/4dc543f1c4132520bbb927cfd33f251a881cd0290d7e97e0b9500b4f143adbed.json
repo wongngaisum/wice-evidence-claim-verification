@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01927"
+  },
+  "cache_key_hash": "4dc543f1c4132520bbb927cfd33f251a881cd0290d7e97e0b9500b4f143adbed",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        10,
+        100,
+        128,
+        85,
+        15
+      ],
+      "rationale": "Evidence [10] states that Tjallingii's current six-month contract runs out in June and that retirement was looming, and [100] says he planned to retire after the ZLM Tour later that summer. This partially supports a June retirement/contract timeline. However, the evidence does not show that he had previously announced retirement in June or that he signed a six-month contract extension with Team Jumbo–Visma for 2016. The team references are LottoNl-Jumbo/Team Lotto NL–Jumbo, not Jumbo–Visma, and no 2016 contract extension is mentioned.",
+      "audit": [
+        {
+          "component": "retirement from racing in June",
+          "status": "partially_supported",
+          "evidence_ids": [
+            10,
+            100
+          ]
+        },
+        {
+          "component": "previously announced retirement",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "signed a six-month contract extension with Team Jumbo–Visma for 2016",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "current six-month contract runs out in June",
+          "status": "supported",
+          "evidence_ids": [
+            10
+          ]
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [10, 100, 128, 85, 15],\n  \"rationale\": \"Evidence [10] states that Tjallingii's current six-month contract runs out in June and that retirement was looming, and [100] says he planned to retire after the ZLM Tour later that summer. This partially supports a June retirement/contract timeline. However, the evidence does not show that he had previously announced retirement in June or that he signed a six-month contract extension with Team Jumbo–Visma for 2016. The team references are LottoNl-Jumbo/Team Lotto NL–Jumbo, not Jumbo–Visma, and no 2016 contract extension is mentioned.\",\n  \"audit\": [\n    {\n      \"component\": \"retirement from racing in June\",\n      \"status\": \"partially_supported\",\n      \"evidence_ids\": [10, 100]\n    },\n    {\n      \"component\": \"previously announced retirement\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"signed a six-month contract extension with Team Jumbo–Visma for 2016\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"current six-month contract runs out in June\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [10]\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 588,
+      "completion_tokens": 2751,
+      "total_tokens": 3339,
+      "cost": 0.00340272,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00340272,
+        "upstream_inference_prompt_cost": 0.00010152,
+        "upstream_inference_completions_cost": 0.0033012
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2436,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Venice",
+    "endpoint_id": "gen-1795525057-gGJfAVDNnUXWMqbMS15x",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 12.139,
+    "validation_error": null,
+    "request_max_tokens": 8192,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    10,
+    128,
+    100,
+    85,
+    15
+  ]
+}

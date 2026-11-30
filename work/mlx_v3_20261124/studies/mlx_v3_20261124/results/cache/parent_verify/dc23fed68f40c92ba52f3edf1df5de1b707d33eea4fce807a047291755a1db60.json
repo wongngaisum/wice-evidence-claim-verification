@@ -1,0 +1,146 @@
+{
+  "cache_key": {
+    "experiment_id": "J8_L3_openrouter_dev349",
+    "condition": "J8_L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01868"
+  },
+  "cache_key_hash": "dc23fed68f40c92ba52f3edf1df5de1b707d33eea4fce807a047291755a1db60",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        0,
+        81,
+        82,
+        91,
+        102,
+        103
+      ],
+      "label": "partially_supported",
+      "rationale": "The supplied evidence establishes that Real Salt Lake won MLS Cup 2009, defeating Los Angeles Galaxy 1-1 (5-4 on penalties) after 120 minutes/overtime. However, it does not mention Mathis, his 11 years in MLS, or that he scored the first penalty kick goal. Thus some match-result components are supported, but the Mathis-specific components are not established, so the parent claim is only partially supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [0, 81, 82, 91, 102, 103],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The supplied evidence establishes that Real Salt Lake won MLS Cup 2009, defeating Los Angeles Galaxy 1-1 (5-4 on penalties) after 120 minutes/overtime. However, it does not mention Mathis, his 11 years in MLS, or that he scored the first penalty kick goal. Thus some match-result components are supported, but the Mathis-specific components are not established, so the parent claim is only partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1255,
+      "completion_tokens": 2061,
+      "total_tokens": 3316,
+      "cost": 0.001207248,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001207248,
+        "upstream_inference_prompt_cost": 3.8661e-05,
+        "upstream_inference_completions_cost": 0.001168587
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1928,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795735897-vTD27pt9Kl0BZVhFrjW8",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.294,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            0,
+            81,
+            82,
+            91,
+            102,
+            103
+          ],
+          "label": "partially_supported",
+          "rationale": "The supplied evidence establishes that Real Salt Lake won MLS Cup 2009, defeating Los Angeles Galaxy 1-1 (5-4 on penalties) after 120 minutes/overtime. However, it does not mention Mathis, his 11 years in MLS, or that he scored the first penalty kick goal. Thus some match-result components are supported, but the Mathis-specific components are not established, so the parent claim is only partially supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [0, 81, 82, 91, 102, 103],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The supplied evidence establishes that Real Salt Lake won MLS Cup 2009, defeating Los Angeles Galaxy 1-1 (5-4 on penalties) after 120 minutes/overtime. However, it does not mention Mathis, his 11 years in MLS, or that he scored the first penalty kick goal. Thus some match-result components are supported, but the Mathis-specific components are not established, so the parent claim is only partially supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 1255,
+          "completion_tokens": 2061,
+          "total_tokens": 3316,
+          "cost": 0.001207248,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 768,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001207248,
+            "upstream_inference_prompt_cost": 3.8661e-05,
+            "upstream_inference_completions_cost": 0.001168587
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1928,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795735897-vTD27pt9Kl0BZVhFrjW8",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 10.294,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    80,
+    81,
+    82,
+    83,
+    101,
+    102,
+    103,
+    0,
+    1,
+    90,
+    91,
+    92
+  ]
+}

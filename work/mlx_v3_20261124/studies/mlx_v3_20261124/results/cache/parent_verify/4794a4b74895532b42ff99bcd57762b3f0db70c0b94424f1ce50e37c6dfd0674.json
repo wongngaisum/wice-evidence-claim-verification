@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01543"
+  },
+  "cache_key_hash": "4794a4b74895532b42ff99bcd57762b3f0db70c0b94424f1ce50e37c6dfd0674",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        26,
+        34
+      ],
+      "rationale": "Evidence [26] only shows a §1983 suit; [34] gives an Eighth Amendment injunction standard. It does not establish direct-appeal limits, automatic stays, unlimited §1983 suits, or likelihood-of-success stay rule."
+    },
+    "raw": "{ \"label\": \"not_supported\", \"evidence_ids\": [26, 34], \"rationale\": \"Evidence [26] only shows a §1983 suit; [34] gives an Eighth Amendment injunction standard. It does not establish direct-appeal limits, automatic stays, unlimited §1983 suits, or likelihood-of-success stay rule.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 787,
+      "completion_tokens": 983,
+      "total_tokens": 1770,
+      "cost": 0.000703941,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000703941,
+        "upstream_inference_prompt_cost": 5.5161e-05,
+        "upstream_inference_completions_cost": 0.00064878
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 909,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795537085-J2dCXnXh4TGk10xck30o",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.519,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    34,
+    27,
+    26,
+    43,
+    22
+  ]
+}

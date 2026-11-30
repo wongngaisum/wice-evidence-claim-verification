@@ -1,0 +1,89 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04100"
+  },
+  "cache_key_hash": "476d3b0dac8d92e74ca044d342516b8d29df0471e15f14a20f3355782b27ced7",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        131,
+        32
+      ],
+      "rationale": "Evidence shows O'Sullivan withdrew from Haikou World Open and chose time off snooker, supporting non-competition, but no evidence establishes he was defending champion or that this covered the whole year.",
+      "audit": [
+        {
+          "component": "Ronnie O'Sullivan was the defending champion",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "He decided not to compete this year",
+          "status": "partially_supported",
+          "evidence_ids": [
+            131,
+            32
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[131,32],\"rationale\":\"Evidence shows O'Sullivan withdrew from Haikou World Open and chose time off snooker, supporting non-competition, but no evidence establishes he was defending champion or that this covered the whole year.\",\"audit\":[{\"component\":\"Ronnie O'Sullivan was the defending champion\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"He decided not to compete this year\",\"status\":\"partially_supported\",\"evidence_ids\":[131,32]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 301,
+      "completion_tokens": 1142,
+      "total_tokens": 1443,
+      "cost": 0.00083656,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00083656,
+        "upstream_inference_prompt_cost": 3.716e-05,
+        "upstream_inference_completions_cost": 0.0007994
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1026,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795535511-SnvQC7LJics35pu7l073",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.665,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    29,
+    129,
+    131,
+    0,
+    32
+  ]
+}

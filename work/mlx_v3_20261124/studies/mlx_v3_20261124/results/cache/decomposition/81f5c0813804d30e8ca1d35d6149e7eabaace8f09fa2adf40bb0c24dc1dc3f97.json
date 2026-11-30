@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01323"
+  },
+  "cache_key_hash": "81f5c0813804d30e8ca1d35d6149e7eabaace8f09fa2adf40bb0c24dc1dc3f97",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "Chen was born in New York.",
+        "text": "Chen was born in New York.",
+        "source_span": "Chen was born and raised in New York",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "Chen was raised in New York.",
+        "text": "Chen was raised in New York.",
+        "source_span": "Chen was born and raised in New York",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "Chen is of Chinese descent.",
+        "text": "Chen is of Chinese descent.",
+        "source_span": "is of Chinese descent",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "Chen was born in New York.",
+          "text": "Chen was born in New York.",
+          "source_span": "Chen was born and raised in New York",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "Chen was raised in New York.",
+          "text": "Chen was raised in New York.",
+          "source_span": "Chen was born and raised in New York",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "Chen is of Chinese descent.",
+          "text": "Chen is of Chinese descent.",
+          "source_span": "is of Chinese descent",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"Chen was born in New York.\",\n      \"text\": \"Chen was born in New York.\",\n      \"source_span\": \"Chen was born and raised in New York\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"Chen was raised in New York.\",\n      \"text\": \"Chen was raised in New York.\",\n      \"source_span\": \"Chen was born and raised in New York\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"Chen is of Chinese descent.\",\n      \"text\": \"Chen is of Chinese descent.\",\n      \"source_span\": \"is of Chinese descent\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 102,
+      "completion_tokens": 5342,
+      "total_tokens": 5444,
+      "cost": 0.00354561,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00354561,
+        "upstream_inference_prompt_cost": 1.989e-05,
+        "upstream_inference_completions_cost": 0.00352572
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5130,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795529164-dZUq2L9CCXsRFxZUIrsU",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 26.494,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

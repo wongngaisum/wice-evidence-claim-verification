@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00418"
+  },
+  "cache_key_hash": "44e0d4749883382836b27504b9d864bb1d2011068cc896dad838ca99dbfca35a",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "In 1890, Dr. Alexander Bondurant rallied Ole Miss students.",
+        "source_span": "In 1890, Dr. Alexander Bondurant ... rallied Ole Miss students",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL"
+      },
+      {
+        "id": "2",
+        "text": "Dr. Alexander Bondurant's rallying of Ole Miss students was intended to help form an athletic department.",
+        "source_span": "rallied Ole Miss students to help form an athletic department",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL"
+      },
+      {
+        "id": "3",
+        "text": "The athletic department that Dr. Alexander Bondurant rallied Ole Miss students to help form was to encompass the sports of football, baseball, and tennis.",
+        "source_span": "an athletic department to encompass the sports of football, baseball and tennis",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL"
+      },
+      {
+        "id": "4",
+        "text": "Dr. Alexander Bondurant was later (after 1890) the dean of the Ole Miss Graduate School.",
+        "source_span": "Dr. Alexander Bondurant, later the dean of the Ole Miss Graduate School",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "In 1890, Dr. Alexander Bondurant rallied Ole Miss students.",
+          "source_span": "In 1890, Dr. Alexander Bondurant ... rallied Ole Miss students",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL"
+        },
+        {
+          "id": "2",
+          "text": "Dr. Alexander Bondurant's rallying of Ole Miss students was intended to help form an athletic department.",
+          "source_span": "rallied Ole Miss students to help form an athletic department",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL"
+        },
+        {
+          "id": "3",
+          "text": "The athletic department that Dr. Alexander Bondurant rallied Ole Miss students to help form was to encompass the sports of football, baseball, and tennis.",
+          "source_span": "an athletic department to encompass the sports of football, baseball and tennis",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL"
+        },
+        {
+          "id": "4",
+          "text": "Dr. Alexander Bondurant was later (after 1890) the dean of the Ole Miss Graduate School.",
+          "source_span": "Dr. Alexander Bondurant, later the dean of the Ole Miss Graduate School",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"In 1890, Dr. Alexander Bondurant rallied Ole Miss students.\"\n    ,\n      \"source_span\": \"In 1890, Dr. Alexander Bondurant ... rallied Ole Miss students\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"TEMPORAL\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"Dr. Alexander Bondurant's rallying of Ole Miss students was intended to help form an athletic department.\"\n    ,\n      \"source_span\": \"rallied Ole Miss students to help form an athletic department\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"TEMPORAL\"\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"The athletic department that Dr. Alexander Bondurant rallied Ole Miss students to help form was to encompass the sports of football, baseball, and tennis.\"\n    ,\n      \"source_span\": \"an athletic department to encompass the sports of football, baseball and tennis\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"TEMPORAL\"\n    },\n    {\n      \"id\": \"4\",\n      \"text\": \"Dr. Alexander Bondurant was later (after 1890) the dean of the Ole Miss Graduate School.\"\n    ,\n      \"source_span\": \"Dr. Alexander Bondurant, later the dean of the Ole Miss Graduate School\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"TEMPORAL\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 171,
+      "completion_tokens": 7931,
+      "total_tokens": 8102,
+      "cost": 0.005267805,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005267805,
+        "upstream_inference_prompt_cost": 3.3345e-05,
+        "upstream_inference_completions_cost": 0.00523446
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7566,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795614899-HUXjFfYRQsxMmYIde26a",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 40.809,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

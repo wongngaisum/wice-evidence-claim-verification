@@ -1,0 +1,176 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev02851"
+  },
+  "cache_key_hash": "156bc97e62d3659d9db84458af4e1b2a2d17cc65c5b4f423c0c91835da524abc",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [],
+      "rationale": "The parent claim asserts multiple factual components: (1) the Shuttleworth Collection is in England, (2) it owns and operates a Merlin-powered Hawker Sea Hurricane IB, (3) it owns and operates a Supermarine Spitfire VC, and (4) both aircraft can be seen flying at home displays throughout the summer months. The child assessments show that none of these components are fully supported by the cited evidence. Specifically: the location of the Shuttleworth Collection in England is not established (dev02851-gen-0); ownership/operation of a Merlin-powered Hawker Sea Hurricane IB is only partially supported (no Merlin power or operation confirmed, dev02851-gen-1); ownership/operation of a Supermarine Spitfire VC is not supported (only joint operation mentioned, dev02851-gen-2); and flying at home displays throughout summer months is not supported for either aircraft (no evidence of displays or seasonal flying, dev02851-gen-3 and dev02851-gen-4). Thus, the parent claim is not supported by the provided evidence subset.",
+      "audit": [
+        {
+          "component": "The Shuttleworth Collection is in England.",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The Shuttleworth Collection owns and operates a Merlin-powered Hawker Sea Hurricane IB.",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The Shuttleworth Collection owns and operates a Supermarine Spitfire VC.",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The Merlin-powered Hawker Sea Hurricane IB can be seen flying at home displays throughout the summer months.",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The Supermarine Spitfire VC can be seen flying at home displays throughout the summer months.",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [], \"rationale\": \"The parent claim asserts multiple factual components: (1) the Shuttleworth Collection is in England, (2) it owns and operates a Merlin-powered Hawker Sea Hurricane IB, (3) it owns and operates a Supermarine Spitfire VC, and (4) both aircraft can be seen flying at home displays throughout the summer months. The child assessments show that none of these components are fully supported by the cited evidence. Specifically: the location of the Shuttleworth Collection in England is not established (dev02851-gen-0); ownership/operation of a Merlin-powered Hawker Sea Hurricane IB is only partially supported (no Merlin power or operation confirmed, dev02851-gen-1); ownership/operation of a Supermarine Spitfire VC is not supported (only joint operation mentioned, dev02851-gen-2); and flying at home displays throughout summer months is not supported for either aircraft (no evidence of displays or seasonal flying, dev02851-gen-3 and dev02851-gen-4). Thus, the parent claim is not supported by the provided evidence subset.\", \"audit\": [{\"component\": \"The Shuttleworth Collection is in England.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The Shuttleworth Collection owns and operates a Merlin-powered Hawker Sea Hurricane IB.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The Shuttleworth Collection owns and operates a Supermarine Spitfire VC.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The Merlin-powered Hawker Sea Hurricane IB can be seen flying at home displays throughout the summer months.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The Supermarine Spitfire VC can be seen flying at home displays throughout the summer months.\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 616,
+      "completion_tokens": 426,
+      "total_tokens": 1042,
+      "cost": 0.00032586,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00032586,
+        "upstream_inference_prompt_cost": 7.026e-05,
+        "upstream_inference_completions_cost": 0.0002556
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795741322-rSmBvHFfarnqlDRYjpW1",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 3.049,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [],
+          "rationale": "The parent claim asserts multiple factual components: (1) the Shuttleworth Collection is in England, (2) it owns and operates a Merlin-powered Hawker Sea Hurricane IB, (3) it owns and operates a Supermarine Spitfire VC, and (4) both aircraft can be seen flying at home displays throughout the summer months. The child assessments show that none of these components are fully supported by the cited evidence. Specifically: the location of the Shuttleworth Collection in England is not established (dev02851-gen-0); ownership/operation of a Merlin-powered Hawker Sea Hurricane IB is only partially supported (no Merlin power or operation confirmed, dev02851-gen-1); ownership/operation of a Supermarine Spitfire VC is not supported (only joint operation mentioned, dev02851-gen-2); and flying at home displays throughout summer months is not supported for either aircraft (no evidence of displays or seasonal flying, dev02851-gen-3 and dev02851-gen-4). Thus, the parent claim is not supported by the provided evidence subset.",
+          "audit": [
+            {
+              "component": "The Shuttleworth Collection is in England.",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "The Shuttleworth Collection owns and operates a Merlin-powered Hawker Sea Hurricane IB.",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "The Shuttleworth Collection owns and operates a Supermarine Spitfire VC.",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "The Merlin-powered Hawker Sea Hurricane IB can be seen flying at home displays throughout the summer months.",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "The Supermarine Spitfire VC can be seen flying at home displays throughout the summer months.",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [], \"rationale\": \"The parent claim asserts multiple factual components: (1) the Shuttleworth Collection is in England, (2) it owns and operates a Merlin-powered Hawker Sea Hurricane IB, (3) it owns and operates a Supermarine Spitfire VC, and (4) both aircraft can be seen flying at home displays throughout the summer months. The child assessments show that none of these components are fully supported by the cited evidence. Specifically: the location of the Shuttleworth Collection in England is not established (dev02851-gen-0); ownership/operation of a Merlin-powered Hawker Sea Hurricane IB is only partially supported (no Merlin power or operation confirmed, dev02851-gen-1); ownership/operation of a Supermarine Spitfire VC is not supported (only joint operation mentioned, dev02851-gen-2); and flying at home displays throughout summer months is not supported for either aircraft (no evidence of displays or seasonal flying, dev02851-gen-3 and dev02851-gen-4). Thus, the parent claim is not supported by the provided evidence subset.\", \"audit\": [{\"component\": \"The Shuttleworth Collection is in England.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The Shuttleworth Collection owns and operates a Merlin-powered Hawker Sea Hurricane IB.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The Shuttleworth Collection owns and operates a Supermarine Spitfire VC.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The Merlin-powered Hawker Sea Hurricane IB can be seen flying at home displays throughout the summer months.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The Supermarine Spitfire VC can be seen flying at home displays throughout the summer months.\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 616,
+          "completion_tokens": 426,
+          "total_tokens": 1042,
+          "cost": 0.00032586,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00032586,
+            "upstream_inference_prompt_cost": 7.026e-05,
+            "upstream_inference_completions_cost": 0.0002556
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795741322-rSmBvHFfarnqlDRYjpW1",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 3.049,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    7,
+    13
+  ]
+}

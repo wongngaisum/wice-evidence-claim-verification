@@ -1,0 +1,140 @@
+{
+  "cache_key": {
+    "experiment_id": "J8_L3_openrouter_dev349",
+    "condition": "J8_L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03269"
+  },
+  "cache_key_hash": "9ae2354067146e67c2abff133fcb137fc1e8c9fa2be985357b3fb5fca9ab6e37",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        10,
+        11
+      ],
+      "rationale": "Evidence [10] establishes the death date 12 September 1875, but gives the place as Haberton rather than Dundrige. Evidence [11] mentions Devonshire, but no supplied evidence establishes Dundrige, that Dundrige is in Harberton, or that Harberton is the death place. Thus only part of the parent claim is supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [10, 11],\n  \"rationale\": \"Evidence [10] establishes the death date 12 September 1875, but gives the place as Haberton rather than Dundrige. Evidence [11] mentions Devonshire, but no supplied evidence establishes Dundrige, that Dundrige is in Harberton, or that Harberton is the death place. Thus only part of the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 941,
+      "completion_tokens": 2655,
+      "total_tokens": 3596,
+      "cost": 0.001689923,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001689923,
+        "upstream_inference_prompt_cost": 9.6923e-05,
+        "upstream_inference_completions_cost": 0.001593
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2548,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795735970-I9LgcDkpbeZgWsyctXOW",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.548,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            10,
+            11
+          ],
+          "rationale": "Evidence [10] establishes the death date 12 September 1875, but gives the place as Haberton rather than Dundrige. Evidence [11] mentions Devonshire, but no supplied evidence establishes Dundrige, that Dundrige is in Harberton, or that Harberton is the death place. Thus only part of the parent claim is supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [10, 11],\n  \"rationale\": \"Evidence [10] establishes the death date 12 September 1875, but gives the place as Haberton rather than Dundrige. Evidence [11] mentions Devonshire, but no supplied evidence establishes Dundrige, that Dundrige is in Harberton, or that Harberton is the death place. Thus only part of the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 941,
+          "completion_tokens": 2655,
+          "total_tokens": 3596,
+          "cost": 0.001689923,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001689923,
+            "upstream_inference_prompt_cost": 9.6923e-05,
+            "upstream_inference_completions_cost": 0.001593
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2548,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795735970-I9LgcDkpbeZgWsyctXOW",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 14.548,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    9,
+    10,
+    11,
+    300,
+    301,
+    302,
+    12,
+    13,
+    14,
+    0,
+    1,
+    322,
+    323,
+    324
+  ]
+}

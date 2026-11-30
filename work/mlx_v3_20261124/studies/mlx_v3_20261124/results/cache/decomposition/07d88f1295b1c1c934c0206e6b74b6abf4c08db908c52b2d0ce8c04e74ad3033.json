@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00520"
+  },
+  "cache_key_hash": "07d88f1295b1c1c934c0206e6b74b6abf4c08db908c52b2d0ce8c04e74ad3033",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "subclaim_1",
+        "text": "On December 10, Lagacé was reassigned to the Chicago Wolves.",
+        "source_span": "On December 10, Lagacé was reassigned to the Chicago Wolves",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "subclaim_2",
+        "text": "Marc-André Fleury returned from the injured reserve.",
+        "source_span": "Marc-André Fleury's return from the injured reserve",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "subclaim_3",
+        "text": "Lagacé's reassignment to the Chicago Wolves occurred following Marc-André Fleury's return from the injured reserve.",
+        "source_span": "Lagacé was reassigned to the Chicago Wolves following Marc-André Fleury's return from the injured reserve",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "subclaim_1",
+          "text": "On December 10, Lagacé was reassigned to the Chicago Wolves.",
+          "source_span": "On December 10, Lagacé was reassigned to the Chicago Wolves",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "subclaim_2",
+          "text": "Marc-André Fleury returned from the injured reserve.",
+          "source_span": "Marc-André Fleury's return from the injured reserve",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "subclaim_3",
+          "text": "Lagacé's reassignment to the Chicago Wolves occurred following Marc-André Fleury's return from the injured reserve.",
+          "source_span": "Lagacé was reassigned to the Chicago Wolves following Marc-André Fleury's return from the injured reserve",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"subclaim_1\",\n      \"text\": \"On December 10, Lagacé was reassigned to the Chicago Wolves.\",\n      \"source_span\": \"On December 10, Lagacé was reassigned to the Chicago Wolves\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"SINGLE\"\n  },\n    {\n      \"id\":  \"subclaim_2\",\n      \"text\": \"Marc-André Fleury returned from the injured reserve.\",\n      \"source_span\": \"Marc-André Fleury's return from the injured reserve\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"SINGLE\"\n  },\n    {\n      \"id\":  \"subclaim_3\",\n      \"text\": \"Lagacé's reassignment to the Chicago Wolves occurred following Marc-André Fleury's return from the injured reserve.\",\n      \"source_span\": \"Lagacé was reassigned to the Chicago Wolves following Marc-André Fleury's return from the injured reserve\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"SINGLE\"\n  }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 117,
+      "completion_tokens": 6549,
+      "total_tokens": 6666,
+      "cost": 0.003941451,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003941451,
+        "upstream_inference_prompt_cost": 1.2051e-05,
+        "upstream_inference_completions_cost": 0.0039294
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6276,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795667399-yCJCRBYAmjzESltCfIDM",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 36.374,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

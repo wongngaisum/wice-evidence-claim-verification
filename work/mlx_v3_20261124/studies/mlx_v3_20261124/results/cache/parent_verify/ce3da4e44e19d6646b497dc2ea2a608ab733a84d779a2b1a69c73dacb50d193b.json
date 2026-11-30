@@ -1,0 +1,91 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02041"
+  },
+  "cache_key_hash": "ce3da4e44e19d6646b497dc2ea2a608ab733a84d779a2b1a69c73dacb50d193b",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "draw restriction on players entering midfield",
+          "evidence_ids": [
+            33
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "limit is three players overall until possession",
+          "evidence_ids": [
+            33,
+            34
+          ],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        33,
+        34
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence 33 says each team may have only three players enter the midfield area on draws to gain possession, and evidence 34 says remaining players must stay behind the restraining line until possession is established. This supports a related three-player-per-team restriction and the possession timing, but it does not establish that only three players in total are allowed into the midfield area."
+    },
+    "raw": "{\"audit\":[{\"component\":\"draw restriction on players entering midfield\",\"evidence_ids\":[33],\"status\":\"supported\"},{\"component\":\"limit is three players overall until possession\",\"evidence_ids\":[33,34],\"status\":\"not_supported\"}],\"evidence_ids\":[33,34],\"label\":\"partially_supported\",\"rationale\":\"Evidence 33 says each team may have only three players enter the midfield area on draws to gain possession, and evidence 34 says remaining players must stay behind the restraining line until possession is established. This supports a related three-player-per-team restriction and the possession timing, but it does not establish that only three players in total are allowed into the midfield area.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 594,
+      "completion_tokens": 1170,
+      "total_tokens": 1764,
+      "cost": 0.000254672184,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000254672184,
+        "upstream_inference_prompt_cost": 1.7396184e-05,
+        "upstream_inference_completions_cost": 0.000237276
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1032,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Baidu",
+    "endpoint_id": "gen-1795537691-jrkFNfU2yQVaY2TYqb4i",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.402,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    33,
+    34,
+    19,
+    36,
+    20
+  ]
+}

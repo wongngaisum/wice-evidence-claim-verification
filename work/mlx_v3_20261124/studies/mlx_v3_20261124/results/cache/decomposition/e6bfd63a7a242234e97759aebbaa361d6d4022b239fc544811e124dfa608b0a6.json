@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01662"
+  },
+  "cache_key_hash": "e6bfd63a7a242234e97759aebbaa361d6d4022b239fc544811e124dfa608b0a6",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "The museum",
+        "entities_resolved": true,
+        "id": "subclaim_1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "The museum estimates that it has had over half a million visitors from every state in the U.S. and over 100 other countries, since its opening.",
+        "text": "The Seminole National Museum estimates that it has had over half a million visitors since its opening in 1974."
+      },
+      {
+        "context_anchor": "The museum",
+        "entities_resolved": true,
+        "id": "subclaim_2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "The museum estimates that it has had over half a million visitors from every state in the U.S. and over 100 other countries, since its opening.",
+        "text": "The Seminole National Museum estimates that its visitors since its opening in 1974 have come from every state in the U.S."
+      },
+      {
+        "context_anchor": "The museum",
+        "entities_resolved": true,
+        "id": "subclaim_3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "The museum estimates that it has had over half a million visitors from every state in the U.S. and over 100 other countries, since its opening.",
+        "text": "The Seminole National Museum estimates that its visitors since its opening in 1974 have come from over 100 countries other than the United States."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "The museum",
+          "entities_resolved": true,
+          "id": "subclaim_1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "The museum estimates that it has had over half a million visitors from every state in the U.S. and over 100 other countries, since its opening.",
+          "text": "The Seminole National Museum estimates that it has had over half a million visitors since its opening in 1974."
+        },
+        {
+          "context_anchor": "The museum",
+          "entities_resolved": true,
+          "id": "subclaim_2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "The museum estimates that it has had over half a million visitors from every state in the U.S. and over 100 other countries, since its opening.",
+          "text": "The Seminole National Museum estimates that its visitors since its opening in 1974 have come from every state in the U.S."
+        },
+        {
+          "context_anchor": "The museum",
+          "entities_resolved": true,
+          "id": "subclaim_3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "The museum estimates that it has had over half a million visitors from every state in the U.S. and over 100 other countries, since its opening.",
+          "text": "The Seminole National Museum estimates that its visitors since its opening in 1974 have come from over 100 countries other than the United States."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"The museum\",\n      \"entities_resolved\": true,\n      \"id\": \"subclaim_1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"The museum estimates that it has had over half a million visitors from every state in the U.S. and over 100 other countries, since its opening.\",\n      \"text\": \"The Seminole National Museum estimates that it has had over half a million visitors since its opening in 1974.\"\n    },\n    {\n      \"context_anchor\": \"The museum\",\n      \"entities_resolved\": true,\n      \"id\": \"subclaim_2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"The museum estimates that it has had over half a million visitors from every state in the U.S. and over 100 other countries, since its opening.\",\n      \"text\": \"The Seminole National Museum estimates that its visitors since its opening in 1974 have come from every state in the U.S.\"\n    },\n    {\n      \"context_anchor\": \"The museum\",\n      \"entities_resolved\": true,\n      \"id\": \"subclaim_3\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"The museum estimates that it has had over half a million visitors from every state in the U.S. and over 100 other countries, since its opening.\",\n      \"text\": \"The Seminole National Museum estimates that its visitors since its opening in 1974 have come from over 100 countries other than the United States.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 319,
+      "completion_tokens": 4519,
+      "total_tokens": 4838,
+      "cost": 0.002578542,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002578542,
+        "upstream_inference_prompt_cost": 1.6269e-05,
+        "upstream_inference_completions_cost": 0.002562273
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4157,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795618533-dCxY68qh8DJOXpyhz9aR",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.444,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

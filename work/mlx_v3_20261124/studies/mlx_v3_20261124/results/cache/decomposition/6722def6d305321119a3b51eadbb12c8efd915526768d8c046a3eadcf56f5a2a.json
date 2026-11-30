@@ -1,0 +1,105 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02061"
+  },
+  "cache_key_hash": "6722def6d305321119a3b51eadbb12c8efd915526768d8c046a3eadcf56f5a2a",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "In October 2018, she was named in India's squad.",
+        "source_span": "In October 2018, she was named in India's squad",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL"
+      },
+      {
+        "id": "2",
+        "text": "India's squad was for the 2018 ICC Women's World Twenty20 tournament.",
+        "source_span": "India's squad for the 2018 ICC Women's World Twenty20 tournament",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "3",
+        "text": "The 2018 ICC Women's World Twenty20 tournament was in the West Indies.",
+        "source_span": "the 2018 ICC Women's World Twenty20 tournament in the West Indies",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "In October 2018, she was named in India's squad.",
+          "source_span": "In October 2018, she was named in India's squad",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL"
+        },
+        {
+          "id": "2",
+          "text": "India's squad was for the 2018 ICC Women's World Twenty20 tournament.",
+          "source_span": "India's squad for the 2018 ICC Women's World Twenty20 tournament",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "3",
+          "text": "The 2018 ICC Women's World Twenty20 tournament was in the West Indies.",
+          "source_span": "the 2018 ICC Women's World Twenty20 tournament in the West Indies",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"In October 2018, she was named in India's squad.\",\n      \"source_span\": \"In October 2018, she was named in India's squad\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"TEMPORAL\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"India's squad was for the 2018 ICC Women's World Twenty20 tournament.\",\n      \"source_span\": \"India's squad for the 2018 ICC Women's World Twenty20 tournament\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"The 2018 ICC Women's World Twenty20 tournament was in the West Indies.\",\n      \"source_span\": \"the 2018 ICC Women's World Twenty20 tournament in the West Indies\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"SINGLE\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 118,
+      "completion_tokens": 3852,
+      "total_tokens": 3970,
+      "cost": 0.00256533,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00256533,
+        "upstream_inference_prompt_cost": 2.301e-05,
+        "upstream_inference_completions_cost": 0.00254232
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3599,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795674631-gmFLBRD7J5BqgbwhVztL",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 17.061,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

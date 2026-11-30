@@ -1,0 +1,118 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01883"
+  },
+  "cache_key_hash": "ff032638ed0efd5646d06ca871f6559989bda1507bdc3f77bc57c9b0ea7c2e6f",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "sc1",
+        "text": "Trivium covered the song \"Iron Maiden\".",
+        "source_span": "The band also covered \"Iron Maiden\"",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "sc2",
+        "text": "The song \"Iron Maiden\" was originally by the band Iron Maiden.",
+        "source_span": "originally by the band of the same name",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "sc3",
+        "text": "Trivium's cover of \"Iron Maiden\" was for the Kerrang! tribute album \"Maiden Heaven: A Tribute to Iron Maiden\".",
+        "source_span": "for the \"Kerrang!\" tribute album \"Maiden Heaven: A Tribute to Iron Maiden\"",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "sc4",
+        "text": "Trivium's cover of \"Iron Maiden\" was in 2008.",
+        "source_span": "the same year",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "sc1",
+          "text": "Trivium covered the song \"Iron Maiden\".",
+          "source_span": "The band also covered \"Iron Maiden\"",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "sc2",
+          "text": "The song \"Iron Maiden\" was originally by the band Iron Maiden.",
+          "source_span": "originally by the band of the same name",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "sc3",
+          "text": "Trivium's cover of \"Iron Maiden\" was for the Kerrang! tribute album \"Maiden Heaven: A Tribute to Iron Maiden\".",
+          "source_span": "for the \"Kerrang!\" tribute album \"Maiden Heaven: A Tribute to Iron Maiden\"",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "sc4",
+          "text": "Trivium's cover of \"Iron Maiden\" was in 2008.",
+          "source_span": "the same year",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"sc1\",\n      \"text\": \"Trivium covered the song \\\"Iron Maiden\\\".\"\n    ,\n      \"source_span\": \"The band also covered \\\"Iron Maiden\\\"\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"sc2\",\n      \"text\": \"The song \\\"Iron Maiden\\\" was originally by the band Iron Maiden.\"\n    ,\n      \"source_span\": \"originally by the band of the same name\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"sc3\",\n      \"text\": \"Trivium's cover of \\\"Iron Maiden\\\" was for the Kerrang! tribute album \\\"Maiden Heaven: A Tribute to Iron Maiden\\\".\"\n    ,\n      \"source_span\": \"for the \\\"Kerrang!\\\" tribute album \\\"Maiden Heaven: A Tribute to Iron Maiden\\\"\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"sc4\",\n      \"text\": \"Trivium's cover of \\\"Iron Maiden\\\" was in 2008.\"\n    ,\n      \"source_span\": \"the same year\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 396,
+      "completion_tokens": 10639,
+      "total_tokens": 11035,
+      "cost": 0.00709896,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00709896,
+        "upstream_inference_prompt_cost": 7.722e-05,
+        "upstream_inference_completions_cost": 0.00702174
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 10297,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795535114-f2PgZwaYCEFvawdfbiVW",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 43.012,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

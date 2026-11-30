@@ -1,0 +1,84 @@
+{
+  "cache_key": {
+    "experiment_id": "L3_openrouter_dev349",
+    "condition": "L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03856"
+  },
+  "cache_key_hash": "fdb2c975c542e8ba370afad048d9e13b2fec24f7ce32001ef9db719a0ea78cd0",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        116,
+        121,
+        123,
+        124
+      ],
+      "rationale": "[116] establishes that Sheldon McClellan was recalled by the Wizards. The additional claim that this happened 'a week later' is not established by the shown evidence."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [116, 121, 123, 124] , \"rationale\": \"[116] establishes that Sheldon McClellan was recalled by the Wizards. The additional claim that this happened 'a week later' is not established by the shown evidence.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 365,
+      "completion_tokens": 532,
+      "total_tokens": 897,
+      "cost": 0.000356795,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000356795,
+        "upstream_inference_prompt_cost": 3.7595e-05,
+        "upstream_inference_completions_cost": 0.0003192
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 464,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795535626-JphCyOQmENH5uGpn2eRn",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.249,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    115,
+    116,
+    117,
+    121,
+    122,
+    123,
+    47,
+    48,
+    49,
+    62,
+    63,
+    64,
+    124
+  ]
+}

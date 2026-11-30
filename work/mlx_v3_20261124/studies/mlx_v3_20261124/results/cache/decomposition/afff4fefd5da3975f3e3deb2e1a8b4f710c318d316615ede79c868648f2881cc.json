@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00068"
+  },
+  "cache_key_hash": "afff4fefd5da3975f3e3deb2e1a8b4f710c318d316615ede79c868648f2881cc",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "There exist additional new operas associated with the Virginia Arts Festival.",
+        "source_span": "Additional new operas",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "c2",
+        "text": "The additional new operas associated with the Virginia Arts Festival are currently in the development phase.",
+        "source_span": "are currently in the development phase",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "c3",
+        "text": "The additional new operas associated with the Virginia Arts Festival will receive their premieres in 2018 and beyond.",
+        "source_span": "will receive their premieres in 2018 and beyond",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "There exist additional new operas associated with the Virginia Arts Festival.",
+          "source_span": "Additional new operas",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "c2",
+          "text": "The additional new operas associated with the Virginia Arts Festival are currently in the development phase.",
+          "source_span": "are currently in the development phase",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "c3",
+          "text": "The additional new operas associated with the Virginia Arts Festival will receive their premieres in 2018 and beyond.",
+          "source_span": "will receive their premieres in 2018 and beyond",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"c1\", \"text\": \"There exist additional new operas associated with the Virginia Arts Festival.\", \"source_span\": \"Additional new operas\", \"entities_resolved\": false, \"logical_relation\": \"CONJUNCTION\" }, { \"id\": \"c2\", \"text\": \"The additional new operas associated with the Virginia Arts Festival are currently in the development phase.\", \"source_span\": \"are currently in the development phase\", \"entities_resolved\": false, \"logical_relation\": \"CONJUNCTION\" }, { \"id\": \"c3\", \"text\": \"The additional new operas associated with the Virginia Arts Festival will receive their premieres in 2018 and beyond.\", \"source_span\": \"will receive their premieres in 2018 and beyond\", \"entities_resolved\": false, \"logical_relation\": \"CONJUNCTION\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 268,
+      "completion_tokens": 7147,
+      "total_tokens": 7415,
+      "cost": 0.004315804,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004315804,
+        "upstream_inference_prompt_cost": 2.7604e-05,
+        "upstream_inference_completions_cost": 0.0042882
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6944,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795530917-WR1T6zQtz2YZmGnQ19gj",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 54.524,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "cache_key": {
+    "experiment_id": "H2_openrouter_dev349",
+    "condition": "H2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01967",
+    "child_id": "dev01967-0"
+  },
+  "cache_key_hash": "f4da2b4e5c42dd2f5c55bc44a3aa19cb67c2ee8aecf37bcefb0f5ebdc74e8e4c",
+  "prediction": "partially_supported",
+  "success": true,
+  "attempts": [
+    {
+      "phase": "initial",
+      "request_max_tokens": 4096,
+      "reasoning_effort": null,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 582,
+        "completion_tokens": 335,
+        "total_tokens": 917,
+        "cost": 0.000292631,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 131,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000292631,
+          "upstream_inference_prompt_cost": 2.4631e-05,
+          "upstream_inference_completions_cost": 0.000268
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 283,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "OpenInference",
+      "validation_error": null,
+      "raw_response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            15
+          ],
+          "rationale": "Evidence 15 confirms he and his wife signed a document titled 'Manifiesto 2001,' but does not establish that they signed it in 2001."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[15],\"rationale\":\"Evidence 15 confirms he and his wife signed a document titled 'Manifiesto 2001,' but does not establish that they signed it in 2001.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 582,
+          "completion_tokens": 335,
+          "total_tokens": 917,
+          "cost": 0.000292631,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 131,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000292631,
+            "upstream_inference_prompt_cost": 2.4631e-05,
+            "upstream_inference_completions_cost": 0.000268
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 283,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "OpenInference",
+        "endpoint_id": "gen-1795524899-zwriDsUBDc01RQd8PoME",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.472,
+        "validation_error": null,
+        "request_max_tokens": 4096,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "failure_reasons": [],
+  "attempt_count": 1,
+  "final_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        15
+      ],
+      "rationale": "Evidence 15 confirms he and his wife signed a document titled 'Manifiesto 2001,' but does not establish that they signed it in 2001."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[15],\"rationale\":\"Evidence 15 confirms he and his wife signed a document titled 'Manifiesto 2001,' but does not establish that they signed it in 2001.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 582,
+      "completion_tokens": 335,
+      "total_tokens": 917,
+      "cost": 0.000292631,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 131,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000292631,
+        "upstream_inference_prompt_cost": 2.4631e-05,
+        "upstream_inference_completions_cost": 0.000268
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 283,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "OpenInference",
+    "endpoint_id": "gen-1795524899-zwriDsUBDc01RQd8PoME",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.472,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "validation_status": {
+      "json_ok": true,
+      "schema_ok": true,
+      "semantic_ok": true,
+      "errors": []
+    }
+  }
+}

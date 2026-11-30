@@ -1,0 +1,135 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_parent_top5_openrouter_dev349",
+    "condition": "J6_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03713"
+  },
+  "cache_key_hash": "307397496e849672413dfde0d86ae363277ace739a36e9afce76e776099a07f0",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        3,
+        5,
+        8,
+        23
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence establishes a scheduled five-round title bout between Young and Kedzie at Jackson's MMA Series 4 on April 9th in Albuquerque, New Mexico. However, it does not establish that the bout was a rematch/again, that it actually occurred as a past event, or the year 2011. Thus some but not all factual components of the parent claim are supported."
+    },
+    "raw": "{\"evidence_ids\":[3,5,8,23],\"label\":\"partially_supported\",\"rationale\":\"The evidence establishes a scheduled five-round title bout between Young and Kedzie at Jackson's MMA Series 4 on April 9th in Albuquerque, New Mexico. However, it does not establish that the bout was a rematch/again, that it actually occurred as a past event, or the year 2011. Thus some but not all factual components of the parent claim are supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 742,
+      "completion_tokens": 2706,
+      "total_tokens": 3448,
+      "cost": 0.001808744,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001808744,
+        "upstream_inference_prompt_cost": 4.9844e-05,
+        "upstream_inference_completions_cost": 0.0017589
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2604,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795734583-SEZZ6vrDlkDuyRs4M09I",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.935,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            3,
+            5,
+            8,
+            23
+          ],
+          "label": "partially_supported",
+          "rationale": "The evidence establishes a scheduled five-round title bout between Young and Kedzie at Jackson's MMA Series 4 on April 9th in Albuquerque, New Mexico. However, it does not establish that the bout was a rematch/again, that it actually occurred as a past event, or the year 2011. Thus some but not all factual components of the parent claim are supported."
+        },
+        "raw": "{\"evidence_ids\":[3,5,8,23],\"label\":\"partially_supported\",\"rationale\":\"The evidence establishes a scheduled five-round title bout between Young and Kedzie at Jackson's MMA Series 4 on April 9th in Albuquerque, New Mexico. However, it does not establish that the bout was a rematch/again, that it actually occurred as a past event, or the year 2011. Thus some but not all factual components of the parent claim are supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 742,
+          "completion_tokens": 2706,
+          "total_tokens": 3448,
+          "cost": 0.001808744,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 512,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001808744,
+            "upstream_inference_prompt_cost": 4.9844e-05,
+            "upstream_inference_completions_cost": 0.0017589
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2604,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795734583-SEZZ6vrDlkDuyRs4M09I",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 9.935,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    3,
+    5,
+    0,
+    23,
+    8
+  ]
+}

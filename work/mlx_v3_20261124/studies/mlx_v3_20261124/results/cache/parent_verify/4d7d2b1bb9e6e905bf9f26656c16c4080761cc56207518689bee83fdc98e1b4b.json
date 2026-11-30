@@ -1,0 +1,139 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_L3_openrouter_dev349",
+    "condition": "J3_L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02273"
+  },
+  "cache_key_hash": "4d7d2b1bb9e6e905bf9f26656c16c4080761cc56207518689bee83fdc98e1b4b",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        6,
+        31
+      ],
+      "rationale": "Evidence [6] establishes that Taylor Swift won five American Music Awards and Artist of the Year. However, evidence [31] lists her other wins as Favorite Female Country Artist and Favorite Female Artist Pop/Rock, and does not establish Favorite Country Album. Thus the claim is only partially supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[6,31],\"rationale\":\"Evidence [6] establishes that Taylor Swift won five American Music Awards and Artist of the Year. However, evidence [31] lists her other wins as Favorite Female Country Artist and Favorite Female Artist Pop/Rock, and does not establish Favorite Country Album. Thus the claim is only partially supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1140,
+      "completion_tokens": 837,
+      "total_tokens": 1977,
+      "cost": 0.000677269,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 227,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000677269,
+        "upstream_inference_prompt_cost": 4.9519e-05,
+        "upstream_inference_completions_cost": 0.00062775
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 759,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "OpenInference",
+    "endpoint_id": "gen-1795735054-1CsyzIKc7Adb9Cfhl0xj",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.558,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            6,
+            31
+          ],
+          "rationale": "Evidence [6] establishes that Taylor Swift won five American Music Awards and Artist of the Year. However, evidence [31] lists her other wins as Favorite Female Country Artist and Favorite Female Artist Pop/Rock, and does not establish Favorite Country Album. Thus the claim is only partially supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[6,31],\"rationale\":\"Evidence [6] establishes that Taylor Swift won five American Music Awards and Artist of the Year. However, evidence [31] lists her other wins as Favorite Female Country Artist and Favorite Female Artist Pop/Rock, and does not establish Favorite Country Album. Thus the claim is only partially supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 1140,
+          "completion_tokens": 837,
+          "total_tokens": 1977,
+          "cost": 0.000677269,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 227,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000677269,
+            "upstream_inference_prompt_cost": 4.9519e-05,
+            "upstream_inference_completions_cost": 0.00062775
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 759,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "OpenInference",
+        "endpoint_id": "gen-1795735054-1CsyzIKc7Adb9Cfhl0xj",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 7.558,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    5,
+    6,
+    7,
+    30,
+    31,
+    32,
+    2,
+    3,
+    4,
+    9,
+    10,
+    11,
+    8
+  ]
+}

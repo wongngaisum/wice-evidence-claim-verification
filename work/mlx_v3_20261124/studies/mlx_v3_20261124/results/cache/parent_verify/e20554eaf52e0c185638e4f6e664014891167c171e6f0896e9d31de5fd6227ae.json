@@ -1,0 +1,72 @@
+{
+  "cache_key_hash": "e20554eaf52e0c185638e4f6e664014891167c171e6f0896e9d31de5fd6227ae",
+  "cache_key": {
+    "experiment_id": "J7_openrouter_dev349",
+    "condition": "J7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03640"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        9,
+        12
+      ],
+      "rationale": "Evidence 9 supports that PKK-affiliated media later posted a video purporting to show the Friday helicopter downing, which partially supports the release and striking/downing components, but it does not establish that the PKK itself released the footage. Evidence 12 describes a fighter firing after a launcher locks onto a helicopter, but it does not explicitly establish that the released video showed the rocket being fired. Thus some but not all components of the parent claim are supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [9, 12],\n  \"rationale\": \"Evidence 9 supports that PKK-affiliated media later posted a video purporting to show the Friday helicopter downing, which partially supports the release and striking/downing components, but it does not establish that the PKK itself released the footage. Evidence 12 describes a fighter firing after a launcher locks onto a helicopter, but it does not explicitly establish that the released video showed the rocket being fired. Thus some but not all components of the parent claim are supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 541,
+      "completion_tokens": 2543,
+      "total_tokens": 3084,
+      "cost": 0.001783875,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001783875,
+        "upstream_inference_prompt_cost": 0.000105495,
+        "upstream_inference_completions_cost": 0.00167838
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2417,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795732977-zPxFFRHhRm8rQsPnTUNV",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.399,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    9,
+    12
+  ]
+}

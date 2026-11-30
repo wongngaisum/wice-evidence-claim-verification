@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train07357"
+  },
+  "cache_key_hash": "d628bff74bdc2c227826d091abbe99eee117f7499dd9f794ebf65f88b3610e15",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Early 2015 saw the Labour lead continue to fall",
+        "entities_resolved": false,
+        "id": "subclaim_1",
+        "logical_relation": "TEMPORAL",
+        "source_span": "Early 2015 saw the Labour lead continue to fall",
+        "text": "Early 2015 saw the Labour lead continue to fall."
+      },
+      {
+        "context_anchor": "disappearing by the start of March",
+        "entities_resolved": true,
+        "id": "subclaim_2",
+        "logical_relation": "TEMPORAL",
+        "source_span": "disappearing by the start of March",
+        "text": "The Labour lead disappeared by the start of March."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Early 2015 saw the Labour lead continue to fall",
+          "entities_resolved": false,
+          "id": "subclaim_1",
+          "logical_relation": "TEMPORAL",
+          "source_span": "Early 2015 saw the Labour lead continue to fall",
+          "text": "Early 2015 saw the Labour lead continue to fall."
+        },
+        {
+          "context_anchor": "disappearing by the start of March",
+          "entities_resolved": true,
+          "id": "subclaim_2",
+          "logical_relation": "TEMPORAL",
+          "source_span": "disappearing by the start of March",
+          "text": "The Labour lead disappeared by the start of March."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Early 2015 saw the Labour lead continue to fall\",\n      \"entities_resolved\": false,\n      \"id\":  \"subclaim_1\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"Early 2015 saw the Labour lead continue to fall\",\n      \"text\": \"Early 2015 saw the Labour lead continue to fall.\"\n    },\n    {\n      \"context_anchor\": \"disappearing by the start of March\",\n      \"entities_resolved\": true,\n      \"id\": \"subclaim_2\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"disappearing by the start of March\",\n      \"text\": \"The Labour lead disappeared by the start of March.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 107,
+      "completion_tokens": 4009,
+      "total_tokens": 4116,
+      "cost": 0.00227856,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00227856,
+        "upstream_inference_prompt_cost": 5.457e-06,
+        "upstream_inference_completions_cost": 0.002273103
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3816,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795858347-qzDXoOg6gWFC2wKYXnc0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.247,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

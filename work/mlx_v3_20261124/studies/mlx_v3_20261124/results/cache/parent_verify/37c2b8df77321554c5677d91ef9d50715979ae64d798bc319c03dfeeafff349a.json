@@ -1,0 +1,92 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01222"
+  },
+  "cache_key_hash": "37c2b8df77321554c5677d91ef9d50715979ae64d798bc319c03dfeeafff349a",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        28
+      ],
+      "rationale": "Evidence [28] shows he took over as presenter from James Richardson, but it does not establish regular substitute presenting or the year 2017.",
+      "audit": [
+        {
+          "component": "regular substitute presenter for James Richardson",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "became main host",
+          "status": "supported",
+          "evidence_ids": [
+            28
+          ]
+        },
+        {
+          "component": "in 2017",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[28],\"rationale\":\"Evidence [28] shows he took over as presenter from James Richardson, but it does not establish regular substitute presenting or the year 2017.\",\"audit\":[{\"component\":\"regular substitute presenter for James Richardson\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"became main host\",\"status\":\"supported\",\"evidence_ids\":[28]},{\"component\":\"in 2017\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 609,
+      "completion_tokens": 1259,
+      "total_tokens": 1868,
+      "cost": 0.001029107,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 227,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001029107,
+        "upstream_inference_prompt_cost": 2.1907e-05,
+        "upstream_inference_completions_cost": 0.0010072
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1152,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "OpenInference",
+    "endpoint_id": "gen-1795532344-F9EuPvnOPZCsItpuHYbc",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.354,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    28,
+    62,
+    71,
+    12,
+    25
+  ]
+}

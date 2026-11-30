@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J2_openrouter_dev349",
+    "condition": "J2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00825"
+  },
+  "cache_key_hash": "e7a7fa393bd6a9766bf7dd22cadfe8ad7903f1925b9accc3c7f79656832967a0",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        183
+      ],
+      "rationale": "Evidence [183] establishes an IEEE Industry Summit in 2018, but it does not establish that it was the second. The 2019 continuation component is assessed as supported, but the 'second' qualifier remains unestablished. Therefore, some but not all factual content of the parent claim is supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [183],\n  \"rationale\": \"Evidence [183] establishes an IEEE Industry Summit in 2018, but it does not establish that it was the second. The 2019 continuation component is assessed as supported, but the 'second' qualifier remains unestablished. Therefore, some but not all factual content of the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 375,
+      "completion_tokens": 4310,
+      "total_tokens": 4685,
+      "cost": 0.0028034,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0028034,
+        "upstream_inference_prompt_cost": 4.5e-05,
+        "upstream_inference_completions_cost": 0.0027584
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4220,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795707168-TUqwRJ170h3Cw1ZFMfIf",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 25.925,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            183
+          ],
+          "rationale": "Evidence [183] establishes an IEEE Industry Summit in 2018, but it does not establish that it was the second. The 2019 continuation component is assessed as supported, but the 'second' qualifier remains unestablished. Therefore, some but not all factual content of the parent claim is supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [183],\n  \"rationale\": \"Evidence [183] establishes an IEEE Industry Summit in 2018, but it does not establish that it was the second. The 2019 continuation component is assessed as supported, but the 'second' qualifier remains unestablished. Therefore, some but not all factual content of the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 375,
+          "completion_tokens": 4310,
+          "total_tokens": 4685,
+          "cost": 0.0028034,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0028034,
+            "upstream_inference_prompt_cost": 4.5e-05,
+            "upstream_inference_completions_cost": 0.0027584
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 4220,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Reka",
+        "endpoint_id": "gen-1795707168-TUqwRJ170h3Cw1ZFMfIf",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 25.925,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    183
+  ]
+}

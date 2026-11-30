@@ -1,0 +1,153 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev01774"
+  },
+  "cache_key_hash": "518df4192921d13041c84ea059e5026993f9cc3bb10a59b5521fc03d183fed9c",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The parent claim consists of three factual components: (1) she led the 'Lead Like A Woman' initiative, (2) she featured in the short film 'Leading with Intensity' (2019), and (3) the film was made by an all-female cast and crew. The child assessments indicate that: (a) the existence of the 'Lead Like A Woman' initiative is confirmed, but no evidence shows she led it (dev01774-gen-0, partially_supported), (b) the film title and all-female cast/crew are confirmed, but there is no evidence confirming she featured in it or the 2019 year (dev01774-gen-1, partially_supported), and (c) the film title and all-female cast/crew are confirmed, but no evidence provides the 2019 year (dev01774-gen-2, partially_supported). Since none of the child subclaims are fully supported by the evidence, the parent claim is only partially_supported. No evidence IDs are cited as the child assessments did not provide any specific evidence IDs to reference.",
+      "audit": [
+        {
+          "component": "She led an initiative called Lead Like A Woman",
+          "status": "partially_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "She featured in a short film named 'Leading with Intensity' (2019)",
+          "status": "partially_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "A short film named 'Leading with Intensity' (2019) was made by an all-female cast and crew",
+          "status": "partially_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [], \"rationale\": \"The parent claim consists of three factual components: (1) she led the 'Lead Like A Woman' initiative, (2) she featured in the short film 'Leading with Intensity' (2019), and (3) the film was made by an all-female cast and crew. The child assessments indicate that: (a) the existence of the 'Lead Like A Woman' initiative is confirmed, but no evidence shows she led it (dev01774-gen-0, partially_supported), (b) the film title and all-female cast/crew are confirmed, but there is no evidence confirming she featured in it or the 2019 year (dev01774-gen-1, partially_supported), and (c) the film title and all-female cast/crew are confirmed, but no evidence provides the 2019 year (dev01774-gen-2, partially_supported). Since none of the child subclaims are fully supported by the evidence, the parent claim is only partially_supported. No evidence IDs are cited as the child assessments did not provide any specific evidence IDs to reference.\", \"audit\": [{\"component\": \"She led an initiative called Lead Like A Woman\", \"status\": \"partially_supported\", \"evidence_ids\": []}, {\"component\": \"She featured in a short film named 'Leading with Intensity' (2019)\", \"status\": \"partially_supported\", \"evidence_ids\": []}, {\"component\": \"A short film named 'Leading with Intensity' (2019) was made by an all-female cast and crew\", \"status\": \"partially_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 493,
+      "completion_tokens": 387,
+      "total_tokens": 880,
+      "cost": 0.000312411,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000312411,
+        "upstream_inference_prompt_cost": 5.6991e-05,
+        "upstream_inference_completions_cost": 0.00025542
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795741316-EL4XAa7TPsZ4FHm3O9fW",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.947,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The parent claim consists of three factual components: (1) she led the 'Lead Like A Woman' initiative, (2) she featured in the short film 'Leading with Intensity' (2019), and (3) the film was made by an all-female cast and crew. The child assessments indicate that: (a) the existence of the 'Lead Like A Woman' initiative is confirmed, but no evidence shows she led it (dev01774-gen-0, partially_supported), (b) the film title and all-female cast/crew are confirmed, but there is no evidence confirming she featured in it or the 2019 year (dev01774-gen-1, partially_supported), and (c) the film title and all-female cast/crew are confirmed, but no evidence provides the 2019 year (dev01774-gen-2, partially_supported). Since none of the child subclaims are fully supported by the evidence, the parent claim is only partially_supported. No evidence IDs are cited as the child assessments did not provide any specific evidence IDs to reference.",
+          "audit": [
+            {
+              "component": "She led an initiative called Lead Like A Woman",
+              "status": "partially_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "She featured in a short film named 'Leading with Intensity' (2019)",
+              "status": "partially_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "A short film named 'Leading with Intensity' (2019) was made by an all-female cast and crew",
+              "status": "partially_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [], \"rationale\": \"The parent claim consists of three factual components: (1) she led the 'Lead Like A Woman' initiative, (2) she featured in the short film 'Leading with Intensity' (2019), and (3) the film was made by an all-female cast and crew. The child assessments indicate that: (a) the existence of the 'Lead Like A Woman' initiative is confirmed, but no evidence shows she led it (dev01774-gen-0, partially_supported), (b) the film title and all-female cast/crew are confirmed, but there is no evidence confirming she featured in it or the 2019 year (dev01774-gen-1, partially_supported), and (c) the film title and all-female cast/crew are confirmed, but no evidence provides the 2019 year (dev01774-gen-2, partially_supported). Since none of the child subclaims are fully supported by the evidence, the parent claim is only partially_supported. No evidence IDs are cited as the child assessments did not provide any specific evidence IDs to reference.\", \"audit\": [{\"component\": \"She led an initiative called Lead Like A Woman\", \"status\": \"partially_supported\", \"evidence_ids\": []}, {\"component\": \"She featured in a short film named 'Leading with Intensity' (2019)\", \"status\": \"partially_supported\", \"evidence_ids\": []}, {\"component\": \"A short film named 'Leading with Intensity' (2019) was made by an all-female cast and crew\", \"status\": \"partially_supported\", \"evidence_ids\": []}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 493,
+          "completion_tokens": 387,
+          "total_tokens": 880,
+          "cost": 0.000312411,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000312411,
+            "upstream_inference_prompt_cost": 5.6991e-05,
+            "upstream_inference_completions_cost": 0.00025542
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795741316-EL4XAa7TPsZ4FHm3O9fW",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.947,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

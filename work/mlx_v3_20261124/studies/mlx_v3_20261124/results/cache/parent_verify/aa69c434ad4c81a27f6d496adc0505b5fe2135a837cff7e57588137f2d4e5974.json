@@ -1,0 +1,167 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev00704"
+  },
+  "cache_key_hash": "aa69c434ad4c81a27f6d496adc0505b5fe2135a837cff7e57588137f2d4e5974",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        24
+      ],
+      "rationale": "The child assessments indicate that two components of the parent claim are supported by the evidence: (1) Mars's performance included a reference to The Isley Brothers' 'Shout' (evidence 24), and (2) Mars's performance included James Brown-inspired choreography (evidence 24). However, the first component of the parent claim—'Mars performed a shortened version of the song as part of his Super Bowl XLVIII halftime show'—is not supported by the evidence, as the evidence does not explicitly state that a shortened version of the song was performed (evidence 24 only mentions a shortened-song medley generally and Mars as the halftime headliner). Thus, the claim is partially supported because only some factual content is established by the cited evidence.",
+      "audit": [
+        {
+          "component": "Mars performed a shortened version of the song as part of his Super Bowl XLVIII halftime show.",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Mars's performance included a reference to The Isley Brothers' 'Shout'.",
+          "status": "supported",
+          "evidence_ids": [
+            24
+          ]
+        },
+        {
+          "component": "Mars's performance included the James Brown-inspired choreography.",
+          "status": "supported",
+          "evidence_ids": [
+            24
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [24], \"rationale\": \"The child assessments indicate that two components of the parent claim are supported by the evidence: (1) Mars's performance included a reference to The Isley Brothers' 'Shout' (evidence 24), and (2) Mars's performance included James Brown-inspired choreography (evidence 24). However, the first component of the parent claim—'Mars performed a shortened version of the song as part of his Super Bowl XLVIII halftime show'—is not supported by the evidence, as the evidence does not explicitly state that a shortened version of the song was performed (evidence 24 only mentions a shortened-song medley generally and Mars as the halftime headliner). Thus, the claim is partially supported because only some factual content is established by the cited evidence.\", \"audit\": [{\"component\": \"Mars performed a shortened version of the song as part of his Super Bowl XLVIII halftime show.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Mars's performance included a reference to The Isley Brothers' 'Shout'.\", \"status\": \"supported\", \"evidence_ids\": [24]}, {\"component\": \"Mars's performance included the James Brown-inspired choreography.\", \"status\": \"supported\", \"evidence_ids\": [24]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 478,
+      "completion_tokens": 297,
+      "total_tokens": 775,
+      "cost": 0.00022776,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00022776,
+        "upstream_inference_prompt_cost": 4.956e-05,
+        "upstream_inference_completions_cost": 0.0001782
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738090-JMHA3mki7xQ0iRFQmvTS",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.196,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            24
+          ],
+          "rationale": "The child assessments indicate that two components of the parent claim are supported by the evidence: (1) Mars's performance included a reference to The Isley Brothers' 'Shout' (evidence 24), and (2) Mars's performance included James Brown-inspired choreography (evidence 24). However, the first component of the parent claim—'Mars performed a shortened version of the song as part of his Super Bowl XLVIII halftime show'—is not supported by the evidence, as the evidence does not explicitly state that a shortened version of the song was performed (evidence 24 only mentions a shortened-song medley generally and Mars as the halftime headliner). Thus, the claim is partially supported because only some factual content is established by the cited evidence.",
+          "audit": [
+            {
+              "component": "Mars performed a shortened version of the song as part of his Super Bowl XLVIII halftime show.",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "Mars's performance included a reference to The Isley Brothers' 'Shout'.",
+              "status": "supported",
+              "evidence_ids": [
+                24
+              ]
+            },
+            {
+              "component": "Mars's performance included the James Brown-inspired choreography.",
+              "status": "supported",
+              "evidence_ids": [
+                24
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [24], \"rationale\": \"The child assessments indicate that two components of the parent claim are supported by the evidence: (1) Mars's performance included a reference to The Isley Brothers' 'Shout' (evidence 24), and (2) Mars's performance included James Brown-inspired choreography (evidence 24). However, the first component of the parent claim—'Mars performed a shortened version of the song as part of his Super Bowl XLVIII halftime show'—is not supported by the evidence, as the evidence does not explicitly state that a shortened version of the song was performed (evidence 24 only mentions a shortened-song medley generally and Mars as the halftime headliner). Thus, the claim is partially supported because only some factual content is established by the cited evidence.\", \"audit\": [{\"component\": \"Mars performed a shortened version of the song as part of his Super Bowl XLVIII halftime show.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Mars's performance included a reference to The Isley Brothers' 'Shout'.\", \"status\": \"supported\", \"evidence_ids\": [24]}, {\"component\": \"Mars's performance included the James Brown-inspired choreography.\", \"status\": \"supported\", \"evidence_ids\": [24]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 478,
+          "completion_tokens": 297,
+          "total_tokens": 775,
+          "cost": 0.00022776,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00022776,
+            "upstream_inference_prompt_cost": 4.956e-05,
+            "upstream_inference_completions_cost": 0.0001782
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738090-JMHA3mki7xQ0iRFQmvTS",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.196,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    24
+  ]
+}

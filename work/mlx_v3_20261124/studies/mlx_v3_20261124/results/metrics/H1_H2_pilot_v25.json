@@ -1,0 +1,377 @@
+{
+  "comparison_id": "H1_vs_H2_pilot_v25",
+  "n_parents_paired": 25,
+  "parent_ids": [
+    "dev00126",
+    "dev00964",
+    "dev01296",
+    "dev01323",
+    "dev01552",
+    "dev01564",
+    "dev01611",
+    "dev01660",
+    "dev01673",
+    "dev01753",
+    "dev01774",
+    "dev02256",
+    "dev02638",
+    "dev02858",
+    "dev03019",
+    "dev03075",
+    "dev03134",
+    "dev03281",
+    "dev03292",
+    "dev03358",
+    "dev03529",
+    "dev03672",
+    "dev03839",
+    "dev03864",
+    "dev04220"
+  ],
+  "sources": {
+    "h1_canonical": "/Users/wongngaisum/Documents/Codex/2026-11-04/autonomous-research-and-implementation-task-cs388-2/work/mlx_v3_20261124/studies/mlx_v3_20261124/results/raw/H1_openrouter_pilot_v25_canonical.jsonl",
+    "h2_canonical": "/Users/wongngaisum/Documents/Codex/2026-11-04/autonomous-research-and-implementation-task-cs388-2/work/mlx_v3_20261124/studies/mlx_v3_20261124/results/raw/H2_openrouter_pilot_v25_canonical.jsonl"
+  },
+  "classification": {
+    "h1": {
+      "n_parents": 25,
+      "n_with_prediction": 25,
+      "accuracy": 0.64,
+      "correct": 16,
+      "macro_f1": 0.5189,
+      "per_class_f1": [
+        {
+          "label": "supported",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 8
+        },
+        {
+          "label": "partially_supported",
+          "precision": 0.6087,
+          "recall": 1.0,
+          "f1": 0.7568,
+          "support": 14
+        },
+        {
+          "label": "not_supported",
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8,
+          "support": 3
+        }
+      ]
+    },
+    "h2": {
+      "n_parents": 25,
+      "n_with_prediction": 25,
+      "accuracy": 0.6,
+      "correct": 15,
+      "macro_f1": 0.5242,
+      "per_class_f1": [
+        {
+          "label": "supported",
+          "precision": 0.5,
+          "recall": 0.125,
+          "f1": 0.2,
+          "support": 8
+        },
+        {
+          "label": "partially_supported",
+          "precision": 0.6,
+          "recall": 0.8571,
+          "f1": 0.7059,
+          "support": 14
+        },
+        {
+          "label": "not_supported",
+          "precision": 0.6667,
+          "recall": 0.6667,
+          "f1": 0.6667,
+          "support": 3
+        }
+      ]
+    }
+  },
+  "agreement": {
+    "parent_prediction_agreement_rate": 0.88,
+    "n_agree": 22,
+    "n_disagree": 3,
+    "disagreement_parent_ids": [
+      "dev03019",
+      "dev03358",
+      "dev04220"
+    ]
+  },
+  "paired_correctness": {
+    "both_correct": 14,
+    "only_h1_correct": 2,
+    "only_h2_correct": 1,
+    "both_wrong": 8,
+    "n": 25
+  },
+  "mcnemar_parent_level": {
+    "discordant_b_h1_only": 2,
+    "discordant_c_h2_only": 1,
+    "n_discordant": 3,
+    "chi_square_continuity_correction": 0.0,
+    "p_value_exact_two_sided": 1.0,
+    "interpretation_note": "n=25 yields very low power; treat as exploratory."
+  },
+  "retrieval_recall_at_5": {
+    "definition": "Per child with ≥1 gold supporting sentence id: |gold ∩ top5| / |gold|",
+    "n_children_eligible": 55,
+    "k": 5,
+    "h1": {
+      "mean": 0.5756,
+      "median": 0.5,
+      "full_recall_rate": 0.2545
+    },
+    "h2": {
+      "mean": 0.6197,
+      "median": 0.5,
+      "full_recall_rate": 0.3091
+    },
+    "paired_mean_delta_h2_minus_h1": 0.0441
+  },
+  "disagreement_parent_analysis": [
+    {
+      "parent_id": "dev03019",
+      "parent_claim": "He was Chef de Mission of Team GB at the 2016 Olympics, being appointed on 29 April 2014.",
+      "gold_parent": "supported",
+      "h1_parent_prediction": "partially_supported",
+      "h2_parent_prediction": "supported",
+      "h1_parent_correct": false,
+      "h2_parent_correct": true,
+      "children": [
+        {
+          "child_id": "dev03019-0",
+          "text": "He was Chef de Mission of Team GB at the 2016 Olympics.",
+          "gold_child": "supported",
+          "gold_supporting_evidence_ids": [
+            22,
+            24
+          ],
+          "h1": {
+            "prediction": "supported",
+            "evidence_ids_presented": [
+              22,
+              1,
+              24,
+              25,
+              3
+            ],
+            "recall_at_5": 1.0
+          },
+          "h2": {
+            "prediction": "supported",
+            "evidence_ids_presented": [
+              22,
+              1,
+              24,
+              25,
+              3
+            ],
+            "recall_at_5": 1.0
+          },
+          "prediction_changed": false,
+          "retrieval_set_jaccard": 1.0
+        },
+        {
+          "child_id": "dev03019-1",
+          "text": "He was appointed on 29 April 2014.",
+          "gold_child": "supported",
+          "gold_supporting_evidence_ids": [
+            22,
+            23,
+            24
+          ],
+          "h1": {
+            "prediction": "partially_supported",
+            "evidence_ids_presented": [
+              22,
+              1,
+              24,
+              25,
+              3
+            ],
+            "recall_at_5": 0.6666666666666666
+          },
+          "h2": {
+            "prediction": "supported",
+            "evidence_ids_presented": [
+              23,
+              26,
+              22,
+              1,
+              24
+            ],
+            "recall_at_5": 1.0
+          },
+          "prediction_changed": true,
+          "retrieval_set_jaccard": 0.4286
+        }
+      ]
+    },
+    {
+      "parent_id": "dev03358",
+      "parent_claim": "Over the course of more than 140 years, 37 Nobel laureates and 1 Fields Medalist have been affiliated with Johns Hopkins.",
+      "gold_parent": "partially_supported",
+      "h1_parent_prediction": "partially_supported",
+      "h2_parent_prediction": "not_supported",
+      "h1_parent_correct": true,
+      "h2_parent_correct": false,
+      "children": [
+        {
+          "child_id": "dev03358-0",
+          "text": "Over the course of more than 140 years, 37 Nobel laureates have been affiliated with Johns Hopkins.",
+          "gold_child": "partially_supported",
+          "gold_supporting_evidence_ids": [
+            70
+          ],
+          "h1": {
+            "prediction": "partially_supported",
+            "evidence_ids_presented": [
+              70,
+              34,
+              0,
+              32,
+              33
+            ],
+            "recall_at_5": 1.0
+          },
+          "h2": {
+            "prediction": "not_supported",
+            "evidence_ids_presented": [
+              70,
+              34,
+              0,
+              13,
+              33
+            ],
+            "recall_at_5": 1.0
+          },
+          "prediction_changed": true,
+          "retrieval_set_jaccard": 0.6667
+        },
+        {
+          "child_id": "dev03358-1",
+          "text": "Over the course of more than 140 years, 1 Fields Medalist have been affiliated with Johns Hopkins.",
+          "gold_child": "not_supported",
+          "gold_supporting_evidence_ids": [],
+          "h1": {
+            "prediction": "not_supported",
+            "evidence_ids_presented": [
+              70,
+              34,
+              0,
+              32,
+              33
+            ],
+            "recall_at_5": null
+          },
+          "h2": {
+            "prediction": "not_supported",
+            "evidence_ids_presented": [
+              34,
+              33,
+              32,
+              0,
+              70
+            ],
+            "recall_at_5": null
+          },
+          "prediction_changed": false,
+          "retrieval_set_jaccard": 1.0
+        }
+      ]
+    },
+    {
+      "parent_id": "dev04220",
+      "parent_claim": "Soyuz MS-06 launched on September 13, 2017, transporting Alexander Misurkin, Mark T. Vande Hei and Joe Acaba.",
+      "gold_parent": "partially_supported",
+      "h1_parent_prediction": "partially_supported",
+      "h2_parent_prediction": "supported",
+      "h1_parent_correct": true,
+      "h2_parent_correct": false,
+      "children": [
+        {
+          "child_id": "dev04220-0",
+          "text": "Soyuz MS-06 launched on September 13, 2017.",
+          "gold_child": "partially_supported",
+          "gold_supporting_evidence_ids": [
+            6
+          ],
+          "h1": {
+            "prediction": "partially_supported",
+            "evidence_ids_presented": [
+              6,
+              8,
+              4,
+              39,
+              0
+            ],
+            "recall_at_5": 1.0
+          },
+          "h2": {
+            "prediction": "supported",
+            "evidence_ids_presented": [
+              6,
+              4,
+              71,
+              0,
+              2
+            ],
+            "recall_at_5": 1.0
+          },
+          "prediction_changed": true,
+          "retrieval_set_jaccard": 0.4286
+        },
+        {
+          "child_id": "dev04220-1",
+          "text": "The transport included Alexander Misurkin, Mark T. Vande Hei and Joe Acaba.",
+          "gold_child": "supported",
+          "gold_supporting_evidence_ids": [
+            8
+          ],
+          "h1": {
+            "prediction": "supported",
+            "evidence_ids_presented": [
+              6,
+              8,
+              4,
+              39,
+              0
+            ],
+            "recall_at_5": 1.0
+          },
+          "h2": {
+            "prediction": "supported",
+            "evidence_ids_presented": [
+              8,
+              0,
+              45,
+              27,
+              22
+            ],
+            "recall_at_5": 1.0
+          },
+          "prediction_changed": false,
+          "retrieval_set_jaccard": 0.25
+        }
+      ]
+    }
+  ],
+  "caveats": [
+    "Pilot n=25 is pipeline / directional only; full Dev (349) needed for retrieval conclusions.",
+    "H1/H2 share parent set, verifier model, prompt, schema, aggregation, and generation settings.",
+    "This report does not establish H1 superiority over H2; performances are close on this sample."
+  ],
+  "next_step": {
+    "action": "Run full Dev hierarchical with identical settings",
+    "command_h1": "scripts/04_run_hierarchical.py --condition H1 --model <model> --full-dev",
+    "command_h2": "scripts/04_run_hierarchical.py --condition H2 --model <model> --full-dev",
+    "n_parents": 349
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01021"
+  },
+  "cache_key_hash": "7860a5fc5abe6b30aefcf898ba5aad0c2ffef567415cd9dcbd96cafb4745d5dd",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        75
+      ],
+      "rationale": "Evidence [75] mentions Will Vinton only as stop-motion auteur for \"Speed Demon\"; no support for Vinton Studios commercials, claymation, or Brunsfeld designs.",
+      "audit": [
+        {
+          "component": "Vinton Studios produced commercials",
+          "status": "not_supported",
+          "evidence_ids": [
+            75
+          ]
+        },
+        {
+          "component": "claymation technique",
+          "status": "not_supported",
+          "evidence_ids": [
+            75
+          ]
+        },
+        {
+          "component": "Michael Brunsfeld character designs",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [75], \"rationale\": \"Evidence [75] mentions Will Vinton only as stop-motion auteur for \\\"Speed Demon\\\"; no support for Vinton Studios commercials, claymation, or Brunsfeld designs.\", \"audit\": [{\"component\": \"Vinton Studios produced commercials\", \"status\": \"not_supported\", \"evidence_ids\": [75]}, {\"component\": \"claymation technique\", \"status\": \"not_supported\", \"evidence_ids\": [75]}, {\"component\": \"Michael Brunsfeld character designs\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 738,
+      "completion_tokens": 955,
+      "total_tokens": 1693,
+      "cost": 0.0004867488,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004867488,
+        "upstream_inference_prompt_cost": 2.83488e-05,
+        "upstream_inference_completions_cost": 0.0004584
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 813,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795536799-PfhXUJb69J90V1JhnzsL",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.253,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    75,
+    35,
+    68,
+    40,
+    70
+  ]
+}

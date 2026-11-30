@@ -1,0 +1,92 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01323"
+  },
+  "cache_key_hash": "8b03c889b169baffabe5352a277adb98047adf2d1fec1e4207ca0c87bceca229",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        20,
+        6,
+        38
+      ],
+      "rationale": "Evidence [20] establishes Chen was born and raised in New York. Evidence [38] only shows involvement in a Chinese Students Association play, not Chinese descent.",
+      "audit": [
+        {
+          "component": "born and raised in New York",
+          "status": "supported",
+          "evidence_ids": [
+            20,
+            6
+          ]
+        },
+        {
+          "component": "of Chinese descent",
+          "status": "not_supported",
+          "evidence_ids": [
+            38
+          ]
+        }
+      ]
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [20, 6, 38], \"rationale\": \"Evidence [20] establishes Chen was born and raised in New York. Evidence [38] only shows involvement in a Chinese Students Association play, not Chinese descent.\", \"audit\": [ { \"component\": \"born and raised in New York\", \"status\": \"supported\", \"evidence_ids\": [20, 6] }, { \"component\": \"of Chinese descent\", \"status\": \"not_supported\", \"evidence_ids\": [38] } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 334,
+      "completion_tokens": 1764,
+      "total_tokens": 2098,
+      "cost": 0.00116904,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00116904,
+        "upstream_inference_prompt_cost": 4.008e-05,
+        "upstream_inference_completions_cost": 0.00112896
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1641,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795532401-S7g30uTH2u5kdB2lcEAv",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 17.074,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    20,
+    38,
+    6,
+    92,
+    4
+  ]
+}

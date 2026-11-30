@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_confirmation200",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train02239"
+  },
+  "cache_key_hash": "318bc5dcd2babd3b008ee58fdf1250837a09b415acc6e883982454322bc08842",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        30,
+        39
+      ],
+      "rationale": "Evidence [30] establishes the marriage on 5 July 1695 to Elizabeth, daughter of Joseph Martin. Evidence [39] establishes it was an advantageous match to the daughter of a rising London merchant, Joseph Martin."
+    },
+    "raw": "{ \"label\": \"supported\", \"evidence_ids\": [30, 39], \"rationale\": \"Evidence [30] establishes the marriage on 5 July 1695 to Elizabeth, daughter of Joseph Martin. Evidence [39] establishes it was an advantageous match to the daughter of a rising London merchant, Joseph Martin.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 689,
+      "completion_tokens": 654,
+      "total_tokens": 1343,
+      "cost": 0.000565995,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000565995,
+        "upstream_inference_prompt_cost": 0.000134355,
+        "upstream_inference_completions_cost": 0.00043164
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 584,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795857843-FSKbtM0F58JlydCLwE8a",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.153,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            30,
+            39
+          ],
+          "rationale": "Evidence [30] establishes the marriage on 5 July 1695 to Elizabeth, daughter of Joseph Martin. Evidence [39] establishes it was an advantageous match to the daughter of a rising London merchant, Joseph Martin."
+        },
+        "raw": "{ \"label\": \"supported\", \"evidence_ids\": [30, 39], \"rationale\": \"Evidence [30] establishes the marriage on 5 July 1695 to Elizabeth, daughter of Joseph Martin. Evidence [39] establishes it was an advantageous match to the daughter of a rising London merchant, Joseph Martin.\" }",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 689,
+          "completion_tokens": 654,
+          "total_tokens": 1343,
+          "cost": 0.000565995,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000565995,
+            "upstream_inference_prompt_cost": 0.000134355,
+            "upstream_inference_completions_cost": 0.00043164
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 584,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795857843-FSKbtM0F58JlydCLwE8a",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.153,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    39,
+    30,
+    56,
+    127,
+    133
+  ]
+}

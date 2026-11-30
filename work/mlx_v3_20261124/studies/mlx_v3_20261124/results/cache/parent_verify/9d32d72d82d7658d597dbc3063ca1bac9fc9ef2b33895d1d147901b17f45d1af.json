@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02252"
+  },
+  "cache_key_hash": "9d32d72d82d7658d597dbc3063ca1bac9fc9ef2b33895d1d147901b17f45d1af",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        22,
+        14
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [22] supports that a microbe gathered from beneath Lake Untersee ice metabolizes hydrogen and is a chemolithotroph, and [14] supports the Lake Untersee expedition. However, the evidence does not establish that the expedition found several new strains of extremophile microorganisms in the lake's waters."
+    },
+    "raw": "{\t\"evidence_ids\": [22, 14],\t\"label\": \"partially_supported\",\t\"rationale\": \"Evidence [22] supports that a microbe gathered from beneath Lake Untersee ice metabolizes hydrogen and is a chemolithotroph, and [14] supports the Lake Untersee expedition. However, the evidence does not establish that the expedition found several new strains of extremophile microorganisms in the lake's waters.\"\t}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 351,
+      "completion_tokens": 812,
+      "total_tokens": 1163,
+      "cost": 0.000571706,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000571706,
+        "upstream_inference_prompt_cost": 4.3906e-05,
+        "upstream_inference_completions_cost": 0.0005278
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 716,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795538002-rrFiTXVvo1Eo4wHtCjGZ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.984,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    21,
+    22,
+    58,
+    14,
+    5
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01892"
+  },
+  "cache_key_hash": "da20f8110024246c06ba8d871411acc474340e29e191c400fa73dc28367a311b",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "Hindu share was 41.3%.",
+          "evidence_ids": [
+            73
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "This was further decreased in 2016.",
+          "evidence_ids": [],
+          "status": "not_supported"
+        },
+        {
+          "component": "Hindus were converted to Christianity.",
+          "evidence_ids": [
+            98,
+            122
+          ],
+          "status": "partially_supported"
+        },
+        {
+          "component": "Conversion by Christian missionaries was the main cause.",
+          "evidence_ids": [],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        73,
+        98,
+        122
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence shows Hindu 41.3% and Christian growth, but not 2016, a further decrease, missionary causation, or that conversion mainly caused the Hindu figure."
+    },
+    "raw": "{\"audit\":[{\"component\":\"Hindu share was 41.3%.\",\"evidence_ids\":[73],\"status\":\"supported\"},{\"component\":\"This was further decreased in 2016.\",\"evidence_ids\":[],\"status\":\"not_supported\"},{\"component\":\"Hindus were converted to Christianity.\",\"evidence_ids\":[98,122],\"status\":\"partially_supported\"},{\"component\":\"Conversion by Christian missionaries was the main cause.\",\"evidence_ids\":[],\"status\":\"not_supported\"}],\"evidence_ids\":[73,98,122],\"label\":\"partially_supported\",\"rationale\":\"Evidence shows Hindu 41.3% and Christian growth, but not 2016, a further decrease, missionary causation, or that conversion mainly caused the Hindu figure.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 581,
+      "completion_tokens": 2241,
+      "total_tokens": 2822,
+      "cost": 0.00143175,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00143175,
+        "upstream_inference_prompt_cost": 8.715e-05,
+        "upstream_inference_completions_cost": 0.0013446
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2086,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Novita",
+    "endpoint_id": "gen-1795532906-43fj3PavoIpRPlcooKTB",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 16.036,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    73,
+    122,
+    131,
+    98,
+    124
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "B0_openrouter_dev349",
+    "condition": "B0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03784"
+  },
+  "cache_key_hash": "87a3190581ef93413141d93948f0a0f126eb4372ea5b550564b9c1b61bd31dc5",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "No source was supplied, so this prediction is based only on the claim text and prior knowledge. The claim combines several factual components: the 1954 date, the Supreme Court case name, and the assertion that the Court declared all public schools in the country must desegregate. While the date and case are well known, a typical cited source may establish only that racial segregation in public schools was ruled unconstitutional, not necessarily the stronger wording that all public schools must desegregate. Thus, the source would likely establish some but not all components."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"No source was supplied, so this prediction is based only on the claim text and prior knowledge. The claim combines several factual components: the 1954 date, the Supreme Court case name, and the assertion that the Court declared all public schools in the country must desegregate. While the date and case are well known, a typical cited source may establish only that racial segregation in public schools was ruled unconstitutional, not necessarily the stronger wording that all public schools must desegregate. Thus, the source would likely establish some but not all components.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 228,
+      "completion_tokens": 10846,
+      "total_tokens": 11074,
+      "cost": 0.00761476,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00761476,
+        "upstream_inference_prompt_cost": 2.256e-05,
+        "upstream_inference_completions_cost": 0.0075922
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 10711,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795886169-pqdEpJaLlBr7IHT1rAJ2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 55.139,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "No source was supplied, so this prediction is based only on the claim text and prior knowledge. The claim combines several factual components: the 1954 date, the Supreme Court case name, and the assertion that the Court declared all public schools in the country must desegregate. While the date and case are well known, a typical cited source may establish only that racial segregation in public schools was ruled unconstitutional, not necessarily the stronger wording that all public schools must desegregate. Thus, the source would likely establish some but not all components."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"No source was supplied, so this prediction is based only on the claim text and prior knowledge. The claim combines several factual components: the 1954 date, the Supreme Court case name, and the assertion that the Court declared all public schools in the country must desegregate. While the date and case are well known, a typical cited source may establish only that racial segregation in public schools was ruled unconstitutional, not necessarily the stronger wording that all public schools must desegregate. Thus, the source would likely establish some but not all components.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 228,
+          "completion_tokens": 10846,
+          "total_tokens": 11074,
+          "cost": 0.00761476,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00761476,
+            "upstream_inference_prompt_cost": 2.256e-05,
+            "upstream_inference_completions_cost": 0.0075922
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 10711,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Ionstream",
+        "endpoint_id": "gen-1795886169-pqdEpJaLlBr7IHT1rAJ2",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 55.139,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

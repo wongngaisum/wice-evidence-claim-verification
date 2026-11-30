@@ -1,0 +1,112 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03672"
+  },
+  "cache_key_hash": "5225de2b597c6374f3cc051cb49c8e9752193a89c19d2260f02dfe2128ae8162",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "Attended Skowhegan School of Painting and Sculpture in Skowhegan, Maine in 1966",
+          "evidence_ids": [],
+          "status": "not_supported"
+        },
+        {
+          "component": "Attended New York Studio School in New York",
+          "evidence_ids": [
+            10,
+            257
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "Studied with Milton Resnick, Mercedes Matter, and Esteban Vicente",
+          "evidence_ids": [
+            14,
+            155
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "Studied primarily with Milton Resnick",
+          "evidence_ids": [
+            14,
+            155
+          ],
+          "status": "partially_supported"
+        },
+        {
+          "component": "Was on a Rockefeller Foundation Fellowship in 1967",
+          "evidence_ids": [],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        10,
+        14,
+        155,
+        257
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [10] supports New York Studio School attendance in 1966–67; [14]/[155] support study with Resnick, Matter, Vicente. Retrieved evidence lacks Skowhegan, Maine, 1966, and Rockefeller Fellowship."
+    },
+    "raw": "{\"audit\": [{\"component\": \"Attended Skowhegan School of Painting and Sculpture in Skowhegan, Maine in 1966\", \"evidence_ids\": [], \"status\": \"not_supported\"}, {\"component\": \"Attended New York Studio School in New York\", \"evidence_ids\": [10, 257], \"status\": \"supported\"}, {\"component\": \"Studied with Milton Resnick, Mercedes Matter, and Esteban Vicente\", \"evidence_ids\": [14, 155], \"status\": \"supported\"}, {\"component\": \"Studied primarily with Milton Resnick\", \"evidence_ids\": [14, 155], \"status\": \"partially_supported\"}, {\"component\": \"Was on a Rockefeller Foundation Fellowship in 1967\", \"evidence_ids\": [], \"status\": \"not_supported\"}], \"evidence_ids\": [10, 14, 155, 257], \"label\": \"partially_supported\", \"rationale\": \"Evidence [10] supports New York Studio School attendance in 1966–67; [14]/[155] support study with Resnick, Matter, Vicente. Retrieved evidence lacks Skowhegan, Maine, 1966, and Rockefeller Fellowship.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 407,
+      "completion_tokens": 2004,
+      "total_tokens": 2411,
+      "cost": 0.001152801,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001152801,
+        "upstream_inference_prompt_cost": 1.6533e-05,
+        "upstream_inference_completions_cost": 0.001136268
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1749,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795534887-4KZSk16EDMX72XFqEkXK",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 12.487,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    14,
+    10,
+    257,
+    7,
+    155
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_dev349",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02466"
+  },
+  "cache_key_hash": "62471897b5952333b55a02f108a11087aa5ab9cecf045cc500cf2bfe2fc8fb47",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        9,
+        11,
+        12
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence supports Sarah Palin’s identity and a possible 2022 hint involving Murkowski, but it provides no support for Laura Ingraham considering a primary challenge."
+    },
+    "raw": "{ \"evidence_ids\": [9, 11, 12], \"label\": \"partially_supported\" , \"rationale\": \"The evidence supports Sarah Palin’s identity and a possible 2022 hint involving Murkowski, but it provides no support for Laura Ingraham considering a primary challenge.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 367,
+      "completion_tokens": 798,
+      "total_tokens": 1165,
+      "cost": 0.000466959,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000466959,
+        "upstream_inference_prompt_cost": 1.4493e-05,
+        "upstream_inference_completions_cost": 0.000452466
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 732,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795529357-jW5XG12I8mJS6lHnTVWx",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.646,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    9,
+    11,
+    0,
+    28,
+    12
+  ]
+}

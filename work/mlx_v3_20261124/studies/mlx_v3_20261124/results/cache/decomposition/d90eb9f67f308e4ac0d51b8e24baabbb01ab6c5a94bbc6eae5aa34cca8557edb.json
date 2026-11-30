@@ -1,0 +1,98 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03765"
+  },
+  "cache_key_hash": "d90eb9f67f308e4ac0d51b8e24baabbb01ab6c5a94bbc6eae5aa34cca8557edb",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "They became engaged in 2015.",
+        "source_span": "They became engaged in 2015",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": true,
+        "context_anchor": "They"
+      },
+      {
+        "id": "2",
+        "text": "They married in 2017.",
+        "source_span": "married in 2017",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": true,
+        "context_anchor": "They"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "They became engaged in 2015.",
+          "source_span": "They became engaged in 2015",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": true,
+          "context_anchor": "They"
+        },
+        {
+          "id": "2",
+          "text": "They married in 2017.",
+          "source_span": "married in 2017",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": true,
+          "context_anchor": "They"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"They became engaged in 2015.\",\n      \"source_span\": \"They became engaged in 2015\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"They\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"They married in 2017.\",\n      \"source_span\": \"married in 2017\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"They\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 305,
+      "completion_tokens": 2593,
+      "total_tokens": 2898,
+      "cost": 0.003127836,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003127836,
+        "upstream_inference_prompt_cost": 1.6236e-05,
+        "upstream_inference_completions_cost": 0.0031116
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2428,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795597581-s5FEtq5MIHuJCL2nncgY",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.931,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

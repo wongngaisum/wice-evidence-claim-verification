@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01694"
+  },
+  "cache_key_hash": "ccf5b24cb81b3638011855a72971e3b3d94b3eb13eadec669414012a7658febf",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "SC1",
+        "text": "For every Spartan Race Hurricane Heat event, the obstacles of that event are unique compared with the obstacles of every other Spartan Race Hurricane Heat event.",
+        "source_span": "Each Hurricane Heat event is unique to the others in terms of obstacles and location.",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "SC2",
+        "text": "For every Spartan Race Hurricane Heat event, the location of that event is unique compared with the location of every other Spartan Race Hurricane Heat event.",
+        "source_span": "Each Hurricane Heat event is unique to the others in terms of obstacles and location.",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "SC1",
+          "text": "For every Spartan Race Hurricane Heat event, the obstacles of that event are unique compared with the obstacles of every other Spartan Race Hurricane Heat event.",
+          "source_span": "Each Hurricane Heat event is unique to the others in terms of obstacles and location.",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "SC2",
+          "text": "For every Spartan Race Hurricane Heat event, the location of that event is unique compared with the location of every other Spartan Race Hurricane Heat event.",
+          "source_span": "Each Hurricane Heat event is unique to the others in terms of obstacles and location.",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"SC1\",\n      \"text\": \"For every Spartan Race Hurricane Heat event, the obstacles of that event are unique compared with the obstacles of every other Spartan Race Hurricane Heat event.\"\n    ,\n      \"source_span\": \"Each Hurricane Heat event is unique to the others in terms of obstacles and location.\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"SC2\",\n      \"text\": \"For every Spartan Race Hurricane Heat event, the location of that event is unique compared with the location of every other Spartan Race Hurricane Heat event.\"\n    ,\n      \"source_span\": \"Each Hurricane Heat event is unique to the others in terms of obstacles and location.\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"SINGLE\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 230,
+      "completion_tokens": 4409,
+      "total_tokens": 4639,
+      "cost": 0.00295479,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00295479,
+        "upstream_inference_prompt_cost": 4.485e-05,
+        "upstream_inference_completions_cost": 0.00290994
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4207,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795618661-hZCKPvgXO5JMv2YQYtK7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 26.167,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

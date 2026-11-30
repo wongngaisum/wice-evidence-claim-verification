@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_mistral_openrouter_dev349",
+    "condition": "J5_child_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04052"
+  },
+  "cache_key_hash": "e02cea885a6a3c4cc995765106bdf331248356a1fe986f96638aa4746d4298c4",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        86
+      ],
+      "rationale": "The decomposition preserves both factual components of the parent claim: retirement from first-class cricket and retirement from List A cricket, both dated September 2018. Evidence [86] supports the retirement timing, and the child subclaims jointly cover the full parent claim."
+    },
+    "raw": "{\"label\":\"supported\",\"evidence_ids\":[86],\"rationale\":\"The decomposition preserves both factual components of the parent claim: retirement from first-class cricket and retirement from List A cricket, both dated September 2018. Evidence [86] supports the retirement timing, and the child subclaims jointly cover the full parent claim.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 368,
+      "completion_tokens": 2721,
+      "total_tokens": 3089,
+      "cost": 0.001670504,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001670504,
+        "upstream_inference_prompt_cost": 3.7904e-05,
+        "upstream_inference_completions_cost": 0.0016326
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2654,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795740137-6tCnZ0e0w2S9GJUjmZiV",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.318,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            86
+          ],
+          "rationale": "The decomposition preserves both factual components of the parent claim: retirement from first-class cricket and retirement from List A cricket, both dated September 2018. Evidence [86] supports the retirement timing, and the child subclaims jointly cover the full parent claim."
+        },
+        "raw": "{\"label\":\"supported\",\"evidence_ids\":[86],\"rationale\":\"The decomposition preserves both factual components of the parent claim: retirement from first-class cricket and retirement from List A cricket, both dated September 2018. Evidence [86] supports the retirement timing, and the child subclaims jointly cover the full parent claim.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 368,
+          "completion_tokens": 2721,
+          "total_tokens": 3089,
+          "cost": 0.001670504,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001670504,
+            "upstream_inference_prompt_cost": 3.7904e-05,
+            "upstream_inference_completions_cost": 0.0016326
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2654,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795740137-6tCnZ0e0w2S9GJUjmZiV",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 15.318,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    86
+  ]
+}

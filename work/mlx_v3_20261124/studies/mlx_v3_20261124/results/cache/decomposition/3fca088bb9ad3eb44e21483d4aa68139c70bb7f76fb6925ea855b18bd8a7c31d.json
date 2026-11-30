@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02311"
+  },
+  "cache_key_hash": "3fca088bb9ad3eb44e21483d4aa68139c70bb7f76fb6925ea855b18bd8a7c31d",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The men's volleyball team also won the national student cup in 2019.",
+        "source_span": "men's and women's volleyball team also won the national student cup in 2019.",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "The women's volleyball team also won the national student cup in 2019.",
+        "source_span": "women's volleyball team also won the national student cup in 2019.",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The men's volleyball team also won the national student cup in 2019.",
+          "source_span": "men's and women's volleyball team also won the national student cup in 2019.",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "The women's volleyball team also won the national student cup in 2019.",
+          "source_span": "women's volleyball team also won the national student cup in 2019.",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"The men's volleyball team also won the national student cup in 2019.\",\n      \"source_span\": \"men's and women's volleyball team also won the national student cup in 2019.\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"The women's volleyball team also won the national student cup in 2019.\",\n      \"source_span\": \"women's volleyball team also won the national student cup in 2019.\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 108,
+      "completion_tokens": 6098,
+      "total_tokens": 6206,
+      "cost": 0.00391568,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00391568,
+        "upstream_inference_prompt_cost": 1.296e-05,
+        "upstream_inference_completions_cost": 0.00390272
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5922,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795676655-M6NplpsChAp0pZN4gspT",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 39.906,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

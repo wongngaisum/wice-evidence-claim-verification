@@ -1,0 +1,143 @@
+{
+  "cache_key": {
+    "experiment_id": "B0_openrouter_dev349",
+    "condition": "B0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03358"
+  },
+  "cache_key_hash": "714ecf7296e09823fbc6b126efc62dde9541b78c75c8ac38afade3478a11596a",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [],
+      "label": "supported",
+      "rationale": "No source was supplied for inspection. Based on prior knowledge, the claim aligns with commonly reported figures for Johns Hopkins University, so the unseen cited source would likely be rated as supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [],\n  \"label\": \"supported\",\n  \"rationale\": \"No source was supplied for inspection. Based on prior knowledge, the claim aligns with commonly reported figures for Johns Hopkins University, so the unseen cited source would likely be rated as supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 215,
+      "completion_tokens": 15231,
+      "total_tokens": 15446,
+      "cost": 0.009918216,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.009918216,
+        "upstream_inference_prompt_cost": 1.8066e-05,
+        "upstream_inference_completions_cost": 0.00990015
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 15173,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795886132-xGfzREHyl8GVhHa38LvU",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 46.61,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 2
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 58.007,
+        "validation_error": "empty message content (finish_reason=length, reasoning_tokens=16384)",
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "truncation_retry",
+      "response": {
+        "parsed": {
+          "evidence_ids": [],
+          "label": "supported",
+          "rationale": "No source was supplied for inspection. Based on prior knowledge, the claim aligns with commonly reported figures for Johns Hopkins University, so the unseen cited source would likely be rated as supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [],\n  \"label\": \"supported\",\n  \"rationale\": \"No source was supplied for inspection. Based on prior knowledge, the claim aligns with commonly reported figures for Johns Hopkins University, so the unseen cited source would likely be rated as supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 215,
+          "completion_tokens": 15231,
+          "total_tokens": 15446,
+          "cost": 0.009918216,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.009918216,
+            "upstream_inference_prompt_cost": 1.8066e-05,
+            "upstream_inference_completions_cost": 0.00990015
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 15173,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795886132-xGfzREHyl8GVhHa38LvU",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 46.61,
+        "validation_error": null,
+        "request_max_tokens": 32768,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 2,
+  "evidence_ids_presented": []
+}

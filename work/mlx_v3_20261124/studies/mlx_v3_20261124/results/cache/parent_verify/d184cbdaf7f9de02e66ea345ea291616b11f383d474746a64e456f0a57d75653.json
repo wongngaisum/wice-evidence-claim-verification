@@ -1,0 +1,74 @@
+{
+  "cache_key_hash": "d184cbdaf7f9de02e66ea345ea291616b11f383d474746a64e456f0a57d75653",
+  "cache_key": {
+    "experiment_id": "J5_openrouter_dev349",
+    "condition": "J5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02470"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        225,
+        230,
+        232
+      ],
+      "rationale": "The parent claim combines three factual components: regret by 2018, the “hasn't done shit” quote by 2018, and the “taking care...” quote by 2018. [225] supports the “hasn't done shit” quote, and the child assessment indicates some support for regret, but [232] does not establish that these statements were made by 2018. [230] does not support the second quote/attribution as phrased. Therefore some but not all factual content is established."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[225,230,232],\"rationale\":\"The parent claim combines three factual components: regret by 2018, the “hasn't done shit” quote by 2018, and the “taking care...” quote by 2018. [225] supports the “hasn't done shit” quote, and the child assessment indicates some support for regret, but [232] does not establish that these statements were made by 2018. [230] does not support the second quote/attribution as phrased. Therefore some but not all factual content is established.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 500,
+      "completion_tokens": 3783,
+      "total_tokens": 4283,
+      "cost": 0.0023213,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0023213,
+        "upstream_inference_prompt_cost": 5.15e-05,
+        "upstream_inference_completions_cost": 0.0022698
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3653,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795706670-nvK3MXYVXI3b8eqtI3en",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 33.067,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    225,
+    230,
+    232
+  ]
+}

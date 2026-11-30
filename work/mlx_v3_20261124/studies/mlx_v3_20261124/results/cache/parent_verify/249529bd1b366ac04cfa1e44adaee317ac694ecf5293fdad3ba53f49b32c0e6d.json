@@ -1,0 +1,157 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04169"
+  },
+  "cache_key_hash": "249529bd1b366ac04cfa1e44adaee317ac694ecf5293fdad3ba53f49b32c0e6d",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        19
+      ],
+      "rationale": "Evidence 19 states that Petiver eventually amassed the largest natural history collection in the world. This directly establishes that his collection was the largest natural history collection, and because it describes what he eventually amassed, it also establishes that it was the largest in his time. The child decomposition preserves both factual components and the temporal scope.",
+      "audit": [
+        {
+          "component": "The collection that Petiver amassed was the largest natural history collection.",
+          "status": "supported",
+          "evidence_ids": [
+            19
+          ]
+        },
+        {
+          "component": "The collection that Petiver amassed was the largest in his time.",
+          "status": "supported",
+          "evidence_ids": [
+            19
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [19], \"rationale\": \"Evidence 19 states that Petiver eventually amassed the largest natural history collection in the world. This directly establishes that his collection was the largest natural history collection, and because it describes what he eventually amassed, it also establishes that it was the largest in his time. The child decomposition preserves both factual components and the temporal scope.\", \"audit\": [{\"component\": \"The collection that Petiver amassed was the largest natural history collection.\", \"status\": \"supported\", \"evidence_ids\": [19]}, {\"component\": \"The collection that Petiver amassed was the largest in his time.\", \"status\": \"supported\", \"evidence_ids\": [19]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 593,
+      "completion_tokens": 780,
+      "total_tokens": 1373,
+      "cost": 0.000517848,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000517848,
+        "upstream_inference_prompt_cost": 4.9848e-05,
+        "upstream_inference_completions_cost": 0.000468
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 624,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795733515-PNxNHiIOWvhc4vfBxAEe",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.186,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            19
+          ],
+          "rationale": "Evidence 19 states that Petiver eventually amassed the largest natural history collection in the world. This directly establishes that his collection was the largest natural history collection, and because it describes what he eventually amassed, it also establishes that it was the largest in his time. The child decomposition preserves both factual components and the temporal scope.",
+          "audit": [
+            {
+              "component": "The collection that Petiver amassed was the largest natural history collection.",
+              "status": "supported",
+              "evidence_ids": [
+                19
+              ]
+            },
+            {
+              "component": "The collection that Petiver amassed was the largest in his time.",
+              "status": "supported",
+              "evidence_ids": [
+                19
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"supported\", \"evidence_ids\": [19], \"rationale\": \"Evidence 19 states that Petiver eventually amassed the largest natural history collection in the world. This directly establishes that his collection was the largest natural history collection, and because it describes what he eventually amassed, it also establishes that it was the largest in his time. The child decomposition preserves both factual components and the temporal scope.\", \"audit\": [{\"component\": \"The collection that Petiver amassed was the largest natural history collection.\", \"status\": \"supported\", \"evidence_ids\": [19]}, {\"component\": \"The collection that Petiver amassed was the largest in his time.\", \"status\": \"supported\", \"evidence_ids\": [19]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 593,
+          "completion_tokens": 780,
+          "total_tokens": 1373,
+          "cost": 0.000517848,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 266,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000517848,
+            "upstream_inference_prompt_cost": 4.9848e-05,
+            "upstream_inference_completions_cost": 0.000468
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 624,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795733515-PNxNHiIOWvhc4vfBxAEe",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.186,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    19
+  ]
+}

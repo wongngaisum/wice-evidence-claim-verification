@@ -1,0 +1,129 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_openrouter_dev349",
+    "condition": "J3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03075"
+  },
+  "cache_key_hash": "f88ab33255954c18b42947c8c3dd8b4624446f9ad143233253f53270a9a0e6d1",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        22
+      ],
+      "rationale": "Evidence [22] establishes that Dennis Whitted was a drummer, but it does not mention Davidson or that Whitted took over from him. No evidence mentions Harris leaving the band or the timing 'late the following year.' Thus only part of the parent claim is supported by the supplied evidence."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[22],\"rationale\":\"Evidence [22] establishes that Dennis Whitted was a drummer, but it does not mention Davidson or that Whitted took over from him. No evidence mentions Harris leaving the band or the timing 'late the following year.' Thus only part of the parent claim is supported by the supplied evidence.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 811,
+      "completion_tokens": 1443,
+      "total_tokens": 2254,
+      "cost": 0.001110525,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001110525,
+        "upstream_inference_prompt_cost": 0.000158145,
+        "upstream_inference_completions_cost": 0.00095238
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1366,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795707800-Fqop3378HuKxp4ZCv5jq",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.273,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            22
+          ],
+          "rationale": "Evidence [22] establishes that Dennis Whitted was a drummer, but it does not mention Davidson or that Whitted took over from him. No evidence mentions Harris leaving the band or the timing 'late the following year.' Thus only part of the parent claim is supported by the supplied evidence."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[22],\"rationale\":\"Evidence [22] establishes that Dennis Whitted was a drummer, but it does not mention Davidson or that Whitted took over from him. No evidence mentions Harris leaving the band or the timing 'late the following year.' Thus only part of the parent claim is supported by the supplied evidence.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 811,
+          "completion_tokens": 1443,
+          "total_tokens": 2254,
+          "cost": 0.001110525,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001110525,
+            "upstream_inference_prompt_cost": 0.000158145,
+            "upstream_inference_completions_cost": 0.00095238
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1366,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795707800-Fqop3378HuKxp4ZCv5jq",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 8.273,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    8,
+    10,
+    14,
+    22,
+    43
+  ]
+}

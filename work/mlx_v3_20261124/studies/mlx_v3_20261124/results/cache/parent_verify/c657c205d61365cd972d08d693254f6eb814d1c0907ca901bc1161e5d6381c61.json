@@ -1,0 +1,135 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_citations_openrouter_dev349",
+    "condition": "J6_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03920"
+  },
+  "cache_key_hash": "c657c205d61365cd972d08d693254f6eb814d1c0907ca901bc1161e5d6381c61",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        171,
+        172,
+        71,
+        173
+      ],
+      "rationale": "Evidence [171] confirms Glossopteris was known to grow in Australia, New Zealand, Africa, and India. Evidence [172] states the fossil discovery, along with other samples, proved a Permian climate mild enough to support trees, and [173] ties the Glossopteris discovery to Antarctica, supporting the climate claim. Evidence [71] states the discovery, with other evidence, hinted that Antarctica and the other landmasses were once part of a supercontinent, and [173] raises the same question. Thus all components of the parent claim are supported."
+    },
+    "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [171, 172, 71, 173],\n  \"rationale\": \"Evidence [171] confirms Glossopteris was known to grow in Australia, New Zealand, Africa, and India. Evidence [172] states the fossil discovery, along with other samples, proved a Permian climate mild enough to support trees, and [173] ties the Glossopteris discovery to Antarctica, supporting the climate claim. Evidence [71] states the discovery, with other evidence, hinted that Antarctica and the other landmasses were once part of a supercontinent, and [173] raises the same question. Thus all components of the parent claim are supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 763,
+      "completion_tokens": 7001,
+      "total_tokens": 7764,
+      "cost": 0.004769445,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004769445,
+        "upstream_inference_prompt_cost": 0.000148785,
+        "upstream_inference_completions_cost": 0.00462066
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6851,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795733728-d5z7JuSs5MYmesZUoELK",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 26.458,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            171,
+            172,
+            71,
+            173
+          ],
+          "rationale": "Evidence [171] confirms Glossopteris was known to grow in Australia, New Zealand, Africa, and India. Evidence [172] states the fossil discovery, along with other samples, proved a Permian climate mild enough to support trees, and [173] ties the Glossopteris discovery to Antarctica, supporting the climate claim. Evidence [71] states the discovery, with other evidence, hinted that Antarctica and the other landmasses were once part of a supercontinent, and [173] raises the same question. Thus all components of the parent claim are supported."
+        },
+        "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [171, 172, 71, 173],\n  \"rationale\": \"Evidence [171] confirms Glossopteris was known to grow in Australia, New Zealand, Africa, and India. Evidence [172] states the fossil discovery, along with other samples, proved a Permian climate mild enough to support trees, and [173] ties the Glossopteris discovery to Antarctica, supporting the climate claim. Evidence [71] states the discovery, with other evidence, hinted that Antarctica and the other landmasses were once part of a supercontinent, and [173] raises the same question. Thus all components of the parent claim are supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 763,
+          "completion_tokens": 7001,
+          "total_tokens": 7764,
+          "cost": 0.004769445,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.004769445,
+            "upstream_inference_prompt_cost": 0.000148785,
+            "upstream_inference_completions_cost": 0.00462066
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 6851,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795733728-d5z7JuSs5MYmesZUoELK",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 26.458,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    69,
+    71,
+    171,
+    172,
+    173
+  ]
+}

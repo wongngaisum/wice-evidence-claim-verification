@@ -1,0 +1,76 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02273"
+  },
+  "cache_key_hash": "51798507f5fce87aa026e8677e6d1a8d629ddff6a132967694256bb62a1196aa",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "That year she won five American Music Awards.",
+        "text": "That year she won five American Music Awards.",
+        "source_span": "That year she won five American Music Awards",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "That year she won five American Music Awards.",
+          "text": "That year she won five American Music Awards.",
+          "source_span": "That year she won five American Music Awards",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"That year she won five American Music Awards.\",\n      \"text\": \"That year she won five American Music Awards.\",\n      \"source_span\": \"That year she won five American Music Awards\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 107,
+      "completion_tokens": 7128,
+      "total_tokens": 7235,
+      "cost": 0.004287821,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004287821,
+        "upstream_inference_prompt_cost": 1.1021e-05,
+        "upstream_inference_completions_cost": 0.0042768
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7038,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795676379-7GNPIPjM5VM2pwE34XQ9",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 29.587,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03598"
+  },
+  "cache_key_hash": "d8456ed416bed855a591606bed6bb01354e80d62bf99e7d9082ca34e42d5dd5b",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "In 2018, the film was selected.",
+        "source_span": "In 2018, the film was selected",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": true,
+        "context_anchor": "the film"
+      },
+      {
+        "id": "2",
+        "text": "The film was selected for preservation in the United States National Film Registry.",
+        "source_span": "the film was selected for preservation in the United States National Film Registry",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": true,
+        "context_anchor": "the film"
+      },
+      {
+        "id": "3",
+        "text": "The film was selected by the Library of Congress.",
+        "source_span": "by the Library of Congress",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": true,
+        "context_anchor": "the film"
+      },
+      {
+        "id": "4",
+        "text": "The film was selected as being \"culturally, historically, or aesthetically significant\".",
+        "source_span": "as being \"culturally, historically, or aesthetically significant\"",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": true,
+        "context_anchor": "the film"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "In 2018, the film was selected.",
+          "source_span": "In 2018, the film was selected",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": true,
+          "context_anchor": "the film"
+        },
+        {
+          "id": "2",
+          "text": "The film was selected for preservation in the United States National Film Registry.",
+          "source_span": "the film was selected for preservation in the United States National Film Registry",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": true,
+          "context_anchor": "the film"
+        },
+        {
+          "id": "3",
+          "text": "The film was selected by the Library of Congress.",
+          "source_span": "by the Library of Congress",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": true,
+          "context_anchor": "the film"
+        },
+        {
+          "id": "4",
+          "text": "The film was selected as being \"culturally, historically, or aesthetically significant\".",
+          "source_span": "as being \"culturally, historically, or aesthetically significant\"",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": true,
+          "context_anchor": "the film"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"In 2018, the film was selected.\",\n      \"source_span\": \"In 2018, the film was selected\"\n    ,\n    \"entities_resolved\": false,\n    \"logical_relation\": \"TEMPORAL\",\n    \"unresolved_reference\": true,\n    \"context_anchor\": \"the film\"\n  },\n    {\n      \"id\":  \"2\",\n      \"text\": \"The film was selected for preservation in the United States National Film Registry.\",\n      \"source_span\": \"the film was selected for preservation in the United States National Film Registry\"\n    ,\n    \"entities_resolved\": false,\n    \"logical_relation\": \"SINGLE\",\n    \"unresolved_reference\": true,\n    \"context_anchor\": \"the film\"\n  },\n    {\n      \"id\":  \"3\",\n      \"text\": \"The film was selected by the Library of Congress.\",\n      \"source_span\": \"by the Library of Congress\"\n    ,\n    \"entities_resolved\": false,\n    \"logical_relation\": \"SINGLE\",\n    \"unresolved_reference\": true,\n    \"context_anchor\": \"the film\"\n  },\n    {\n      \"id\":  \"4\",\n      \"text\": \"The film was selected as being \\\"culturally, historically, or aesthetically significant\\\".\",\n      \"source_span\": \"as being \\\"culturally, historically, or aesthetically significant\\\"\"\n    ,\n    \"entities_resolved\": false,\n    \"logical_relation\": \"SINGLE\",\n    \"unresolved_reference\": true,\n    \"context_anchor\": \"the film\"\n  }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 123,
+      "completion_tokens": 8961,
+      "total_tokens": 9084,
+      "cost": 0.005389269,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005389269,
+        "upstream_inference_prompt_cost": 1.2669e-05,
+        "upstream_inference_completions_cost": 0.0053766
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8581,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795682610-9Jbchb7hTPnX1Dl4bCXS",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 49.661,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

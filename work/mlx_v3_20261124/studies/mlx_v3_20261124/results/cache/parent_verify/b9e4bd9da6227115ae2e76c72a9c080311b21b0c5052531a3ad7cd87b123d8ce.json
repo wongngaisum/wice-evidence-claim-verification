@@ -1,0 +1,75 @@
+{
+  "cache_key_hash": "b9e4bd9da6227115ae2e76c72a9c080311b21b0c5052531a3ad7cd87b123d8ce",
+  "cache_key": {
+    "experiment_id": "J3_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J3_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00108"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        16,
+        41
+      ],
+      "rationale": "Evidence [16] establishes a 1930 big league debut and that he allowed three hits while defeating the Pirates; evidence [41] establishes he played for the Cardinals in 1930. However, the evidence does not establish that this was his professional debut rather than only his MLB debut, that he 'worked his way up' to the majors that year, or that the three-hitter was a complete game. Thus some but not all factual content in the parent claim is supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [16, 41],\n  \"rationale\": \"Evidence [16] establishes a 1930 big league debut and that he allowed three hits while defeating the Pirates; evidence [41] establishes he played for the Cardinals in 1930. However, the evidence does not establish that this was his professional debut rather than only his MLB debut, that he 'worked his way up' to the majors that year, or that the three-hitter was a complete game. Thus some but not all factual content in the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 616,
+      "completion_tokens": 3266,
+      "total_tokens": 3882,
+      "cost": 0.00238636,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00238636,
+        "upstream_inference_prompt_cost": 0.00010016,
+        "upstream_inference_completions_cost": 0.0022862
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3138,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795733927-fCi8shRZ3lgZXFRYi8gm",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 18.997,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    16,
+    41,
+    52,
+    51,
+    7
+  ]
+}

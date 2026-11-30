@@ -1,0 +1,155 @@
+{
+  "parent_id": "dev03613",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "prompt": "Decompose the original claim into a minimal set of independently verifiable statements that together preserve its entire meaning. Work from the claim alone. Never add facts. In each subclaim's text, keep the original relation explicit, including its arguments, direction, polarity, modality, attribution and scope. A relation tag alone is insufficient.\nFor a causal statement, retain the asserted link from cause to effect in one statement. Separate statements that its endpoints occurred do not cover the causal assertion. For temporal statements, keep the events and their ordering, duration, or date anchor together. Do not infer a date that the claim leaves unspecified. For conditionals, retain the antecedent and consequent together and preserve distinctions such as \"if\", \"only if\", and \"unless\". Do not assert either side as an unconditional fact. Preserve disjunctions and negation as written. Do not invent any causal, temporal or conditional link in a claim that lacks it.\nSplit independent facts where useful. If splitting would weaken or change a relation, keep the linked clause intact, even if the result is one unit. Give each unit a logical_relation tag and a verbatim, contiguous source_span from the parent. Recheck that the units jointly cover the original claim before returning JSON.\n\nCLAIM: In early 1956 he had an epiphany: while riding his bicycle, he heard Elvis Presley's \"Heartbreak Hotel\" playing from a nearby house, and the song piqued his interest in rock and roll.",
+  "response": {
+    "parsed": null,
+    "raw": null,
+    "finish_reason": "error",
+    "usage": {},
+    "provider": null,
+    "endpoint_id": null,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 185.927,
+    "validation_error": "empty message content (finish_reason=length, reasoning_tokens=32768)",
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "hierarchical_call_log": [
+      {
+        "phase": "initial",
+        "response": {
+          "parsed": null,
+          "raw": null,
+          "finish_reason": "error",
+          "usage": {},
+          "provider": null,
+          "endpoint_id": null,
+          "model": "deepseek/deepseek-v4.1-flash",
+          "latency_s": 52.088,
+          "validation_error": "empty message content (finish_reason=length, reasoning_tokens=16384)",
+          "request_max_tokens": 16384,
+          "reasoning_effort": null,
+          "request_body_keys": [
+            "max_tokens",
+            "messages",
+            "model",
+            "provider",
+            "response_format",
+            "temperature"
+          ]
+        }
+      },
+      {
+        "phase": "truncation_retry",
+        "response": {
+          "parsed": null,
+          "raw": null,
+          "finish_reason": "error",
+          "usage": {},
+          "provider": null,
+          "endpoint_id": null,
+          "model": "deepseek/deepseek-v4.1-flash",
+          "latency_s": 185.927,
+          "validation_error": "empty message content (finish_reason=length, reasoning_tokens=32768)",
+          "request_max_tokens": 32768,
+          "reasoning_effort": null,
+          "request_body_keys": [
+            "max_tokens",
+            "messages",
+            "model",
+            "provider",
+            "response_format",
+            "temperature"
+          ]
+        }
+      }
+    ],
+    "attempt_count": 2
+  },
+  "previous_attempts": [
+    {
+      "parsed": null,
+      "raw": null,
+      "finish_reason": "error",
+      "usage": {},
+      "provider": null,
+      "endpoint_id": null,
+      "model": "deepseek/deepseek-v4.1-flash",
+      "latency_s": 97.757,
+      "validation_error": "empty message content (finish_reason=length, reasoning_tokens=32768)",
+      "request_max_tokens": 32768,
+      "reasoning_effort": null,
+      "request_body_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "provider",
+        "response_format",
+        "temperature"
+      ],
+      "hierarchical_call_log": [
+        {
+          "phase": "initial",
+          "response": {
+            "parsed": null,
+            "raw": null,
+            "finish_reason": "error",
+            "usage": {},
+            "provider": null,
+            "endpoint_id": null,
+            "model": "deepseek/deepseek-v4.1-flash",
+            "latency_s": 95.444,
+            "validation_error": "empty message content (finish_reason=length, reasoning_tokens=16384)",
+            "request_max_tokens": 16384,
+            "reasoning_effort": null,
+            "request_body_keys": [
+              "max_tokens",
+              "messages",
+              "model",
+              "provider",
+              "response_format",
+              "temperature"
+            ]
+          }
+        },
+        {
+          "phase": "truncation_retry",
+          "response": {
+            "parsed": null,
+            "raw": null,
+            "finish_reason": "error",
+            "usage": {},
+            "provider": null,
+            "endpoint_id": null,
+            "model": "deepseek/deepseek-v4.1-flash",
+            "latency_s": 97.757,
+            "validation_error": "empty message content (finish_reason=length, reasoning_tokens=32768)",
+            "request_max_tokens": 32768,
+            "reasoning_effort": null,
+            "request_body_keys": [
+              "max_tokens",
+              "messages",
+              "model",
+              "provider",
+              "response_format",
+              "temperature"
+            ]
+          }
+        }
+      ],
+      "attempt_count": 2
+    }
+  ],
+  "errors": [
+    "'subclaims' is a required property"
+  ],
+  "success": false
+}

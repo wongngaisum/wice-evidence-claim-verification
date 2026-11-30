@@ -1,0 +1,176 @@
+{
+  "cache_key": {
+    "experiment_id": "L4_openrouter_dev349",
+    "condition": "L4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04211"
+  },
+  "cache_key_hash": "d9c5dfc170f5ca696b3305dd3dd33d372686715d594a3020cfc05381bd811056",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        133
+      ],
+      "rationale": "Evidence [133] states that Viber is popular in Iraq and Libya, but it lists Sri Lanka rather than Nepal. Therefore, the claim is only partially supported: Iraq and Libya are supported, while Nepal is not established by the shown evidence.",
+      "audit": [
+        {
+          "component": "Viber is popular in Iraq",
+          "status": "supported",
+          "evidence_ids": [
+            133
+          ]
+        },
+        {
+          "component": "Viber is popular in Libya",
+          "status": "supported",
+          "evidence_ids": [
+            133
+          ]
+        },
+        {
+          "component": "Viber is popular in Nepal",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[133],\"rationale\":\"Evidence [133] states that Viber is popular in Iraq and Libya, but it lists Sri Lanka rather than Nepal. Therefore, the claim is only partially supported: Iraq and Libya are supported, while Nepal is not established by the shown evidence.\",\"audit\":[{\"component\":\"Viber is popular in Iraq\",\"status\":\"supported\",\"evidence_ids\":[133]},{\"component\":\"Viber is popular in Libya\",\"status\":\"supported\",\"evidence_ids\":[133]},{\"component\":\"Viber is popular in Nepal\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 649,
+      "completion_tokens": 333,
+      "total_tokens": 982,
+      "cost": 0.000263046,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 232,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000263046,
+        "upstream_inference_prompt_cost": 6.3246e-05,
+        "upstream_inference_completions_cost": 0.0001998
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 202,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795581281-wJ5FlLAZ8fUf7qjJcFh9",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.241,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            133
+          ],
+          "rationale": "Evidence [133] states that Viber is popular in Iraq and Libya, but it lists Sri Lanka rather than Nepal. Therefore, the claim is only partially supported: Iraq and Libya are supported, while Nepal is not established by the shown evidence.",
+          "audit": [
+            {
+              "component": "Viber is popular in Iraq",
+              "status": "supported",
+              "evidence_ids": [
+                133
+              ]
+            },
+            {
+              "component": "Viber is popular in Libya",
+              "status": "supported",
+              "evidence_ids": [
+                133
+              ]
+            },
+            {
+              "component": "Viber is popular in Nepal",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[133],\"rationale\":\"Evidence [133] states that Viber is popular in Iraq and Libya, but it lists Sri Lanka rather than Nepal. Therefore, the claim is only partially supported: Iraq and Libya are supported, while Nepal is not established by the shown evidence.\",\"audit\":[{\"component\":\"Viber is popular in Iraq\",\"status\":\"supported\",\"evidence_ids\":[133]},{\"component\":\"Viber is popular in Libya\",\"status\":\"supported\",\"evidence_ids\":[133]},{\"component\":\"Viber is popular in Nepal\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 649,
+          "completion_tokens": 333,
+          "total_tokens": 982,
+          "cost": 0.000263046,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 232,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000263046,
+            "upstream_inference_prompt_cost": 6.3246e-05,
+            "upstream_inference_completions_cost": 0.0001998
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 202,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795581281-wJ5FlLAZ8fUf7qjJcFh9",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.241,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137
+  ]
+}

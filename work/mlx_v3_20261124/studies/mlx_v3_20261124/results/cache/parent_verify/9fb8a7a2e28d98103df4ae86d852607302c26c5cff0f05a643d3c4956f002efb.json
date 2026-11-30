@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01627"
+  },
+  "cache_key_hash": "9fb8a7a2e28d98103df4ae86d852607302c26c5cff0f05a643d3c4956f002efb",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        121,
+        106
+      ],
+      "rationale": "Evidence [121] supports that the Silent Generation was small due to low birthrates during the 1930s and early ’40s, and [106] calls them “children of crisis,” but the evidence does not establish that financial insecurity of the 1930s and the war in the early 1940s caused people to have fewer children."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [121, 106]  \n  , \"rationale\": \"Evidence [121] supports that the Silent Generation was small due to low birthrates during the 1930s and early ’40s, and [106] calls them “children of crisis,” but the evidence does not establish that financial insecurity of the 1930s and the war in the early 1940s caused people to have fewer children.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 377,
+      "completion_tokens": 778,
+      "total_tokens": 1155,
+      "cost": 0.0010467,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0010467,
+        "upstream_inference_prompt_cost": 0.0001131,
+        "upstream_inference_completions_cost": 0.0009336
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 677,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Together",
+    "endpoint_id": "gen-1795537381-NcwchtEZKAEvxZDhm4c7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.474,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    121,
+    124,
+    96,
+    106,
+    0
+  ]
+}

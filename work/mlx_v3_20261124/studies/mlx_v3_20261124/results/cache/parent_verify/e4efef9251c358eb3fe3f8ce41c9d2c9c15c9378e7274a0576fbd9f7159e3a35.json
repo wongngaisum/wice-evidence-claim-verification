@@ -1,0 +1,74 @@
+{
+  "cache_key_hash": "e4efef9251c358eb3fe3f8ce41c9d2c9c15c9378e7274a0576fbd9f7159e3a35",
+  "cache_key": {
+    "experiment_id": "J5_openrouter_dev349",
+    "condition": "J5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01563"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        39,
+        11,
+        6
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence supports that Angelou authored \"We Had Him\" and that it is about/dedicated to Michael Jackson, and the reading is dated to 2009. However, the provided evidence does not establish that Angelou wrote the poem in 2009; it only dates the reading to 2009. Therefore some but not all factual components of the parent claim are supported."
+    },
+    "raw": "{\"evidence_ids\": [39, 11, 6], \"label\": \"partially_supported\", \"rationale\": \"The evidence supports that Angelou authored \\\"We Had Him\\\" and that it is about/dedicated to Michael Jackson, and the reading is dated to 2009. However, the provided evidence does not establish that Angelou wrote the poem in 2009; it only dates the reading to 2009. Therefore some but not all factual components of the parent claim are supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 473,
+      "completion_tokens": 2457,
+      "total_tokens": 2930,
+      "cost": 0.001413018,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001413018,
+        "upstream_inference_prompt_cost": 1.9899e-05,
+        "upstream_inference_completions_cost": 0.001393119
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2351,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795706578-jCU3ePIUOYVgWFcxIerJ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.833,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    6,
+    11,
+    39
+  ]
+}

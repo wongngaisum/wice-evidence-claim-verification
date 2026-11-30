@@ -1,0 +1,76 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04471"
+  },
+  "cache_key_hash": "898df9a383c4a21f5a151abe75d73204b01d7d1ecce56162e2967a55135e17a2",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        17,
+        7,
+        8,
+        22
+      ],
+      "rationale": "Evidence indicates Parliament moved/first sat in Wellington, but none establish the 1865 date or that central location was the reason for choosing Wellington."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [17, 7, 8, 22],\n  \"rationale\": \"Evidence indicates Parliament moved/first sat in Wellington, but none establish the 1865 date or that central location was the reason for choosing Wellington.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 292,
+      "completion_tokens": 1104,
+      "total_tokens": 1396,
+      "cost": 0.000692476,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000692476,
+        "upstream_inference_prompt_cost": 3.0076e-05,
+        "upstream_inference_completions_cost": 0.0006624
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1037,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795535858-isKaZxqegMpiJcKeVQOD",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.535,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    83,
+    17,
+    7,
+    8,
+    22
+  ]
+}

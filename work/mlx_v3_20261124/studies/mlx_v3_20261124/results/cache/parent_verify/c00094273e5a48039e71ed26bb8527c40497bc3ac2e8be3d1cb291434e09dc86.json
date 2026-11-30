@@ -1,0 +1,163 @@
+{
+  "cache_key": {
+    "experiment_id": "J1_openrouter_dev349",
+    "condition": "J1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01153"
+  },
+  "cache_key_hash": "c00094273e5a48039e71ed26bb8527c40497bc3ac2e8be3d1cb291434e09dc86",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The child decomposition covers all factual components of the parent claim: the debut film identity, the 2011 release, the six Genie nominations at the 32nd Genie Awards, and the inclusion of Best Picture and Best Director. The child labels indicate that the debut-film identity and the six-nomination claim are only partially supported, the 2011 release is not supported, and the Best Picture/Best Director inclusion is supported. Therefore, some but not all factual content of the parent claim is established by the shown evidence. No integer evidence IDs were provided in the input, so none are cited.",
+      "audit": [
+        {
+          "component": "Her debut feature film was \"The Whistleblower\".",
+          "status": "partially_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The film was released in 2011.",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The film received nominations for six Genies at the 32nd Genie Awards.",
+          "status": "partially_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The nominations included Best Picture and Best Director.",
+          "status": "supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [], \"rationale\": \"The child decomposition covers all factual components of the parent claim: the debut film identity, the 2011 release, the six Genie nominations at the 32nd Genie Awards, and the inclusion of Best Picture and Best Director. The child labels indicate that the debut-film identity and the six-nomination claim are only partially supported, the 2011 release is not supported, and the Best Picture/Best Director inclusion is supported. Therefore, some but not all factual content of the parent claim is established by the shown evidence. No integer evidence IDs were provided in the input, so none are cited.\", \"audit\": [{\"component\": \"Her debut feature film was \\\"The Whistleblower\\\".\", \"status\": \"partially_supported\", \"evidence_ids\": []}, {\"component\": \"The film was released in 2011.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The film received nominations for six Genies at the 32nd Genie Awards.\", \"status\": \"partially_supported\", \"evidence_ids\": []}, {\"component\": \"The nominations included Best Picture and Best Director.\", \"status\": \"supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 608,
+      "completion_tokens": 1267,
+      "total_tokens": 1875,
+      "cost": 0.000812298,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000812298,
+        "upstream_inference_prompt_cost": 5.2098e-05,
+        "upstream_inference_completions_cost": 0.0007602
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 999,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795706828-s3jzUDVckX3VXeoch21A",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.211,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The child decomposition covers all factual components of the parent claim: the debut film identity, the 2011 release, the six Genie nominations at the 32nd Genie Awards, and the inclusion of Best Picture and Best Director. The child labels indicate that the debut-film identity and the six-nomination claim are only partially supported, the 2011 release is not supported, and the Best Picture/Best Director inclusion is supported. Therefore, some but not all factual content of the parent claim is established by the shown evidence. No integer evidence IDs were provided in the input, so none are cited.",
+          "audit": [
+            {
+              "component": "Her debut feature film was \"The Whistleblower\".",
+              "status": "partially_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "The film was released in 2011.",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "The film received nominations for six Genies at the 32nd Genie Awards.",
+              "status": "partially_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "The nominations included Best Picture and Best Director.",
+              "status": "supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [], \"rationale\": \"The child decomposition covers all factual components of the parent claim: the debut film identity, the 2011 release, the six Genie nominations at the 32nd Genie Awards, and the inclusion of Best Picture and Best Director. The child labels indicate that the debut-film identity and the six-nomination claim are only partially supported, the 2011 release is not supported, and the Best Picture/Best Director inclusion is supported. Therefore, some but not all factual content of the parent claim is established by the shown evidence. No integer evidence IDs were provided in the input, so none are cited.\", \"audit\": [{\"component\": \"Her debut feature film was \\\"The Whistleblower\\\".\", \"status\": \"partially_supported\", \"evidence_ids\": []}, {\"component\": \"The film was released in 2011.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The film received nominations for six Genies at the 32nd Genie Awards.\", \"status\": \"partially_supported\", \"evidence_ids\": []}, {\"component\": \"The nominations included Best Picture and Best Director.\", \"status\": \"supported\", \"evidence_ids\": []}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 608,
+          "completion_tokens": 1267,
+          "total_tokens": 1875,
+          "cost": 0.000812298,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 266,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000812298,
+            "upstream_inference_prompt_cost": 5.2098e-05,
+            "upstream_inference_completions_cost": 0.0007602
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 999,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795706828-s3jzUDVckX3VXeoch21A",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 10.211,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

@@ -1,0 +1,105 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03617"
+  },
+  "cache_key_hash": "6dc4ac78b3774ef4a90626ad83ec50db17410428a14dfeaef39b53b9484bcc32",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Sigmundur Davíð was ousted as leader of the party.",
+        "source_span": "Sigmundur Davíð was ousted as leader of the party",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "2",
+        "text": "Sigmundur Davíð was implicated in scandal and ethical quandaries in the Panama Papers release.",
+        "source_span": "he was implicated in scandal and ethical quandaries in the Panama Papers release",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "3",
+        "text": "The ousting occurred shortly after the implication.",
+        "source_span": "shortly after",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Sigmundur Davíð was ousted as leader of the party.",
+          "source_span": "Sigmundur Davíð was ousted as leader of the party",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "2",
+          "text": "Sigmundur Davíð was implicated in scandal and ethical quandaries in the Panama Papers release.",
+          "source_span": "he was implicated in scandal and ethical quandaries in the Panama Papers release",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "3",
+          "text": "The ousting occurred shortly after the implication.",
+          "source_span": "shortly after",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"Sigmundur Davíð was ousted as leader of the party.\",\n      \"source_span\": \"Sigmundur Davíð was ousted as leader of the party\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"Sigmundur Davíð was implicated in scandal and ethical quandaries in the Panama Papers release.\",\n      \"source_span\": \"he was implicated in scandal and ethical quandaries in the Panama Papers release\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"The ousting occurred shortly after the implication.\",\n      \"source_span\": \"shortly after\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"TEMPORAL\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 119,
+      "completion_tokens": 5489,
+      "total_tokens": 5608,
+      "cost": 0.0038661,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0038661,
+        "upstream_inference_prompt_cost": 2.38e-05,
+        "upstream_inference_completions_cost": 0.0038423
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5259,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795585929-IFwh4NEvqnyJN3VwsQIF",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 28.193,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

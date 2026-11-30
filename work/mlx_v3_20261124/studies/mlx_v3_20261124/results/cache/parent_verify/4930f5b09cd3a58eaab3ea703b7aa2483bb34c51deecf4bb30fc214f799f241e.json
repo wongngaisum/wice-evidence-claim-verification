@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03598"
+  },
+  "cache_key_hash": "4930f5b09cd3a58eaab3ea703b7aa2483bb34c51deecf4bb30fc214f799f241e",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        5,
+        16,
+        18
+      ],
+      "rationale": "Evidence [5] reports that the Library of Congress announced on Dec. 12, 2018 that Brokeback Mountain was among 25 movies tapped for preservation that year; [18] identifies Brokeback Mountain as being on the registry; and [16] states the Library selected movies for preservation because of their cultural, historic, and artistic importance. Together these establish the claim for the film (Brokeback Mountain)."
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [5, 16, 18], \"rationale\": \"Evidence [5] reports that the Library of Congress announced on Dec. 12, 2018 that Brokeback Mountain was among 25 movies tapped for preservation that year; [18] identifies Brokeback Mountain as being on the registry; and [16] states the Library selected movies for preservation because of their cultural, historic, and artistic importance. Together these establish the claim for the film (Brokeback Mountain).\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 954,
+      "completion_tokens": 3716,
+      "total_tokens": 4670,
+      "cost": 0.004595384,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004595384,
+        "upstream_inference_prompt_cost": 0.000136184,
+        "upstream_inference_completions_cost": 0.0044592
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3603,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795575545-HEmjeofZWRWVv3L0KXrV",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 13.766,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "evidence_ids_presented": [
+    16,
+    5,
+    8,
+    12,
+    18
+  ],
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            5,
+            16,
+            18
+          ],
+          "rationale": "Evidence [5] reports that the Library of Congress announced on Dec. 12, 2018 that Brokeback Mountain was among 25 movies tapped for preservation that year; [18] identifies Brokeback Mountain as being on the registry; and [16] states the Library selected movies for preservation because of their cultural, historic, and artistic importance. Together these establish the claim for the film (Brokeback Mountain)."
+        },
+        "raw": "{\"label\": \"supported\", \"evidence_ids\": [5, 16, 18], \"rationale\": \"Evidence [5] reports that the Library of Congress announced on Dec. 12, 2018 that Brokeback Mountain was among 25 movies tapped for preservation that year; [18] identifies Brokeback Mountain as being on the registry; and [16] states the Library selected movies for preservation because of their cultural, historic, and artistic importance. Together these establish the claim for the film (Brokeback Mountain).\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 954,
+          "completion_tokens": 3716,
+          "total_tokens": 4670,
+          "cost": 0.004595384,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 512,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.004595384,
+            "upstream_inference_prompt_cost": 0.000136184,
+            "upstream_inference_completions_cost": 0.0044592
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3603,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "BaseTen",
+        "endpoint_id": "gen-1795575545-HEmjeofZWRWVv3L0KXrV",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 13.766,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1
+}

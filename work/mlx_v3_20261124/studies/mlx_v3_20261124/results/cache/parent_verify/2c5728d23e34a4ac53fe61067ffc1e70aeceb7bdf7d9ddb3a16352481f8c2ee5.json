@@ -1,0 +1,143 @@
+{
+  "cache_key": {
+    "experiment_id": "B0_openrouter_dev349",
+    "condition": "B0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03198"
+  },
+  "cache_key_hash": "2c5728d23e34a4ac53fe61067ffc1e70aeceb7bdf7d9ddb3a16352481f8c2ee5",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [],
+      "label": "partially_supported",
+      "rationale": "No source was supplied for inspection. Based on prior knowledge, the claim mixes accurate details about William J. Seymour (student of Charles Parham, son of freed slaves, one-eyed) with an inaccurate location for his interim pastorate (Los Angeles, not Topeka), so the unseen source would likely establish only some factual components."
+    },
+    "raw": "{\n  \"evidence_ids\": [],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"No source was supplied for inspection. Based on prior knowledge, the claim mixes accurate details about William J. Seymour (student of Charles Parham, son of freed slaves, one-eyed) with an inaccurate location for his interim pastorate (Los Angeles, not Topeka), so the unseen source would likely establish only some factual components.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 236,
+      "completion_tokens": 5402,
+      "total_tokens": 5638,
+      "cost": 0.003533356,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003533356,
+        "upstream_inference_prompt_cost": 2.2056e-05,
+        "upstream_inference_completions_cost": 0.0035113
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5311,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795886101-nhKLXozH6L5KEtfPncMN",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 29.119,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 2
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 75.194,
+        "validation_error": "empty message content (finish_reason=length, reasoning_tokens=16384)",
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "truncation_retry",
+      "response": {
+        "parsed": {
+          "evidence_ids": [],
+          "label": "partially_supported",
+          "rationale": "No source was supplied for inspection. Based on prior knowledge, the claim mixes accurate details about William J. Seymour (student of Charles Parham, son of freed slaves, one-eyed) with an inaccurate location for his interim pastorate (Los Angeles, not Topeka), so the unseen source would likely establish only some factual components."
+        },
+        "raw": "{\n  \"evidence_ids\": [],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"No source was supplied for inspection. Based on prior knowledge, the claim mixes accurate details about William J. Seymour (student of Charles Parham, son of freed slaves, one-eyed) with an inaccurate location for his interim pastorate (Los Angeles, not Topeka), so the unseen source would likely establish only some factual components.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 236,
+          "completion_tokens": 5402,
+          "total_tokens": 5638,
+          "cost": 0.003533356,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.003533356,
+            "upstream_inference_prompt_cost": 2.2056e-05,
+            "upstream_inference_completions_cost": 0.0035113
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 5311,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795886101-nhKLXozH6L5KEtfPncMN",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 29.119,
+        "validation_error": null,
+        "request_max_tokens": 32768,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 2,
+  "evidence_ids_presented": []
+}

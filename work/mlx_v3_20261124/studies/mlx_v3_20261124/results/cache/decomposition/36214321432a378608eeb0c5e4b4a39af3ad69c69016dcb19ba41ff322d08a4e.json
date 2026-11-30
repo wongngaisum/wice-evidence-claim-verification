@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04100"
+  },
+  "cache_key_hash": "36214321432a378608eeb0c5e4b4a39af3ad69c69016dcb19ba41ff322d08a4e",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Ronnie O'Sullivan was the defending champion.",
+        "source_span": "Ronnie O'Sullivan was the defending champion",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "Ronnie O'Sullivan decided not to compete this year.",
+        "source_span": "he decided not to compete this year",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Ronnie O'Sullivan was the defending champion.",
+          "source_span": "Ronnie O'Sullivan was the defending champion",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "Ronnie O'Sullivan decided not to compete this year.",
+          "source_span": "he decided not to compete this year",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"Ronnie O'Sullivan was the defending champion.\",\n      \"source_span\": \"Ronnie O'Sullivan was the defending champion\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"Ronnie O'Sullivan decided not to compete this year.\",\n      \"source_span\": \"he decided not to compete this year\"\n    ,\n      \"entities_resolved\": true\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 106,
+      "completion_tokens": 3504,
+      "total_tokens": 3610,
+      "cost": 0.00225528,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00225528,
+        "upstream_inference_prompt_cost": 1.272e-05,
+        "upstream_inference_completions_cost": 0.00224256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3354,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795686335-tQiGwKDi0VhFJyWle2U0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 29.463,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

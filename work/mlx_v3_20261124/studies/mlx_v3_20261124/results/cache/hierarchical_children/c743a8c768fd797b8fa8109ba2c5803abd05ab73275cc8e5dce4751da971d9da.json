@@ -1,0 +1,187 @@
+{
+  "cache_key": {
+    "experiment_id": "H2_openrouter_dev349",
+    "condition": "H2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04159",
+    "child_id": "dev04159-0"
+  },
+  "cache_key_hash": "c743a8c768fd797b8fa8109ba2c5803abd05ab73275cc8e5dce4751da971d9da",
+  "prediction": "supported",
+  "success": true,
+  "attempts": [
+    {
+      "phase": "initial",
+      "request_max_tokens": 4096,
+      "reasoning_effort": null,
+      "finish_reason": "error",
+      "usage": {},
+      "provider": null,
+      "validation_error": "empty message content (finish_reason=length, reasoning_tokens=4096)",
+      "raw_response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 25.948,
+        "validation_error": "empty message content (finish_reason=length, reasoning_tokens=4096)",
+        "request_max_tokens": 4096,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "truncation_retry",
+      "request_max_tokens": 8192,
+      "reasoning_effort": null,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 333,
+        "completion_tokens": 407,
+        "total_tokens": 740,
+        "cost": 0.000735375,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000735375,
+          "upstream_inference_prompt_cost": 0.000124875,
+          "upstream_inference_completions_cost": 0.0006105
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 351,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Together",
+      "validation_error": null,
+      "raw_response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            18,
+            17,
+            14,
+            38
+          ],
+          "rationale": "Evidence identifies Clive as grandson of Wentworth D'Arcy Uhr and documents him as Sir Clive Wentworth Uhr, radiologist."
+        },
+        "raw": "{ \"label\": \"supported\", \"evidence_ids\": [18, 17, 14, 38], \"rationale\": \"Evidence identifies Clive as grandson of Wentworth D'Arcy Uhr and documents him as Sir Clive Wentworth Uhr, radiologist.\" }",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 333,
+          "completion_tokens": 407,
+          "total_tokens": 740,
+          "cost": 0.000735375,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000735375,
+            "upstream_inference_prompt_cost": 0.000124875,
+            "upstream_inference_completions_cost": 0.0006105
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 351,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Together",
+        "endpoint_id": "gen-1795529265-uJW9HDg3DkQKRX3bgNDa",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 1.928,
+        "validation_error": null,
+        "request_max_tokens": 8192,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "failure_reasons": [],
+  "attempt_count": 2,
+  "final_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        18,
+        17,
+        14,
+        38
+      ],
+      "rationale": "Evidence identifies Clive as grandson of Wentworth D'Arcy Uhr and documents him as Sir Clive Wentworth Uhr, radiologist."
+    },
+    "raw": "{ \"label\": \"supported\", \"evidence_ids\": [18, 17, 14, 38], \"rationale\": \"Evidence identifies Clive as grandson of Wentworth D'Arcy Uhr and documents him as Sir Clive Wentworth Uhr, radiologist.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 333,
+      "completion_tokens": 407,
+      "total_tokens": 740,
+      "cost": 0.000735375,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000735375,
+        "upstream_inference_prompt_cost": 0.000124875,
+        "upstream_inference_completions_cost": 0.0006105
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 351,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Together",
+    "endpoint_id": "gen-1795529265-uJW9HDg3DkQKRX3bgNDa",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 1.928,
+    "validation_error": null,
+    "request_max_tokens": 8192,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "validation_status": {
+      "json_ok": true,
+      "schema_ok": true,
+      "semantic_ok": true,
+      "errors": []
+    }
+  }
+}

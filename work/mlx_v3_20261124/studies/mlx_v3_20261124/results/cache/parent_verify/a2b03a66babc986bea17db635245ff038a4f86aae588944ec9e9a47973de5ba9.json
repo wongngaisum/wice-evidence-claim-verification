@@ -1,0 +1,75 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_dev349",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02210"
+  },
+  "cache_key_hash": "a2b03a66babc986bea17db635245ff038a4f86aae588944ec9e9a47973de5ba9",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        487,
+        486,
+        147
+      ],
+      "rationale": "[487] establishes she played a 15-year-old daughter with Ray Winstone as her father in a sitcom, and [486]/[147] connect her to “Get Back.” However, the evidence does not establish that the father was a bankrupt middle-aged man or the 1992–93 dates."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [487, 486, 147] , \"rationale\": \"[487] establishes she played a 15-year-old daughter with Ray Winstone as her father in a sitcom, and [486]/[147] connect her to “Get Back.” However, the evidence does not establish that the father was a bankrupt middle-aged man or the 1992–93 dates.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 406,
+      "completion_tokens": 1351,
+      "total_tokens": 1757,
+      "cost": 0.0006972,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006972,
+        "upstream_inference_prompt_cost": 4.872e-05,
+        "upstream_inference_completions_cost": 0.00064848
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1256,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795529235-myklPTr6V8AKYcDdyg9b",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.195,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    487,
+    142,
+    486,
+    260,
+    147
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00764"
+  },
+  "cache_key_hash": "da650af6eb30463f4fadc5a0cd1b23c73e42f4fddb77330c7862dec54f466597",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "She still bowls for the Whitchurch Bowling Club in North Cardiff",
+        "entities_resolved": false,
+        "id": "subclaim_1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "She still bowls for the Whitchurch Bowling Club in North Cardiff",
+        "text": "She still bowls for the Whitchurch Bowling Club in North Cardiff."
+      },
+      {
+        "context_anchor": "in 1988 became the clubs first member to be capped by Wales",
+        "entities_resolved": false,
+        "id": "subclaim_2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "in 1988 became the clubs first member to be capped by Wales",
+        "text": "In 1988, she became the clubs first member to be capped by Wales."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "She still bowls for the Whitchurch Bowling Club in North Cardiff",
+          "entities_resolved": false,
+          "id": "subclaim_1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "She still bowls for the Whitchurch Bowling Club in North Cardiff",
+          "text": "She still bowls for the Whitchurch Bowling Club in North Cardiff."
+        },
+        {
+          "context_anchor": "in 1988 became the clubs first member to be capped by Wales",
+          "entities_resolved": false,
+          "id": "subclaim_2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "in 1988 became the clubs first member to be capped by Wales",
+          "text": "In 1988, she became the clubs first member to be capped by Wales."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"She still bowls for the Whitchurch Bowling Club in North Cardiff\",\n      \"entities_resolved\": false,\n      \"id\":  \"subclaim_1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"She still bowls for the Whitchurch Bowling Club in North Cardiff\",\n      \"text\": \"She still bowls for the Whitchurch Bowling Club in North Cardiff.\"\n    },\n    {\n      \"context_anchor\": \"in 1988 became the clubs first member to be capped by Wales\",\n      \"entities_resolved\": false,\n      \"id\": \"subclaim_2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"in 1988 became the clubs first member to be capped by Wales\",\n      \"text\": \"In 1988, she became the clubs first member to be capped by Wales.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 117,
+      "completion_tokens": 7228,
+      "total_tokens": 7345,
+      "cost": 0.004104243,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004104243,
+        "upstream_inference_prompt_cost": 5.967e-06,
+        "upstream_inference_completions_cost": 0.004098276
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7012,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795668387-8UTKUr8GgvokphErq7Q8",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 29.409,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

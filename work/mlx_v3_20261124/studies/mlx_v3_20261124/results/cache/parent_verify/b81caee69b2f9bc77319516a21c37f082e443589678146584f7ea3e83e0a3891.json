@@ -1,0 +1,190 @@
+{
+  "cache_key": {
+    "experiment_id": "J2_openrouter_dev349",
+    "condition": "J2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01696"
+  },
+  "cache_key_hash": "b81caee69b2f9bc77319516a21c37f082e443589678146584f7ea3e83e0a3891",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        34,
+        15
+      ],
+      "rationale": "The child decomposition preserves the parent's factual components. Evidence 34 establishes the birth date 13 April 1944 and identifies Brian Pendleton as a guitarist; evidence 15 establishes he was a member of the 1960s Pretty Things. However, the parent's death date 16 May 2001 is not supported because evidence 34 gives 25 May 2001, British nationality is not established, and founder-member status is not established. Thus some but not all factual content is supported.",
+      "audit": [
+        {
+          "component": "birth date 13 April 1944",
+          "status": "supported",
+          "evidence_ids": [
+            34
+          ]
+        },
+        {
+          "component": "death date 16 May 2001",
+          "status": "not_supported",
+          "evidence_ids": [
+            34,
+            15
+          ]
+        },
+        {
+          "component": "British guitarist",
+          "status": "partially_supported",
+          "evidence_ids": [
+            34
+          ]
+        },
+        {
+          "component": "founder member of the 1960s pop group The Pretty Things",
+          "status": "partially_supported",
+          "evidence_ids": [
+            15
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [34, 15], \"rationale\": \"The child decomposition preserves the parent's factual components. Evidence 34 establishes the birth date 13 April 1944 and identifies Brian Pendleton as a guitarist; evidence 15 establishes he was a member of the 1960s Pretty Things. However, the parent's death date 16 May 2001 is not supported because evidence 34 gives 25 May 2001, British nationality is not established, and founder-member status is not established. Thus some but not all factual content is supported.\", \"audit\": [{\"component\": \"birth date 13 April 1944\", \"status\": \"supported\", \"evidence_ids\": [34]}, {\"component\": \"death date 16 May 2001\", \"status\": \"not_supported\", \"evidence_ids\": [34, 15]}, {\"component\": \"British guitarist\", \"status\": \"partially_supported\", \"evidence_ids\": [34]}, {\"component\": \"founder member of the 1960s pop group The Pretty Things\", \"status\": \"partially_supported\", \"evidence_ids\": [15]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 754,
+      "completion_tokens": 1437,
+      "total_tokens": 2191,
+      "cost": 0.001501088,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001501088,
+        "upstream_inference_prompt_cost": 0.000121568,
+        "upstream_inference_completions_cost": 0.00137952
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1186,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Nebius",
+    "endpoint_id": "gen-1795707233-Bo4NWg1UB3DtbE5yudty",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.591,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            34,
+            15
+          ],
+          "rationale": "The child decomposition preserves the parent's factual components. Evidence 34 establishes the birth date 13 April 1944 and identifies Brian Pendleton as a guitarist; evidence 15 establishes he was a member of the 1960s Pretty Things. However, the parent's death date 16 May 2001 is not supported because evidence 34 gives 25 May 2001, British nationality is not established, and founder-member status is not established. Thus some but not all factual content is supported.",
+          "audit": [
+            {
+              "component": "birth date 13 April 1944",
+              "status": "supported",
+              "evidence_ids": [
+                34
+              ]
+            },
+            {
+              "component": "death date 16 May 2001",
+              "status": "not_supported",
+              "evidence_ids": [
+                34,
+                15
+              ]
+            },
+            {
+              "component": "British guitarist",
+              "status": "partially_supported",
+              "evidence_ids": [
+                34
+              ]
+            },
+            {
+              "component": "founder member of the 1960s pop group The Pretty Things",
+              "status": "partially_supported",
+              "evidence_ids": [
+                15
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [34, 15], \"rationale\": \"The child decomposition preserves the parent's factual components. Evidence 34 establishes the birth date 13 April 1944 and identifies Brian Pendleton as a guitarist; evidence 15 establishes he was a member of the 1960s Pretty Things. However, the parent's death date 16 May 2001 is not supported because evidence 34 gives 25 May 2001, British nationality is not established, and founder-member status is not established. Thus some but not all factual content is supported.\", \"audit\": [{\"component\": \"birth date 13 April 1944\", \"status\": \"supported\", \"evidence_ids\": [34]}, {\"component\": \"death date 16 May 2001\", \"status\": \"not_supported\", \"evidence_ids\": [34, 15]}, {\"component\": \"British guitarist\", \"status\": \"partially_supported\", \"evidence_ids\": [34]}, {\"component\": \"founder member of the 1960s pop group The Pretty Things\", \"status\": \"partially_supported\", \"evidence_ids\": [15]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 754,
+          "completion_tokens": 1437,
+          "total_tokens": 2191,
+          "cost": 0.001501088,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001501088,
+            "upstream_inference_prompt_cost": 0.000121568,
+            "upstream_inference_completions_cost": 0.00137952
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1186,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Nebius",
+        "endpoint_id": "gen-1795707233-Bo4NWg1UB3DtbE5yudty",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.591,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    15,
+    34
+  ]
+}

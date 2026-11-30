@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_coverage_openrouter_dev349",
+    "condition": "J5_prompt_coverage",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03793"
+  },
+  "cache_key_hash": "f8351b21b32056bae04a82e954e318f8e6ced0942990f7b205dc88f4c8b318a0",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        17
+      ],
+      "rationale": "The parent claim has three factual components: (1) Washington's last tooth was given as a gift, (2) it was given as a keepsake, and (3) it was given to his dentist John Greenwood. The child assessments cover all three components, and each is not_supported. Evidence [17] only indicates Washington had one tooth left; it does not establish a gift or keepsake to John Greenwood. The evidence also does not establish John Greenwood as Washington's dentist. Therefore, the supplied evidence does not support the parent claim."
+    },
+    "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [17], \"rationale\": \"The parent claim has three factual components: (1) Washington's last tooth was given as a gift, (2) it was given as a keepsake, and (3) it was given to his dentist John Greenwood. The child assessments cover all three components, and each is not_supported. Evidence [17] only indicates Washington had one tooth left; it does not establish a gift or keepsake to John Greenwood. The evidence also does not establish John Greenwood as Washington's dentist. Therefore, the supplied evidence does not support the parent claim.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 655,
+      "completion_tokens": 609,
+      "total_tokens": 1264,
+      "cost": 0.000424548,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000424548,
+        "upstream_inference_prompt_cost": 5.9148e-05,
+        "upstream_inference_completions_cost": 0.0003654
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 476,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795738351-bpOk1sMim63uuLvYpRpq",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.399,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            17
+          ],
+          "rationale": "The parent claim has three factual components: (1) Washington's last tooth was given as a gift, (2) it was given as a keepsake, and (3) it was given to his dentist John Greenwood. The child assessments cover all three components, and each is not_supported. Evidence [17] only indicates Washington had one tooth left; it does not establish a gift or keepsake to John Greenwood. The evidence also does not establish John Greenwood as Washington's dentist. Therefore, the supplied evidence does not support the parent claim."
+        },
+        "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [17], \"rationale\": \"The parent claim has three factual components: (1) Washington's last tooth was given as a gift, (2) it was given as a keepsake, and (3) it was given to his dentist John Greenwood. The child assessments cover all three components, and each is not_supported. Evidence [17] only indicates Washington had one tooth left; it does not establish a gift or keepsake to John Greenwood. The evidence also does not establish John Greenwood as Washington's dentist. Therefore, the supplied evidence does not support the parent claim.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 655,
+          "completion_tokens": 609,
+          "total_tokens": 1264,
+          "cost": 0.000424548,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 266,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000424548,
+            "upstream_inference_prompt_cost": 5.9148e-05,
+            "upstream_inference_completions_cost": 0.0003654
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 476,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795738351-bpOk1sMim63uuLvYpRpq",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.399,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    17
+  ]
+}

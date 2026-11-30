@@ -1,0 +1,102 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03920"
+  },
+  "cache_key_hash": "1d70ab017d25891cd966db1485e26dc5c0e47246540a6ebc86e9a1192a1bdcc9",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        171,
+        69,
+        172,
+        173,
+        71
+      ],
+      "rationale": "The evidence establishes that Glossopteris was found and was known from Australia, New Zealand, Africa, and India (171, 69), and that the discovery helped show the Permian climate was mild enough to support trees (172). However, the claim that it supported Antarctica being united with other landmasses is not established: the evidence only says this raised a question (173) or was a hint of a past supercontinent (71), not that it was supported.",
+      "audit": [
+        {
+          "component": "Glossopteris occurred in Australia, New Zealand, Africa, and India",
+          "status": "supported",
+          "evidence_ids": [
+            171,
+            69
+          ]
+        },
+        {
+          "component": "The discovery supported that Antarctica's climate was once warm enough to support trees",
+          "status": "supported",
+          "evidence_ids": [
+            172
+          ]
+        },
+        {
+          "component": "The discovery supported that Antarctica was united to the other landmasses",
+          "status": "not_supported",
+          "evidence_ids": [
+            173,
+            71
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[171,69,172,173,71],\"rationale\":\"The evidence establishes that Glossopteris was found and was known from Australia, New Zealand, Africa, and India (171, 69), and that the discovery helped show the Permian climate was mild enough to support trees (172). However, the claim that it supported Antarctica being united with other landmasses is not established: the evidence only says this raised a question (173) or was a hint of a past supercontinent (71), not that it was supported.\",\"audit\":[{\"component\":\"Glossopteris occurred in Australia, New Zealand, Africa, and India\",\"status\":\"supported\",\"evidence_ids\":[171,69]},{\"component\":\"The discovery supported that Antarctica's climate was once warm enough to support trees\",\"status\":\"supported\",\"evidence_ids\":[172]},{\"component\":\"The discovery supported that Antarctica was united to the other landmasses\",\"status\":\"not_supported\",\"evidence_ids\":[173,71]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 622,
+      "completion_tokens": 1332,
+      "total_tokens": 1954,
+      "cost": 0.001785,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001785,
+        "upstream_inference_prompt_cost": 0.0001866,
+        "upstream_inference_completions_cost": 0.0015984
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1117,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795526736-cubvtClktg4z6pCFZEJt",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.136,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    171,
+    69,
+    173,
+    71,
+    172
+  ]
+}

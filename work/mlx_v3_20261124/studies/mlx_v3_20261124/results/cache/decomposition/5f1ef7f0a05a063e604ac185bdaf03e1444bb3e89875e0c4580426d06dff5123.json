@@ -1,0 +1,91 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03712"
+  },
+  "cache_key_hash": "5f1ef7f0a05a063e604ac185bdaf03e1444bb3e89875e0c4580426d06dff5123",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "These clinics provide patients quality health care",
+        "text": "These clinics provide patients quality health care",
+        "source_span": "These clinics provide patients quality health care",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "These clinics allow UC Davis medical students to gain real world clinical experience during the early stages of their training",
+        "text": "These clinics allow UC Davis medical students to gain real world clinical experience during the early stages of their training",
+        "source_span": "allow UC Davis medical students to gain real world clinical experience during the early stages of their training",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "These clinics provide patients quality health care",
+          "text": "These clinics provide patients quality health care",
+          "source_span": "These clinics provide patients quality health care",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "These clinics allow UC Davis medical students to gain real world clinical experience during the early stages of their training",
+          "text": "These clinics allow UC Davis medical students to gain real world clinical experience during the early stages of their training",
+          "source_span": "allow UC Davis medical students to gain real world clinical experience during the early stages of their training",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"These clinics provide patients quality health care\",\n      \"text\": \"These clinics provide patients quality health care\",\n      \"source_span\": \"These clinics provide patients quality health care\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"These clinics allow UC Davis medical students to gain real world clinical experience during the early stages of their training\",\n      \"text\": \"These clinics allow UC Davis medical students to gain real world clinical experience during the early stages of their training\",\n      \"source_span\": \"allow UC Davis medical students to gain real world clinical experience during the early stages of their training\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 115,
+      "completion_tokens": 4126,
+      "total_tokens": 4241,
+      "cost": 0.00199428,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00199428,
+        "upstream_inference_prompt_cost": 1.38e-05,
+        "upstream_inference_completions_cost": 0.00198048
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3936,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795683489-1bDNWadPy2816bAYhpBV",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 23.52,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

@@ -1,0 +1,113 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02256"
+  },
+  "cache_key_hash": "2182e19503e3731f52bd567c66070b12caf6990ddf458527af7fbaab9e9926b7",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        206,
+        275,
+        190
+      ],
+      "rationale": "Evidence links Rachel Chavkin/The TEAM to award-winning Mission Drift [206][275], but does not establish she directed/created many works, international touring, Roosevelvis, or Architecting.",
+      "audit": [
+        {
+          "component": "She has directed/created many works for The TEAM",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Includes award-winning works",
+          "status": "partially_supported",
+          "evidence_ids": [
+            206
+          ]
+        },
+        {
+          "component": "Includes internationally touring plays",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Includes \"Roosevelvis\"",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Includes \"Mission Drift\" as TEAM-associated/award-winning work",
+          "status": "supported",
+          "evidence_ids": [
+            190,
+            206,
+            275
+          ]
+        },
+        {
+          "component": "Includes \"Architecting\"",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[206,275,190],\"rationale\":\"Evidence links Rachel Chavkin/The TEAM to award-winning Mission Drift [206][275], but does not establish she directed/created many works, international touring, Roosevelvis, or Architecting.\",\"audit\":[{\"component\":\"She has directed/created many works for The TEAM\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"Includes award-winning works\",\"status\":\"partially_supported\",\"evidence_ids\":[206]},{\"component\":\"Includes internationally touring plays\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"Includes \\\"Roosevelvis\\\"\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"Includes \\\"Mission Drift\\\" as TEAM-associated/award-winning work\",\"status\":\"supported\",\"evidence_ids\":[190,206,275]},{\"component\":\"Includes \\\"Architecting\\\"\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 353,
+      "completion_tokens": 4168,
+      "total_tokens": 4521,
+      "cost": 0.002537159,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002537159,
+        "upstream_inference_prompt_cost": 3.6359e-05,
+        "upstream_inference_completions_cost": 0.0025008
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3962,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795533371-5Od2csGmoChym9fz5cTO",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 23.99,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    206,
+    221,
+    275,
+    190,
+    274
+  ]
+}

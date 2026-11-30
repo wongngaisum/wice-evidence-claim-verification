@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train42097"
+  },
+  "cache_key_hash": "67d30c358aaf0e83be937707f4c98a82330c7b970e7a09cec505ef40368cdb5e",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The earliest mention of the name Yaquq is in the text \"Signs of the Tomb Inscription\".",
+        "source_span": "The earliest mention of the name Yaquq is in the text \"Signs of the Tomb Inscription\"",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false
+      },
+      {
+        "id": "2",
+        "text": "The text \"Signs of the Tomb Inscription\" is by Rabbi Jacob.",
+        "source_span": "the text \"Signs of the Tomb Inscription\" by Rabbi Jacob",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false
+      },
+      {
+        "id": "3",
+        "text": "Rabbi Jacob was emissary of the Yeshiva of Rabbi Jehiel of Paris (before 1257 CE).",
+        "source_span": "Rabbi Jacob, emissary of the Yeshiva of Rabbi Jehiel of Paris (before 1257 CE)",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The earliest mention of the name Yaquq is in the text \"Signs of the Tomb Inscription\".",
+          "source_span": "The earliest mention of the name Yaquq is in the text \"Signs of the Tomb Inscription\"",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false
+        },
+        {
+          "id": "2",
+          "text": "The text \"Signs of the Tomb Inscription\" is by Rabbi Jacob.",
+          "source_span": "the text \"Signs of the Tomb Inscription\" by Rabbi Jacob",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false
+        },
+        {
+          "id": "3",
+          "text": "Rabbi Jacob was emissary of the Yeshiva of Rabbi Jehiel of Paris (before 1257 CE).",
+          "source_span": "Rabbi Jacob, emissary of the Yeshiva of Rabbi Jehiel of Paris (before 1257 CE)",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"The earliest mention of the name Yaquq is in the text \\\"Signs of the Tomb Inscription\\\".\",\n      \"source_span\": \"The earliest mention of the name Yaquq is in the text \\\"Signs of the Tomb Inscription\\\"\"\n    ,\n    \"entities_resolved\": false\n    , \"logical_relation\": \"CONJUNCTION\",\n    \"unresolved_reference\": false\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"The text \\\"Signs of the Tomb Inscription\\\" is by Rabbi Jacob.\",\n      \"source_span\": \"the text \\\"Signs of the Tomb Inscription\\\" by Rabbi Jacob\"\n    ,\n    \"entities_resolved\": false,\n    \"logical_relation\": \"CONJUNCTION\",\n    \"unresolved_reference\": false\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"Rabbi Jacob was emissary of the Yeshiva of Rabbi Jehiel of Paris (before 1257 CE).\",\n      \"source_span\": \"Rabbi Jacob, emissary of the Yeshiva of Rabbi Jehiel of Paris (before 1257 CE)\"\n    ,\n    \"entities_resolved\": false,\n    \"logical_relation\": \"CONJUNCTION\",\n    \"unresolved_reference\": false\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 135,
+      "completion_tokens": 8531,
+      "total_tokens": 8666,
+      "cost": 0.005132505,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005132505,
+        "upstream_inference_prompt_cost": 1.3905e-05,
+        "upstream_inference_completions_cost": 0.0051186
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8208,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795859556-ANGr0wFruHAkfo60RiAE",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 36.298,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

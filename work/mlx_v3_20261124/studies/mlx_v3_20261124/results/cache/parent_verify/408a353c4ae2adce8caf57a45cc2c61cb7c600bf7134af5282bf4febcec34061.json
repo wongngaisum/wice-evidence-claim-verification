@@ -1,0 +1,76 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_dev349",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04273"
+  },
+  "cache_key_hash": "408a353c4ae2adce8caf57a45cc2c61cb7c600bf7134af5282bf4febcec34061",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        8,
+        6,
+        25,
+        7
+      ],
+      "rationale": "[8] and [6] establish a handover on July 27 to the Department of Defense, not the RAN. [25] says RAN commissioning occurs later. Thus the date/handover is partly supported, but the recipient in the claim is not."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [8, 6, 25, 7], \"rationale\": \"[8] and [6] establish a handover on July 27 to the Department of Defense, not the RAN. [25] says RAN commissioning occurs later. Thus the date/handover is partly supported, but the recipient in the claim is not.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 364,
+      "completion_tokens": 1204,
+      "total_tokens": 1568,
+      "cost": 0.000759892,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000759892,
+        "upstream_inference_prompt_cost": 3.7492e-05,
+        "upstream_inference_completions_cost": 0.0007224
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1115,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795531167-ZVLC4yOIFXrUsFqvb3Bw",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.391,
+    "validation_error": null,
+    "request_max_tokens": 8192,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    8,
+    6,
+    25,
+    7,
+    0
+  ]
+}

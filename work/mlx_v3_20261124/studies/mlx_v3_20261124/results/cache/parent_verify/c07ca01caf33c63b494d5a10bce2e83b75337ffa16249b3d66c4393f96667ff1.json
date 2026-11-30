@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_coverage_openrouter_dev349",
+    "condition": "J5_prompt_coverage",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02191"
+  },
+  "cache_key_hash": "c07ca01caf33c63b494d5a10bce2e83b75337ffa16249b3d66c4393f96667ff1",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        17,
+        32
+      ],
+      "label": "partially_supported",
+      "rationale": "All parent components are covered by the children: gen-0 covers the US/Canada late-2010 Blackdiamondskye tour; gen-1 covers touring with Mastodon and Deftones; gen-2 covers the amalgam of album titles; gen-3 covers the three album titles. No uncovered component. The child labels are justified: gen-0/1/2 are not_supported because the evidence only mentions the tour/bands but not the specific relations; gen-3 is partially_supported because evidence mentions Mastodon touring 'Crack the Skye' but not the other two titles or that they are the latest. Thus some but not all factual content of the parent is established. Evidence [17,32] is the cited evidence in the child rationales."
+    },
+    "raw": "{\n  \"evidence_ids\": [17, 32],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"All parent components are covered by the children: gen-0 covers the US/Canada late-2010 Blackdiamondskye tour; gen-1 covers touring with Mastodon and Deftones; gen-2 covers the amalgam of album titles; gen-3 covers the three album titles. No uncovered component. The child labels are justified: gen-0/1/2 are not_supported because the evidence only mentions the tour/bands but not the specific relations; gen-3 is partially_supported because evidence mentions Mastodon touring 'Crack the Skye' but not the other two titles or that they are the latest. Thus some but not all factual content of the parent is established. Evidence [17,32] is the cited evidence in the child rationales.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 624,
+      "completion_tokens": 5415,
+      "total_tokens": 6039,
+      "cost": 0.003615526,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003615526,
+        "upstream_inference_prompt_cost": 9.5776e-05,
+        "upstream_inference_completions_cost": 0.00351975
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5226,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795738236-b6BvTnb1huSAN4D5FToe",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 21.613,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            17,
+            32
+          ],
+          "label": "partially_supported",
+          "rationale": "All parent components are covered by the children: gen-0 covers the US/Canada late-2010 Blackdiamondskye tour; gen-1 covers touring with Mastodon and Deftones; gen-2 covers the amalgam of album titles; gen-3 covers the three album titles. No uncovered component. The child labels are justified: gen-0/1/2 are not_supported because the evidence only mentions the tour/bands but not the specific relations; gen-3 is partially_supported because evidence mentions Mastodon touring 'Crack the Skye' but not the other two titles or that they are the latest. Thus some but not all factual content of the parent is established. Evidence [17,32] is the cited evidence in the child rationales."
+        },
+        "raw": "{\n  \"evidence_ids\": [17, 32],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"All parent components are covered by the children: gen-0 covers the US/Canada late-2010 Blackdiamondskye tour; gen-1 covers touring with Mastodon and Deftones; gen-2 covers the amalgam of album titles; gen-3 covers the three album titles. No uncovered component. The child labels are justified: gen-0/1/2 are not_supported because the evidence only mentions the tour/bands but not the specific relations; gen-3 is partially_supported because evidence mentions Mastodon touring 'Crack the Skye' but not the other two titles or that they are the latest. Thus some but not all factual content of the parent is established. Evidence [17,32] is the cited evidence in the child rationales.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 624,
+          "completion_tokens": 5415,
+          "total_tokens": 6039,
+          "cost": 0.003615526,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.003615526,
+            "upstream_inference_prompt_cost": 9.5776e-05,
+            "upstream_inference_completions_cost": 0.00351975
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 5226,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795738236-b6BvTnb1huSAN4D5FToe",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 21.613,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    17,
+    32
+  ]
+}

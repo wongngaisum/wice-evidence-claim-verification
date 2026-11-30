@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00781"
+  },
+  "cache_key_hash": "ec214cdec91c861dba4b31b4fea114a2dc5eaae6105db5ee28c79e79bba004a3",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Fox was then chosen to be part of the 2018 Games \"Forbes\" 30 Under 30 list.",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Fox was then chosen to be part of the 2018 Games \"Forbes\" 30 Under 30 list",
+        "text": "Fox was then chosen to be part of the 2018 Games \"Forbes\" 30 Under 30 list."
+      },
+      {
+        "context_anchor": "Fox was chosen for his role in creating \"Undertale\".",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "for his role in creating \"Undertale\"",
+        "text": "Fox was chosen for his role in creating \"Undertale\"."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Fox was then chosen to be part of the 2018 Games \"Forbes\" 30 Under 30 list.",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Fox was then chosen to be part of the 2018 Games \"Forbes\" 30 Under 30 list",
+          "text": "Fox was then chosen to be part of the 2018 Games \"Forbes\" 30 Under 30 list."
+        },
+        {
+          "context_anchor": "Fox was chosen for his role in creating \"Undertale\".",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "for his role in creating \"Undertale\"",
+          "text": "Fox was chosen for his role in creating \"Undertale\"."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Fox was then chosen to be part of the 2018 Games \\\"Forbes\\\" 30 Under 30 list.\",\n      \"entities_resolved\": false,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"Fox was then chosen to be part of the 2018 Games \\\"Forbes\\\" 30 Under 30 list\",\n      \"text\": \"Fox was then chosen to be part of the 2018 Games \\\"Forbes\\\" 30 Under 30 list.\"\n    },\n    {\n      \"context_anchor\": \"Fox was chosen for his role in creating \\\"Undertale\\\".\",\n      \"entities_resolved\": false,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"for his role in creating \\\"Undertale\\\"\",\n      \"text\": \"Fox was chosen for his role in creating \\\"Undertale\\\".\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 121,
+      "completion_tokens": 6464,
+      "total_tokens": 6585,
+      "cost": 0.003671259,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003671259,
+        "upstream_inference_prompt_cost": 6.171e-06,
+        "upstream_inference_completions_cost": 0.003665088
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6231,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795668666-7r3ZOEvP6Qn2ncAnAXvj",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 29.589,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

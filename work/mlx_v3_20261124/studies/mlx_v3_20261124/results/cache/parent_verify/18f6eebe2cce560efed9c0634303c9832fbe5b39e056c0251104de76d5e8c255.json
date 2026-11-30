@@ -1,0 +1,77 @@
+{
+  "cache_key_hash": "18f6eebe2cce560efed9c0634303c9832fbe5b39e056c0251104de76d5e8c255",
+  "cache_key": {
+    "experiment_id": "J3_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J3_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01883"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        5,
+        24,
+        27,
+        30
+      ],
+      "rationale": "Evidence [5] and [24] establish that Kerrang!'s Maiden Heaven is a tribute/collection featuring bands covering tracks from Iron Maiden's career, and [27] confirms Kerrang!'s Maiden Heaven CD. However, the shown evidence does not identify the specific band as covering the song 'Iron Maiden', does not establish that the song 'Iron Maiden' is originally by the band Iron Maiden, and does not establish the 'same year' timing; [30] only introduces a track listing without providing it. Thus only the album/tribute context is supported, not the full claim."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [5, 24, 27, 30],\n  \"rationale\": \"Evidence [5] and [24] establish that Kerrang!'s Maiden Heaven is a tribute/collection featuring bands covering tracks from Iron Maiden's career, and [27] confirms Kerrang!'s Maiden Heaven CD. However, the shown evidence does not identify the specific band as covering the song 'Iron Maiden', does not establish that the song 'Iron Maiden' is originally by the band Iron Maiden, and does not establish the 'same year' timing; [30] only introduces a track listing without providing it. Thus only the album/tribute context is supported, not the full claim.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 706,
+      "completion_tokens": 4816,
+      "total_tokens": 5522,
+      "cost": 0.00348936,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00348936,
+        "upstream_inference_prompt_cost": 0.00011816,
+        "upstream_inference_completions_cost": 0.0033712
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4654,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795734052-a7k5xUd4lD8KEL0mhvJu",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 23.676,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    27,
+    28,
+    5,
+    24,
+    30
+  ]
+}

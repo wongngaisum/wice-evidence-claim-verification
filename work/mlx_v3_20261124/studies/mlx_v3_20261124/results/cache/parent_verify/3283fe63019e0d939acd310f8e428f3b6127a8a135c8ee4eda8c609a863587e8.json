@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "P1_openrouter_dev349",
+    "condition": "P1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01892"
+  },
+  "cache_key_hash": "3283fe63019e0d939acd310f8e428f3b6127a8a135c8ee4eda8c609a863587e8",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        73,
+        98,
+        122
+      ],
+      "rationale": "Evidence [73] establishes that Hindus are 41.3% of the relevant population, so the 41.3% figure is supported. Evidence [98] and [122] provide context that the Indian Christian population grew and that conversion to Christianity occurred. However, the evidence does not establish that this was a further decrease in 2016, nor that the decrease was mainly due to Christian missionaries converting Hindus to Christianity. Thus only part of the claim is supported.",
+      "audit": [
+        {
+          "component": "Hindu proportion is 41.3%",
+          "status": "supported",
+          "evidence_ids": [
+            73
+          ]
+        },
+        {
+          "component": "The 41.3% figure is for 2016 and represents a further decrease",
+          "status": "partially_supported",
+          "evidence_ids": [
+            73
+          ]
+        },
+        {
+          "component": "Christian conversion/growth occurred in the Indian context",
+          "status": "supported",
+          "evidence_ids": [
+            98,
+            122
+          ]
+        },
+        {
+          "component": "The decrease to 41.3% was mainly due to Christian missionaries converting Hindus to Christianity",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[73,98,122],\"rationale\":\"Evidence [73] establishes that Hindus are 41.3% of the relevant population, so the 41.3% figure is supported. Evidence [98] and [122] provide context that the Indian Christian population grew and that conversion to Christianity occurred. However, the evidence does not establish that this was a further decrease in 2016, nor that the decrease was mainly due to Christian missionaries converting Hindus to Christianity. Thus only part of the claim is supported.\",\"audit\":[{\"component\":\"Hindu proportion is 41.3%\",\"status\":\"supported\",\"evidence_ids\":[73]},{\"component\":\"The 41.3% figure is for 2016 and represents a further decrease\",\"status\":\"partially_supported\",\"evidence_ids\":[73]},{\"component\":\"Christian conversion/growth occurred in the Indian context\",\"status\":\"supported\",\"evidence_ids\":[98,122]},{\"component\":\"The decrease to 41.3% was mainly due to Christian missionaries converting Hindus to Christianity\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 587,
+      "completion_tokens": 3074,
+      "total_tokens": 3661,
+      "cost": 0.00379002,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00379002,
+        "upstream_inference_prompt_cost": 0.00010122,
+        "upstream_inference_completions_cost": 0.0036888
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2841,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Venice",
+    "endpoint_id": "gen-1795524980-p6xBFnHzhDievlLnkuOl",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 13.683,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    73,
+    122,
+    131,
+    98,
+    124
+  ]
+}

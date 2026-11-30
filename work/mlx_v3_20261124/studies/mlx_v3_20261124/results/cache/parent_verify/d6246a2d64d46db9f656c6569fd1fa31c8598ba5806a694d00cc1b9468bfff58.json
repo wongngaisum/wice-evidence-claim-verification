@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_qwen_openrouter_dev349",
+    "condition": "J5_judge_qwen",
+    "model": "qwen/qwen3.8-flash",
+    "parent_id": "dev02300"
+  },
+  "cache_key_hash": "d6246a2d64d46db9f656c6569fd1fa31c8598ba5806a694d00cc1b9468bfff58",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        115
+      ],
+      "rationale": "The decomposition preserves the claim's components: receipt of a J.D., Boston College Law School as the awarding school, and the year 1994. However, the shown evidence does not establish that she received a J.D. degree or that it was received in 1994. Evidence of Boston College Law School attendance or tuition is insufficient to establish that a J.D. was awarded from that school, so child subclaim 1 is better treated as not supporting the degree component. Therefore, the parent claim as a whole is not supported by the cited evidence."
+    },
+    "raw": "{\n  \"label\": \"not_supported\",\n  \"evidence_ids\": [115],\n  \"rationale\": \"The decomposition preserves the claim's components: receipt of a J.D., Boston College Law School as the awarding school, and the year 1994. However, the shown evidence does not establish that she received a J.D. degree or that it was received in 1994. Evidence of Boston College Law School attendance or tuition is insufficient to establish that a J.D. was awarded from that school, so child subclaim 1 is better treated as not supporting the degree component. Therefore, the parent claim as a whole is not supported by the cited evidence.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 476,
+      "completion_tokens": 1454,
+      "total_tokens": 1930,
+      "cost": 0.00075478,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00075478,
+        "upstream_inference_prompt_cost": 7.14e-05,
+        "upstream_inference_completions_cost": 0.00068338
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1303,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Alibaba",
+    "endpoint_id": "gen-1795737692-18Yju78bNZe5jkWW66nm",
+    "model": "qwen/qwen3.8-flash",
+    "latency_s": 35.872,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            115
+          ],
+          "rationale": "The decomposition preserves the claim's components: receipt of a J.D., Boston College Law School as the awarding school, and the year 1994. However, the shown evidence does not establish that she received a J.D. degree or that it was received in 1994. Evidence of Boston College Law School attendance or tuition is insufficient to establish that a J.D. was awarded from that school, so child subclaim 1 is better treated as not supporting the degree component. Therefore, the parent claim as a whole is not supported by the cited evidence."
+        },
+        "raw": "{\n  \"label\": \"not_supported\",\n  \"evidence_ids\": [115],\n  \"rationale\": \"The decomposition preserves the claim's components: receipt of a J.D., Boston College Law School as the awarding school, and the year 1994. However, the shown evidence does not establish that she received a J.D. degree or that it was received in 1994. Evidence of Boston College Law School attendance or tuition is insufficient to establish that a J.D. was awarded from that school, so child subclaim 1 is better treated as not supporting the degree component. Therefore, the parent claim as a whole is not supported by the cited evidence.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 476,
+          "completion_tokens": 1454,
+          "total_tokens": 1930,
+          "cost": 0.00075478,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00075478,
+            "upstream_inference_prompt_cost": 7.14e-05,
+            "upstream_inference_completions_cost": 0.00068338
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1303,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Alibaba",
+        "endpoint_id": "gen-1795737692-18Yju78bNZe5jkWW66nm",
+        "model": "qwen/qwen3.8-flash",
+        "latency_s": 35.872,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    115
+  ]
+}

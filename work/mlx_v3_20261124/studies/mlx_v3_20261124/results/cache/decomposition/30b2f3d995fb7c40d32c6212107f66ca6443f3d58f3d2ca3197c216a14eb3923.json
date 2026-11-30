@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03024"
+  },
+  "cache_key_hash": "30b2f3d995fb7c40d32c6212107f66ca6443f3d58f3d2ca3197c216a14eb3923",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "sc1",
+        "text": "A.F.C. Totton became a founding member of the Hampshire Football Association (Hampshire F.A.).",
+        "source_span": "They then became a founding members of the Hampshire F.A.",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "context_anchor": "A.F.C. Totton"
+      },
+      {
+        "id": "sc2",
+        "text": "The Hampshire Football Association (Hampshire F.A.) was inaugurated in 1887.",
+        "source_span": "when it was inaugurated the following year",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "context_anchor": "The club was formed in 1886"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "sc1",
+          "text": "A.F.C. Totton became a founding member of the Hampshire Football Association (Hampshire F.A.).",
+          "source_span": "They then became a founding members of the Hampshire F.A.",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "context_anchor": "A.F.C. Totton"
+        },
+        {
+          "id": "sc2",
+          "text": "The Hampshire Football Association (Hampshire F.A.) was inaugurated in 1887.",
+          "source_span": "when it was inaugurated the following year",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "context_anchor": "The club was formed in 1886"
+        }
+      ]
+    },
+    "raw": "{\n\"subclaims\": [\n{\n\"id\": \"sc1\",\n\"text\": \"A.F.C. Totton became a founding member of the Hampshire Football Association (Hampshire F.A.).\",\n\"source_span\": \"They then became a founding members of the Hampshire F.A.\",\n\"entities_resolved\": true,\n\"logical_relation\": \"SINGLE\",\n\"context_anchor\": \"A.F.C. Totton\"\n},\n{\n\"id\": \"sc2\",\n\"text\": \"The Hampshire Football Association (Hampshire F.A.) was inaugurated in 1887.\",\n\"source_span\": \"when it was inaugurated the following year\",\n\"entities_resolved\": true,\n\"logical_relation\": \"TEMPORAL\",\n\"context_anchor\": \"The club was formed in 1886\"\n}\n]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 372,
+      "completion_tokens": 9205,
+      "total_tokens": 9577,
+      "cost": 0.005557338,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 146,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005557338,
+        "upstream_inference_prompt_cost": 3.4338e-05,
+        "upstream_inference_completions_cost": 0.005523
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9032,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795538530-FI31TiTzodgC8kCxtz2T",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 82.593,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J4_openrouter_dev349",
+    "condition": "J4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03632"
+  },
+  "cache_key_hash": "1ff6e4dc6e81b1820fdc6af049804e1eb8fefd78de0d83f21050ecc2a9c70795",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [],
+      "label": "partially_supported",
+      "rationale": "The decomposition covers the appointment, the PECOS expansion, and the University of Texas location. The expansion subclaim is supported, but the 2009 appointment as deputy director and the University of Texas location are not supported. Therefore, some but not all factual components of the parent claim are established."
+    },
+    "raw": "{\n  \"evidence_ids\": [],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The decomposition covers the appointment, the PECOS expansion, and the University of Texas location. The expansion subclaim is supported, but the 2009 appointment as deputy director and the University of Texas location are not supported. Therefore, some but not all factual components of the parent claim are established.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 374,
+      "completion_tokens": 1685,
+      "total_tokens": 2059,
+      "cost": 0.001143526,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001143526,
+        "upstream_inference_prompt_cost": 4.8276e-05,
+        "upstream_inference_completions_cost": 0.00109525
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1600,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795706428-o8pv5EHSTqAvMHwOVmOB",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.085,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [],
+          "label": "partially_supported",
+          "rationale": "The decomposition covers the appointment, the PECOS expansion, and the University of Texas location. The expansion subclaim is supported, but the 2009 appointment as deputy director and the University of Texas location are not supported. Therefore, some but not all factual components of the parent claim are established."
+        },
+        "raw": "{\n  \"evidence_ids\": [],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The decomposition covers the appointment, the PECOS expansion, and the University of Texas location. The expansion subclaim is supported, but the 2009 appointment as deputy director and the University of Texas location are not supported. Therefore, some but not all factual components of the parent claim are established.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 374,
+          "completion_tokens": 1685,
+          "total_tokens": 2059,
+          "cost": 0.001143526,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001143526,
+            "upstream_inference_prompt_cost": 4.8276e-05,
+            "upstream_inference_completions_cost": 0.00109525
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1600,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795706428-o8pv5EHSTqAvMHwOVmOB",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 7.085,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

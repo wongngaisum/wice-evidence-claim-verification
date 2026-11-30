@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J1_openrouter_dev349",
+    "condition": "J1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01563"
+  },
+  "cache_key_hash": "f6b36e2822e736d70a9342507988a8b002920dc845a4f03b8b9164cec3f08733",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The decomposition preserves the parent claim's factual components: authorship/year, poem subject, and funeral reading. The subject component is supported, but the authorship/year and funeral-reading components are only partially supported. Therefore, some but not all factual content in the parent claim is established by the supplied evidence."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[],\"rationale\":\"The decomposition preserves the parent claim's factual components: authorship/year, poem subject, and funeral reading. The subject component is supported, but the authorship/year and funeral-reading components are only partially supported. Therefore, some but not all factual content in the parent claim is established by the supplied evidence.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 367,
+      "completion_tokens": 569,
+      "total_tokens": 936,
+      "cost": 0.00031716,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00031716,
+        "upstream_inference_prompt_cost": 4.404e-05,
+        "upstream_inference_completions_cost": 0.00027312
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 492,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795706844-0aMCUqThZnKUymUTjJfh",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.339,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The decomposition preserves the parent claim's factual components: authorship/year, poem subject, and funeral reading. The subject component is supported, but the authorship/year and funeral-reading components are only partially supported. Therefore, some but not all factual content in the parent claim is established by the supplied evidence."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[],\"rationale\":\"The decomposition preserves the parent claim's factual components: authorship/year, poem subject, and funeral reading. The subject component is supported, but the authorship/year and funeral-reading components are only partially supported. Therefore, some but not all factual content in the parent claim is established by the supplied evidence.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 367,
+          "completion_tokens": 569,
+          "total_tokens": 936,
+          "cost": 0.00031716,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00031716,
+            "upstream_inference_prompt_cost": 4.404e-05,
+            "upstream_inference_completions_cost": 0.00027312
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 492,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "River",
+        "endpoint_id": "gen-1795706844-0aMCUqThZnKUymUTjJfh",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.339,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

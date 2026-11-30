@@ -1,0 +1,96 @@
+{
+  "cache_key_hash": "c42387346d8e7f0b0bcb01c8027ceb3954bd358b8e0217611a59c7672aff468f",
+  "cache_key": {
+    "experiment_id": "J3_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J3_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01841"
+  },
+  "prediction": "supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        11,
+        14,
+        20,
+        7
+      ],
+      "rationale": "Evidence 11 directly states that galleries and museums across the country are joining to celebrate 250 years of 'making, debating and exhibiting art at the Royal Academy', which establishes both the UK-wide participation and the specific celebratory theme. Evidence 14 and 20 corroborate that arts institutions, museums, and galleries across the UK are joining to celebrate the RA and its artists, and evidence 7 confirms a celebratory programme across the UK. Together these support the claim that this occasion became an impetus for UK galleries and museums to celebrate the making, debating, and exhibiting of art at the Royal Academy.",
+      "audit": [
+        {
+          "component": "This became an impetus for galleries and museums across the UK",
+          "status": "supported",
+          "evidence_ids": [
+            11,
+            14,
+            20,
+            7
+          ]
+        },
+        {
+          "component": "celebrate 'the making, debating and exhibiting art at the Royal Academy'",
+          "status": "supported",
+          "evidence_ids": [
+            11
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [11, 14, 20, 7], \"rationale\": \"Evidence 11 directly states that galleries and museums across the country are joining to celebrate 250 years of 'making, debating and exhibiting art at the Royal Academy', which establishes both the UK-wide participation and the specific celebratory theme. Evidence 14 and 20 corroborate that arts institutions, museums, and galleries across the UK are joining to celebrate the RA and its artists, and evidence 7 confirms a celebratory programme across the UK. Together these support the claim that this occasion became an impetus for UK galleries and museums to celebrate the making, debating, and exhibiting of art at the Royal Academy.\", \"audit\": [{\"component\": \"This became an impetus for galleries and museums across the UK\", \"status\": \"supported\", \"evidence_ids\": [11, 14, 20, 7]}, {\"component\": \"celebrate 'the making, debating and exhibiting art at the Royal Academy'\", \"status\": \"supported\", \"evidence_ids\": [11]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 787,
+      "completion_tokens": 420,
+      "total_tokens": 1207,
+      "cost": 0.00059208,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00059208,
+        "upstream_inference_prompt_cost": 0.00018888,
+        "upstream_inference_completions_cost": 0.0004032
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 193,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Nebius",
+    "endpoint_id": "gen-1795734044-ySrD0Kmzr0rZrUqDA0te",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.909,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    11,
+    14,
+    20,
+    55,
+    7
+  ]
+}

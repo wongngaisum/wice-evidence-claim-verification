@@ -1,0 +1,79 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02618"
+  },
+  "cache_key_hash": "61a3f0376544d843ab1f5fed8b06a1f4f197e47e3fb60a6cdd648065e226398a",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The collapse has been seen in other alt-right groups.",
+        "source_span": "The collapse has been seen in other alt-right groups",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION",
+        "context_anchor": "The collapse"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The collapse has been seen in other alt-right groups.",
+          "source_span": "The collapse has been seen in other alt-right groups",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "context_anchor": "The collapse"
+        }
+      ]
+    },
+    "raw": "{\"subclaims\":[{\"id\": \"1\", \"text\": \"The collapse has been seen in other alt-right groups.\", \"source_span\": \"The collapse has been seen in other alt-right groups\" , \"entities_resolved\": false, \"logical_relation\": \"CONJUNCTION\", \"context_anchor\": \"The collapse\"}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 125,
+      "completion_tokens": 5577,
+      "total_tokens": 5702,
+      "cost": 0.0039289,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0039289,
+        "upstream_inference_prompt_cost": 2.5e-05,
+        "upstream_inference_completions_cost": 0.0039039
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5502,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795677784-icKZUy49dYtqjJa9vSPQ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 28.551,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

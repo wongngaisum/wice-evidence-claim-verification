@@ -1,0 +1,118 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04456"
+  },
+  "cache_key_hash": "f84d810ad1bf3375435a951d9e61fe19a98227575f662335b18daa38e2a0fd07",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "They include Erik Hersman.",
+        "source_span": "They include Erik Hersman",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "They include Juliana Rotich.",
+        "source_span": "They include Erik Hersman, Juliana Rotich",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "They include Ory Okolloh.",
+        "source_span": "They include Erik Hersman, Juliana Rotich, Ory Okolloh",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "4",
+        "text": "They include David Kobia.",
+        "source_span": "They include Erik Hersman, Juliana Rotich, Ory Okolloh, and David Kobia",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "They include Erik Hersman.",
+          "source_span": "They include Erik Hersman",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "They include Juliana Rotich.",
+          "source_span": "They include Erik Hersman, Juliana Rotich",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "They include Ory Okolloh.",
+          "source_span": "They include Erik Hersman, Juliana Rotich, Ory Okolloh",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "4",
+          "text": "They include David Kobia.",
+          "source_span": "They include Erik Hersman, Juliana Rotich, Ory Okolloh, and David Kobia",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"They include Erik Hersman.\",\n      \"source_span\": \"They include Erik Hersman\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"They include Juliana Rotich.\",\n      \"source_span\": \"They include Erik Hersman, Juliana Rotich\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"They include Ory Okolloh.\",\n      \"source_span\": \"They include Erik Hersman, Juliana Rotich, Ory Okolloh\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"4\",\n      \"text\": \"They include David Kobia.\",\n      \"source_span\": \"They include Erik Hersman, Juliana Rotich, Ory Okolloh, and David Kobia\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 110,
+      "completion_tokens": 7256,
+      "total_tokens": 7366,
+      "cost": 0.00465704,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00465704,
+        "upstream_inference_prompt_cost": 1.32e-05,
+        "upstream_inference_completions_cost": 0.00464384
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6959,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795590255-jOIjkeKfhzIFIVvKldP7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 81.419,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

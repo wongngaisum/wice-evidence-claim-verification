@@ -1,0 +1,35 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["label", "evidence_ids", "rationale"],
+  "properties": {
+    "label": {
+      "type": "string",
+      "enum": ["supported", "partially_supported", "not_supported"]
+    },
+    "evidence_ids": {
+      "type": "array",
+      "items": { "type": "integer" }
+    },
+    "rationale": { "type": "string" },
+    "audit": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["component", "status", "evidence_ids"],
+        "properties": {
+          "component": { "type": "string" },
+          "status": {
+            "type": "string",
+            "enum": ["supported", "partially_supported", "not_supported"]
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": { "type": "integer" }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "cache_key": {
+    "experiment_id": "L3_openrouter_dev349",
+    "condition": "L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03051"
+  },
+  "cache_key_hash": "53150ebb8ba675cc6d87fc4fae56f55c3d2fa1193dc39fc641b4c5225b29a1af",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        16,
+        23,
+        121
+      ],
+      "rationale": "The evidence supports that the list is titled 'The 100 greatest novels of all time' [16], is associated with Robert McCrum [23], and appears in connection with The Observer [121]. However, none of the provided evidence establishes that the 'Diary' was listed at number 35."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [16, 23, 121], \"rationale\": \"The evidence supports that the list is titled 'The 100 greatest novels of all time' [16], is associated with Robert McCrum [23], and appears in connection with The Observer [121]. However, none of the provided evidence establishes that the 'Diary' was listed at number 35.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 366,
+      "completion_tokens": 752,
+      "total_tokens": 1118,
+      "cost": 0.000488898,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000488898,
+        "upstream_inference_prompt_cost": 3.7698e-05,
+        "upstream_inference_completions_cost": 0.0004512
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 659,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795534489-ug5jmTykzTcNPBl2e3Vo",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.658,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    15,
+    16,
+    17,
+    0,
+    1,
+    22,
+    23,
+    24,
+    119,
+    120,
+    121,
+    21
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "cache_key": {
+    "experiment_id": "H2_openrouter_dev349",
+    "condition": "H2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00572",
+    "child_id": "dev00572-4"
+  },
+  "cache_key_hash": "3da693b41eaee4f19a5da19b83fe4d443a5c8d0878fbb4b81aefd427d14c7c44",
+  "prediction": "not_supported",
+  "success": true,
+  "attempts": [
+    {
+      "phase": "initial",
+      "request_max_tokens": 4096,
+      "reasoning_effort": null,
+      "finish_reason": "error",
+      "usage": {},
+      "provider": null,
+      "validation_error": "empty message content (finish_reason=length, reasoning_tokens=4544)",
+      "raw_response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 22.909,
+        "validation_error": "empty message content (finish_reason=length, reasoning_tokens=4544)",
+        "request_max_tokens": 4096,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "truncation_retry",
+      "request_max_tokens": 8192,
+      "reasoning_effort": null,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 413,
+        "completion_tokens": 699,
+        "total_tokens": 1112,
+        "cost": 0.000461064,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 138,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000461064,
+          "upstream_inference_prompt_cost": 4.1664e-05,
+          "upstream_inference_completions_cost": 0.0004194
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 650,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Fireworks",
+      "validation_error": null,
+      "raw_response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [],
+          "rationale": "Evidence says Massachusetts English drops r to form 'pissa'; it does not state 'pisser' is used in Northeastern New England English."
+        },
+        "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [], \"rationale\": \"Evidence says Massachusetts English drops r to form 'pissa'; it does not state 'pisser' is used in Northeastern New England English.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 413,
+          "completion_tokens": 699,
+          "total_tokens": 1112,
+          "cost": 0.000461064,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 138,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000461064,
+            "upstream_inference_prompt_cost": 4.1664e-05,
+            "upstream_inference_completions_cost": 0.0004194
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 650,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795522564-tNMDkfmdRbfFZUXlineC",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.672,
+        "validation_error": null,
+        "request_max_tokens": 8192,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "failure_reasons": [],
+  "attempt_count": 2,
+  "final_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [],
+      "rationale": "Evidence says Massachusetts English drops r to form 'pissa'; it does not state 'pisser' is used in Northeastern New England English."
+    },
+    "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [], \"rationale\": \"Evidence says Massachusetts English drops r to form 'pissa'; it does not state 'pisser' is used in Northeastern New England English.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 413,
+      "completion_tokens": 699,
+      "total_tokens": 1112,
+      "cost": 0.000461064,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 138,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000461064,
+        "upstream_inference_prompt_cost": 4.1664e-05,
+        "upstream_inference_completions_cost": 0.0004194
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 650,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795522564-tNMDkfmdRbfFZUXlineC",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.672,
+    "validation_error": null,
+    "request_max_tokens": 8192,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "validation_status": {
+      "json_ok": true,
+      "schema_ok": true,
+      "semantic_ok": true,
+      "errors": []
+    }
+  }
+}

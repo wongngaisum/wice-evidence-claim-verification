@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02041"
+  },
+  "cache_key_hash": "125200268a5052291cfa3b720f1ef10163b880791f7e253a9e17e309bd9adfe2",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Women's lacrosse",
+        "entities_resolved": true,
+        "id": "SC1",
+        "logical_relation": "TEMPORAL",
+        "source_span": "For the draw now only 3 players will be allowed into the midfield area until possession has been established.",
+        "text": "In women's lacrosse, for the draw, at the time referred to as \"now\" in the parent claim (unresolved; context suggests after summer 2017, but not explicit), only 3 players will be allowed into the midfield area."
+      },
+      {
+        "context_anchor": "Women's lacrosse",
+        "entities_resolved": true,
+        "id": "SC2",
+        "logical_relation": "CONDITIONAL",
+        "source_span": "For the draw now only 3 players will be allowed into the midfield area until possession has been established.",
+        "text": "In women's lacrosse, for the draw, the restriction that only 3 players will be allowed into the midfield area applies until possession has been established."
+      },
+      {
+        "context_anchor": "Women's lacrosse",
+        "entities_resolved": false,
+        "id": "SC3",
+        "logical_relation": "CONDITIONAL",
+        "source_span": "only 3 players",
+        "text": "The parent claim does not specify whether \"3 players\" means 3 total or 3 per team; verification should not assume either."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Women's lacrosse",
+          "entities_resolved": true,
+          "id": "SC1",
+          "logical_relation": "TEMPORAL",
+          "source_span": "For the draw now only 3 players will be allowed into the midfield area until possession has been established.",
+          "text": "In women's lacrosse, for the draw, at the time referred to as \"now\" in the parent claim (unresolved; context suggests after summer 2017, but not explicit), only 3 players will be allowed into the midfield area."
+        },
+        {
+          "context_anchor": "Women's lacrosse",
+          "entities_resolved": true,
+          "id": "SC2",
+          "logical_relation": "CONDITIONAL",
+          "source_span": "For the draw now only 3 players will be allowed into the midfield area until possession has been established.",
+          "text": "In women's lacrosse, for the draw, the restriction that only 3 players will be allowed into the midfield area applies until possession has been established."
+        },
+        {
+          "context_anchor": "Women's lacrosse",
+          "entities_resolved": false,
+          "id": "SC3",
+          "logical_relation": "CONDITIONAL",
+          "source_span": "only 3 players",
+          "text": "The parent claim does not specify whether \"3 players\" means 3 total or 3 per team; verification should not assume either."
+        }
+      ]
+    },
+    "raw": "{\t\"subclaims\":\t[\t{\t\"context_anchor\":\t\"Women's lacrosse\",\t\"entities_resolved\":\ttrue,\t\"id\":\t\"SC1\",\t\"logical_relation\":\t\"TEMPORAL\",\t\"source_span\":\t\"For the draw now only 3 players will be allowed into the midfield area until possession has been established.\",\t\"text\":\t\"In women's lacrosse, for the draw, at the time referred to as \\\"now\\\" in the parent claim (unresolved; context suggests after summer 2017, but not explicit), only 3 players will be allowed into the midfield area.\"\t},\t{\t\"context_anchor\":\t\"Women's lacrosse\",\t\"entities_resolved\":\ttrue,\t\"id\":\t\"SC2\",\t\"logical_relation\":\t\"CONDITIONAL\",\t\"source_span\":\t\"For the draw now only 3 players will be allowed into the midfield area until possession has been established.\",\t\"text\":\t\"In women's lacrosse, for the draw, the restriction that only 3 players will be allowed into the midfield area applies until possession has been established.\"\t},\t{\t\"context_anchor\":\t\"Women's lacrosse\",\t\"entities_resolved\":\tfalse,\t\"id\":\t\"SC3\",\t\"logical_relation\":\t\"CONDITIONAL\",\t\"source_span\":\t\"only 3 players\",\t\"text\":\t\"The parent claim does not specify whether \\\"3 players\\\" means 3 total or 3 per team; verification should not assume either.\"\t}]\t}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 320,
+      "completion_tokens": 6770,
+      "total_tokens": 7090,
+      "cost": 0.0044613,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0044613,
+        "upstream_inference_prompt_cost": 6.08e-05,
+        "upstream_inference_completions_cost": 0.0044005
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6414,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795535422-jjJ877pOZXxAe1foOK9d",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 28.715,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

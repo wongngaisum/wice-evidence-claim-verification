@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J7_openrouter_dev349",
+    "condition": "J7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01043"
+  },
+  "cache_key_hash": "a8a12691a798b3dc6de9cf9b078db36f9076c951273b8469bf4b870b7eca14f4",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        14
+      ],
+      "rationale": "Evidence 14 establishes that the members were gone by the time police arrived, supporting the claim that they left before police arrived. However, it does not establish that police were called, so only part of the parent claim is supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[14],\"rationale\":\"Evidence 14 establishes that the members were gone by the time police arrived, supporting the claim that they left before police arrived. However, it does not establish that police were called, so only part of the parent claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 369,
+      "completion_tokens": 478,
+      "total_tokens": 847,
+      "cost": 0.000387435,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000387435,
+        "upstream_inference_prompt_cost": 7.1955e-05,
+        "upstream_inference_completions_cost": 0.00031548
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 413,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795732898-bTIMtXaHooIPznOIb6QI",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.463,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            14
+          ],
+          "rationale": "Evidence 14 establishes that the members were gone by the time police arrived, supporting the claim that they left before police arrived. However, it does not establish that police were called, so only part of the parent claim is supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[14],\"rationale\":\"Evidence 14 establishes that the members were gone by the time police arrived, supporting the claim that they left before police arrived. However, it does not establish that police were called, so only part of the parent claim is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 369,
+          "completion_tokens": 478,
+          "total_tokens": 847,
+          "cost": 0.000387435,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000387435,
+            "upstream_inference_prompt_cost": 7.1955e-05,
+            "upstream_inference_completions_cost": 0.00031548
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 413,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795732898-bTIMtXaHooIPznOIb6QI",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.463,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    14
+  ]
+}

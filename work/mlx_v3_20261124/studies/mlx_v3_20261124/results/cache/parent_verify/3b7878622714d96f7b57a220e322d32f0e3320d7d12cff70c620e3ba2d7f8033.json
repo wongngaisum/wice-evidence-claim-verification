@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_mistral_openrouter_dev349",
+    "condition": "J5_child_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03649"
+  },
+  "cache_key_hash": "3b7878622714d96f7b57a220e322d32f0e3320d7d12cff70c620e3ba2d7f8033",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [],
+      "label": "partially_supported",
+      "rationale": "The parent claim combines the website being interactive/educational with telling the story of African-Americans and their past and present role in the horse industry. The child assessments indicate the past and present role components are supported, but the interactive/educational nature is only partially supported, and the broader 'tells story of African-Americans' component is not clearly established as a general story. Thus some but not all factual content is supported by the shown evidence."
+    },
+    "raw": "{\n  \"evidence_ids\": [],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The parent claim combines the website being interactive/educational with telling the story of African-Americans and their past and present role in the horse industry. The child assessments indicate the past and present role components are supported, but the interactive/educational nature is only partially supported, and the broader 'tells story of African-Americans' component is not clearly established as a general story. Thus some but not all factual content is supported by the shown evidence.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 506,
+      "completion_tokens": 2222,
+      "total_tokens": 2728,
+      "cost": 0.001281456,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001281456,
+        "upstream_inference_prompt_cost": 2.1582e-05,
+        "upstream_inference_completions_cost": 0.001259874
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2110,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795740100-Tp3LZp5jTN7lfqSzeb0m",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.454,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [],
+          "label": "partially_supported",
+          "rationale": "The parent claim combines the website being interactive/educational with telling the story of African-Americans and their past and present role in the horse industry. The child assessments indicate the past and present role components are supported, but the interactive/educational nature is only partially supported, and the broader 'tells story of African-Americans' component is not clearly established as a general story. Thus some but not all factual content is supported by the shown evidence."
+        },
+        "raw": "{\n  \"evidence_ids\": [],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The parent claim combines the website being interactive/educational with telling the story of African-Americans and their past and present role in the horse industry. The child assessments indicate the past and present role components are supported, but the interactive/educational nature is only partially supported, and the broader 'tells story of African-Americans' component is not clearly established as a general story. Thus some but not all factual content is supported by the shown evidence.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 506,
+          "completion_tokens": 2222,
+          "total_tokens": 2728,
+          "cost": 0.001281456,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001281456,
+            "upstream_inference_prompt_cost": 2.1582e-05,
+            "upstream_inference_completions_cost": 0.001259874
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2110,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795740100-Tp3LZp5jTN7lfqSzeb0m",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 10.454,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

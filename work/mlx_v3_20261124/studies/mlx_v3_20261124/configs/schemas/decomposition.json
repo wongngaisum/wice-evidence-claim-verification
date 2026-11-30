@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["subclaims"],
+  "properties": {
+    "subclaims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "text", "source_span", "entities_resolved", "logical_relation"],
+        "properties": {
+          "id": { "type": "string" },
+          "text": { "type": "string" },
+          "source_span": { "type": "string" },
+          "entities_resolved": { "type": "boolean" },
+          "logical_relation": {
+            "type": "string",
+            "enum": ["SINGLE", "CONJUNCTION", "DISJUNCTION", "CONDITIONAL", "TEMPORAL", "CAUSAL"]
+          },
+          "unresolved_reference": { "type": "boolean" },
+          "context_anchor": { "type": "string" }
+        }
+      }
+    }
+  }
+}

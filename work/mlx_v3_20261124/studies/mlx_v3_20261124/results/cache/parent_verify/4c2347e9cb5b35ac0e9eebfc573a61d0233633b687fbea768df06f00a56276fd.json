@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03792"
+  },
+  "cache_key_hash": "4c2347e9cb5b35ac0e9eebfc573a61d0233633b687fbea768df06f00a56276fd",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        12,
+        25
+      ],
+      "rationale": "Evidence [12] confirms Milken's grand jury indictment and [25] ties it to the charges, but no evidence directly establishes the case was highly publicized."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [12, 25], \"rationale\": \"Evidence [12] confirms Milken's grand jury indictment and [25] ties it to the charges, but no evidence directly establishes the case was highly publicized.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 722,
+      "completion_tokens": 1118,
+      "total_tokens": 1840,
+      "cost": 0.001407672,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001407672,
+        "upstream_inference_prompt_cost": 6.6072e-05,
+        "upstream_inference_completions_cost": 0.0013416
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1057,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Together",
+    "endpoint_id": "gen-1795538872-jZSHdSOt7q6Zn1w4Kq6k",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.999,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    12,
+    25,
+    20,
+    21,
+    73
+  ]
+}

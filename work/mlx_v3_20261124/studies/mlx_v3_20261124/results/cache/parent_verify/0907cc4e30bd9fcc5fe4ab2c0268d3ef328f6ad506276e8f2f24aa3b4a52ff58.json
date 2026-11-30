@@ -1,0 +1,170 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_vote_qwen_mistral_openrouter_dev349",
+    "condition": "J5_child_vote_qwen_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04076"
+  },
+  "cache_key_hash": "0907cc4e30bd9fcc5fe4ab2c0268d3ef328f6ad506276e8f2f24aa3b4a52ff58",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        135,
+        120
+      ],
+      "rationale": "Evidence [135] supports that she ranked second (though only as 'last year', not explicitly 2015), while [120] gives Kate Moss $9.2M rather than $9M. No evidence establishes the 2015 date or the exact $9M earnings. Thus the second-place component is supported, but the year and earnings components are not, making the parent claim partially supported.",
+      "audit": [
+        {
+          "component": "2015",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "2nd place",
+          "status": "supported",
+          "evidence_ids": [
+            135
+          ]
+        },
+        {
+          "component": "earnings of $9 million",
+          "status": "not_supported",
+          "evidence_ids": [
+            120
+          ]
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [135, 120],\n  \"rationale\": \"Evidence [135] supports that she ranked second (though only as 'last year', not explicitly 2015), while [120] gives Kate Moss $9.2M rather than $9M. No evidence establishes the 2015 date or the exact $9M earnings. Thus the second-place component is supported, but the year and earnings components are not, making the parent claim partially supported.\",\n  \"audit\": [\n    {\n      \"component\": \"2015\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"2nd place\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [135]\n    },\n    {\n      \"component\": \"earnings of $9 million\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": [120]\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 703,
+      "completion_tokens": 5988,
+      "total_tokens": 6691,
+      "cost": 0.007283604,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 384,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.007283604,
+        "upstream_inference_prompt_cost": 9.8004e-05,
+        "upstream_inference_completions_cost": 0.0071856
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5780,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795740473-3UMF3OKFuI76w8osDgYg",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 22.676,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            135,
+            120
+          ],
+          "rationale": "Evidence [135] supports that she ranked second (though only as 'last year', not explicitly 2015), while [120] gives Kate Moss $9.2M rather than $9M. No evidence establishes the 2015 date or the exact $9M earnings. Thus the second-place component is supported, but the year and earnings components are not, making the parent claim partially supported.",
+          "audit": [
+            {
+              "component": "2015",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "2nd place",
+              "status": "supported",
+              "evidence_ids": [
+                135
+              ]
+            },
+            {
+              "component": "earnings of $9 million",
+              "status": "not_supported",
+              "evidence_ids": [
+                120
+              ]
+            }
+          ]
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [135, 120],\n  \"rationale\": \"Evidence [135] supports that she ranked second (though only as 'last year', not explicitly 2015), while [120] gives Kate Moss $9.2M rather than $9M. No evidence establishes the 2015 date or the exact $9M earnings. Thus the second-place component is supported, but the year and earnings components are not, making the parent claim partially supported.\",\n  \"audit\": [\n    {\n      \"component\": \"2015\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"2nd place\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [135]\n    },\n    {\n      \"component\": \"earnings of $9 million\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": [120]\n    }\n  ]\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 703,
+          "completion_tokens": 5988,
+          "total_tokens": 6691,
+          "cost": 0.007283604,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 384,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.007283604,
+            "upstream_inference_prompt_cost": 9.8004e-05,
+            "upstream_inference_completions_cost": 0.0071856
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 5780,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Parasail",
+        "endpoint_id": "gen-1795740473-3UMF3OKFuI76w8osDgYg",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 22.676,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    120,
+    135
+  ]
+}

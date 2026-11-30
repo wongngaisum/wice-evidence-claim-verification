@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J8_union_child_citations_openrouter_dev349",
+    "condition": "J8_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03613"
+  },
+  "cache_key_hash": "5a9960086c5cf2a7b133c4967de932f023472f5348901ba0842d709e1f36a3ac",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        51
+      ],
+      "rationale": "Evidence [51] supports that he had a rock 'n roll epiphany while riding his bike and heard \"Heartbreak Hotel\" coming from somebody's house, which supports the bicycle, song, and interest-in-rock-and-roll components. However, it does not establish that this occurred in early 1956 or that the song was explicitly Elvis Presley's."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[51],\"rationale\":\"Evidence [51] supports that he had a rock 'n roll epiphany while riding his bike and heard \\\"Heartbreak Hotel\\\" coming from somebody's house, which supports the bicycle, song, and interest-in-rock-and-roll components. However, it does not establish that this occurred in early 1956 or that the song was explicitly Elvis Presley's.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 612,
+      "completion_tokens": 701,
+      "total_tokens": 1313,
+      "cost": 0.00040992,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00040992,
+        "upstream_inference_prompt_cost": 7.344e-05,
+        "upstream_inference_completions_cost": 0.00033648
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 609,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795733886-22u3ctyr9iyDX5Dt92mJ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.974,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            51
+          ],
+          "rationale": "Evidence [51] supports that he had a rock 'n roll epiphany while riding his bike and heard \"Heartbreak Hotel\" coming from somebody's house, which supports the bicycle, song, and interest-in-rock-and-roll components. However, it does not establish that this occurred in early 1956 or that the song was explicitly Elvis Presley's."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[51],\"rationale\":\"Evidence [51] supports that he had a rock 'n roll epiphany while riding his bike and heard \\\"Heartbreak Hotel\\\" coming from somebody's house, which supports the bicycle, song, and interest-in-rock-and-roll components. However, it does not establish that this occurred in early 1956 or that the song was explicitly Elvis Presley's.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 612,
+          "completion_tokens": 701,
+          "total_tokens": 1313,
+          "cost": 0.00040992,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00040992,
+            "upstream_inference_prompt_cost": 7.344e-05,
+            "upstream_inference_completions_cost": 0.00033648
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 609,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "River",
+        "endpoint_id": "gen-1795733886-22u3ctyr9iyDX5Dt92mJ",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 4.974,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    51
+  ]
+}

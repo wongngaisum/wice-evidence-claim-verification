@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01660"
+  },
+  "cache_key_hash": "5b690f19b0691fb80a36a8e68d5e265ec59089008aa188b6447fff08f21e44a4",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "In 2019 she became the first person with a disability to brief the United Nations Security Council on her experiences during the war in Syria.",
+        "source_span": "In 2019 she became the first person with a disability to brief the United Nations Security Council on her experiences during the war in Syria",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": true
+      },
+      {
+        "id": "2",
+        "text": "In 2019 she became the first person with a disability to brief the United Nations Security Council on policy regarding disabled persons.",
+        "source_span": "policy regarding disabled persons",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": true
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "In 2019 she became the first person with a disability to brief the United Nations Security Council on her experiences during the war in Syria.",
+          "source_span": "In 2019 she became the first person with a disability to brief the United Nations Security Council on her experiences during the war in Syria",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": true
+        },
+        {
+          "id": "2",
+          "text": "In 2019 she became the first person with a disability to brief the United Nations Security Council on policy regarding disabled persons.",
+          "source_span": "policy regarding disabled persons",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": true
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"In 2019 she became the first person with a disability to brief the United Nations Security Council on her experiences during the war in Syria.\",\n      \"source_span\": \"In 2019 she became the first person with a disability to brief the United Nations Security Council on her experiences during the war in Syria\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": true\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"In 2019 she became the first person with a disability to brief the United Nations Security Council on policy regarding disabled persons.\",\n      \"source_span\": \"policy regarding disabled persons\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": true\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 324,
+      "completion_tokens": 15077,
+      "total_tokens": 15401,
+      "cost": 0.0181896,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0181896,
+        "upstream_inference_prompt_cost": 9.72e-05,
+        "upstream_inference_completions_cost": 0.0180924
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 14873,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795695459-CFsYyVvBpvxTzBxGNneH",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 45.726,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

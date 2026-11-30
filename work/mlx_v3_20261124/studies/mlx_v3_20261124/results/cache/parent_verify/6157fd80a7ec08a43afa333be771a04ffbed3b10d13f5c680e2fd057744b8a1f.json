@@ -1,0 +1,73 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_dev349",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01935"
+  },
+  "cache_key_hash": "6157fd80a7ec08a43afa333be771a04ffbed3b10d13f5c680e2fd057744b8a1f",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        62
+      ],
+      "rationale": "Evidence [62] establishes that the show aired on Cellcom TV in Israel and on Yes, but it does not specifically establish the claim that it aired on the yes Drama channel."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [62], \"rationale\": \"Evidence [62] establishes that the show aired on Cellcom TV in Israel and on Yes, but it does not specifically establish the claim that it aired on the yes Drama channel.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 296,
+      "completion_tokens": 608,
+      "total_tokens": 904,
+      "cost": 0.00033952,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00033952,
+        "upstream_inference_prompt_cost": 3.552e-05,
+        "upstream_inference_completions_cost": 0.000304
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 576,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795528994-g453DFXRI20t1zeHrsXQ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.411,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    62,
+    137,
+    11,
+    42,
+    0
+  ]
+}

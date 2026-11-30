@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_qwen_openrouter_dev349",
+    "condition": "J5_child_qwen",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04091"
+  },
+  "cache_key_hash": "1c31a88dbd13bad19278af0d8d38987f696a25230e7a45504051c4a2f5995650",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [],
+      "label": "partially_supported",
+      "rationale": "The child decomposition shows that the club-captain component is supported, and the academy-manager component is only partially supported, but the claim that they started by announcing Mertesacker's departure is not supported. Therefore, some but not all factual content in the parent claim is established by the shown evidence."
+    },
+    "raw": "{\n  \"evidence_ids\": [],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The child decomposition shows that the club-captain component is supported, and the academy-manager component is only partially supported, but the claim that they started by announcing Mertesacker's departure is not supported. Therefore, some but not all factual content in the parent claim is established by the shown evidence.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 424,
+      "completion_tokens": 1127,
+      "total_tokens": 1551,
+      "cost": 0.000652185,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000652185,
+        "upstream_inference_prompt_cost": 1.3176e-05,
+        "upstream_inference_completions_cost": 0.000639009
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1041,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795739854-GWKFrvpew4pAPlrHR0tL",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.414,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [],
+          "label": "partially_supported",
+          "rationale": "The child decomposition shows that the club-captain component is supported, and the academy-manager component is only partially supported, but the claim that they started by announcing Mertesacker's departure is not supported. Therefore, some but not all factual content in the parent claim is established by the shown evidence."
+        },
+        "raw": "{\n  \"evidence_ids\": [],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The child decomposition shows that the club-captain component is supported, and the academy-manager component is only partially supported, but the claim that they started by announcing Mertesacker's departure is not supported. Therefore, some but not all factual content in the parent claim is established by the shown evidence.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 424,
+          "completion_tokens": 1127,
+          "total_tokens": 1551,
+          "cost": 0.000652185,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000652185,
+            "upstream_inference_prompt_cost": 1.3176e-05,
+            "upstream_inference_completions_cost": 0.000639009
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1041,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795739854-GWKFrvpew4pAPlrHR0tL",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 4.414,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

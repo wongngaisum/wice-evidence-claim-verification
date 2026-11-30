@@ -1,0 +1,100 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02470"
+  },
+  "cache_key_hash": "5e39c0f5102eff80c4e254a2b5d8dec6f961cc8b6cd5ed92ffb7f8ac114dbf3e",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        222,
+        225
+      ],
+      "rationale": "Evidence [222] supports regret and [225] supports \"hasn't done shit,\" but no evidence supports the \"taking care...\" quote or 2018 timing. Thus partially supported.",
+      "audit": [
+        {
+          "component": "Expressed regret for voting for Trump",
+          "status": "supported",
+          "evidence_ids": [
+            222
+          ]
+        },
+        {
+          "component": "Said Trump \"hasn't done shit\"",
+          "status": "supported",
+          "evidence_ids": [
+            225
+          ]
+        },
+        {
+          "component": "Said Trump is \"taking care of the daggone people he's supposed to be getting rid of\"",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "By 2018",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[222,225],\"rationale\":\"Evidence [222] supports regret and [225] supports \\\"hasn't done shit,\\\" but no evidence supports the \\\"taking care...\\\" quote or 2018 timing. Thus partially supported.\",\"audit\":[{\"component\":\"Expressed regret for voting for Trump\",\"status\":\"supported\",\"evidence_ids\":[222]},{\"component\":\"Said Trump \\\"hasn't done shit\\\"\",\"status\":\"supported\",\"evidence_ids\":[225]},{\"component\":\"Said Trump is \\\"taking care of the daggone people he's supposed to be getting rid of\\\"\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"By 2018\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 307,
+      "completion_tokens": 1027,
+      "total_tokens": 1334,
+      "cost": 0.00055034,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00055034,
+        "upstream_inference_prompt_cost": 3.684e-05,
+        "upstream_inference_completions_cost": 0.0005135
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 868,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795533565-a01N1VLCHM7kh909YOej",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.394,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    255,
+    222,
+    225,
+    100,
+    254
+  ]
+}

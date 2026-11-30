@@ -1,0 +1,99 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03134"
+  },
+  "cache_key_hash": "11afe1ebe42bca6a5e23a0658acdff4f6f5d6d16bdac1891e67a337ce02a75b5",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        10,
+        31,
+        37
+      ],
+      "rationale": "Evidence only says Dignity Health seeks partnership and operates 400+ centers in 22 states; it never states Dignity Health acquired the firm or that the firm acquired dozens of centers.",
+      "audit": [
+        {
+          "component": "Dignity Health acquired the firm",
+          "status": "not_supported",
+          "evidence_ids": [
+            37
+          ]
+        },
+        {
+          "component": "The firm acquired dozens of occupational health and urgent care centers since acquisition",
+          "status": "not_supported",
+          "evidence_ids": [
+            10,
+            31
+          ]
+        },
+        {
+          "component": "Centers are across the U.S.",
+          "status": "partially_supported",
+          "evidence_ids": [
+            31
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"not_supported\",\"evidence_ids\":[10,31,37],\"rationale\":\"Evidence only says Dignity Health seeks partnership and operates 400+ centers in 22 states; it never states Dignity Health acquired the firm or that the firm acquired dozens of centers.\",\"audit\":[{\"component\":\"Dignity Health acquired the firm\",\"status\":\"not_supported\",\"evidence_ids\":[37]},{\"component\":\"The firm acquired dozens of occupational health and urgent care centers since acquisition\",\"status\":\"not_supported\",\"evidence_ids\":[10,31]},{\"component\":\"Centers are across the U.S.\",\"status\":\"partially_supported\",\"evidence_ids\":[31]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 577,
+      "completion_tokens": 2211,
+      "total_tokens": 2788,
+      "cost": 0.001377576,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 242,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001377576,
+        "upstream_inference_prompt_cost": 5.0976e-05,
+        "upstream_inference_completions_cost": 0.0013266
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2069,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795534265-NgV8aN3IvP8FYJTZHdev",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 13.775,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    8,
+    0,
+    10,
+    31,
+    37
+  ]
+}

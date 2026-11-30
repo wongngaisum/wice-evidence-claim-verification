@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01997"
+  },
+  "cache_key_hash": "8d15da53ec8c0df3a41067f8fbf1b9c5aad62bf19bd4b88297a26461aaa9cf40",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "Aaron Hernandez's father, Dennis Hernandez, died in January 2006.",
+        "source_span": "Hernandez's father died in January 2006",
+        "entities_resolved": true,
+        "logical_relation": "DISJUNCTION",
+        "unresolved_reference": false
+      },
+      {
+        "id": "c2",
+        "text": "Aaron Hernandez's father, Dennis Hernandez, died from complications from hernia surgery.",
+        "source_span": "from complications from hernia surgery",
+        "entities_resolved": true,
+        "logical_relation": "CAUSAL",
+        "unresolved_reference": false
+      },
+      {
+        "id": "c3",
+        "text": "Aaron Hernandez was 16 years old when his father, Dennis Hernandez, died.",
+        "source_span": "when Hernandez was 16",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": false
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "Aaron Hernandez's father, Dennis Hernandez, died in January 2006.",
+          "source_span": "Hernandez's father died in January 2006",
+          "entities_resolved": true,
+          "logical_relation": "DISJUNCTION",
+          "unresolved_reference": false
+        },
+        {
+          "id": "c2",
+          "text": "Aaron Hernandez's father, Dennis Hernandez, died from complications from hernia surgery.",
+          "source_span": "from complications from hernia surgery",
+          "entities_resolved": true,
+          "logical_relation": "CAUSAL",
+          "unresolved_reference": false
+        },
+        {
+          "id": "c3",
+          "text": "Aaron Hernandez was 16 years old when his father, Dennis Hernandez, died.",
+          "source_span": "when Hernandez was 16",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": false
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"c1\",\n      \"text\": \"Aaron Hernandez's father, Dennis Hernandez, died in January 2006.\",\n      \"source_span\": \"Hernandez's father died in January 2006\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"DISJUNCTION\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"id\": \"c2\",\n      \"text\": \"Aaron Hernandez's father, Dennis Hernandez, died from complications from hernia surgery.\",\n      \"source_span\": \"from complications from hernia surgery\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"CAUSAL\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"id\": \"c3\",\n      \"text\": \"Aaron Hernandez was 16 years old when his father, Dennis Hernandez, died.\",\n      \"source_span\": \"when Hernandez was 16\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"TEMPORAL\",\n      \"unresolved_reference\": false\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 327,
+      "completion_tokens": 5690,
+      "total_tokens": 6017,
+      "cost": 0.0040484,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0040484,
+        "upstream_inference_prompt_cost": 6.54e-05,
+        "upstream_inference_completions_cost": 0.003983
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5440,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795619687-Lfilvz5AJlp8Jv1Ymrg2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 35.009,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

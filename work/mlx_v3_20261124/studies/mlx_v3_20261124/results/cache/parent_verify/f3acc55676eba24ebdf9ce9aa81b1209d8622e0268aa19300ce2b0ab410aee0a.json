@@ -1,0 +1,78 @@
+{
+  "cache_key_hash": "f3acc55676eba24ebdf9ce9aa81b1209d8622e0268aa19300ce2b0ab410aee0a",
+  "cache_key": {
+    "experiment_id": "J3_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J3_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03649"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        0,
+        6,
+        24,
+        49,
+        62
+      ],
+      "label": "partially_supported",
+      "rationale": "The supplied evidence identifies the resource as 'The Chronicle of African Americans in the Horse Industry' (e.g., IDs 0, 6, 24, 49, 62), which supports that it tells a story about African Americans in the horse industry and their historical role. However, the evidence does not establish that it is an interactive educational website, nor that it covers the role African Americans still play or their current/ongoing role. Therefore, only part of the parent claim is supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [0, 6, 24, 49, 62],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The supplied evidence identifies the resource as 'The Chronicle of African Americans in the Horse Industry' (e.g., IDs 0, 6, 24, 49, 62), which supports that it tells a story about African Americans in the horse industry and their historical role. However, the evidence does not establish that it is an interactive educational website, nor that it covers the role African Americans still play or their current/ongoing role. Therefore, only part of the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 592,
+      "completion_tokens": 1105,
+      "total_tokens": 1697,
+      "cost": 0.000639831,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000639831,
+        "upstream_inference_prompt_cost": 1.3296e-05,
+        "upstream_inference_completions_cost": 0.000626535
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 965,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795734223-LXb5QlAikCqrjwsWAcN2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.215,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    6,
+    49,
+    24,
+    62,
+    0
+  ]
+}

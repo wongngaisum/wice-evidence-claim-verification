@@ -1,0 +1,162 @@
+{
+  "cache_key": {
+    "experiment_id": "L4_openrouter_dev349",
+    "condition": "L4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03598"
+  },
+  "cache_key_hash": "08efab33ce7d147c11fbd47017953f5d6613dde5099bc30a1f28b722ea9108be",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        8,
+        12,
+        16
+      ],
+      "rationale": "The evidence states that in 2018 the Library of Congress announced films tapped for preservation in the National Film Registry, and that the library selected movies for preservation because of their cultural, historic, and artistic importance. This establishes the claim for the film referenced."
+    },
+    "raw": "{ \"label\": \"supported\" , \"evidence_ids\": [8, 12, 16] , \"rationale\": \"The evidence states that in 2018 the Library of Congress announced films tapped for preservation in the National Film Registry, and that the library selected movies for preservation because of their cultural, historic, and artistic importance. This establishes the claim for the film referenced.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 771,
+      "completion_tokens": 6081,
+      "total_tokens": 6852,
+      "cost": 0.004895131,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 227,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004895131,
+        "upstream_inference_prompt_cost": 3.0331e-05,
+        "upstream_inference_completions_cost": 0.0048648
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6001,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "OpenInference",
+    "endpoint_id": "gen-1795580651-xvw8d1VPwwUnTySLKoxo",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 36.863,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 2
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 67.086,
+        "validation_error": "empty message content (finish_reason=length, reasoning_tokens=16384)",
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "truncation_retry",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            8,
+            12,
+            16
+          ],
+          "rationale": "The evidence states that in 2018 the Library of Congress announced films tapped for preservation in the National Film Registry, and that the library selected movies for preservation because of their cultural, historic, and artistic importance. This establishes the claim for the film referenced."
+        },
+        "raw": "{ \"label\": \"supported\" , \"evidence_ids\": [8, 12, 16] , \"rationale\": \"The evidence states that in 2018 the Library of Congress announced films tapped for preservation in the National Film Registry, and that the library selected movies for preservation because of their cultural, historic, and artistic importance. This establishes the claim for the film referenced.\" }",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 771,
+          "completion_tokens": 6081,
+          "total_tokens": 6852,
+          "cost": 0.004895131,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 227,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.004895131,
+            "upstream_inference_prompt_cost": 3.0331e-05,
+            "upstream_inference_completions_cost": 0.0048648
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 6001,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "OpenInference",
+        "endpoint_id": "gen-1795580651-xvw8d1VPwwUnTySLKoxo",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 36.863,
+        "validation_error": null,
+        "request_max_tokens": 32768,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 2,
+  "evidence_ids_presented": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ]
+}

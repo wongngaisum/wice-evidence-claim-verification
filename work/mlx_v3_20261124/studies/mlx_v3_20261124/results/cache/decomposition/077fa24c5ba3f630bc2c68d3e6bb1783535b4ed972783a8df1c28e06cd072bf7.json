@@ -1,0 +1,117 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04359"
+  },
+  "cache_key_hash": "077fa24c5ba3f630bc2c68d3e6bb1783535b4ed972783a8df1c28e06cd072bf7",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Filming for Lady and the Tramp (2019 film) began.",
+        "source_span": "implicit anchor: \"the start of filming\"",
+        "entities_resolved": true,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": false,
+        "context_anchor": "CLAIM_TITLE: Lady and the Tramp (2019 film)"
+      },
+      {
+        "id": "2",
+        "text": "The animals [unresolved antecedent: which animals?] started training for Lady and the Tramp (2019 film).",
+        "source_span": "\"the animals started their training for the film\"",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": true,
+        "context_anchor": "CLAIM_TITLE: Lady and the Tramp (2019 film)"
+      },
+      {
+        "id": "3",
+        "text": "The start of the animals' [unresolved antecedent: same as subclaim 2] training for Lady and the Tramp (2019 film) was approximately three months before filming for Lady and the Tramp (2019 film) began.",
+        "source_span": "\"About three months prior to the start of filming, the animals started their training for the film.\"",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": true,
+        "context_anchor": "CLAIM_TITLE: Lady and the Tramp (2019 film)"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Filming for Lady and the Tramp (2019 film) began.",
+          "source_span": "implicit anchor: \"the start of filming\"",
+          "entities_resolved": true,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": false,
+          "context_anchor": "CLAIM_TITLE: Lady and the Tramp (2019 film)"
+        },
+        {
+          "id": "2",
+          "text": "The animals [unresolved antecedent: which animals?] started training for Lady and the Tramp (2019 film).",
+          "source_span": "\"the animals started their training for the film\"",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": true,
+          "context_anchor": "CLAIM_TITLE: Lady and the Tramp (2019 film)"
+        },
+        {
+          "id": "3",
+          "text": "The start of the animals' [unresolved antecedent: same as subclaim 2] training for Lady and the Tramp (2019 film) was approximately three months before filming for Lady and the Tramp (2019 film) began.",
+          "source_span": "\"About three months prior to the start of filming, the animals started their training for the film.\"",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": true,
+          "context_anchor": "CLAIM_TITLE: Lady and the Tramp (2019 film)"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"Filming for Lady and the Tramp (2019 film) began.\",\n      \"source_span\": \"implicit anchor: \\\"the start of filming\\\"\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"TEMPORAL\",\n      \"unresolved_reference\": false,\n      \"context_anchor\": \"CLAIM_TITLE: Lady and the Tramp (2019 film)\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"The animals [unresolved antecedent: which animals?] started training for Lady and the Tramp (2019 film).\",\n      \"source_span\": \"\\\"the animals started their training for the film\\\"\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"TEMPORAL\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"CLAIM_TITLE: Lady and the Tramp (2019 film)\"\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"The start of the animals' [unresolved antecedent: same as subclaim 2] training for Lady and the Tramp (2019 film) was approximately three months before filming for Lady and the Tramp (2019 film) began.\",\n      \"source_span\": \"\\\"About three months prior to the start of filming, the animals started their training for the film.\\\"\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"TEMPORAL\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"CLAIM_TITLE: Lady and the Tramp (2019 film)\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 360,
+      "completion_tokens": 4808,
+      "total_tokens": 5168,
+      "cost": 0.00235104,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00235104,
+        "upstream_inference_prompt_cost": 4.32e-05,
+        "upstream_inference_completions_cost": 0.00230784
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4433,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795575705-M1snPPYSet7Kt3enupga",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 27.81,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

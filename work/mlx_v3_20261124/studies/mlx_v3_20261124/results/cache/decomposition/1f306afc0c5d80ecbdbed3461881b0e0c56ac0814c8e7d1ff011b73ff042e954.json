@@ -1,0 +1,77 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01908"
+  },
+  "cache_key_hash": "1f306afc0c5d80ecbdbed3461881b0e0c56ac0814c8e7d1ff011b73ff042e954",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "Amy Adams's appearance as the Baker's Wife in the Public Theater's 2012 revival of Stephen Sondheim's musical \"Into the Woods\" (part of the Shakespeare in the Park festival at the Delacorte Theater) was her New York stage debut.",
+        "source_span": "It was her New York stage debut",
+        "entities_resolved": true,
+        "logical_relation": "DISJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "Amy Adams's appearance as the Baker's Wife in the Public Theater's 2012 revival of Stephen Sondheim's musical \"Into the Woods\" (part of the Shakespeare in the Park festival at the Delacorte Theater) was her New York stage debut.",
+          "source_span": "It was her New York stage debut",
+          "entities_resolved": true,
+          "logical_relation": "DISJUNCTION"
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"c1\", \"text\": \"Amy Adams's appearance as the Baker's Wife in the Public Theater's 2012 revival of Stephen Sondheim's musical \\\"Into the Woods\\\" (part of the Shakespeare in the Park festival at the Delacorte Theater) was her New York stage debut.\", \"source_span\": \"It was her New York stage debut\", \"entities_resolved\": true, \"logical_relation\": \"DISJUNCTION\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 372,
+      "completion_tokens": 5344,
+      "total_tokens": 5716,
+      "cost": 0.003244716,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003244716,
+        "upstream_inference_prompt_cost": 3.8316e-05,
+        "upstream_inference_completions_cost": 0.0032064
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5231,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795619433-3ELopIYWGBxziCNpHnio",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 27.844,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

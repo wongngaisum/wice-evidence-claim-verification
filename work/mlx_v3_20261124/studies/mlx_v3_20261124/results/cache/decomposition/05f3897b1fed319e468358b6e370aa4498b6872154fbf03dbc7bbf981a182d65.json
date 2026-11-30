@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02066"
+  },
+  "cache_key_hash": "05f3897b1fed319e468358b6e370aa4498b6872154fbf03dbc7bbf981a182d65",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "sc1",
+        "text": "On 12 July, Reading announced that Jón Daði Böðvarsson had left the club.",
+        "source_span": "On 12 July, Reading announced that Jón Daði Böðvarsson had left the club",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "sc2",
+        "text": "Jón Daði Böðvarsson had left the club to join Millwall.",
+        "source_span": "Jón Daði Böðvarsson had left the club to join Millwall",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "sc3",
+        "text": "Jón Daði Böðvarsson joined Millwall on a permanent transfer.",
+        "source_span": "Jón Daði Böðvarsson had left the club to join Millwall on a permanent transfer",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "sc1",
+          "text": "On 12 July, Reading announced that Jón Daði Böðvarsson had left the club.",
+          "source_span": "On 12 July, Reading announced that Jón Daði Böðvarsson had left the club",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "sc2",
+          "text": "Jón Daði Böðvarsson had left the club to join Millwall.",
+          "source_span": "Jón Daði Böðvarsson had left the club to join Millwall",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "sc3",
+          "text": "Jón Daði Böðvarsson joined Millwall on a permanent transfer.",
+          "source_span": "Jón Daði Böðvarsson had left the club to join Millwall on a permanent transfer",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"sc1\",\n      \"text\": \"On 12 July, Reading announced that Jón Daði Böðvarsson had left the club.\",\n      \"source_span\": \"On 12 July, Reading announced that Jón Daði Böðvarsson had left the club\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"sc2\",\n      \"text\": \"Jón Daði Böðvarsson had left the club to join Millwall.\",\n      \"source_span\": \"Jón Daði Böðvarsson had left the club to join Millwall\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"sc3\",\n      \"text\": \"Jón Daði Böðvarsson joined Millwall on a permanent transfer.\",\n      \"source_span\": \"Jón Daði Böðvarsson had left the club to join Millwall on a permanent transfer\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 118,
+      "completion_tokens": 26495,
+      "total_tokens": 26613,
+      "cost": 0.0185701,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0185701,
+        "upstream_inference_prompt_cost": 2.36e-05,
+        "upstream_inference_completions_cost": 0.0185465
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 26214,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795579568-4ET0lo9gNmzuIJOU3m6j",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 104.28,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

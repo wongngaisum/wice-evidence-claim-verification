@@ -1,0 +1,105 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04285"
+  },
+  "cache_key_hash": "c35d9e725b9f17f9e93c397271c7f5b2e7bace349e9af1f1926fa27761de79ef",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "It allows the player to throw an artificial black hole anywhere within a certain range.",
+        "source_span": "It allows the player to throw an artificial black hole anywhere within a certain range",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "Small items will be sucked into the artificial black hole until the black hole dies and expels the matter.",
+        "source_span": "in which small items and NPCs will be sucked in until the black hole dies and expels the matter",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "NPCs will be sucked into the artificial black hole until the black hole dies and expels the matter.",
+        "source_span": "in which small items and NPCs will be sucked in until the black hole dies and expels the matter",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "It allows the player to throw an artificial black hole anywhere within a certain range.",
+          "source_span": "It allows the player to throw an artificial black hole anywhere within a certain range",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "Small items will be sucked into the artificial black hole until the black hole dies and expels the matter.",
+          "source_span": "in which small items and NPCs will be sucked in until the black hole dies and expels the matter",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "NPCs will be sucked into the artificial black hole until the black hole dies and expels the matter.",
+          "source_span": "in which small items and NPCs will be sucked in until the black hole dies and expels the matter",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"It allows the player to throw an artificial black hole anywhere within a certain range.\",\n      \"source_span\": \"It allows the player to throw an artificial black hole anywhere within a certain range\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"Small items will be sucked into the artificial black hole until the black hole dies and expels the matter.\",\n      \"source_span\": \"in which small items and NPCs will be sucked in until the black hole dies and expels the matter\"\n    ,\n    \"entities_resolved\": true\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"NPCs will be sucked into the artificial black hole until the black hole dies and expels the matter.\",\n      \"source_span\": \"in which small items and NPCs will be sucked in until the black hole dies and expels the matter\"\n    ,\n    \"entities_resolved\": true\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 126,
+      "completion_tokens": 13152,
+      "total_tokens": 13278,
+      "cost": 0.00870489,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00870489,
+        "upstream_inference_prompt_cost": 2.457e-05,
+        "upstream_inference_completions_cost": 0.00868032
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 12877,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795607724-4HMkYFjOCeK86gTt4AVz",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 64.185,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

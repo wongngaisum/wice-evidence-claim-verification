@@ -1,0 +1,96 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03310"
+  },
+  "cache_key_hash": "93d2109e25e230b0fabff851326d26d2da2eede6dc859eabeeaa2d8c2683e341",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        143,
+        22,
+        82,
+        130,
+        0
+      ],
+      "rationale": "Evidence confirms Winslet wed RocknRoll in New York in December 2012, and she welcomed son Bear Blaze in December 2013, the next year.",
+      "audit": [
+        {
+          "component": "couple married in New York in December 2012",
+          "status": "supported",
+          "evidence_ids": [
+            143,
+            22,
+            82,
+            0
+          ]
+        },
+        {
+          "component": "son Bear was born the next year",
+          "status": "supported",
+          "evidence_ids": [
+            130
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [143, 22, 82, 130, 0], \"rationale\": \"Evidence confirms Winslet wed RocknRoll in New York in December 2012, and she welcomed son Bear Blaze in December 2013, the next year.\", \"audit\": [{\"component\": \"couple married in New York in December 2012\", \"status\": \"supported\", \"evidence_ids\": [143, 22, 82, 0]}, {\"component\": \"son Bear was born the next year\", \"status\": \"supported\", \"evidence_ids\": [130]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 889,
+      "completion_tokens": 523,
+      "total_tokens": 1412,
+      "cost": 0.000358362,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 604,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000358362,
+        "upstream_inference_prompt_cost": 4.4562e-05,
+        "upstream_inference_completions_cost": 0.0003138
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 386,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795538544-K8LRSa4HVoeYwuwb9ycs",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.781,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    82,
+    143,
+    130,
+    22,
+    0
+  ]
+}

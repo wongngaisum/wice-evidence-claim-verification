@@ -1,0 +1,91 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00633"
+  },
+  "cache_key_hash": "5ee17e7246ba1bde54b84d464b75c01b77c969c94d735051c966b69b3bcffe99",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "example provision for women with three or more children",
+          "evidence_ids": [
+            49
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "existence of other softening measures",
+          "evidence_ids": [
+            21,
+            49
+          ],
+          "status": "supported"
+        }
+      ],
+      "evidence_ids": [
+        21,
+        49
+      ],
+      "label": "supported",
+      "rationale": "Evidence [49] directly states that women with three or more children could retire earlier, matching the claim's example. Evidence [21] also describes a softened retirement-age increase for women (to 60 instead of 63), supporting the existence of other foreseen softenings."
+    },
+    "raw": "{\"audit\": [{\"component\": \"example provision for women with three or more children\", \"evidence_ids\": [49], \"status\": \"supported\"}, {\"component\": \"existence of other softening measures\", \"evidence_ids\": [21, 49], \"status\": \"supported\"}], \"evidence_ids\": [21, 49], \"label\": \"supported\", \"rationale\": \"Evidence [49] directly states that women with three or more children could retire earlier, matching the claim's example. Evidence [21] also describes a softened retirement-age increase for women (to 60 instead of 63), supporting the existence of other foreseen softenings.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 850,
+      "completion_tokens": 3747,
+      "total_tokens": 4597,
+      "cost": 0.0023757,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0023757,
+        "upstream_inference_prompt_cost": 0.0001275,
+        "upstream_inference_completions_cost": 0.0022482
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3609,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Novita",
+    "endpoint_id": "gen-1795574825-M17I4Nj3eiC2yjZl7oxw",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 30.635,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    49,
+    43,
+    66,
+    21,
+    68
+  ]
+}

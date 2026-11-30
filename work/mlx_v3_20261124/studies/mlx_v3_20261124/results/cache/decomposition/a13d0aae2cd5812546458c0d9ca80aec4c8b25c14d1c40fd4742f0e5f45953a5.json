@@ -1,0 +1,78 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train22022"
+  },
+  "cache_key_hash": "a13d0aae2cd5812546458c0d9ca80aec4c8b25c14d1c40fd4742f0e5f45953a5",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The Armed Forces of the UAE has reported that four Emirati soldiers died as of 13 June.",
+        "source_span": "The Armed Forces of the UAE has reported that four Emirati soldiers died as of 13 June.",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION",
+        "context_anchor": "The Armed Forces of the UAE"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The Armed Forces of the UAE has reported that four Emirati soldiers died as of 13 June.",
+          "source_span": "The Armed Forces of the UAE has reported that four Emirati soldiers died as of 13 June.",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "context_anchor": "The Armed Forces of the UAE"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"The Armed Forces of the UAE has reported that four Emirati soldiers died as of 13 June.\",\n      \"source_span\": \"The Armed Forces of the UAE has reported that four Emirati soldiers died as of 13 June.\"\n    ,\n      \"entities_resolved\": false,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"context_anchor\": \"The Armed Forces of the UAE\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 109,
+      "completion_tokens": 5473,
+      "total_tokens": 5582,
+      "cost": 0.003295027,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003295027,
+        "upstream_inference_prompt_cost": 1.1227e-05,
+        "upstream_inference_completions_cost": 0.0032838
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5352,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795858962-x3cPI46CYg0yGYwKSmtl",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 28.715,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

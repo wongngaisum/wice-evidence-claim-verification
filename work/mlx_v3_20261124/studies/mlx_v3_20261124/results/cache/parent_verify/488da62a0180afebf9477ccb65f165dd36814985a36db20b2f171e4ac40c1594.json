@@ -1,0 +1,76 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02260"
+  },
+  "cache_key_hash": "488da62a0180afebf9477ccb65f165dd36814985a36db20b2f171e4ac40c1594",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        0,
+        2,
+        13,
+        47
+      ],
+      "rationale": "The evidence supports that John R. Fox was a Medal of Honor recipient and that his actions occurred on 26 December 1944 near Sommocolonia, Italy. It does not establish the 1997 award year or that the Medal of Honor is the nation's highest military decoration for valor."
+    },
+    "raw": "{ \"label\": \"partially_supported\"  \n  , \"evidence_ids\": [0, 2, 13, 47]  \n  , \"rationale\": \"The evidence supports that John R. Fox was a Medal of Honor recipient and that his actions occurred on 26 December 1944 near Sommocolonia, Italy. It does not establish the 1997 award year or that the Medal of Honor is the nation's highest military decoration for valor.\"  \n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 403,
+      "completion_tokens": 763,
+      "total_tokens": 1166,
+      "cost": 0.0004146,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004146,
+        "upstream_inference_prompt_cost": 4.836e-05,
+        "upstream_inference_completions_cost": 0.00036624
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 662,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795538021-nHJtaZzW7HAK4GXajJwM",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.827,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    0,
+    13,
+    47,
+    2,
+    33
+  ]
+}

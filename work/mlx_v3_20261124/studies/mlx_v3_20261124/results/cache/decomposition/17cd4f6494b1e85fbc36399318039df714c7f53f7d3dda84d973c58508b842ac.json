@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00224"
+  },
+  "cache_key_hash": "17cd4f6494b1e85fbc36399318039df714c7f53f7d3dda84d973c58508b842ac",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The entity referred to as \"The busy centre\" (antecedent unresolved) works exclusively with young people aged 10-24.",
+        "source_span": "The busy centre works exclusively with young 10-24 year old Jordanians from a range of backgrounds.",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "The entity referred to as \"The busy centre\" (antecedent unresolved) works exclusively with Jordanians.",
+        "source_span": "The busy centre works exclusively with young 10-24 year old Jordanians from a range of backgrounds.",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "The young people with whom the entity referred to as \"The busy centre\" (antecedent unresolved) works are from a range of backgrounds.",
+        "source_span": "The busy centre works exclusively with young 10-24 year old Jordanians from a range of backgrounds.",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The entity referred to as \"The busy centre\" (antecedent unresolved) works exclusively with young people aged 10-24.",
+          "source_span": "The busy centre works exclusively with young 10-24 year old Jordanians from a range of backgrounds.",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "The entity referred to as \"The busy centre\" (antecedent unresolved) works exclusively with Jordanians.",
+          "source_span": "The busy centre works exclusively with young 10-24 year old Jordanians from a range of backgrounds.",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "The young people with whom the entity referred to as \"The busy centre\" (antecedent unresolved) works are from a range of backgrounds.",
+          "source_span": "The busy centre works exclusively with young 10-24 year old Jordanians from a range of backgrounds.",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"The entity referred to as \\\"The busy centre\\\" (antecedent unresolved) works exclusively with young people aged 10-24.\",\n      \"source_span\": \"The busy centre works exclusively with young 10-24 year old Jordanians from a range of backgrounds.\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"The entity referred to as \\\"The busy centre\\\" (antecedent unresolved) works exclusively with Jordanians.\",\n      \"source_span\": \"The busy centre works exclusively with young 10-24 year old Jordanians from a range of backgrounds.\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"The young people with whom the entity referred to as \\\"The busy centre\\\" (antecedent unresolved) works are from a range of backgrounds.\",\n      \"source_span\": \"The busy centre works exclusively with young 10-24 year old Jordanians from a range of backgrounds.\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 254,
+      "completion_tokens": 7383,
+      "total_tokens": 7637,
+      "cost": 0.00492231,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00492231,
+        "upstream_inference_prompt_cost": 4.953e-05,
+        "upstream_inference_completions_cost": 0.00487278
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7097,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795614001-uonk6gBkwYlIL7M8FScA",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 38.058,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

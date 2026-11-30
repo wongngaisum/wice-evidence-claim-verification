@@ -1,0 +1,195 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev00932"
+  },
+  "cache_key_hash": "6ecbf55e1bb2e34c503886f813162b0369fab65b3767bd0063cf27a48d7e65da",
+  "prediction": null,
+  "success": false,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": false,
+    "errors": [
+      "cited evidence {1, 2} not in presented set {0, 10, 12}"
+    ]
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        0,
+        1,
+        2,
+        10,
+        12
+      ],
+      "rationale": "The parent claim contains three factual components: (1) Rihanna had a voice role, (2) Rihanna created a concept album for the film, and (3) the film was released on March 23, 2015. The child assessments indicate that evidence [0][12][10] does not support the voice role component (child dev00932-gen-0 labeled 'not_supported'), while the concept album component is partially supported by evidence showing Variety reported Rihanna would create/produce a concept album (child dev00932-gen-1 labeled 'partially_supported'). The release date component is also partially supported, as the evidence shows a 2014 Variety item but no explicit report of the March 23, 2015 release (child dev00932-gen-2 labeled 'partially_supported'). Thus, only the concept album component is partially supported by the evidence, while the other components lack sufficient support in the retrieved subset.",
+      "audit": [
+        {
+          "component": "Rihanna had a voice role",
+          "status": "not_supported",
+          "evidence_ids": [
+            0,
+            12,
+            10
+          ]
+        },
+        {
+          "component": "Rihanna created a concept album for the film",
+          "status": "partially_supported",
+          "evidence_ids": [
+            0,
+            12,
+            10
+          ]
+        },
+        {
+          "component": "The film was released on March 23, 2015",
+          "status": "partially_supported",
+          "evidence_ids": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [0, 1, 2, 10, 12], \"rationale\": \"The parent claim contains three factual components: (1) Rihanna had a voice role, (2) Rihanna created a concept album for the film, and (3) the film was released on March 23, 2015. The child assessments indicate that evidence [0][12][10] does not support the voice role component (child dev00932-gen-0 labeled 'not_supported'), while the concept album component is partially supported by evidence showing Variety reported Rihanna would create/produce a concept album (child dev00932-gen-1 labeled 'partially_supported'). The release date component is also partially supported, as the evidence shows a 2014 Variety item but no explicit report of the March 23, 2015 release (child dev00932-gen-2 labeled 'partially_supported'). Thus, only the concept album component is partially supported by the evidence, while the other components lack sufficient support in the retrieved subset.\", \"audit\": [{\"component\": \"Rihanna had a voice role\", \"status\": \"not_supported\", \"evidence_ids\": [0, 12, 10]}, {\"component\": \"Rihanna created a concept album for the film\", \"status\": \"partially_supported\", \"evidence_ids\": [0, 12, 10]}, {\"component\": \"The film was released on March 23, 2015\", \"status\": \"partially_supported\", \"evidence_ids\": [0, 1, 2]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 527,
+      "completion_tokens": 373,
+      "total_tokens": 900,
+      "cost": 0.00030285,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00030285,
+        "upstream_inference_prompt_cost": 7.905e-05,
+        "upstream_inference_completions_cost": 0.0002238
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795741314-4WnMkWYG890mGJ4Go5lY",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.614,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            0,
+            1,
+            2,
+            10,
+            12
+          ],
+          "rationale": "The parent claim contains three factual components: (1) Rihanna had a voice role, (2) Rihanna created a concept album for the film, and (3) the film was released on March 23, 2015. The child assessments indicate that evidence [0][12][10] does not support the voice role component (child dev00932-gen-0 labeled 'not_supported'), while the concept album component is partially supported by evidence showing Variety reported Rihanna would create/produce a concept album (child dev00932-gen-1 labeled 'partially_supported'). The release date component is also partially supported, as the evidence shows a 2014 Variety item but no explicit report of the March 23, 2015 release (child dev00932-gen-2 labeled 'partially_supported'). Thus, only the concept album component is partially supported by the evidence, while the other components lack sufficient support in the retrieved subset.",
+          "audit": [
+            {
+              "component": "Rihanna had a voice role",
+              "status": "not_supported",
+              "evidence_ids": [
+                0,
+                12,
+                10
+              ]
+            },
+            {
+              "component": "Rihanna created a concept album for the film",
+              "status": "partially_supported",
+              "evidence_ids": [
+                0,
+                12,
+                10
+              ]
+            },
+            {
+              "component": "The film was released on March 23, 2015",
+              "status": "partially_supported",
+              "evidence_ids": [
+                0,
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [0, 1, 2, 10, 12], \"rationale\": \"The parent claim contains three factual components: (1) Rihanna had a voice role, (2) Rihanna created a concept album for the film, and (3) the film was released on March 23, 2015. The child assessments indicate that evidence [0][12][10] does not support the voice role component (child dev00932-gen-0 labeled 'not_supported'), while the concept album component is partially supported by evidence showing Variety reported Rihanna would create/produce a concept album (child dev00932-gen-1 labeled 'partially_supported'). The release date component is also partially supported, as the evidence shows a 2014 Variety item but no explicit report of the March 23, 2015 release (child dev00932-gen-2 labeled 'partially_supported'). Thus, only the concept album component is partially supported by the evidence, while the other components lack sufficient support in the retrieved subset.\", \"audit\": [{\"component\": \"Rihanna had a voice role\", \"status\": \"not_supported\", \"evidence_ids\": [0, 12, 10]}, {\"component\": \"Rihanna created a concept album for the film\", \"status\": \"partially_supported\", \"evidence_ids\": [0, 12, 10]}, {\"component\": \"The film was released on March 23, 2015\", \"status\": \"partially_supported\", \"evidence_ids\": [0, 1, 2]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 527,
+          "completion_tokens": 373,
+          "total_tokens": 900,
+          "cost": 0.00030285,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00030285,
+            "upstream_inference_prompt_cost": 7.905e-05,
+            "upstream_inference_completions_cost": 0.0002238
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795741314-4WnMkWYG890mGJ4Go5lY",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.614,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    0,
+    10,
+    12
+  ]
+}

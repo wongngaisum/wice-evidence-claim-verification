@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_mistral_openrouter_dev349",
+    "condition": "J5_child_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03646"
+  },
+  "cache_key_hash": "d2e723ebed64b3059cf37c1f43b101a7798cf13c28bf40cdfe3bd194daa5c8ed",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        7,
+        30,
+        46
+      ],
+      "label": "not_supported",
+      "rationale": "The decomposition covers both factual components of the parent claim. The five-year making component is only partially supported by evidence 7 and 30, which indicate a five-year gap between films but do not confirm the specific film. The three-year writing component is not supported and is contradicted by evidence 46, which states it took one year. Therefore the parent claim as a whole is not supported."
+    },
+    "raw": "{\"evidence_ids\": [7, 30, 46], \"label\": \"not_supported\", \"rationale\": \"The decomposition covers both factual components of the parent claim. The five-year making component is only partially supported by evidence 7 and 30, which indicate a five-year gap between films but do not confirm the specific film. The three-year writing component is not supported and is contradicted by evidence 46, which states it took one year. Therefore the parent claim as a whole is not supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 364,
+      "completion_tokens": 1259,
+      "total_tokens": 1623,
+      "cost": 0.000864726,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000864726,
+        "upstream_inference_prompt_cost": 4.6376e-05,
+        "upstream_inference_completions_cost": 0.00081835
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1152,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795740098-mRm7o1tnQacWIsfq4m99",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.314,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            7,
+            30,
+            46
+          ],
+          "label": "not_supported",
+          "rationale": "The decomposition covers both factual components of the parent claim. The five-year making component is only partially supported by evidence 7 and 30, which indicate a five-year gap between films but do not confirm the specific film. The three-year writing component is not supported and is contradicted by evidence 46, which states it took one year. Therefore the parent claim as a whole is not supported."
+        },
+        "raw": "{\"evidence_ids\": [7, 30, 46], \"label\": \"not_supported\", \"rationale\": \"The decomposition covers both factual components of the parent claim. The five-year making component is only partially supported by evidence 7 and 30, which indicate a five-year gap between films but do not confirm the specific film. The three-year writing component is not supported and is contradicted by evidence 46, which states it took one year. Therefore the parent claim as a whole is not supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 364,
+          "completion_tokens": 1259,
+          "total_tokens": 1623,
+          "cost": 0.000864726,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000864726,
+            "upstream_inference_prompt_cost": 4.6376e-05,
+            "upstream_inference_completions_cost": 0.00081835
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1152,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795740098-mRm7o1tnQacWIsfq4m99",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.314,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    7,
+    30,
+    46
+  ]
+}

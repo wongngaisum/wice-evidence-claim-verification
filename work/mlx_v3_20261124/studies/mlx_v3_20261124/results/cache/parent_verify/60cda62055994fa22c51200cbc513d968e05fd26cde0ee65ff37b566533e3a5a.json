@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02875"
+  },
+  "cache_key_hash": "60cda62055994fa22c51200cbc513d968e05fd26cde0ee65ff37b566533e3a5a",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        12,
+        15,
+        10,
+        11
+      ],
+      "rationale": "Evidence identifies Wars of the Roses as a 15th-century York/Lancaster conflict and raises York–Beaufort, but never states Beauforts were Henry VI/Lancaster's chief supporters.",
+      "audit": [
+        {
+          "component": "Wars of the Roses was a dynastic struggle",
+          "status": "supported",
+          "evidence_ids": [
+            12,
+            15
+          ]
+        },
+        {
+          "component": "It broke out in the later fifteenth century",
+          "status": "partially_supported",
+          "evidence_ids": [
+            15
+          ]
+        },
+        {
+          "component": "Beauforts were chief supporters of Henry VI",
+          "status": "not_supported",
+          "evidence_ids": [
+            12,
+            10,
+            11
+          ]
+        },
+        {
+          "component": "Beauforts were chief supporters of the House of Lancaster",
+          "status": "not_supported",
+          "evidence_ids": [
+            12,
+            10,
+            11
+          ]
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [12, 15, 10, 11],\n  \"rationale\": \"Evidence identifies Wars of the Roses as a 15th-century York/Lancaster conflict and raises York–Beaufort, but never states Beauforts were Henry VI/Lancaster's chief supporters.\",\n  \"audit\": [\n    {\n      \"component\": \"Wars of the Roses was a dynastic struggle\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [12, 15]\n    },\n    {\n      \"component\": \"It broke out in the later fifteenth century\",\n      \"status\": \"partially_supported\",\n      \"evidence_ids\": [15]\n    },\n    {\n      \"component\": \"Beauforts were chief supporters of Henry VI\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": [12, 10, 11]\n    },\n    {\n      \"component\": \"Beauforts were chief supporters of the House of Lancaster\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": [12, 10, 11]\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 327,
+      "completion_tokens": 4499,
+      "total_tokens": 4826,
+      "cost": 0.00228874,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00228874,
+        "upstream_inference_prompt_cost": 3.924e-05,
+        "upstream_inference_completions_cost": 0.0022495
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4710,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Relace",
+    "endpoint_id": "gen-1795533974-D2fW67M935rRFTVmZxIG",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 26.702,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    12,
+    121,
+    10,
+    11,
+    15
+  ]
+}

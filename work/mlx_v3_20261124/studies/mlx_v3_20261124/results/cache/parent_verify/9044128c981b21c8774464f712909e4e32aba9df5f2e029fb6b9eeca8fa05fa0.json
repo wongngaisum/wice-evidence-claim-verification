@@ -1,0 +1,102 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00964"
+  },
+  "cache_key_hash": "9044128c981b21c8774464f712909e4e32aba9df5f2e029fb6b9eeca8fa05fa0",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        62,
+        52,
+        53
+      ],
+      "rationale": "Evidence [62] matches the quoted comparison, and [52]/[53] establish Davies’s death and IAHHM nostalgia, but no evidence attributes the quote to Alex Massie or dates it January 2019.",
+      "audit": [
+        {
+          "component": "Quoted comparison: IAHHM relatively minor offender vs Mind Your Language, Love Thy Neighbour, Curry and Chips",
+          "status": "supported",
+          "evidence_ids": [
+            62
+          ]
+        },
+        {
+          "component": "Windsor Davies died; IAHHM nostalgia followed",
+          "status": "supported",
+          "evidence_ids": [
+            52,
+            53
+          ]
+        },
+        {
+          "component": "Alex Massie authored the quoted statement",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Written in January 2019 shortly after Davies died",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[62,52,53],\"rationale\":\"Evidence [62] matches the quoted comparison, and [52]/[53] establish Davies’s death and IAHHM nostalgia, but no evidence attributes the quote to Alex Massie or dates it January 2019.\",\"audit\":[{\"component\":\"Quoted comparison: IAHHM relatively minor offender vs Mind Your Language, Love Thy Neighbour, Curry and Chips\",\"status\":\"supported\",\"evidence_ids\":[62]},{\"component\":\"Windsor Davies died; IAHHM nostalgia followed\",\"status\":\"supported\",\"evidence_ids\":[52,53]},{\"component\":\"Alex Massie authored the quoted statement\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"Written in January 2019 shortly after Davies died\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 444,
+      "completion_tokens": 1659,
+      "total_tokens": 2103,
+      "cost": 0.001041132,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001041132,
+        "upstream_inference_prompt_cost": 4.5732e-05,
+        "upstream_inference_completions_cost": 0.0009954
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1478,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795532206-dI2bRf5m577DZQS1pTYv",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.64,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    8,
+    62,
+    10,
+    53,
+    52
+  ]
+}

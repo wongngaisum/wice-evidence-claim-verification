@@ -1,0 +1,163 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev00137"
+  },
+  "cache_key_hash": "c15d029b9e23b9ef33cbf09db16442749d3e1355a223c5ea33e166e737c3048f",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        22
+      ],
+      "rationale": "The child assessment 'She accepted the award at a ceremony' is partially supported by evidence [22], which confirms she accepted the award but does not specify that it occurred at a ceremony. The other child assessments ('The ceremony was in Australia' and 'The ceremony was in April of the same year') are not supported by any cited evidence, as no evidence mentions a ceremony, Australia in the context of a ceremony, April, or the relevant year. Thus, the parent claim is partially supported because only one factual component (accepting the award) is established by the evidence, while the additional details about the ceremony's location and timing lack support.",
+      "audit": [
+        {
+          "component": "She accepted the award at a ceremony.",
+          "status": "partially_supported",
+          "evidence_ids": [
+            22
+          ]
+        },
+        {
+          "component": "The ceremony was in Australia.",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The ceremony was in April of the same year.",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [22], \"rationale\": \"The child assessment 'She accepted the award at a ceremony' is partially supported by evidence [22], which confirms she accepted the award but does not specify that it occurred at a ceremony. The other child assessments ('The ceremony was in Australia' and 'The ceremony was in April of the same year') are not supported by any cited evidence, as no evidence mentions a ceremony, Australia in the context of a ceremony, April, or the relevant year. Thus, the parent claim is partially supported because only one factual component (accepting the award) is established by the evidence, while the additional details about the ceremony's location and timing lack support.\", \"audit\": [{\"component\": \"She accepted the award at a ceremony.\", \"status\": \"partially_supported\", \"evidence_ids\": [22]}, {\"component\": \"The ceremony was in Australia.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The ceremony was in April of the same year.\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 401,
+      "completion_tokens": 244,
+      "total_tokens": 645,
+      "cost": 0.000227205,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000227205,
+        "upstream_inference_prompt_cost": 6.6165e-05,
+        "upstream_inference_completions_cost": 0.00016104
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738083-090S8ANqWQwTufhPA8Ve",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.418,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            22
+          ],
+          "rationale": "The child assessment 'She accepted the award at a ceremony' is partially supported by evidence [22], which confirms she accepted the award but does not specify that it occurred at a ceremony. The other child assessments ('The ceremony was in Australia' and 'The ceremony was in April of the same year') are not supported by any cited evidence, as no evidence mentions a ceremony, Australia in the context of a ceremony, April, or the relevant year. Thus, the parent claim is partially supported because only one factual component (accepting the award) is established by the evidence, while the additional details about the ceremony's location and timing lack support.",
+          "audit": [
+            {
+              "component": "She accepted the award at a ceremony.",
+              "status": "partially_supported",
+              "evidence_ids": [
+                22
+              ]
+            },
+            {
+              "component": "The ceremony was in Australia.",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "The ceremony was in April of the same year.",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [22], \"rationale\": \"The child assessment 'She accepted the award at a ceremony' is partially supported by evidence [22], which confirms she accepted the award but does not specify that it occurred at a ceremony. The other child assessments ('The ceremony was in Australia' and 'The ceremony was in April of the same year') are not supported by any cited evidence, as no evidence mentions a ceremony, Australia in the context of a ceremony, April, or the relevant year. Thus, the parent claim is partially supported because only one factual component (accepting the award) is established by the evidence, while the additional details about the ceremony's location and timing lack support.\", \"audit\": [{\"component\": \"She accepted the award at a ceremony.\", \"status\": \"partially_supported\", \"evidence_ids\": [22]}, {\"component\": \"The ceremony was in Australia.\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"The ceremony was in April of the same year.\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 401,
+          "completion_tokens": 244,
+          "total_tokens": 645,
+          "cost": 0.000227205,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000227205,
+            "upstream_inference_prompt_cost": 6.6165e-05,
+            "upstream_inference_completions_cost": 0.00016104
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738083-090S8ANqWQwTufhPA8Ve",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.418,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    22
+  ]
+}

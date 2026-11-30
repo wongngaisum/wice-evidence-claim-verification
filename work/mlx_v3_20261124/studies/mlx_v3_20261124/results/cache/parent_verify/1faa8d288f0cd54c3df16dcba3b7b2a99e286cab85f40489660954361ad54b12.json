@@ -1,0 +1,76 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00016"
+  },
+  "cache_key_hash": "1faa8d288f0cd54c3df16dcba3b7b2a99e286cab85f40489660954361ad54b12",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        0,
+        10,
+        24,
+        26
+      ],
+      "rationale": "The evidence supports that Shout! Factory released a Blu-ray in 2017 and that it restored the original music/unaltered theatrical soundtrack. However, the evidence does not establish that this was the first home media version since the original VHS release to feature a completely unaltered soundtrack."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [0, 10, 24, 26], \"rationale\": \"The evidence supports that Shout! Factory released a Blu-ray in 2017 and that it restored the original music/unaltered theatrical soundtrack. However, the evidence does not establish that this was the first home media version since the original VHS release to feature a completely unaltered soundtrack.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 358,
+      "completion_tokens": 1024,
+      "total_tokens": 1382,
+      "cost": 0.00076536,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00076536,
+        "upstream_inference_prompt_cost": 4.856e-05,
+        "upstream_inference_completions_cost": 0.0007168
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 931,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795536455-HccaiZi4VClfbyoZUXYI",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.467,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    10,
+    26,
+    0,
+    24,
+    31
+  ]
+}

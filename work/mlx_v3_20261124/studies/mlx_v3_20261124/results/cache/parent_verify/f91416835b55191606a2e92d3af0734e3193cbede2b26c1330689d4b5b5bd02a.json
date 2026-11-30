@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J2_openrouter_dev349",
+    "condition": "J2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00330"
+  },
+  "cache_key_hash": "f91416835b55191606a2e92d3af0734e3193cbede2b26c1330689d4b5b5bd02a",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        5
+      ],
+      "label": "partially_supported",
+      "rationale": "The child decomposition covers the main components of the parent claim. Child 0 is supported, but children 1–3 are only partially supported: evidence shows off-price retailers buy excess/cancelled inventory and sell at a significant discount (evidence [5]), but it does not establish showroom remnants of collections, specific terms and conditions, or the lowest possible markup. The purpose/causal link is also not fully established. Therefore some but not all factual content of the parent claim is supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [5],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The child decomposition covers the main components of the parent claim. Child 0 is supported, but children 1–3 are only partially supported: evidence shows off-price retailers buy excess/cancelled inventory and sell at a significant discount (evidence [5]), but it does not establish showroom remnants of collections, specific terms and conditions, or the lowest possible markup. The purpose/causal link is also not fully established. Therefore some but not all factual content of the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 557,
+      "completion_tokens": 3075,
+      "total_tokens": 3632,
+      "cost": 0.002081796,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002081796,
+        "upstream_inference_prompt_cost": 8.3046e-05,
+        "upstream_inference_completions_cost": 0.00199875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2950,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795707142-7poBgVZrMgbdSMMJBuam",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.692,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            5
+          ],
+          "label": "partially_supported",
+          "rationale": "The child decomposition covers the main components of the parent claim. Child 0 is supported, but children 1–3 are only partially supported: evidence shows off-price retailers buy excess/cancelled inventory and sell at a significant discount (evidence [5]), but it does not establish showroom remnants of collections, specific terms and conditions, or the lowest possible markup. The purpose/causal link is also not fully established. Therefore some but not all factual content of the parent claim is supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [5],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The child decomposition covers the main components of the parent claim. Child 0 is supported, but children 1–3 are only partially supported: evidence shows off-price retailers buy excess/cancelled inventory and sell at a significant discount (evidence [5]), but it does not establish showroom remnants of collections, specific terms and conditions, or the lowest possible markup. The purpose/causal link is also not fully established. Therefore some but not all factual content of the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 557,
+          "completion_tokens": 3075,
+          "total_tokens": 3632,
+          "cost": 0.002081796,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002081796,
+            "upstream_inference_prompt_cost": 8.3046e-05,
+            "upstream_inference_completions_cost": 0.00199875
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2950,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795707142-7poBgVZrMgbdSMMJBuam",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 14.692,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    5
+  ]
+}

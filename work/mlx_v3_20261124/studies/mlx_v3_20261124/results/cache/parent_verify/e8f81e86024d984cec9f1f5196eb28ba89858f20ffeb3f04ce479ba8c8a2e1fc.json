@@ -1,0 +1,77 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02198"
+  },
+  "cache_key_hash": "e8f81e86024d984cec9f1f5196eb28ba89858f20ffeb3f04ce479ba8c8a2e1fc",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        10,
+        56,
+        6,
+        23,
+        15
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence establishes Graham working/writing with Tom Watkins, but not that Watkins was a music manager or that Graham suggested Watkins meet the group; [15] attributes a group-finding suggestion to Tom."
+    },
+    "raw": "{\n  \"evidence_ids\": [\n    10,\n    56,\n    6,\n    23,\n    15\n  ],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence establishes Graham working/writing with Tom Watkins, but not that Watkins was a music manager or that Graham suggested Watkins meet the group; [15] attributes a group-finding suggestion to Tom.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 335,
+      "completion_tokens": 2875,
+      "total_tokens": 3210,
+      "cost": 0.001909616,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001909616,
+        "upstream_inference_prompt_cost": 4.0866e-05,
+        "upstream_inference_completions_cost": 0.00186875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2792,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795533250-yjl4rNnW39oLE7XXcY91",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 13.283,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    10,
+    56,
+    6,
+    15,
+    23
+  ]
+}

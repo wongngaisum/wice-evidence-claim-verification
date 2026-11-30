@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00866"
+  },
+  "cache_key_hash": "888ca611b7fbe5ae8f637fd84c6b44b13213f8a0b0de382385f4c2fe1558bced",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "The band's third album, \"Emotive\"",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "SINGLE",
+        "source_span": "The band's third album, \"Emotive\"",
+        "text": "The band's third album is \"Emotive\"."
+      },
+      {
+        "context_anchor": "\"Emotive\", was released on November 2, 2004",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "SINGLE",
+        "source_span": "\"Emotive\", was released on November 2, 2004",
+        "text": "\"Emotive\" was released on November 2, 2004."
+      },
+      {
+        "context_anchor": "November 2, 2004 – the actual U.S Presidential Election Day",
+        "entities_resolved": false,
+        "id": "sc3",
+        "logical_relation": "SINGLE",
+        "source_span": "November 2, 2004 – the actual U.S Presidential Election Day",
+        "text": "November 2, 2004 was the actual U.S Presidential Election Day."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "The band's third album, \"Emotive\"",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "SINGLE",
+          "source_span": "The band's third album, \"Emotive\"",
+          "text": "The band's third album is \"Emotive\"."
+        },
+        {
+          "context_anchor": "\"Emotive\", was released on November 2, 2004",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "SINGLE",
+          "source_span": "\"Emotive\", was released on November 2, 2004",
+          "text": "\"Emotive\" was released on November 2, 2004."
+        },
+        {
+          "context_anchor": "November 2, 2004 – the actual U.S Presidential Election Day",
+          "entities_resolved": false,
+          "id": "sc3",
+          "logical_relation": "SINGLE",
+          "source_span": "November 2, 2004 – the actual U.S Presidential Election Day",
+          "text": "November 2, 2004 was the actual U.S Presidential Election Day."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"The band's third album, \\\"Emotive\\\"\",\n      \"entities_resolved\": false,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"SINGLE\",\n      \"source_span\": \"The band's third album, \\\"Emotive\\\"\",\n      \"text\": \"The band's third album is \\\"Emotive\\\".\"\n    },\n    {\n      \"context_anchor\": \"\\\"Emotive\\\", was released on November 2, 2004\",\n      \"entities_resolved\": false,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"SINGLE\",\n      \"source_span\": \"\\\"Emotive\\\", was released on November 2, 2004\",\n      \"text\": \"\\\"Emotive\\\" was released on November 2, 2004.\"\n    },\n    {\n      \"context_anchor\": \"November 2, 2004 – the actual U.S Presidential Election Day\",\n      \"entities_resolved\": false,\n      \"id\": \"sc3\",\n      \"logical_relation\": \"SINGLE\",\n      \"source_span\": \"November 2, 2004 – the actual U.S Presidential Election Day\",\n      \"text\": \"November 2, 2004 was the actual U.S Presidential Election Day.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 118,
+      "completion_tokens": 8248,
+      "total_tokens": 8366,
+      "cost": 0.00538362,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00538362,
+        "upstream_inference_prompt_cost": 2.242e-05,
+        "upstream_inference_completions_cost": 0.0053612
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7948,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795527602-br3oWGE6qYKs0VRYITqq",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 68.32,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

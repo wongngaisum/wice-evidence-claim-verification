@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02199"
+  },
+  "cache_key_hash": "1b9f2113a9528cbf41a03181a00d9f5291ca8b5c9135b643dff48626e8b2b834",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The workshops referred to in the parent claim (antecedent unresolved; context suggests Andrew Freedman Home/AFH|AIR artist workshops to the local Bronx community) are low-cost or free-of-charge.",
+        "source_span": "Workshops are low-cost or free-of-charge",
+        "entities_resolved": false,
+        "logical_relation": "DISJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "The workshops referred to in the parent claim (same unresolved antecedent) include art-making lessons.",
+        "source_span": "include art-making and music lessons",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "The workshops referred to in the parent claim (same unresolved antecedent) include music lessons.",
+        "source_span": "include art-making and music lessons",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "4",
+        "text": "The music lessons included in the workshops referred to in the parent claim include Afro-Puerto Rican drum classes.",
+        "source_span": "music lessons, such as Afro-Puerto Rican drum classes",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "5",
+        "text": "The Afro-Puerto Rican drum classes included in the music lessons referred to in the parent claim are offered by Jose \"Dr. Drum\" Ortiz.",
+        "source_span": "Afro-Puerto Rican drum classes offered by Jose \"Dr. Drum\" Ortiz",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The workshops referred to in the parent claim (antecedent unresolved; context suggests Andrew Freedman Home/AFH|AIR artist workshops to the local Bronx community) are low-cost or free-of-charge.",
+          "source_span": "Workshops are low-cost or free-of-charge",
+          "entities_resolved": false,
+          "logical_relation": "DISJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "The workshops referred to in the parent claim (same unresolved antecedent) include art-making lessons.",
+          "source_span": "include art-making and music lessons",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "The workshops referred to in the parent claim (same unresolved antecedent) include music lessons.",
+          "source_span": "include art-making and music lessons",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "4",
+          "text": "The music lessons included in the workshops referred to in the parent claim include Afro-Puerto Rican drum classes.",
+          "source_span": "music lessons, such as Afro-Puerto Rican drum classes",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "5",
+          "text": "The Afro-Puerto Rican drum classes included in the music lessons referred to in the parent claim are offered by Jose \"Dr. Drum\" Ortiz.",
+          "source_span": "Afro-Puerto Rican drum classes offered by Jose \"Dr. Drum\" Ortiz",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"The workshops referred to in the parent claim (antecedent unresolved; context suggests Andrew Freedman Home/AFH|AIR artist workshops to the local Bronx community) are low-cost or free-of-charge.\"\n    ,\n      \"source_span\": \"Workshops are low-cost or free-of-charge\"\n    ,\n      \"entities_resolved\": false,\n      \"logical_relation\": \"DISJUNCTION\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"The workshops referred to in the parent claim (same unresolved antecedent) include art-making lessons.\"\n    ,\n      \"source_span\": \"include art-making and music lessons\"\n    ,\n      \"entities_resolved\": false,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"The workshops referred to in the parent claim (same unresolved antecedent) include music lessons.\"\n    ,\n      \"source_span\": \"include art-making and music lessons\"\n    ,\n      \"entities_resolved\": false,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"4\",\n      \"text\": \"The music lessons included in the workshops referred to in the parent claim include Afro-Puerto Rican drum classes.\"\n    ,\n      \"source_span\": \"music lessons, such as Afro-Puerto Rican drum classes\"\n    ,\n      \"entities_resolved\": false,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"5\",\n      \"text\": \"The Afro-Puerto Rican drum classes included in the music lessons referred to in the parent claim are offered by Jose \\\"Dr. Drum\\\" Ortiz.\"\n    ,\n      \"source_span\": \"Afro-Puerto Rican drum classes offered by Jose \\\"Dr. Drum\\\" Ortiz\"\n    ,\n      \"entities_resolved\": false,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 361,
+      "completion_tokens": 6384,
+      "total_tokens": 6745,
+      "cost": 0.004541,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004541,
+        "upstream_inference_prompt_cost": 7.22e-05,
+        "upstream_inference_completions_cost": 0.0044688
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5949,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795535998-3eUQ03DqRx3o8OHJCMje",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 35.342,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

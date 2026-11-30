@@ -1,0 +1,157 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev03748"
+  },
+  "cache_key_hash": "1d93445f2966777e59807b7100dac7a0cf6984197a9dd9f6b11577acf2e4189d",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        63
+      ],
+      "rationale": "Both child subclaims are independently supported by the provided evidence. The first subclaim (she is a third cousin of Prince William) is directly supported by evidence [63]. The second subclaim (she is a third cousin of Prince Harry) is supported by evidence explicitly stating she is Prince Harry’s third cousin, and another passage identifies Lady Amelia as Harry’s third cousin. Since both subclaims are fully supported by the cited evidence, the parent claim is fully supported.",
+      "audit": [
+        {
+          "component": "She is a third cousin of Prince William, Duke of Cambridge.",
+          "status": "supported",
+          "evidence_ids": [
+            63
+          ]
+        },
+        {
+          "component": "She is a third cousin of Prince Harry, Duke of Sussex.",
+          "status": "supported",
+          "evidence_ids": [
+            63
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"supported\", \"evidence_ids\": [63], \"rationale\": \"Both child subclaims are independently supported by the provided evidence. The first subclaim (she is a third cousin of Prince William) is directly supported by evidence [63]. The second subclaim (she is a third cousin of Prince Harry) is supported by evidence explicitly stating she is Prince Harry’s third cousin, and another passage identifies Lady Amelia as Harry’s third cousin. Since both subclaims are fully supported by the cited evidence, the parent claim is fully supported.\", \"audit\": [{\"component\": \"She is a third cousin of Prince William, Duke of Cambridge.\", \"status\": \"supported\", \"evidence_ids\": [63]}, {\"component\": \"She is a third cousin of Prince Harry, Duke of Sussex.\", \"status\": \"supported\", \"evidence_ids\": [63]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 362,
+      "completion_tokens": 187,
+      "total_tokens": 549,
+      "cost": 0.000158796,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000158796,
+        "upstream_inference_prompt_cost": 3.5376e-05,
+        "upstream_inference_completions_cost": 0.00012342
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738127-edfLE3p94M3oa1Gfk0or",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 1.948,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            63
+          ],
+          "rationale": "Both child subclaims are independently supported by the provided evidence. The first subclaim (she is a third cousin of Prince William) is directly supported by evidence [63]. The second subclaim (she is a third cousin of Prince Harry) is supported by evidence explicitly stating she is Prince Harry’s third cousin, and another passage identifies Lady Amelia as Harry’s third cousin. Since both subclaims are fully supported by the cited evidence, the parent claim is fully supported.",
+          "audit": [
+            {
+              "component": "She is a third cousin of Prince William, Duke of Cambridge.",
+              "status": "supported",
+              "evidence_ids": [
+                63
+              ]
+            },
+            {
+              "component": "She is a third cousin of Prince Harry, Duke of Sussex.",
+              "status": "supported",
+              "evidence_ids": [
+                63
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"supported\", \"evidence_ids\": [63], \"rationale\": \"Both child subclaims are independently supported by the provided evidence. The first subclaim (she is a third cousin of Prince William) is directly supported by evidence [63]. The second subclaim (she is a third cousin of Prince Harry) is supported by evidence explicitly stating she is Prince Harry’s third cousin, and another passage identifies Lady Amelia as Harry’s third cousin. Since both subclaims are fully supported by the cited evidence, the parent claim is fully supported.\", \"audit\": [{\"component\": \"She is a third cousin of Prince William, Duke of Cambridge.\", \"status\": \"supported\", \"evidence_ids\": [63]}, {\"component\": \"She is a third cousin of Prince Harry, Duke of Sussex.\", \"status\": \"supported\", \"evidence_ids\": [63]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 362,
+          "completion_tokens": 187,
+          "total_tokens": 549,
+          "cost": 0.000158796,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000158796,
+            "upstream_inference_prompt_cost": 3.5376e-05,
+            "upstream_inference_completions_cost": 0.00012342
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738127-edfLE3p94M3oa1Gfk0or",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 1.948,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    63
+  ]
+}

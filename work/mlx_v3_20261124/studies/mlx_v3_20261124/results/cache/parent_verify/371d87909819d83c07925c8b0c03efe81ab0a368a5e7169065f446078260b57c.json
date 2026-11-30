@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_parent_top5_openrouter_dev349",
+    "condition": "J6_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00287"
+  },
+  "cache_key_hash": "371d87909819d83c07925c8b0c03efe81ab0a368a5e7169065f446078260b57c",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        12,
+        13,
+        50
+      ],
+      "label": "supported",
+      "rationale": "The parent claim is established for the relevant New Order Amish context. Evidence [12] states New Order Amish are against the production and use of tobacco and alcohol, and [13] states a prohibition of alcohol and tobacco for New Order Amish. [50] further contrasts New Order Amish as generally 'cleaner' than Old Order Amish regarding tobacco and alcohol. Thus both tobacco and alcohol are supported as not allowed; the child's tobacco partial label appears to overextend to Old Order Amish exceptions."
+    },
+    "raw": "{\n  \"evidence_ids\": [12, 13, 50],\n  \"label\": \"supported\",\n  \"rationale\": \"The parent claim is established for the relevant New Order Amish context. Evidence [12] states New Order Amish are against the production and use of tobacco and alcohol, and [13] states a prohibition of alcohol and tobacco for New Order Amish. [50] further contrasts New Order Amish as generally 'cleaner' than Old Order Amish regarding tobacco and alcohol. Thus both tobacco and alcohol are supported as not allowed; the child's tobacco partial label appears to overextend to Old Order Amish exceptions.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 465,
+      "completion_tokens": 2972,
+      "total_tokens": 3437,
+      "cost": 0.001997366,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001997366,
+        "upstream_inference_prompt_cost": 6.5566e-05,
+        "upstream_inference_completions_cost": 0.0019318
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2837,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795734376-u2M916M5NVeHVAuauRJw",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.476,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            12,
+            13,
+            50
+          ],
+          "label": "supported",
+          "rationale": "The parent claim is established for the relevant New Order Amish context. Evidence [12] states New Order Amish are against the production and use of tobacco and alcohol, and [13] states a prohibition of alcohol and tobacco for New Order Amish. [50] further contrasts New Order Amish as generally 'cleaner' than Old Order Amish regarding tobacco and alcohol. Thus both tobacco and alcohol are supported as not allowed; the child's tobacco partial label appears to overextend to Old Order Amish exceptions."
+        },
+        "raw": "{\n  \"evidence_ids\": [12, 13, 50],\n  \"label\": \"supported\",\n  \"rationale\": \"The parent claim is established for the relevant New Order Amish context. Evidence [12] states New Order Amish are against the production and use of tobacco and alcohol, and [13] states a prohibition of alcohol and tobacco for New Order Amish. [50] further contrasts New Order Amish as generally 'cleaner' than Old Order Amish regarding tobacco and alcohol. Thus both tobacco and alcohol are supported as not allowed; the child's tobacco partial label appears to overextend to Old Order Amish exceptions.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 465,
+          "completion_tokens": 2972,
+          "total_tokens": 3437,
+          "cost": 0.001997366,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001997366,
+            "upstream_inference_prompt_cost": 6.5566e-05,
+            "upstream_inference_completions_cost": 0.0019318
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2837,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795734376-u2M916M5NVeHVAuauRJw",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 10.476,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    49,
+    12,
+    13,
+    51,
+    50
+  ]
+}

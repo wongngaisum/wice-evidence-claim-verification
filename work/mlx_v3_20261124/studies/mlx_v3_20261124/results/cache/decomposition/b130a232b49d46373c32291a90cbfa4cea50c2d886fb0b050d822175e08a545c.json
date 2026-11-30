@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01351"
+  },
+  "cache_key_hash": "b130a232b49d46373c32291a90cbfa4cea50c2d886fb0b050d822175e08a545c",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "All three were top seven seeds.",
+        "text": "All three were top seven seeds.",
+        "source_span": "All three were top seven seeds",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "All three had turned professional in the same year, 1992.",
+        "text": "All three had turned professional in the same year, 1992.",
+        "source_span": "had turned professional in the same year, 1992",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "All three were top seven seeds.",
+          "text": "All three were top seven seeds.",
+          "source_span": "All three were top seven seeds",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "All three had turned professional in the same year, 1992.",
+          "text": "All three had turned professional in the same year, 1992.",
+          "source_span": "had turned professional in the same year, 1992",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"All three were top seven seeds.\",\n      \"text\": \"All three were top seven seeds.\",\n      \"source_span\": \"All three were top seven seeds\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"All three had turned professional in the same year, 1992.\",\n      \"text\": \"All three had turned professional in the same year, 1992.\",\n      \"source_span\": \"had turned professional in the same year, 1992\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 107,
+      "completion_tokens": 6164,
+      "total_tokens": 6271,
+      "cost": 0.0043362,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0043362,
+        "upstream_inference_prompt_cost": 2.14e-05,
+        "upstream_inference_completions_cost": 0.0043148
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5997,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795583865-dNyEifH2qERU3OlM2dPF",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 30.145,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_dev349",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03965"
+  },
+  "cache_key_hash": "d6ef71cb5ff237956327b338a5d50da12c51a3d41a46a8f74a3219a1216df8b9",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        58,
+        59,
+        18,
+        3
+      ],
+      "rationale": "Evidence [58] supports a BFI London Film Festival event on Thursday 18 October, and [18]/[3] provide 2018 context. Evidence [59] supports a cinema release on November 9 and DVD/digital release on 12th November. However, [59] does not state that the cinema release was 'limited,' and the year 2018 is not explicitly attached to the November dates in [59]. Thus some but not all claim content is established."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [58, 59, 18, 3], \"rationale\": \"Evidence [58] supports a BFI London Film Festival event on Thursday 18 October, and [18]/[3] provide 2018 context. Evidence [59] supports a cinema release on November 9 and DVD/digital release on 12th November. However, [59] does not state that the cinema release was 'limited,' and the year 2018 is not explicitly attached to the November dates in [59]. Thus some but not all claim content is established.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 534,
+      "completion_tokens": 3174,
+      "total_tokens": 3708,
+      "cost": 0.001950396,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 232,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001950396,
+        "upstream_inference_prompt_cost": 4.5996e-05,
+        "upstream_inference_completions_cost": 0.0019044
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3033,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795530781-4n3b301C0T14fpOa8V4t",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 29.862,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    58,
+    59,
+    18,
+    35,
+    3
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01469"
+  },
+  "cache_key_hash": "1f63b00213dec713760dc16a8000ea23cac73de7c12aeaf25bfb426e784e84a8",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        19,
+        46,
+        142
+      ],
+      "rationale": "Evidence [19] confirms 1968 founding by Al Kurtenbach and a fellow EE professor at South Dakota State, but never names Duane Sander; Brookings location is supported by [46]/[142].",
+      "audit": [
+        {
+          "component": "Founded in 1968",
+          "status": "supported",
+          "evidence_ids": [
+            19
+          ]
+        },
+        {
+          "component": "Founded by Aelred/Al Kurtenbach",
+          "status": "partially_supported",
+          "evidence_ids": [
+            19
+          ]
+        },
+        {
+          "component": "Duane Sander as co-founder",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Both were electrical engineering professors at South Dakota State",
+          "status": "supported",
+          "evidence_ids": [
+            19
+          ]
+        },
+        {
+          "component": "Location in Brookings, SD",
+          "status": "supported",
+          "evidence_ids": [
+            46,
+            142
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[19,46,142],\"rationale\":\"Evidence [19] confirms 1968 founding by Al Kurtenbach and a fellow EE professor at South Dakota State, but never names Duane Sander; Brookings location is supported by [46]/[142].\",\"audit\":[{\"component\":\"Founded in 1968\",\"status\":\"supported\",\"evidence_ids\":[19]},{\"component\":\"Founded by Aelred/Al Kurtenbach\",\"status\":\"partially_supported\",\"evidence_ids\":[19]},{\"component\":\"Duane Sander as co-founder\",\"status\":\"not_supported\",\"evidence_ids\":[]},{\"component\":\"Both were electrical engineering professors at South Dakota State\",\"status\":\"supported\",\"evidence_ids\":[19]},{\"component\":\"Location in Brookings, SD\",\"status\":\"supported\",\"evidence_ids\":[46,142]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 926,
+      "completion_tokens": 3438,
+      "total_tokens": 4364,
+      "cost": 0.00425364,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00425364,
+        "upstream_inference_prompt_cost": 0.00012804,
+        "upstream_inference_completions_cost": 0.0041256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3259,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Venice",
+    "endpoint_id": "gen-1795537018-gKrttjWVyQJLXncddNn0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 18.234,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    19,
+    46,
+    142,
+    139,
+    18
+  ]
+}

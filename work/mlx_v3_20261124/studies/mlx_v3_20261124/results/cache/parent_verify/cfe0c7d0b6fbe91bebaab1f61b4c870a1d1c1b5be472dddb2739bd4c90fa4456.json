@@ -1,0 +1,139 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J6_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02905"
+  },
+  "cache_key_hash": "cfe0c7d0b6fbe91bebaab1f61b4c870a1d1c1b5be472dddb2739bd4c90fa4456",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        131,
+        132,
+        133
+      ],
+      "rationale": "Evidence 131 supports a project entailing exterior panel replacement, but says it was expected to wrap up, not that the panels were already replaced. Evidence 132 supports that laser scans of the dome occurred before the work, but not explicitly that the replacement required them. Evidence 133 supports fabrication of 673 panels, but states they were in 91 different shapes, not 93. Thus some factual components are supported, but the claim as a whole is not fully established."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [131, 132, 133], \"rationale\": \"Evidence 131 supports a project entailing exterior panel replacement, but says it was expected to wrap up, not that the panels were already replaced. Evidence 132 supports that laser scans of the dome occurred before the work, but not explicitly that the replacement required them. Evidence 133 supports fabrication of 673 panels, but states they were in 91 different shapes, not 93. Thus some factual components are supported, but the claim as a whole is not fully established.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1118,
+      "completion_tokens": 1350,
+      "total_tokens": 2468,
+      "cost": 0.000938598,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000938598,
+        "upstream_inference_prompt_cost": 0.000128598,
+        "upstream_inference_completions_cost": 0.00081
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1225,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795741051-KmgXQKh0SvmWLUsBUH0q",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.412,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            131,
+            132,
+            133
+          ],
+          "rationale": "Evidence 131 supports a project entailing exterior panel replacement, but says it was expected to wrap up, not that the panels were already replaced. Evidence 132 supports that laser scans of the dome occurred before the work, but not explicitly that the replacement required them. Evidence 133 supports fabrication of 673 panels, but states they were in 91 different shapes, not 93. Thus some factual components are supported, but the claim as a whole is not fully established."
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [131, 132, 133], \"rationale\": \"Evidence 131 supports a project entailing exterior panel replacement, but says it was expected to wrap up, not that the panels were already replaced. Evidence 132 supports that laser scans of the dome occurred before the work, but not explicitly that the replacement required them. Evidence 133 supports fabrication of 673 panels, but states they were in 91 different shapes, not 93. Thus some factual components are supported, but the claim as a whole is not fully established.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 1118,
+          "completion_tokens": 1350,
+          "total_tokens": 2468,
+          "cost": 0.000938598,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 266,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000938598,
+            "upstream_inference_prompt_cost": 0.000128598,
+            "upstream_inference_completions_cost": 0.00081
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1225,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795741051-KmgXQKh0SvmWLUsBUH0q",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 10.412,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    131,
+    139,
+    132,
+    136,
+    137,
+    143,
+    13,
+    133,
+    135,
+    6,
+    8
+  ]
+}

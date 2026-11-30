@@ -1,0 +1,116 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01425"
+  },
+  "cache_key_hash": "ec37d03576c363567090603c641f6687748b02b9d2c8be83cc50622a069720ae",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The Statue of Liberty has a broken shackle and chain at its feet.",
+        "source_span": "A broken shackle and chain lay at her feet",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "Statue of Liberty"
+      },
+      {
+        "id": "2",
+        "text": "The Statue of Liberty is depicted as walking forward.",
+        "source_span": "as she walks forward",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "Statue of Liberty"
+      },
+      {
+        "id": "3",
+        "text": "The broken shackle and chain at the Statue of Liberty's feet commemorate the recent national abolition of slavery.",
+        "source_span": "commemorating the recent national abolition of slavery",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": true,
+        "context_anchor": "Statue of Liberty"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The Statue of Liberty has a broken shackle and chain at its feet.",
+          "source_span": "A broken shackle and chain lay at her feet",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "Statue of Liberty"
+        },
+        {
+          "id": "2",
+          "text": "The Statue of Liberty is depicted as walking forward.",
+          "source_span": "as she walks forward",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "Statue of Liberty"
+        },
+        {
+          "id": "3",
+          "text": "The broken shackle and chain at the Statue of Liberty's feet commemorate the recent national abolition of slavery.",
+          "source_span": "commemorating the recent national abolition of slavery",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": true,
+          "context_anchor": "Statue of Liberty"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"The Statue of Liberty has a broken shackle and chain at its feet.\",\n      \"source_span\": \"A broken shackle and chain lay at her feet\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": false,\n      \"context_anchor\": \"Statue of Liberty\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"The Statue of Liberty is depicted as walking forward.\",\n      \"source_span\": \"as she walks forward\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": false,\n      \"context_anchor\": \"Statue of Liberty\"\n    },\n    {\n      \"id\": \"3\",\n      \"text\": \"The broken shackle and chain at the Statue of Liberty's feet commemorate the recent national abolition of slavery.\",\n      \"source_span\": \"commemorating the recent national abolition of slavery\",\n      \"entities_resolved\": false,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"Statue of Liberty\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 334,
+      "completion_tokens": 6662,
+      "total_tokens": 6996,
+      "cost": 0.0047302,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0047302,
+        "upstream_inference_prompt_cost": 6.68e-05,
+        "upstream_inference_completions_cost": 0.0046634
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6378,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795617740-YTFfFBs6bfGEWq9hGvc0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 42.543,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

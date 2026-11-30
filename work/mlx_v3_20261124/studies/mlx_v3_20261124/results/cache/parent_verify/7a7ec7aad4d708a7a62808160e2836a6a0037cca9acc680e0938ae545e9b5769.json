@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_qwen_openrouter_dev349",
+    "condition": "J5_judge_qwen",
+    "model": "qwen/qwen3.8-flash",
+    "parent_id": "dev02470"
+  },
+  "cache_key_hash": "7a7ec7aad4d708a7a62808160e2836a6a0037cca9acc680e0938ae545e9b5769",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        225,
+        230,
+        232
+      ],
+      "rationale": "The decomposition preserves the parent claim’s factual components: regret for voting for Trump, the quoted statement about not having done anything, the quoted statement about taking care of people, and the 2018 temporal scope. The evidence establishes some of these components, including the regret and the first quoted statement, but does not establish that these expressions occurred by 2018, and it does not establish the second quoted statement as something the subject said about himself. Thus the parent claim is partially supported, not fully supported or contradicted."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [\n    225,\n    230,\n    232\n  ],\n  \"rationale\": \"The decomposition preserves the parent claim’s factual components: regret for voting for Trump, the quoted statement about not having done anything, the quoted statement about taking care of people, and the 2018 temporal scope. The evidence establishes some of these components, including the regret and the first quoted statement, but does not establish that these expressions occurred by 2018, and it does not establish the second quoted statement as something the subject said about himself. Thus the parent claim is partially supported, not fully supported or contradicted.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 553,
+      "completion_tokens": 1123,
+      "total_tokens": 1676,
+      "cost": 0.00061076,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00061076,
+        "upstream_inference_prompt_cost": 8.295e-05,
+        "upstream_inference_completions_cost": 0.00052781
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 961,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Alibaba",
+    "endpoint_id": "gen-1795737722-fPJNStS5pmMIrCfCmZdH",
+    "model": "qwen/qwen3.8-flash",
+    "latency_s": 19.853,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            225,
+            230,
+            232
+          ],
+          "rationale": "The decomposition preserves the parent claim’s factual components: regret for voting for Trump, the quoted statement about not having done anything, the quoted statement about taking care of people, and the 2018 temporal scope. The evidence establishes some of these components, including the regret and the first quoted statement, but does not establish that these expressions occurred by 2018, and it does not establish the second quoted statement as something the subject said about himself. Thus the parent claim is partially supported, not fully supported or contradicted."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [\n    225,\n    230,\n    232\n  ],\n  \"rationale\": \"The decomposition preserves the parent claim’s factual components: regret for voting for Trump, the quoted statement about not having done anything, the quoted statement about taking care of people, and the 2018 temporal scope. The evidence establishes some of these components, including the regret and the first quoted statement, but does not establish that these expressions occurred by 2018, and it does not establish the second quoted statement as something the subject said about himself. Thus the parent claim is partially supported, not fully supported or contradicted.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 553,
+          "completion_tokens": 1123,
+          "total_tokens": 1676,
+          "cost": 0.00061076,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00061076,
+            "upstream_inference_prompt_cost": 8.295e-05,
+            "upstream_inference_completions_cost": 0.00052781
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 961,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Alibaba",
+        "endpoint_id": "gen-1795737722-fPJNStS5pmMIrCfCmZdH",
+        "model": "qwen/qwen3.8-flash",
+        "latency_s": 19.853,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    225,
+    230,
+    232
+  ]
+}

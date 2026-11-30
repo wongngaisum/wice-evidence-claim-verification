@@ -1,0 +1,165 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev01418"
+  },
+  "cache_key_hash": "5d2af3a139fa8d9c6992fab858116fe73deb350a1ffdb65b946eb0eebeb31ad4",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        72,
+        34,
+        63
+      ],
+      "rationale": "The child assessments decompose the parent claim into two subclaims: (1) whether the film had its world premiere at the Cannes Film Festival, and (2) whether the world premiere occurred on May 19, 2016. Evidence [72] supports the subclaim that the film was at Cannes (return for Penn), which partially supports the first subclaim about the world premiere location. However, no evidence establishes that this was the world premiere. For the second subclaim, evidence [34][63] shows the Cannes 2016 lineup and dates but does not mention May 19 or a world premiere, thus failing to support the date or the world premiere aspect. Since one subclaim is partially supported and the other is not supported, the parent claim is partially supported overall.",
+      "audit": [
+        {
+          "component": "The film had its world premiere at the Cannes Film Festival.",
+          "status": "partially_supported",
+          "evidence_ids": [
+            72
+          ]
+        },
+        {
+          "component": "The film had its world premiere on May 19, 2016.",
+          "status": "not_supported",
+          "evidence_ids": [
+            34,
+            63
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [72, 34, 63], \"rationale\": \"The child assessments decompose the parent claim into two subclaims: (1) whether the film had its world premiere at the Cannes Film Festival, and (2) whether the world premiere occurred on May 19, 2016. Evidence [72] supports the subclaim that the film was at Cannes (return for Penn), which partially supports the first subclaim about the world premiere location. However, no evidence establishes that this was the world premiere. For the second subclaim, evidence [34][63] shows the Cannes 2016 lineup and dates but does not mention May 19 or a world premiere, thus failing to support the date or the world premiere aspect. Since one subclaim is partially supported and the other is not supported, the parent claim is partially supported overall.\", \"audit\": [{\"component\": \"The film had its world premiere at the Cannes Film Festival.\", \"status\": \"partially_supported\", \"evidence_ids\": [72]}, {\"component\": \"The film had its world premiere on May 19, 2016.\", \"status\": \"not_supported\", \"evidence_ids\": [34, 63]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 390,
+      "completion_tokens": 283,
+      "total_tokens": 673,
+      "cost": 0.00020616,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00020616,
+        "upstream_inference_prompt_cost": 3.636e-05,
+        "upstream_inference_completions_cost": 0.0001698
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738096-qyMGqzm0SvKsiQvwDAiD",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.109,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            72,
+            34,
+            63
+          ],
+          "rationale": "The child assessments decompose the parent claim into two subclaims: (1) whether the film had its world premiere at the Cannes Film Festival, and (2) whether the world premiere occurred on May 19, 2016. Evidence [72] supports the subclaim that the film was at Cannes (return for Penn), which partially supports the first subclaim about the world premiere location. However, no evidence establishes that this was the world premiere. For the second subclaim, evidence [34][63] shows the Cannes 2016 lineup and dates but does not mention May 19 or a world premiere, thus failing to support the date or the world premiere aspect. Since one subclaim is partially supported and the other is not supported, the parent claim is partially supported overall.",
+          "audit": [
+            {
+              "component": "The film had its world premiere at the Cannes Film Festival.",
+              "status": "partially_supported",
+              "evidence_ids": [
+                72
+              ]
+            },
+            {
+              "component": "The film had its world premiere on May 19, 2016.",
+              "status": "not_supported",
+              "evidence_ids": [
+                34,
+                63
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [72, 34, 63], \"rationale\": \"The child assessments decompose the parent claim into two subclaims: (1) whether the film had its world premiere at the Cannes Film Festival, and (2) whether the world premiere occurred on May 19, 2016. Evidence [72] supports the subclaim that the film was at Cannes (return for Penn), which partially supports the first subclaim about the world premiere location. However, no evidence establishes that this was the world premiere. For the second subclaim, evidence [34][63] shows the Cannes 2016 lineup and dates but does not mention May 19 or a world premiere, thus failing to support the date or the world premiere aspect. Since one subclaim is partially supported and the other is not supported, the parent claim is partially supported overall.\", \"audit\": [{\"component\": \"The film had its world premiere at the Cannes Film Festival.\", \"status\": \"partially_supported\", \"evidence_ids\": [72]}, {\"component\": \"The film had its world premiere on May 19, 2016.\", \"status\": \"not_supported\", \"evidence_ids\": [34, 63]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 390,
+          "completion_tokens": 283,
+          "total_tokens": 673,
+          "cost": 0.00020616,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00020616,
+            "upstream_inference_prompt_cost": 3.636e-05,
+            "upstream_inference_completions_cost": 0.0001698
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738096-qyMGqzm0SvKsiQvwDAiD",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.109,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    34,
+    63,
+    72
+  ]
+}

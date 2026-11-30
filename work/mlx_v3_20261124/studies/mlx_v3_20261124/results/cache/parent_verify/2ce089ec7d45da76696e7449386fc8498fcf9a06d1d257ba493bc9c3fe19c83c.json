@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03617"
+  },
+  "cache_key_hash": "2ce089ec7d45da76696e7449386fc8498fcf9a06d1d257ba493bc9c3fe19c83c",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        10,
+        20
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [10] supports that Sigmundur Davíð was unseated as Progressive Party chairperson, and [20] supports a Panama Papers-related resignation as Prime Minister. However, the evidence does not establish that the party-leader ouster occurred shortly after the Panama Papers implication."
+    },
+    "raw": "{\"evidence_ids\": [10, 20], \"label\": \"partially_supported\"\t\r\n\t\r\n\t\r\n\t\r\n\t\r\n\t\r\n\t\r\n\t\r\n\t\r\n\t\r\n\t\r, \"rationale\": \"Evidence [10] supports that Sigmundur Davíð was unseated as Progressive Party chairperson, and [20] supports a Panama Papers-related resignation as Prime Minister. However, the evidence does not establish that the party-leader ouster occurred shortly after the Panama Papers implication.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 701,
+      "completion_tokens": 3011,
+      "total_tokens": 3712,
+      "cost": 0.001999204,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001999204,
+        "upstream_inference_prompt_cost": 4.2054e-05,
+        "upstream_inference_completions_cost": 0.00195715
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2894,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795530168-JSkvk8zT6d2msNNmg8Ei",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.337,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    10,
+    20,
+    3,
+    7,
+    16
+  ]
+}

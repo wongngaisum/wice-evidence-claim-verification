@@ -1,0 +1,126 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00292"
+  },
+  "cache_key_hash": "f244e887e35911aa50bbc02a0186cc1b113e56c87af2ebd30a60bb70bba73c09",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Bolton Wanderers confirmed that le Fondre had joined them.",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Bolton Wanderers confirmed that le Fondre had joined them",
+        "text": "Bolton Wanderers confirmed that le Fondre had joined them."
+      },
+      {
+        "context_anchor": "The confirmation occurred on 6 June 2017.",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "On 6 June 2017",
+        "text": "The confirmation occurred on 6 June 2017."
+      },
+      {
+        "context_anchor": "le Fondre had joined them on a two-year contract.",
+        "entities_resolved": false,
+        "id": "sc3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "le Fondre had joined them on a two-year contract",
+        "text": "le Fondre had joined them on a two-year contract."
+      },
+      {
+        "context_anchor": "The two-year contract had the option of an extension.",
+        "entities_resolved": false,
+        "id": "sc4",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "a two-year contract with the option of an extension",
+        "text": "The two-year contract had the option of an extension."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Bolton Wanderers confirmed that le Fondre had joined them.",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Bolton Wanderers confirmed that le Fondre had joined them",
+          "text": "Bolton Wanderers confirmed that le Fondre had joined them."
+        },
+        {
+          "context_anchor": "The confirmation occurred on 6 June 2017.",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "On 6 June 2017",
+          "text": "The confirmation occurred on 6 June 2017."
+        },
+        {
+          "context_anchor": "le Fondre had joined them on a two-year contract.",
+          "entities_resolved": false,
+          "id": "sc3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "le Fondre had joined them on a two-year contract",
+          "text": "le Fondre had joined them on a two-year contract."
+        },
+        {
+          "context_anchor": "The two-year contract had the option of an extension.",
+          "entities_resolved": false,
+          "id": "sc4",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "a two-year contract with the option of an extension",
+          "text": "The two-year contract had the option of an extension."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Bolton Wanderers confirmed that le Fondre had joined them.\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"Bolton Wanderers confirmed that le Fondre had joined them\"\n    , \"text\": \"Bolton Wanderers confirmed that le Fondre had joined them.\"},\n    {\n      \"context_anchor\": \"The confirmation occurred on 6 June 2017.\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"On 6 June 2017\"\n    , \"text\": \"The confirmation occurred on 6 June 2017.\"},\n    {\n      \"context_anchor\": \"le Fondre had joined them on a two-year contract.\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc3\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"le Fondre had joined them on a two-year contract\"\n    , \"text\": \"le Fondre had joined them on a two-year contract.\"},\n    {\n      \"context_anchor\": \"The two-year contract had the option of an extension.\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc4\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"a two-year contract with the option of an extension\"\n    , \"text\": \"The two-year contract had the option of an extension.\"}\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 119,
+      "completion_tokens": 15551,
+      "total_tokens": 15670,
+      "cost": 0.008823486,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.008823486,
+        "upstream_inference_prompt_cost": 6.069e-06,
+        "upstream_inference_completions_cost": 0.008817417
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 15171,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795579898-t3KoDEbDVBUD2OKZIXw3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 56.929,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

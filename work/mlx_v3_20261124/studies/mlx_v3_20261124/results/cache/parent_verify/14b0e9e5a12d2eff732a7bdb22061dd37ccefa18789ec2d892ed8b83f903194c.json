@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03994"
+  },
+  "cache_key_hash": "14b0e9e5a12d2eff732a7bdb22061dd37ccefa18789ec2d892ed8b83f903194c",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        7
+      ],
+      "label": "not_supported",
+      "rationale": "The available evidence [7] only lists \"Forbes Magazine\" as a section and does not establish that he is a contributor to Forbes Magazine or that he publishes on all things digital. Therefore, the parent claim is not supported by the supplied evidence."
+    },
+    "raw": "{\"evidence_ids\": [7], \"label\": \"not_supported\", \"rationale\": \"The available evidence [7] only lists \\\"Forbes Magazine\\\" as a section and does not establish that he is a contributor to Forbes Magazine or that he publishes on all things digital. Therefore, the parent claim is not supported by the supplied evidence.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 409,
+      "completion_tokens": 516,
+      "total_tokens": 925,
+      "cost": 0.000309207,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000309207,
+        "upstream_inference_prompt_cost": 1.6635e-05,
+        "upstream_inference_completions_cost": 0.000292572
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 444,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733491-sTZyXzgsyR1IXCfnj7XK",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.129,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            7
+          ],
+          "label": "not_supported",
+          "rationale": "The available evidence [7] only lists \"Forbes Magazine\" as a section and does not establish that he is a contributor to Forbes Magazine or that he publishes on all things digital. Therefore, the parent claim is not supported by the supplied evidence."
+        },
+        "raw": "{\"evidence_ids\": [7], \"label\": \"not_supported\", \"rationale\": \"The available evidence [7] only lists \\\"Forbes Magazine\\\" as a section and does not establish that he is a contributor to Forbes Magazine or that he publishes on all things digital. Therefore, the parent claim is not supported by the supplied evidence.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 409,
+          "completion_tokens": 516,
+          "total_tokens": 925,
+          "cost": 0.000309207,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000309207,
+            "upstream_inference_prompt_cost": 1.6635e-05,
+            "upstream_inference_completions_cost": 0.000292572
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 444,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795733491-sTZyXzgsyR1IXCfnj7XK",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.129,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    7
+  ]
+}

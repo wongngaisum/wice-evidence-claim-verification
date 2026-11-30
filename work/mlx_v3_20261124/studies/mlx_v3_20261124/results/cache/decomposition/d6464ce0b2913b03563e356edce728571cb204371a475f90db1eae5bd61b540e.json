@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02641"
+  },
+  "cache_key_hash": "d6464ce0b2913b03563e356edce728571cb204371a475f90db1eae5bd61b540e",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "Taylor Swift provided guest vocals for Tim McGraw's song \"Highway Don't Care\".",
+        "source_span": "She provided guest vocals for Tim McGraw's song \"Highway Don't Care\"",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "c2",
+        "text": "Tim McGraw's song \"Highway Don't Care\" features guitar work by Keith Urban.",
+        "source_span": "featuring guitar work by Keith Urban",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "Taylor Swift provided guest vocals for Tim McGraw's song \"Highway Don't Care\".",
+          "source_span": "She provided guest vocals for Tim McGraw's song \"Highway Don't Care\"",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "c2",
+          "text": "Tim McGraw's song \"Highway Don't Care\" features guitar work by Keith Urban.",
+          "source_span": "featuring guitar work by Keith Urban",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"c1\", \"text\": \"Taylor Swift provided guest vocals for Tim McGraw's song \\\"Highway Don't Care\\\".\" , \"source_span\": \"She provided guest vocals for Tim McGraw's song \\\"Highway Don't Care\\\"\" , \"entities_resolved\": true, \"logical_relation\": \"SINGLE\" }, { \"id\": \"c2\", \"text\": \"Tim McGraw's song \\\"Highway Don't Care\\\" features guitar work by Keith Urban.\" , \"source_span\": \"featuring guitar work by Keith Urban\" , \"entities_resolved\": true, \"logical_relation\": \"SINGLE\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 438,
+      "completion_tokens": 2428,
+      "total_tokens": 2866,
+      "cost": 0.003045,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003045,
+        "upstream_inference_prompt_cost": 0.0001314,
+        "upstream_inference_completions_cost": 0.0029136
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2279,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Together",
+    "endpoint_id": "gen-1795622048-aIh2SuolqWMQqh50cWRi",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.717,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

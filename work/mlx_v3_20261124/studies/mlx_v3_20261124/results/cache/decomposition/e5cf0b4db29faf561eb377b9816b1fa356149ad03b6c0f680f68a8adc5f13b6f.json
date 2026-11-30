@@ -1,0 +1,98 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04273"
+  },
+  "cache_key_hash": "e5cf0b4db29faf561eb377b9816b1fa356149ad03b6c0f680f68a8adc5f13b6f",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "HMAS Brisbane (DDG 41) was handed over to the RAN.",
+        "source_span": "She was handed over to the RAN",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "HMAS Brisbane (DDG 41)"
+      },
+      {
+        "id": "2",
+        "text": "The handover of HMAS Brisbane (DDG 41) to the RAN occurred on 27 July 2018.",
+        "source_span": "on 27 July 2018",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "HMAS Brisbane (DDG 41)"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "HMAS Brisbane (DDG 41) was handed over to the RAN.",
+          "source_span": "She was handed over to the RAN",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "HMAS Brisbane (DDG 41)"
+        },
+        {
+          "id": "2",
+          "text": "The handover of HMAS Brisbane (DDG 41) to the RAN occurred on 27 July 2018.",
+          "source_span": "on 27 July 2018",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "HMAS Brisbane (DDG 41)"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"1\",\n      \"text\": \"HMAS Brisbane (DDG 41) was handed over to the RAN.\",\n      \"source_span\": \"She was handed over to the RAN\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": false,\n      \"context_anchor\": \"HMAS Brisbane (DDG 41)\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"The handover of HMAS Brisbane (DDG 41) to the RAN occurred on 27 July 2018.\",\n      \"source_span\": \"on 27 July 2018\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": false,\n      \"context_anchor\": \"HMAS Brisbane (DDG 41)\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 213,
+      "completion_tokens": 2989,
+      "total_tokens": 3202,
+      "cost": 0.00146028,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00146028,
+        "upstream_inference_prompt_cost": 2.556e-05,
+        "upstream_inference_completions_cost": 0.00143472
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2778,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795575519-89Aw33bjzv47YwGOj0oQ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 17.099,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

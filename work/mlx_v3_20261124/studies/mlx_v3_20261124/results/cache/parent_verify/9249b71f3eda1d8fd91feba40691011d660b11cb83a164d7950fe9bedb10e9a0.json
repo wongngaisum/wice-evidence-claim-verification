@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_citations_openrouter_dev349",
+    "condition": "J6_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03027"
+  },
+  "cache_key_hash": "9249b71f3eda1d8fd91feba40691011d660b11cb83a164d7950fe9bedb10e9a0",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        48,
+        56
+      ],
+      "rationale": "Both cited evidence items state that the executions were scheduled for December 2019 and January 2020. The child subclaims preserve the two time components of the parent claim, and both are supported by the same evidence."
+    },
+    "raw": "{\"label\":\"supported\",\"evidence_ids\":[48,56],\"rationale\":\"Both cited evidence items state that the executions were scheduled for December 2019 and January 2020. The child subclaims preserve the two time components of the parent claim, and both are supported by the same evidence.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 707,
+      "completion_tokens": 179,
+      "total_tokens": 886,
+      "cost": 5.9426484e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 5.9426484e-05,
+        "upstream_inference_prompt_cost": 2.3125284e-05,
+        "upstream_inference_completions_cost": 3.63012e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 118,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Baidu",
+    "endpoint_id": "gen-1795733697-jKFKBnH4ANkZecVr2av4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.604,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            48,
+            56
+          ],
+          "rationale": "Both cited evidence items state that the executions were scheduled for December 2019 and January 2020. The child subclaims preserve the two time components of the parent claim, and both are supported by the same evidence."
+        },
+        "raw": "{\"label\":\"supported\",\"evidence_ids\":[48,56],\"rationale\":\"Both cited evidence items state that the executions were scheduled for December 2019 and January 2020. The child subclaims preserve the two time components of the parent claim, and both are supported by the same evidence.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 707,
+          "completion_tokens": 179,
+          "total_tokens": 886,
+          "cost": 5.9426484e-05,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 5.9426484e-05,
+            "upstream_inference_prompt_cost": 2.3125284e-05,
+            "upstream_inference_completions_cost": 3.63012e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 118,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Baidu",
+        "endpoint_id": "gen-1795733697-jKFKBnH4ANkZecVr2av4",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.604,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    48,
+    56
+  ]
+}

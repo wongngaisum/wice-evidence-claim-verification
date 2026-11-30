@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04159"
+  },
+  "cache_key_hash": "012b027b6cac3e9235b694482b23bf3d8227d1a2a99b73444c8d85ca45310300",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Wentworth D'Arcy Uhr",
+        "entities_resolved": true,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "His grandson, Clive Uhr, would become a noted radiologist and Knight Commander of the Order of the British Empire.",
+        "text": "Clive Uhr was a grandson of Wentworth D'Arcy Uhr."
+      },
+      {
+        "context_anchor": "Clive Uhr",
+        "entities_resolved": true,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "His grandson, Clive Uhr, would become a noted radiologist and Knight Commander of the Order of the British Empire.",
+        "text": "Clive Uhr became a noted radiologist."
+      },
+      {
+        "context_anchor": "Clive Uhr",
+        "entities_resolved": true,
+        "id": "sc3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "His grandson, Clive Uhr, would become a noted radiologist and Knight Commander of the Order of the British Empire.",
+        "text": "Clive Uhr became a Knight Commander of the Order of the British Empire."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Wentworth D'Arcy Uhr",
+          "entities_resolved": true,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "His grandson, Clive Uhr, would become a noted radiologist and Knight Commander of the Order of the British Empire.",
+          "text": "Clive Uhr was a grandson of Wentworth D'Arcy Uhr."
+        },
+        {
+          "context_anchor": "Clive Uhr",
+          "entities_resolved": true,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "His grandson, Clive Uhr, would become a noted radiologist and Knight Commander of the Order of the British Empire.",
+          "text": "Clive Uhr became a noted radiologist."
+        },
+        {
+          "context_anchor": "Clive Uhr",
+          "entities_resolved": true,
+          "id": "sc3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "His grandson, Clive Uhr, would become a noted radiologist and Knight Commander of the Order of the British Empire.",
+          "text": "Clive Uhr became a Knight Commander of the Order of the British Empire."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Wentworth D'Arcy Uhr\",\n      \"entities_resolved\": true,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"His grandson, Clive Uhr, would become a noted radiologist and Knight Commander of the Order of the British Empire.\",\n      \"text\": \"Clive Uhr was a grandson of Wentworth D'Arcy Uhr.\"\n    },\n    {\n      \"context_anchor\": \"Clive Uhr\",\n      \"entities_resolved\": true,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"His grandson, Clive Uhr, would become a noted radiologist and Knight Commander of the Order of the British Empire.\",\n      \"text\": \"Clive Uhr became a noted radiologist.\"\n    },\n    {\n      \"context_anchor\": \"Clive Uhr\",\n      \"entities_resolved\": true,\n      \"id\": \"sc3\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"His grandson, Clive Uhr, would become a noted radiologist and Knight Commander of the Order of the British Empire.\",\n      \"text\": \"Clive Uhr became a Knight Commander of the Order of the British Empire.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 370,
+      "completion_tokens": 3018,
+      "total_tokens": 3388,
+      "cost": 0.001730076,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001730076,
+        "upstream_inference_prompt_cost": 1.887e-05,
+        "upstream_inference_completions_cost": 0.001711206
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2728,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795662873-b0wS7jCFDtYN79xzsNBC",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 13.694,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

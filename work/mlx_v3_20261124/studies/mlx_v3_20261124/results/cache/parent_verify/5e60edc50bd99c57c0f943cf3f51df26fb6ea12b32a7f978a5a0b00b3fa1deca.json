@@ -1,0 +1,76 @@
+{
+  "cache_key_hash": "5e60edc50bd99c57c0f943cf3f51df26fb6ea12b32a7f978a5a0b00b3fa1deca",
+  "cache_key": {
+    "experiment_id": "J5_openrouter_dev349",
+    "condition": "J5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01746"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        4,
+        8,
+        10,
+        13
+      ],
+      "rationale": "The conference date component is supported: evidence 13 states the conference starts Sunday, and evidence 4 dates it July 18, 2014, making the following Sunday July 20. However, evidence 8 mentioning colleagues en route and evidence 10 placing Joep among the killed do not establish that he was en route to Melbourne to attend the 20th International AIDS Conference. Therefore, only part of the parent claim is supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [4, 8, 10, 13],\n  \"rationale\": \"The conference date component is supported: evidence 13 states the conference starts Sunday, and evidence 4 dates it July 18, 2014, making the following Sunday July 20. However, evidence 8 mentioning colleagues en route and evidence 10 placing Joep among the killed do not establish that he was en route to Melbourne to attend the 20th International AIDS Conference. Therefore, only part of the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 397,
+      "completion_tokens": 1538,
+      "total_tokens": 1935,
+      "cost": 0.000963691,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000963691,
+        "upstream_inference_prompt_cost": 4.0891e-05,
+        "upstream_inference_completions_cost": 0.0009228
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1413,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795706591-yI2W9jwzM33ZVIRd011X",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.961,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    4,
+    8,
+    10,
+    13
+  ]
+}

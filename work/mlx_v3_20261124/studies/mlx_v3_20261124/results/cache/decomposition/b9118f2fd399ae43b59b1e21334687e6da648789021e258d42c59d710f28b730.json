@@ -1,0 +1,94 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02060"
+  },
+  "cache_key_hash": "b9118f2fd399ae43b59b1e21334687e6da648789021e258d42c59d710f28b730",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "On 13 September, Love was announced as the CBB12 runner-up",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "On 13 September, Love was announced as the CBB12 runner-up",
+        "text": "Love was announced as the CBB12 runner-up on 13 September."
+      },
+      {
+        "context_anchor": "the CBB12 runner-up, behind Charlotte Crosby",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "the CBB12 runner-up, behind Charlotte Crosby",
+        "text": "The CBB12 runner-up was behind Charlotte Crosby."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "On 13 September, Love was announced as the CBB12 runner-up",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "On 13 September, Love was announced as the CBB12 runner-up",
+          "text": "Love was announced as the CBB12 runner-up on 13 September."
+        },
+        {
+          "context_anchor": "the CBB12 runner-up, behind Charlotte Crosby",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "the CBB12 runner-up, behind Charlotte Crosby",
+          "text": "The CBB12 runner-up was behind Charlotte Crosby."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"On 13 September, Love was announced as the CBB12 runner-up\",\n      \"entities_resolved\": false,\n      \"id\":  \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"On 13 September, Love was announced as the CBB12 runner-up\",\n      \"text\": \"Love was announced as the CBB12 runner-up on 13 September.\"\n    },\n    {\n      \"context_anchor\": \"the CBB12 runner-up, behind Charlotte Crosby\",\n      \"entities_resolved\": false,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"the CBB12 runner-up, behind Charlotte Crosby\",\n      \"text\": \"The CBB12 runner-up was behind Charlotte Crosby.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 108,
+      "completion_tokens": 6773,
+      "total_tokens": 6881,
+      "cost": 0.003845799,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003845799,
+        "upstream_inference_prompt_cost": 5.508e-06,
+        "upstream_inference_completions_cost": 0.003840291
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6570,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795579398-IqD4r8INnXKg0UFDBXa3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 33.295,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "cache_key_hash": "842b85c8c8a30668b8cfa2f021c7ec74ba6d2a59a526c38e1d57bec2ecee6ba8",
+  "cache_key": {
+    "experiment_id": "J5_openrouter_dev349",
+    "condition": "J5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00617"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        11,
+        7
+      ],
+      "rationale": "Evidence [11] supports the hip hop component by calling 'Bo$$' a hip-hop banger, but it does not establish dance-pop. Evidence [7] does not establish R&B or that 'Boss' is a song. Thus only part of the parent claim is supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[11,7],\"rationale\":\"Evidence [11] supports the hip hop component by calling 'Bo$$' a hip-hop banger, but it does not establish dance-pop. Evidence [7] does not establish R&B or that 'Boss' is a song. Thus only part of the parent claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 444,
+      "completion_tokens": 2169,
+      "total_tokens": 2613,
+      "cost": 0.0010944,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0010944,
+        "upstream_inference_prompt_cost": 5.328e-05,
+        "upstream_inference_completions_cost": 0.00104112
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2090,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795706540-LRlPBOQ4mR05HL8JJyAh",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.61,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    7,
+    11
+  ]
+}

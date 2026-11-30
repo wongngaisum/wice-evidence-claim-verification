@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J8_union_child_citations_openrouter_dev349",
+    "condition": "J8_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01098"
+  },
+  "cache_key_hash": "6114188a6ab2c346a047cd07109cb0af228e2a0aadc8451f8f5bab099f7528aa",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The child assessment only evaluates the subclaim that two comics were merged with the original Eagle and correctly finds that unsupported. However, the parent claim also includes the separate factual component that the original Eagle ended by being merged with Lion in 1969; the child rationale indicates the evidence does establish that absorption/merge. Therefore, some but not all factual content in the parent claim is supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[],\"rationale\":\"The child assessment only evaluates the subclaim that two comics were merged with the original Eagle and correctly finds that unsupported. However, the parent claim also includes the separate factual component that the original Eagle ended by being merged with Lion in 1969; the child rationale indicates the evidence does establish that absorption/merge. Therefore, some but not all factual content in the parent claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 402,
+      "completion_tokens": 1823,
+      "total_tokens": 2225,
+      "cost": 0.00133346,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00133346,
+        "upstream_inference_prompt_cost": 5.736e-05,
+        "upstream_inference_completions_cost": 0.0012761
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1726,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795733802-az3RUnXCrwBkU0CBcvcV",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.54,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The child assessment only evaluates the subclaim that two comics were merged with the original Eagle and correctly finds that unsupported. However, the parent claim also includes the separate factual component that the original Eagle ended by being merged with Lion in 1969; the child rationale indicates the evidence does establish that absorption/merge. Therefore, some but not all factual content in the parent claim is supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[],\"rationale\":\"The child assessment only evaluates the subclaim that two comics were merged with the original Eagle and correctly finds that unsupported. However, the parent claim also includes the separate factual component that the original Eagle ended by being merged with Lion in 1969; the child rationale indicates the evidence does establish that absorption/merge. Therefore, some but not all factual content in the parent claim is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 402,
+          "completion_tokens": 1823,
+          "total_tokens": 2225,
+          "cost": 0.00133346,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00133346,
+            "upstream_inference_prompt_cost": 5.736e-05,
+            "upstream_inference_completions_cost": 0.0012761
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1726,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Ionstream",
+        "endpoint_id": "gen-1795733802-az3RUnXCrwBkU0CBcvcV",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 10.54,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

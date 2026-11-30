@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J4_openrouter_dev349",
+    "condition": "J4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02628"
+  },
+  "cache_key_hash": "7f5012dd7a22570bba619a5df6fae55911e247ddef7022c2297174eda084558e",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The parent claim combines multiple factual components. The child assessments show support for Howard living in Camden, London, Cerys being a doctor, and the dog being a Jack Russell Terrier named Archie, but only partial support for Howard living with his wife Cerys and no support for Howard living with their dog. Because some but not all components of the parent claim are established, the parent claim is partially supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[],\"rationale\":\"The parent claim combines multiple factual components. The child assessments show support for Howard living in Camden, London, Cerys being a doctor, and the dog being a Jack Russell Terrier named Archie, but only partial support for Howard living with his wife Cerys and no support for Howard living with their dog. Because some but not all components of the parent claim are established, the parent claim is partially supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 442,
+      "completion_tokens": 1170,
+      "total_tokens": 1612,
+      "cost": 0.00085839,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00085839,
+        "upstream_inference_prompt_cost": 8.619e-05,
+        "upstream_inference_completions_cost": 0.0007722
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1070,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795706388-1gxexWNEI1eFUBv9np1G",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.835,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The parent claim combines multiple factual components. The child assessments show support for Howard living in Camden, London, Cerys being a doctor, and the dog being a Jack Russell Terrier named Archie, but only partial support for Howard living with his wife Cerys and no support for Howard living with their dog. Because some but not all components of the parent claim are established, the parent claim is partially supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[],\"rationale\":\"The parent claim combines multiple factual components. The child assessments show support for Howard living in Camden, London, Cerys being a doctor, and the dog being a Jack Russell Terrier named Archie, but only partial support for Howard living with his wife Cerys and no support for Howard living with their dog. Because some but not all components of the parent claim are established, the parent claim is partially supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 442,
+          "completion_tokens": 1170,
+          "total_tokens": 1612,
+          "cost": 0.00085839,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00085839,
+            "upstream_inference_prompt_cost": 8.619e-05,
+            "upstream_inference_completions_cost": 0.0007722
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1070,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795706388-1gxexWNEI1eFUBv9np1G",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.835,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

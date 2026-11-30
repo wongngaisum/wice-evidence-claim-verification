@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_parent_top5_openrouter_dev349",
+    "condition": "J3_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03078"
+  },
+  "cache_key_hash": "9bb505337838ae22232de88ca03fe4c70da8b8b042ee827d4415dc67d868e093",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        8,
+        12,
+        14
+      ],
+      "rationale": "Evidence [8] and [12] establish that Krispy Kreme will open its first Taiwan store in December, and [14] supports the store being in Taipei's Xinyi District. However, no supplied evidence establishes the Xinyi Vieshow Cinemas Complex or the exact opening date of 12 December 2013. Thus some but not all factual components of the parent claim are supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[8,12,14],\"rationale\":\"Evidence [8] and [12] establish that Krispy Kreme will open its first Taiwan store in December, and [14] supports the store being in Taipei's Xinyi District. However, no supplied evidence establishes the Xinyi Vieshow Cinemas Complex or the exact opening date of 12 December 2013. Thus some but not all factual components of the parent claim are supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 671,
+      "completion_tokens": 847,
+      "total_tokens": 1518,
+      "cost": 0.00048708,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00048708,
+        "upstream_inference_prompt_cost": 8.052e-05,
+        "upstream_inference_completions_cost": 0.00040656
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 742,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795734173-aHePovo1MtmFjxisjKul",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.509,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            8,
+            12,
+            14
+          ],
+          "rationale": "Evidence [8] and [12] establish that Krispy Kreme will open its first Taiwan store in December, and [14] supports the store being in Taipei's Xinyi District. However, no supplied evidence establishes the Xinyi Vieshow Cinemas Complex or the exact opening date of 12 December 2013. Thus some but not all factual components of the parent claim are supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[8,12,14],\"rationale\":\"Evidence [8] and [12] establish that Krispy Kreme will open its first Taiwan store in December, and [14] supports the store being in Taipei's Xinyi District. However, no supplied evidence establishes the Xinyi Vieshow Cinemas Complex or the exact opening date of 12 December 2013. Thus some but not all factual components of the parent claim are supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 671,
+          "completion_tokens": 847,
+          "total_tokens": 1518,
+          "cost": 0.00048708,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00048708,
+            "upstream_inference_prompt_cost": 8.052e-05,
+            "upstream_inference_completions_cost": 0.00040656
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 742,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "River",
+        "endpoint_id": "gen-1795734173-aHePovo1MtmFjxisjKul",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.509,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    8,
+    12,
+    1,
+    14,
+    10
+  ]
+}

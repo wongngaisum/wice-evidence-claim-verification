@@ -1,0 +1,180 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_L3_openrouter_dev349",
+    "condition": "J3_L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00025"
+  },
+  "cache_key_hash": "5101d0bb2de0e2e881a18cf0c3caa6ad51b0ea6c0f850c549ec1fde2253cff00",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        102
+      ],
+      "rationale": "Evidence [102] establishes that Ipsy raised $100 million to value the company at over $500 million. However, the parent claim also includes the temporal component 'the same year,' which is not established by the supplied evidence; [102] says 'last month' without anchoring the relevant year, and no other evidence supplies that year. Thus, some but not all factual content is supported.",
+      "audit": [
+        {
+          "component": "she raised $100 million",
+          "status": "supported",
+          "evidence_ids": [
+            102
+          ]
+        },
+        {
+          "component": "to value the company Ipsy at over $500 million",
+          "status": "supported",
+          "evidence_ids": [
+            102
+          ]
+        },
+        {
+          "component": "the same year",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [102], \"rationale\": \"Evidence [102] establishes that Ipsy raised $100 million to value the company at over $500 million. However, the parent claim also includes the temporal component 'the same year,' which is not established by the supplied evidence; [102] says 'last month' without anchoring the relevant year, and no other evidence supplies that year. Thus, some but not all factual content is supported.\", \"audit\": [{\"component\": \"she raised $100 million\", \"status\": \"supported\", \"evidence_ids\": [102]}, {\"component\": \"to value the company Ipsy at over $500 million\", \"status\": \"supported\", \"evidence_ids\": [102]}, {\"component\": \"the same year\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 994,
+      "completion_tokens": 1479,
+      "total_tokens": 2473,
+      "cost": 0.000997398,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 266,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000997398,
+        "upstream_inference_prompt_cost": 0.000109998,
+        "upstream_inference_completions_cost": 0.0008874
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1295,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795734861-ZFe2prh9XMdem967E6Hl",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.374,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            102
+          ],
+          "rationale": "Evidence [102] establishes that Ipsy raised $100 million to value the company at over $500 million. However, the parent claim also includes the temporal component 'the same year,' which is not established by the supplied evidence; [102] says 'last month' without anchoring the relevant year, and no other evidence supplies that year. Thus, some but not all factual content is supported.",
+          "audit": [
+            {
+              "component": "she raised $100 million",
+              "status": "supported",
+              "evidence_ids": [
+                102
+              ]
+            },
+            {
+              "component": "to value the company Ipsy at over $500 million",
+              "status": "supported",
+              "evidence_ids": [
+                102
+              ]
+            },
+            {
+              "component": "the same year",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [102], \"rationale\": \"Evidence [102] establishes that Ipsy raised $100 million to value the company at over $500 million. However, the parent claim also includes the temporal component 'the same year,' which is not established by the supplied evidence; [102] says 'last month' without anchoring the relevant year, and no other evidence supplies that year. Thus, some but not all factual content is supported.\", \"audit\": [{\"component\": \"she raised $100 million\", \"status\": \"supported\", \"evidence_ids\": [102]}, {\"component\": \"to value the company Ipsy at over $500 million\", \"status\": \"supported\", \"evidence_ids\": [102]}, {\"component\": \"the same year\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 994,
+          "completion_tokens": 1479,
+          "total_tokens": 2473,
+          "cost": 0.000997398,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 266,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000997398,
+            "upstream_inference_prompt_cost": 0.000109998,
+            "upstream_inference_completions_cost": 0.0008874
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1295,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795734861-ZFe2prh9XMdem967E6Hl",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 8.374,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    101,
+    102,
+    103,
+    96,
+    97,
+    98,
+    126,
+    127,
+    128,
+    0,
+    1,
+    113,
+    114,
+    115
+  ]
+}

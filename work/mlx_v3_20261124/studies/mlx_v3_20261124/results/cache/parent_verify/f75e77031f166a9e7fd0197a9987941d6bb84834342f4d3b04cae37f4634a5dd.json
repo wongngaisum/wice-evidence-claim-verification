@@ -1,0 +1,76 @@
+{
+  "cache_key_hash": "f75e77031f166a9e7fd0197a9987941d6bb84834342f4d3b04cae37f4634a5dd",
+  "cache_key": {
+    "experiment_id": "J3_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J3_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00782"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        162,
+        154,
+        55
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [162] shows Gauthe was arrested in 2008 for failing to register as a sex offender in Galveston County, which partially supports the registration-law violation component, but it does not establish that he was jailed for that violation. The only release date shown is September 1995 [154]; the 2010 mugshot [55] does not establish an April 2010 release. Thus the compound claim is only partially supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [162, 154, 55],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [162] shows Gauthe was arrested in 2008 for failing to register as a sex offender in Galveston County, which partially supports the registration-law violation component, but it does not establish that he was jailed for that violation. The only release date shown is September 1995 [154]; the 2010 mugshot [55] does not establish an April 2010 release. Thus the compound claim is only partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 517,
+      "completion_tokens": 4757,
+      "total_tokens": 5274,
+      "cost": 0.002710914,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 384,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002710914,
+        "upstream_inference_prompt_cost": 1.3695e-05,
+        "upstream_inference_completions_cost": 0.002697219
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4634,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733984-fyxDmTV1tskOvED7fH7m",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 16.616,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    162,
+    154,
+    55,
+    139,
+    115
+  ]
+}

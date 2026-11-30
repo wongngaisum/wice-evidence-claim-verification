@@ -1,0 +1,74 @@
+{
+  "cache_key_hash": "9b00185d7392dc077a31aa6955589c0eba0b2ac3be8663a09f3d528cc33c0d2d",
+  "cache_key": {
+    "experiment_id": "J5_openrouter_dev349",
+    "condition": "J5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02262"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        41,
+        46,
+        36
+      ],
+      "rationale": "The decomposition preserves the parent's factual components. Evidence [41] supports a first vinyl release and [46] gives November 25, but the year 2016 is not established; [36] only links Alice in Chains to Record Store Day Black Friday without tying it to Live Facelift or 2016. No evidence establishes that Live Facelift is a home video or that the vinyl release was part of RSD Black Friday. Thus some but not all factual content is supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [41, 46, 36],\n  \"rationale\": \"The decomposition preserves the parent's factual components. Evidence [41] supports a first vinyl release and [46] gives November 25, but the year 2016 is not established; [36] only links Alice in Chains to Record Store Day Black Friday without tying it to Live Facelift or 2016. No evidence establishes that Live Facelift is a home video or that the vinyl release was part of RSD Black Friday. Thus some but not all factual content is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 502,
+      "completion_tokens": 4639,
+      "total_tokens": 5141,
+      "cost": 0.00228696,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00228696,
+        "upstream_inference_prompt_cost": 6.024e-05,
+        "upstream_inference_completions_cost": 0.00222672
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4506,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795706645-4GFJHzX6ko50Oiw6eRIq",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 26.491,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    36,
+    41,
+    46
+  ]
+}

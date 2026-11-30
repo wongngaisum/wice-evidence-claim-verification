@@ -1,0 +1,134 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_citations_openrouter_dev349",
+    "condition": "J6_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03292"
+  },
+  "cache_key_hash": "9a0a4f01f306d07cd7b931a1d1cde2dc1e120b31e7f43e6ac54dbd1621fccfbf",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        103,
+        105,
+        107,
+        109
+      ],
+      "rationale": "Evidence [107] confirms Winslet was 31, [105] confirms her fifth Oscar nomination, [103] confirms she was the youngest actress to earn five Oscar nominations, and [109] confirms another Oscar nomination. However, the shown evidence does not establish that the additional nomination was specifically for Best Actress, nor does it establish that Winslet was the youngest performer overall rather than the youngest actress. Thus some but not all factual components of the parent claim are supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[103,105,107,109],\"rationale\":\"Evidence [107] confirms Winslet was 31, [105] confirms her fifth Oscar nomination, [103] confirms she was the youngest actress to earn five Oscar nominations, and [109] confirms another Oscar nomination. However, the shown evidence does not establish that the additional nomination was specifically for Best Actress, nor does it establish that Winslet was the youngest performer overall rather than the youngest actress. Thus some but not all factual components of the parent claim are supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 773,
+      "completion_tokens": 707,
+      "total_tokens": 1480,
+      "cost": 0.000560685,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 227,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000560685,
+        "upstream_inference_prompt_cost": 3.0435e-05,
+        "upstream_inference_completions_cost": 0.00053025
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 589,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "OpenInference",
+    "endpoint_id": "gen-1795733703-5SyFL7HWm4P6tJtgmpn7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.147,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            103,
+            105,
+            107,
+            109
+          ],
+          "rationale": "Evidence [107] confirms Winslet was 31, [105] confirms her fifth Oscar nomination, [103] confirms she was the youngest actress to earn five Oscar nominations, and [109] confirms another Oscar nomination. However, the shown evidence does not establish that the additional nomination was specifically for Best Actress, nor does it establish that Winslet was the youngest performer overall rather than the youngest actress. Thus some but not all factual components of the parent claim are supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[103,105,107,109],\"rationale\":\"Evidence [107] confirms Winslet was 31, [105] confirms her fifth Oscar nomination, [103] confirms she was the youngest actress to earn five Oscar nominations, and [109] confirms another Oscar nomination. However, the shown evidence does not establish that the additional nomination was specifically for Best Actress, nor does it establish that Winslet was the youngest performer overall rather than the youngest actress. Thus some but not all factual components of the parent claim are supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 773,
+          "completion_tokens": 707,
+          "total_tokens": 1480,
+          "cost": 0.000560685,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 227,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000560685,
+            "upstream_inference_prompt_cost": 3.0435e-05,
+            "upstream_inference_completions_cost": 0.00053025
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 589,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "OpenInference",
+        "endpoint_id": "gen-1795733703-5SyFL7HWm4P6tJtgmpn7",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.147,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    103,
+    105,
+    107,
+    109
+  ]
+}

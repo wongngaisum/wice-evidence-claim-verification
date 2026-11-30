@@ -1,0 +1,105 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03033"
+  },
+  "cache_key_hash": "aecbfcd0f16fe0f377bc8fb25157e4bcf073216acd1ad67e53a187bb4cf5e227",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "The unit that was raised at Westminster in 1860 as the 46th Middlesex Rifle Volunteer Corps, renumbered 23rd Middlesex Rifle Volunteer Corps in 1880, and was known as 2nd Volunteer Battalion, Royal Fusiliers (City of London Regiment) until the Territorial Force was set up in 1908, became 2nd (City of London) Battalion, London Regiment (Royal Fusiliers).",
+        "source_span": "It then became 2nd (City of London) Battalion, London Regiment (Royal Fusiliers)",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "2",
+        "text": "The unit that was raised at Westminster in 1860 as the 46th Middlesex Rifle Volunteer Corps, renumbered 23rd Middlesex Rifle Volunteer Corps in 1880, and was known as 2nd Volunteer Battalion, Royal Fusiliers (City of London Regiment) until the Territorial Force was set up in 1908, retained the identity 2nd (City of London) Battalion, London Regiment (Royal Fusiliers) until [UNRESOLVED: \"that regiment\" — London Regiment or Royal Fusiliers?] disbanded.",
+        "source_span": "and retained that identity until that regiment disbanded in 1937",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "3",
+        "text": "[UNRESOLVED: \"that regiment\" — London Regiment or Royal Fusiliers?] disbanded in 1937.",
+        "source_span": "until that regiment disbanded in 1937",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "The unit that was raised at Westminster in 1860 as the 46th Middlesex Rifle Volunteer Corps, renumbered 23rd Middlesex Rifle Volunteer Corps in 1880, and was known as 2nd Volunteer Battalion, Royal Fusiliers (City of London Regiment) until the Territorial Force was set up in 1908, became 2nd (City of London) Battalion, London Regiment (Royal Fusiliers).",
+          "source_span": "It then became 2nd (City of London) Battalion, London Regiment (Royal Fusiliers)",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "2",
+          "text": "The unit that was raised at Westminster in 1860 as the 46th Middlesex Rifle Volunteer Corps, renumbered 23rd Middlesex Rifle Volunteer Corps in 1880, and was known as 2nd Volunteer Battalion, Royal Fusiliers (City of London Regiment) until the Territorial Force was set up in 1908, retained the identity 2nd (City of London) Battalion, London Regiment (Royal Fusiliers) until [UNRESOLVED: \"that regiment\" — London Regiment or Royal Fusiliers?] disbanded.",
+          "source_span": "and retained that identity until that regiment disbanded in 1937",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "3",
+          "text": "[UNRESOLVED: \"that regiment\" — London Regiment or Royal Fusiliers?] disbanded in 1937.",
+          "source_span": "until that regiment disbanded in 1937",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"1\", \"text\": \"The unit that was raised at Westminster in 1860 as the 46th Middlesex Rifle Volunteer Corps, renumbered 23rd Middlesex Rifle Volunteer Corps in 1880, and was known as 2nd Volunteer Battalion, Royal Fusiliers (City of London Regiment) until the Territorial Force was set up in 1908, became 2nd (City of London) Battalion, London Regiment (Royal Fusiliers).\" , \"source_span\": \"It then became 2nd (City of London) Battalion, London Regiment (Royal Fusiliers)\" , \"entities_resolved\": true, \"logical_relation\": \"SINGLE\" }, { \"id\": \"2\", \"text\": \"The unit that was raised at Westminster in 1860 as the 46th Middlesex Rifle Volunteer Corps, renumbered 23rd Middlesex Rifle Volunteer Corps in 1880, and was known as 2nd Volunteer Battalion, Royal Fusiliers (City of London Regiment) until the Territorial Force was set up in 1908, retained the identity 2nd (City of London) Battalion, London Regiment (Royal Fusiliers) until [UNRESOLVED: \\\"that regiment\\\" — London Regiment or Royal Fusiliers?] disbanded.\" , \"source_span\": \"and retained that identity until that regiment disbanded in 1937\" , \"entities_resolved\": false, \"logical_relation\": \"SINGLE\" }, { \"id\": \"3\", \"text\": \"[UNRESOLVED: \\\"that regiment\\\" — London Regiment or Royal Fusiliers?] disbanded in 1937.\" , \"source_span\": \"until that regiment disbanded in 1937\" , \"entities_resolved\": false, \"logical_relation\": \"SINGLE\" } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 252,
+      "completion_tokens": 12551,
+      "total_tokens": 12803,
+      "cost": 0.0083328,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0083328,
+        "upstream_inference_prompt_cost": 4.914e-05,
+        "upstream_inference_completions_cost": 0.00828366
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 12150,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795538646-RHCaMrO8i6VzCOZehQsz",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 47.008,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

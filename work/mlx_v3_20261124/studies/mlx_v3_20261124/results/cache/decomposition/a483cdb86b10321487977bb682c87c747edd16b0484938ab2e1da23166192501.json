@@ -1,0 +1,110 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train06704"
+  },
+  "cache_key_hash": "a483cdb86b10321487977bb682c87c747edd16b0484938ab2e1da23166192501",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Today Ljubojevic and Melodi are popular music performers.",
+        "entities_resolved": false,
+        "id": "subclaim_1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Today Ljubojevic and Melodi are popular music performers",
+        "text": "Today Ljubojevic and Melodi are popular music performers."
+      },
+      {
+        "context_anchor": "Ljubojevic and Melodi have a musical tours in many places worldwide but mostly in Eastern and Western Europe.",
+        "entities_resolved": true,
+        "id": "subclaim_2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "with a musical tours in many places worldwide but mostly in Eastern and Western Europe",
+        "text": "Ljubojevic and Melodi have a musical tours in many places worldwide but mostly in Eastern and Western Europe."
+      },
+      {
+        "context_anchor": "Ljubojevic and Melodi have given more than 600 concerts in Europe.",
+        "entities_resolved": true,
+        "id": "subclaim_3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "they have given more than 600 concerts in Europe",
+        "text": "Ljubojevic and Melodi have given more than 600 concerts in Europe."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Today Ljubojevic and Melodi are popular music performers.",
+          "entities_resolved": false,
+          "id": "subclaim_1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Today Ljubojevic and Melodi are popular music performers",
+          "text": "Today Ljubojevic and Melodi are popular music performers."
+        },
+        {
+          "context_anchor": "Ljubojevic and Melodi have a musical tours in many places worldwide but mostly in Eastern and Western Europe.",
+          "entities_resolved": true,
+          "id": "subclaim_2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "with a musical tours in many places worldwide but mostly in Eastern and Western Europe",
+          "text": "Ljubojevic and Melodi have a musical tours in many places worldwide but mostly in Eastern and Western Europe."
+        },
+        {
+          "context_anchor": "Ljubojevic and Melodi have given more than 600 concerts in Europe.",
+          "entities_resolved": true,
+          "id": "subclaim_3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "they have given more than 600 concerts in Europe",
+          "text": "Ljubojevic and Melodi have given more than 600 concerts in Europe."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Today Ljubojevic and Melodi are popular music performers.\",\n      \"entities_resolved\": false,\n      \"id\":  \"subclaim_1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"Today Ljubojevic and Melodi are popular music performers\",\n      \"text\": \"Today Ljubojevic and Melodi are popular music performers.\"\n    },\n    {\n      \"context_anchor\": \"Ljubojevic and Melodi have a musical tours in many places worldwide but mostly in Eastern and Western Europe.\",\n      \"entities_resolved\": true,\n      \"id\":  \"subclaim_2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"with a musical tours in many places worldwide but mostly in Eastern and Western Europe\",\n      \"text\": \"Ljubojevic and Melodi have a musical tours in many places worldwide but mostly in Eastern and Western Europe.\"\n    },\n    {\n      \"context_anchor\": \"Ljubojevic and Melodi have given more than 600 concerts in Europe.\",\n      \"entities_resolved\": true,\n      \"id\":  \"subclaim_3\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"they have given more than 600 concerts in Europe\",\n      \"text\": \"Ljubojevic and Melodi have given more than 600 concerts in Europe.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 128,
+      "completion_tokens": 7491,
+      "total_tokens": 7619,
+      "cost": 0.00489347,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00489347,
+        "upstream_inference_prompt_cost": 2.432e-05,
+        "upstream_inference_completions_cost": 0.00486915
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7158,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795858336-dvACk6o7g0ncAIyl5iTa",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 24.035,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

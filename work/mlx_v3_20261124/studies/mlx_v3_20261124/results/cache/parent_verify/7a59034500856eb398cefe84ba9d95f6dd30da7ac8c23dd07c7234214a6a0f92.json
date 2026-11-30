@@ -1,0 +1,144 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_L3_openrouter_dev349",
+    "condition": "J6_L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01340"
+  },
+  "cache_key_hash": "7a59034500856eb398cefe84ba9d95f6dd30da7ac8c23dd07c7234214a6a0f92",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        1,
+        30,
+        31,
+        60,
+        62
+      ],
+      "label": "supported",
+      "rationale": "Evidence [1] identifies Annie Zaleski as the author, and [30]/[31] show the article is from The A.V. Club and concerns Ryan Adams's version of Taylor Swift's 1989. Evidence [60] calls \"Style\" another highlight and supplies the exact quoted praise, while [31]/[62] establish that this is Adams's version/cover of the song. Thus the parent claim's attribution, standout judgment, and quoted praise are all supported."
+    },
+    "raw": "{\"evidence_ids\": [1, 30, 31, 60, 62], \"label\": \"supported\", \"rationale\": \"Evidence [1] identifies Annie Zaleski as the author, and [30]/[31] show the article is from The A.V. Club and concerns Ryan Adams's version of Taylor Swift's 1989. Evidence [60] calls \\\"Style\\\" another highlight and supplies the exact quoted praise, while [31]/[62] establish that this is Adams's version/cover of the song. Thus the parent claim's attribution, standout judgment, and quoted praise are all supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 792,
+      "completion_tokens": 1560,
+      "total_tokens": 2352,
+      "cost": 0.00091224,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 384,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00091224,
+        "upstream_inference_prompt_cost": 2.772e-05,
+        "upstream_inference_completions_cost": 0.00088452
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1430,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795735384-dtOIwv0cra2Oowfdie6j",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.485,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            1,
+            30,
+            31,
+            60,
+            62
+          ],
+          "label": "supported",
+          "rationale": "Evidence [1] identifies Annie Zaleski as the author, and [30]/[31] show the article is from The A.V. Club and concerns Ryan Adams's version of Taylor Swift's 1989. Evidence [60] calls \"Style\" another highlight and supplies the exact quoted praise, while [31]/[62] establish that this is Adams's version/cover of the song. Thus the parent claim's attribution, standout judgment, and quoted praise are all supported."
+        },
+        "raw": "{\"evidence_ids\": [1, 30, 31, 60, 62], \"label\": \"supported\", \"rationale\": \"Evidence [1] identifies Annie Zaleski as the author, and [30]/[31] show the article is from The A.V. Club and concerns Ryan Adams's version of Taylor Swift's 1989. Evidence [60] calls \\\"Style\\\" another highlight and supplies the exact quoted praise, while [31]/[62] establish that this is Adams's version/cover of the song. Thus the parent claim's attribution, standout judgment, and quoted praise are all supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 792,
+          "completion_tokens": 1560,
+          "total_tokens": 2352,
+          "cost": 0.00091224,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 384,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00091224,
+            "upstream_inference_prompt_cost": 2.772e-05,
+            "upstream_inference_completions_cost": 0.00088452
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1430,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795735384-dtOIwv0cra2Oowfdie6j",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.485,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    59,
+    60,
+    61,
+    62,
+    74,
+    75,
+    76,
+    30,
+    31,
+    32,
+    0,
+    1
+  ]
+}

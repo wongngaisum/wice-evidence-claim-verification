@@ -1,0 +1,179 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_L3_openrouter_dev349",
+    "condition": "J3_L3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01209"
+  },
+  "cache_key_hash": "773aeb4cb621e64d8c6343632c9651366c810a4217b737433c71b0f163d2d5f1",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        33,
+        38,
+        39,
+        77
+      ],
+      "rationale": "The supplied evidence establishes part of the claim: [38] says John leased the brewery to Robert and Edwin in 1843, [39] confirms a lease to the brothers, and [33] identifies Robert and Edwin as John Tooth's nephews and brothers. However, the evidence does not explicitly identify the leased brewery as the Kent Brewery; [77] mentions the Kent Brewery only as a later legacy, not as the object of the lease. The evidence also contains no statement that John Tooth was declared bankrupt. Thus some, but not all, factual content of the parent claim is supported.",
+      "audit": [
+        {
+          "component": "John Tooth was declared bankrupt",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "The Kent Brewery was leased to his nephews, brothers Robert and Edwin Tooth",
+          "status": "partially_supported",
+          "evidence_ids": [
+            33,
+            38,
+            39,
+            77
+          ]
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [33, 38, 39, 77],\n  \"rationale\": \"The supplied evidence establishes part of the claim: [38] says John leased the brewery to Robert and Edwin in 1843, [39] confirms a lease to the brothers, and [33] identifies Robert and Edwin as John Tooth's nephews and brothers. However, the evidence does not explicitly identify the leased brewery as the Kent Brewery; [77] mentions the Kent Brewery only as a later legacy, not as the object of the lease. The evidence also contains no statement that John Tooth was declared bankrupt. Thus some, but not all, factual content of the parent claim is supported.\",\n  \"audit\": [\n    {\n      \"component\": \"John Tooth was declared bankrupt\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"The Kent Brewery was leased to his nephews, brothers Robert and Edwin Tooth\",\n      \"status\": \"partially_supported\",\n      \"evidence_ids\": [33, 38, 39, 77]\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1419,
+      "completion_tokens": 1669,
+      "total_tokens": 3088,
+      "cost": 0.00235362,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00235362,
+        "upstream_inference_prompt_cost": 0.00035082,
+        "upstream_inference_completions_cost": 0.0020028
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1422,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Venice",
+    "endpoint_id": "gen-1795734938-rTwsYB37zbrwlYzcHCx7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.061,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            33,
+            38,
+            39,
+            77
+          ],
+          "rationale": "The supplied evidence establishes part of the claim: [38] says John leased the brewery to Robert and Edwin in 1843, [39] confirms a lease to the brothers, and [33] identifies Robert and Edwin as John Tooth's nephews and brothers. However, the evidence does not explicitly identify the leased brewery as the Kent Brewery; [77] mentions the Kent Brewery only as a later legacy, not as the object of the lease. The evidence also contains no statement that John Tooth was declared bankrupt. Thus some, but not all, factual content of the parent claim is supported.",
+          "audit": [
+            {
+              "component": "John Tooth was declared bankrupt",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "The Kent Brewery was leased to his nephews, brothers Robert and Edwin Tooth",
+              "status": "partially_supported",
+              "evidence_ids": [
+                33,
+                38,
+                39,
+                77
+              ]
+            }
+          ]
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [33, 38, 39, 77],\n  \"rationale\": \"The supplied evidence establishes part of the claim: [38] says John leased the brewery to Robert and Edwin in 1843, [39] confirms a lease to the brothers, and [33] identifies Robert and Edwin as John Tooth's nephews and brothers. However, the evidence does not explicitly identify the leased brewery as the Kent Brewery; [77] mentions the Kent Brewery only as a later legacy, not as the object of the lease. The evidence also contains no statement that John Tooth was declared bankrupt. Thus some, but not all, factual content of the parent claim is supported.\",\n  \"audit\": [\n    {\n      \"component\": \"John Tooth was declared bankrupt\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"The Kent Brewery was leased to his nephews, brothers Robert and Edwin Tooth\",\n      \"status\": \"partially_supported\",\n      \"evidence_ids\": [33, 38, 39, 77]\n    }\n  ]\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 1419,
+          "completion_tokens": 1669,
+          "total_tokens": 3088,
+          "cost": 0.00235362,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00235362,
+            "upstream_inference_prompt_cost": 0.00035082,
+            "upstream_inference_completions_cost": 0.0020028
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1422,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Venice",
+        "endpoint_id": "gen-1795734938-rTwsYB37zbrwlYzcHCx7",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.061,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    37,
+    38,
+    39,
+    152,
+    153,
+    154,
+    32,
+    33,
+    34,
+    147,
+    148,
+    149,
+    76,
+    77,
+    78
+  ]
+}

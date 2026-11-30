@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J8_union_child_citations_openrouter_dev349",
+    "condition": "J8_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03990"
+  },
+  "cache_key_hash": "40150b722e38038c5e2381d688ba96f0220e01d37fd3a1d1baf1983254d2b868",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        6,
+        8
+      ],
+      "rationale": "Evidence 8 supports that Brian Wilkins has been using the beach since 1938 and will cut the ribbon, and evidence 6 supports that the beach officially reopens. However, the evidence only says he will cut the ribbon at the reopening; it does not establish that the beach was officially opened by him in the past. Thus only part of the parent claim is supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [6, 8],\n  \"rationale\": \"Evidence 8 supports that Brian Wilkins has been using the beach since 1938 and will cut the ribbon, and evidence 6 supports that the beach officially reopens. However, the evidence only says he will cut the ribbon at the reopening; it does not establish that the beach was officially opened by him in the past. Thus only part of the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 385,
+      "completion_tokens": 1431,
+      "total_tokens": 1816,
+      "cost": 0.001019535,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001019535,
+        "upstream_inference_prompt_cost": 7.5075e-05,
+        "upstream_inference_completions_cost": 0.00094446
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1325,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795733896-CdwCVSWqNTLKPoXdlsxT",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.666,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            6,
+            8
+          ],
+          "rationale": "Evidence 8 supports that Brian Wilkins has been using the beach since 1938 and will cut the ribbon, and evidence 6 supports that the beach officially reopens. However, the evidence only says he will cut the ribbon at the reopening; it does not establish that the beach was officially opened by him in the past. Thus only part of the parent claim is supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [6, 8],\n  \"rationale\": \"Evidence 8 supports that Brian Wilkins has been using the beach since 1938 and will cut the ribbon, and evidence 6 supports that the beach officially reopens. However, the evidence only says he will cut the ribbon at the reopening; it does not establish that the beach was officially opened by him in the past. Thus only part of the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 385,
+          "completion_tokens": 1431,
+          "total_tokens": 1816,
+          "cost": 0.001019535,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001019535,
+            "upstream_inference_prompt_cost": 7.5075e-05,
+            "upstream_inference_completions_cost": 0.00094446
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1325,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795733896-CdwCVSWqNTLKPoXdlsxT",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.666,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    6,
+    8
+  ]
+}

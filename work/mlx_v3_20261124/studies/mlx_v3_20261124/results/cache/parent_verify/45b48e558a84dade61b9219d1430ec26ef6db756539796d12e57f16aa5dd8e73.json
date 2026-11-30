@@ -1,0 +1,73 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_dev349",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01351"
+  },
+  "cache_key_hash": "45b48e558a84dade61b9219d1430ec26ef6db756539796d12e57f16aa5dd8e73",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        56
+      ],
+      "rationale": "[56] establishes that Ronnie O'Sullivan, John Higgins, and Mark Williams were the world's top three this year, which supports their being within the top seven, but no shown evidence establishes that they turned professional in 1992."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [56] , \"rationale\": \"[56] establishes that Ronnie O'Sullivan, John Higgins, and Mark Williams were the world's top three this year, which supports their being within the top seven, but no shown evidence establishes that they turned professional in 1992.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 416,
+      "completion_tokens": 1933,
+      "total_tokens": 2349,
+      "cost": 0.001283172,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 384,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001283172,
+        "upstream_inference_prompt_cost": 7.392e-06,
+        "upstream_inference_completions_cost": 0.00127578
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1860,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795528669-Zn1X4e8bEHi2UhAsMEGo",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 12.417,
+    "validation_error": null,
+    "request_max_tokens": 8192,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    69,
+    56,
+    37,
+    83,
+    81
+  ]
+}

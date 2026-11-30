@@ -1,0 +1,153 @@
+{
+  "parent_id": "dev03142",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "prompt": "Decompose the original claim into a minimal set of independently verifiable statements that together preserve its entire meaning. Work from the claim alone. Never add facts. In each subclaim's text, keep the original relation explicit, including its arguments, direction, polarity, modality, attribution and scope. A relation tag alone is insufficient.\nFor a causal statement, retain the asserted link from cause to effect in one statement. Separate statements that its endpoints occurred do not cover the causal assertion. For temporal statements, keep the events and their ordering, duration, or date anchor together. Do not infer a date that the claim leaves unspecified. For conditionals, retain the antecedent and consequent together and preserve distinctions such as \"if\", \"only if\", and \"unless\". Do not assert either side as an unconditional fact. Preserve disjunctions and negation as written. Do not invent any causal, temporal or conditional link in a claim that lacks it.\nSplit independent facts where useful. If splitting would weaken or change a relation, keep the linked clause intact, even if the result is one unit. Give each unit a logical_relation tag and a verbatim, contiguous source_span from the parent. Recheck that the units jointly cover the original claim before returning JSON.\n\nCLAIM: This reignites his rivalry with a now-successful LaRusso, who has been struggling to maintain balance in his life without the guidance of his mentor, Mr. Miyagi, whose death in the series took place seven years before episode 1.",
+  "response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "This reignites his rivalry with a now-successful LaRusso.",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "CAUSAL",
+          "source_span": "This reignites his rivalry with a now-successful LaRusso",
+          "text": "This reignites his rivalry with a now-successful LaRusso."
+        },
+        {
+          "context_anchor": "LaRusso has been struggling to maintain balance in his life without the guidance of LaRusso's mentor, Mr. Miyagi.",
+          "entities_resolved": true,
+          "id": "sc2",
+          "logical_relation": "CONDITIONAL",
+          "source_span": "who has been struggling to maintain balance in his life without the guidance of his mentor, Mr. Miyagi",
+          "text": "LaRusso has been struggling to maintain balance in his life without the guidance of LaRusso's mentor, Mr. Miyagi."
+        },
+        {
+          "context_anchor": "Mr. Miyagi's death in the series took place seven years before episode 1.",
+          "entities_resolved": true,
+          "id": "sc3",
+          "logical_relation": "TEMPORAL",
+          "source_span": "whose death in the series took place seven years before episode 1.",
+          "text": "Mr. Miyagi's death in the series took place seven years before episode 1."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"This reignites his rivalry with a now-successful LaRusso.\",\n      \"entities_resolved\": false,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"CAUSAL\",\n      \"source_span\": \"This reignites his rivalry with a now-successful LaRusso\",\n      \"text\": \"This reignites his rivalry with a now-successful LaRusso.\"\n    },\n    {\n      \"context_anchor\": \"LaRusso has been struggling to maintain balance in his life without the guidance of LaRusso's mentor, Mr. Miyagi.\",\n      \"entities_resolved\": true,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"CONDITIONAL\",\n      \"source_span\": \"who has been struggling to maintain balance in his life without the guidance of his mentor, Mr. Miyagi\",\n      \"text\": \"LaRusso has been struggling to maintain balance in his life without the guidance of LaRusso's mentor, Mr. Miyagi.\"\n    },\n    {\n      \"context_anchor\": \"Mr. Miyagi's death in the series took place seven years before episode 1.\",\n      \"entities_resolved\": true,\n      \"id\": \"sc3\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"whose death in the series took place seven years before episode 1.\",\n      \"text\": \"Mr. Miyagi's death in the series took place seven years before episode 1.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 336,
+      "completion_tokens": 7798,
+      "total_tokens": 8134,
+      "cost": 0.004430154,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004430154,
+        "upstream_inference_prompt_cost": 8.688e-06,
+        "upstream_inference_completions_cost": 0.004421466
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7443,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795763412-a2ACp2tJZPX1MxuCwYF2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 30.215,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "hierarchical_call_log": [
+      {
+        "phase": "initial",
+        "response": {
+          "parsed": {
+            "subclaims": [
+              {
+                "context_anchor": "This reignites his rivalry with a now-successful LaRusso.",
+                "entities_resolved": false,
+                "id": "sc1",
+                "logical_relation": "CAUSAL",
+                "source_span": "This reignites his rivalry with a now-successful LaRusso",
+                "text": "This reignites his rivalry with a now-successful LaRusso."
+              },
+              {
+                "context_anchor": "LaRusso has been struggling to maintain balance in his life without the guidance of LaRusso's mentor, Mr. Miyagi.",
+                "entities_resolved": true,
+                "id": "sc2",
+                "logical_relation": "CONDITIONAL",
+                "source_span": "who has been struggling to maintain balance in his life without the guidance of his mentor, Mr. Miyagi",
+                "text": "LaRusso has been struggling to maintain balance in his life without the guidance of LaRusso's mentor, Mr. Miyagi."
+              },
+              {
+                "context_anchor": "Mr. Miyagi's death in the series took place seven years before episode 1.",
+                "entities_resolved": true,
+                "id": "sc3",
+                "logical_relation": "TEMPORAL",
+                "source_span": "whose death in the series took place seven years before episode 1.",
+                "text": "Mr. Miyagi's death in the series took place seven years before episode 1."
+              }
+            ]
+          },
+          "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"This reignites his rivalry with a now-successful LaRusso.\",\n      \"entities_resolved\": false,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"CAUSAL\",\n      \"source_span\": \"This reignites his rivalry with a now-successful LaRusso\",\n      \"text\": \"This reignites his rivalry with a now-successful LaRusso.\"\n    },\n    {\n      \"context_anchor\": \"LaRusso has been struggling to maintain balance in his life without the guidance of LaRusso's mentor, Mr. Miyagi.\",\n      \"entities_resolved\": true,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"CONDITIONAL\",\n      \"source_span\": \"who has been struggling to maintain balance in his life without the guidance of his mentor, Mr. Miyagi\",\n      \"text\": \"LaRusso has been struggling to maintain balance in his life without the guidance of LaRusso's mentor, Mr. Miyagi.\"\n    },\n    {\n      \"context_anchor\": \"Mr. Miyagi's death in the series took place seven years before episode 1.\",\n      \"entities_resolved\": true,\n      \"id\": \"sc3\",\n      \"logical_relation\": \"TEMPORAL\",\n      \"source_span\": \"whose death in the series took place seven years before episode 1.\",\n      \"text\": \"Mr. Miyagi's death in the series took place seven years before episode 1.\"\n    }\n  ]\n}",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 336,
+            "completion_tokens": 7798,
+            "total_tokens": 8134,
+            "cost": 0.004430154,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 256,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": 0.004430154,
+              "upstream_inference_prompt_cost": 8.688e-06,
+              "upstream_inference_completions_cost": 0.004421466
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 7443,
+              "image_tokens": 0,
+              "audio_tokens": 0
+            }
+          },
+          "provider": "Wafer",
+          "endpoint_id": "gen-1795763412-a2ACp2tJZPX1MxuCwYF2",
+          "model": "deepseek/deepseek-v4.1-flash",
+          "latency_s": 30.215,
+          "validation_error": null,
+          "request_max_tokens": 16384,
+          "reasoning_effort": null,
+          "request_body_keys": [
+            "max_tokens",
+            "messages",
+            "model",
+            "provider",
+            "response_format",
+            "temperature"
+          ]
+        }
+      }
+    ],
+    "attempt_count": 1
+  },
+  "errors": [],
+  "success": true
+}

@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_mistral_openrouter_dev349",
+    "condition": "J5_child_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03983"
+  },
+  "cache_key_hash": "da4bd24ac2e77011f157e250de2650ed100bc17a139cd8d625e7daa9b51a6885",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        32
+      ],
+      "label": "partially_supported",
+      "rationale": "The decomposition preserves the parent claim's main components. The member status and the annual one-year term are supported (the latter by evidence [32]), but the 'elected as reeve' and 'by the councillors' components are not established; the reeve role is contradicted by Warden/mayor roles. Thus some but not all factual content is supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [32],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The decomposition preserves the parent claim's main components. The member status and the annual one-year term are supported (the latter by evidence [32]), but the 'elected as reeve' and 'by the councillors' components are not established; the reeve role is contradicted by Warden/mayor roles. Thus some but not all factual content is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 499,
+      "completion_tokens": 2367,
+      "total_tokens": 2866,
+      "cost": 0.001363314,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001363314,
+        "upstream_inference_prompt_cost": 2.1225e-05,
+        "upstream_inference_completions_cost": 0.001342089
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2265,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795740129-kn4GZsWPGqL1THWPpyKA",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 10.651,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            32
+          ],
+          "label": "partially_supported",
+          "rationale": "The decomposition preserves the parent claim's main components. The member status and the annual one-year term are supported (the latter by evidence [32]), but the 'elected as reeve' and 'by the councillors' components are not established; the reeve role is contradicted by Warden/mayor roles. Thus some but not all factual content is supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [32],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The decomposition preserves the parent claim's main components. The member status and the annual one-year term are supported (the latter by evidence [32]), but the 'elected as reeve' and 'by the councillors' components are not established; the reeve role is contradicted by Warden/mayor roles. Thus some but not all factual content is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 499,
+          "completion_tokens": 2367,
+          "total_tokens": 2866,
+          "cost": 0.001363314,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001363314,
+            "upstream_inference_prompt_cost": 2.1225e-05,
+            "upstream_inference_completions_cost": 0.001342089
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2265,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795740129-kn4GZsWPGqL1THWPpyKA",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 10.651,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    32
+  ]
+}

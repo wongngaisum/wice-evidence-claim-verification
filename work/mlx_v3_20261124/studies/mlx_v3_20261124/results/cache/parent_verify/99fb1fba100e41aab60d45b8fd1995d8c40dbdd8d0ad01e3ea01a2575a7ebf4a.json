@@ -1,0 +1,199 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_openrouter_dev349",
+    "condition": "J3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03989"
+  },
+  "cache_key_hash": "99fb1fba100e41aab60d45b8fd1995d8c40dbdd8d0ad01e3ea01a2575a7ebf4a",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        0,
+        97,
+        174,
+        107,
+        180
+      ],
+      "rationale": "The title/heading [0][97] establishes a list called 'America's Top 5 Coolest Towns To Buy A Vacation Home,' and [174] mentions Easton in that article context, so the 'top 5 coolest towns to buy a vacation home' and Easton association have partial support. However, no evidence establishes the 2018 year for this ranking ([107] is a different Rented.com 2018 ranking), no evidence explicitly states Easton was one of the top 5 ([180] instead says Easton ranked 8th on a Kiplinger list), and no evidence names Forbes as the source. Thus some but not all components are supported.",
+      "audit": [
+        {
+          "component": "2018 year",
+          "status": "not_supported",
+          "evidence_ids": [
+            107
+          ]
+        },
+        {
+          "component": "Easton named one of America's top 5 coolest towns",
+          "status": "partially_supported",
+          "evidence_ids": [
+            0,
+            97,
+            174
+          ]
+        },
+        {
+          "component": "to buy a vacation home",
+          "status": "supported",
+          "evidence_ids": [
+            0,
+            97
+          ]
+        },
+        {
+          "component": "by Forbes",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [0, 97, 174, 107, 180],\n  \"rationale\": \"The title/heading [0][97] establishes a list called 'America's Top 5 Coolest Towns To Buy A Vacation Home,' and [174] mentions Easton in that article context, so the 'top 5 coolest towns to buy a vacation home' and Easton association have partial support. However, no evidence establishes the 2018 year for this ranking ([107] is a different Rented.com 2018 ranking), no evidence explicitly states Easton was one of the top 5 ([180] instead says Easton ranked 8th on a Kiplinger list), and no evidence names Forbes as the source. Thus some but not all components are supported.\",\n  \"audit\": [\n    {\n      \"component\": \"2018 year\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": [107]\n    },\n    {\n      \"component\": \"Easton named one of America's top 5 coolest towns\",\n      \"status\": \"partially_supported\",\n      \"evidence_ids\": [0, 97, 174]\n    },\n    {\n      \"component\": \"to buy a vacation home\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [0, 97]\n    },\n    {\n      \"component\": \"by Forbes\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1075,
+      "completion_tokens": 3999,
+      "total_tokens": 5074,
+      "cost": 0.0051213,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0051213,
+        "upstream_inference_prompt_cost": 0.0003225,
+        "upstream_inference_completions_cost": 0.0047988
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3675,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795732093-1BFUHsX11GWwdJ6iJDVi",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 24249.542,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            0,
+            97,
+            174,
+            107,
+            180
+          ],
+          "rationale": "The title/heading [0][97] establishes a list called 'America's Top 5 Coolest Towns To Buy A Vacation Home,' and [174] mentions Easton in that article context, so the 'top 5 coolest towns to buy a vacation home' and Easton association have partial support. However, no evidence establishes the 2018 year for this ranking ([107] is a different Rented.com 2018 ranking), no evidence explicitly states Easton was one of the top 5 ([180] instead says Easton ranked 8th on a Kiplinger list), and no evidence names Forbes as the source. Thus some but not all components are supported.",
+          "audit": [
+            {
+              "component": "2018 year",
+              "status": "not_supported",
+              "evidence_ids": [
+                107
+              ]
+            },
+            {
+              "component": "Easton named one of America's top 5 coolest towns",
+              "status": "partially_supported",
+              "evidence_ids": [
+                0,
+                97,
+                174
+              ]
+            },
+            {
+              "component": "to buy a vacation home",
+              "status": "supported",
+              "evidence_ids": [
+                0,
+                97
+              ]
+            },
+            {
+              "component": "by Forbes",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [0, 97, 174, 107, 180],\n  \"rationale\": \"The title/heading [0][97] establishes a list called 'America's Top 5 Coolest Towns To Buy A Vacation Home,' and [174] mentions Easton in that article context, so the 'top 5 coolest towns to buy a vacation home' and Easton association have partial support. However, no evidence establishes the 2018 year for this ranking ([107] is a different Rented.com 2018 ranking), no evidence explicitly states Easton was one of the top 5 ([180] instead says Easton ranked 8th on a Kiplinger list), and no evidence names Forbes as the source. Thus some but not all components are supported.\",\n  \"audit\": [\n    {\n      \"component\": \"2018 year\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": [107]\n    },\n    {\n      \"component\": \"Easton named one of America's top 5 coolest towns\",\n      \"status\": \"partially_supported\",\n      \"evidence_ids\": [0, 97, 174]\n    },\n    {\n      \"component\": \"to buy a vacation home\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [0, 97]\n    },\n    {\n      \"component\": \"by Forbes\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    }\n  ]\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 1075,
+          "completion_tokens": 3999,
+          "total_tokens": 5074,
+          "cost": 0.0051213,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0051213,
+            "upstream_inference_prompt_cost": 0.0003225,
+            "upstream_inference_completions_cost": 0.0047988
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3675,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "BaseTen",
+        "endpoint_id": "gen-1795732093-1BFUHsX11GWwdJ6iJDVi",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 24249.542,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    0,
+    97,
+    107,
+    174,
+    180
+  ]
+}

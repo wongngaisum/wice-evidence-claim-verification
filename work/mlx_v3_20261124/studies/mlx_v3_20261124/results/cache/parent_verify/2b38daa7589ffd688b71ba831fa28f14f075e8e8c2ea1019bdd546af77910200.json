@@ -1,0 +1,137 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_citations_openrouter_dev349",
+    "condition": "J6_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03481"
+  },
+  "cache_key_hash": "2b38daa7589ffd688b71ba831fa28f14f075e8e8c2ea1019bdd546af77910200",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        3,
+        5,
+        10,
+        15,
+        22
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence supports that Trivium contributed a cover of Metallica's \"Master of Puppets\" to Kerrang!'s \"Remastered\" tribute, with anniversary context pointing to 2006. However, the shown evidence does not establish the full release title \"Remastered: Metallica's Master of Puppets Revisited\"."
+    },
+    "raw": "{\"evidence_ids\": [3, 5, 10, 15, 22], \"label\": \"partially_supported\", \"rationale\": \"The evidence supports that Trivium contributed a cover of Metallica's \\\"Master of Puppets\\\" to Kerrang!'s \\\"Remastered\\\" tribute, with anniversary context pointing to 2006. However, the shown evidence does not establish the full release title \\\"Remastered: Metallica's Master of Puppets Revisited\\\".\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 629,
+      "completion_tokens": 2603,
+      "total_tokens": 3232,
+      "cost": 0.001788676,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001788676,
+        "upstream_inference_prompt_cost": 9.6726e-05,
+        "upstream_inference_completions_cost": 0.00169195
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2499,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733708-CKyT2l98dB94xRERBcMw",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.783,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            3,
+            5,
+            10,
+            15,
+            22
+          ],
+          "label": "partially_supported",
+          "rationale": "The evidence supports that Trivium contributed a cover of Metallica's \"Master of Puppets\" to Kerrang!'s \"Remastered\" tribute, with anniversary context pointing to 2006. However, the shown evidence does not establish the full release title \"Remastered: Metallica's Master of Puppets Revisited\"."
+        },
+        "raw": "{\"evidence_ids\": [3, 5, 10, 15, 22], \"label\": \"partially_supported\", \"rationale\": \"The evidence supports that Trivium contributed a cover of Metallica's \\\"Master of Puppets\\\" to Kerrang!'s \\\"Remastered\\\" tribute, with anniversary context pointing to 2006. However, the shown evidence does not establish the full release title \\\"Remastered: Metallica's Master of Puppets Revisited\\\".\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 629,
+          "completion_tokens": 2603,
+          "total_tokens": 3232,
+          "cost": 0.001788676,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001788676,
+            "upstream_inference_prompt_cost": 9.6726e-05,
+            "upstream_inference_completions_cost": 0.00169195
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2499,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795733708-CKyT2l98dB94xRERBcMw",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 8.783,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    3,
+    5,
+    10,
+    15,
+    22
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02597"
+  },
+  "cache_key_hash": "b2d2bbc08232ad48fc535abe2f94219b352088df161d66341461fff84222823b",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "audit": [
+        {
+          "component": "NYU is an institution of higher education",
+          "evidence_ids": [
+            22
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "NYU is global",
+          "evidence_ids": [
+            22
+          ],
+          "status": "supported"
+        },
+        {
+          "component": "NYU is private",
+          "evidence_ids": [],
+          "status": "not_supported"
+        },
+        {
+          "component": "NYU is non-sectarian",
+          "evidence_ids": [],
+          "status": "not_supported"
+        },
+        {
+          "component": "NYU is not-for-profit",
+          "evidence_ids": [],
+          "status": "not_supported"
+        },
+        {
+          "component": "Organized into 10 undergraduate schools",
+          "evidence_ids": [
+            123,
+            67
+          ],
+          "status": "not_supported"
+        },
+        {
+          "component": "Organized into 15 graduate/professional schools",
+          "evidence_ids": [
+            92,
+            119
+          ],
+          "status": "not_supported"
+        },
+        {
+          "component": "Roughly even student split between divisions",
+          "evidence_ids": [],
+          "status": "not_supported"
+        }
+      ],
+      "evidence_ids": [
+        22,
+        123,
+        67,
+        92,
+        119
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence confirms NYU is a global university with undergraduate and postgraduate programs, but does not establish private, non-sectarian, not-for-profit status, school counts, or student split."
+    },
+    "raw": "{\n  \"audit\": [\n    {\n      \"component\": \"NYU is an institution of higher education\",\n      \"evidence_ids\": [\n        22\n      ],\n      \"status\": \"supported\"\n    },\n    {\n      \"component\": \"NYU is global\",\n      \"evidence_ids\": [\n        22\n      ],\n      \"status\": \"supported\"\n    },\n    {\n      \"component\": \"NYU is private\",\n      \"evidence_ids\": [],\n      \"status\": \"not_supported\"\n    },\n    {\n      \"component\": \"NYU is non-sectarian\",\n      \"evidence_ids\": [],\n      \"status\": \"not_supported\"\n    },\n    {\n      \"component\": \"NYU is not-for-profit\",\n      \"evidence_ids\": [],\n      \"status\": \"not_supported\"\n    },\n    {\n      \"component\": \"Organized into 10 undergraduate schools\",\n      \"evidence_ids\": [\n        123,\n        67\n      ],\n      \"status\": \"not_supported\"\n    },\n    {\n      \"component\": \"Organized into 15 graduate/professional schools\",\n      \"evidence_ids\": [\n        92,\n        119\n      ],\n      \"status\": \"not_supported\"\n    },\n    {\n      \"component\": \"Roughly even student split between divisions\",\n      \"evidence_ids\": [],\n      \"status\": \"not_supported\"\n    }\n  ],\n  \"evidence_ids\": [\n    22,\n    123,\n    67,\n    92,\n    119\n  ],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence confirms NYU is a global university with undergraduate and postgraduate programs, but does not establish private, non-sectarian, not-for-profit status, school counts, or student split.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 393,
+      "completion_tokens": 1906,
+      "total_tokens": 2299,
+      "cost": 0.001290786,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001290786,
+        "upstream_inference_prompt_cost": 5.1886e-05,
+        "upstream_inference_completions_cost": 0.0012389
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1540,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795533624-v8phw5LyrNP9meB6RgY4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 13.436,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    123,
+    92,
+    22,
+    67,
+    119
+  ]
+}

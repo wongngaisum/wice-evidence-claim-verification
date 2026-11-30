@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03583"
+  },
+  "cache_key_hash": "f53384fd0bfc6d9d8a42500c52cd8beb09350c38182be20570b11c15049f4971",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        128,
+        129
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence supports Peter Kay/the Spice Girls joke, but does not establish that this occurred while introducing The Who."
+    },
+    "raw": "{\"evidence_ids\": [128, 129], \"label\": \"partially_supported\", \"rationale\": \"The evidence supports Peter Kay/the Spice Girls joke, but does not establish that this occurred while introducing The Who.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 703,
+      "completion_tokens": 6208,
+      "total_tokens": 6911,
+      "cost": 0.00405485,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 640,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00405485,
+        "upstream_inference_prompt_cost": 1.965e-05,
+        "upstream_inference_completions_cost": 0.0040352
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6159,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795530107-WxN4FwIPi8GXWtn3G8bP",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 33.725,
+    "validation_error": null,
+    "request_max_tokens": 8192,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    129,
+    128,
+    59,
+    119,
+    29
+  ]
+}

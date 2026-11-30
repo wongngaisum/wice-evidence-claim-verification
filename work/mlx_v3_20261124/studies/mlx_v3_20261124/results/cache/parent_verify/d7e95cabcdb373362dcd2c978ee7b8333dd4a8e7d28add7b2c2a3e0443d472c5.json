@@ -1,0 +1,191 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_confirmation200",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train11264"
+  },
+  "cache_key_hash": "d7e95cabcdb373362dcd2c978ee7b8333dd4a8e7d28add7b2c2a3e0443d472c5",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        8,
+        3,
+        0,
+        9
+      ],
+      "rationale": "The evidence establishes that Dragonfly was selected as the next mission in NASA's New Frontiers line, which supports the core selection claim. However, the shown evidence does not establish that the selection occurred in 2019, that the mission was proposed by APL, or that it was specifically the fourth New Frontiers mission. Evidence [9] only says Dragonfly was one of two finalists picked in December 2017 for study, not the final selection date.",
+      "audit": [
+        {
+          "component": "Dragonfly was selected as a NASA New Frontiers mission",
+          "status": "supported",
+          "evidence_ids": [
+            8,
+            3,
+            0
+          ]
+        },
+        {
+          "component": "Selection occurred in 2019",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Dragonfly was APL-proposed",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Dragonfly was the fourth New Frontiers mission",
+          "status": "not_supported",
+          "evidence_ids": [
+            8
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [8, 3, 0, 9], \"rationale\": \"The evidence establishes that Dragonfly was selected as the next mission in NASA's New Frontiers line, which supports the core selection claim. However, the shown evidence does not establish that the selection occurred in 2019, that the mission was proposed by APL, or that it was specifically the fourth New Frontiers mission. Evidence [9] only says Dragonfly was one of two finalists picked in December 2017 for study, not the final selection date.\", \"audit\": [{\"component\": \"Dragonfly was selected as a NASA New Frontiers mission\", \"status\": \"supported\", \"evidence_ids\": [8, 3, 0]}, {\"component\": \"Selection occurred in 2019\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Dragonfly was APL-proposed\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Dragonfly was the fourth New Frontiers mission\", \"status\": \"not_supported\", \"evidence_ids\": [8]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 536,
+      "completion_tokens": 1000,
+      "total_tokens": 1536,
+      "cost": 0.000646296,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 232,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000646296,
+        "upstream_inference_prompt_cost": 4.6296e-05,
+        "upstream_inference_completions_cost": 0.0006
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 752,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795857877-DgGMZtrV33XYWmcRm8GB",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.085,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            8,
+            3,
+            0,
+            9
+          ],
+          "rationale": "The evidence establishes that Dragonfly was selected as the next mission in NASA's New Frontiers line, which supports the core selection claim. However, the shown evidence does not establish that the selection occurred in 2019, that the mission was proposed by APL, or that it was specifically the fourth New Frontiers mission. Evidence [9] only says Dragonfly was one of two finalists picked in December 2017 for study, not the final selection date.",
+          "audit": [
+            {
+              "component": "Dragonfly was selected as a NASA New Frontiers mission",
+              "status": "supported",
+              "evidence_ids": [
+                8,
+                3,
+                0
+              ]
+            },
+            {
+              "component": "Selection occurred in 2019",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "Dragonfly was APL-proposed",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "Dragonfly was the fourth New Frontiers mission",
+              "status": "not_supported",
+              "evidence_ids": [
+                8
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [8, 3, 0, 9], \"rationale\": \"The evidence establishes that Dragonfly was selected as the next mission in NASA's New Frontiers line, which supports the core selection claim. However, the shown evidence does not establish that the selection occurred in 2019, that the mission was proposed by APL, or that it was specifically the fourth New Frontiers mission. Evidence [9] only says Dragonfly was one of two finalists picked in December 2017 for study, not the final selection date.\", \"audit\": [{\"component\": \"Dragonfly was selected as a NASA New Frontiers mission\", \"status\": \"supported\", \"evidence_ids\": [8, 3, 0]}, {\"component\": \"Selection occurred in 2019\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Dragonfly was APL-proposed\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Dragonfly was the fourth New Frontiers mission\", \"status\": \"not_supported\", \"evidence_ids\": [8]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 536,
+          "completion_tokens": 1000,
+          "total_tokens": 1536,
+          "cost": 0.000646296,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 232,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000646296,
+            "upstream_inference_prompt_cost": 4.6296e-05,
+            "upstream_inference_completions_cost": 0.0006
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 752,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795857877-DgGMZtrV33XYWmcRm8GB",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 9.085,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    8,
+    3,
+    0,
+    9,
+    41
+  ]
+}

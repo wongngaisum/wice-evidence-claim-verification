@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_qwen_openrouter_dev349",
+    "condition": "J5_judge_qwen",
+    "model": "qwen/qwen3.8-flash",
+    "parent_id": "dev02210"
+  },
+  "cache_key_hash": "4439ccb848ca78f395035654f8e08afc2fded887b527935cf6dae986a42412e1",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        487
+      ],
+      "rationale": "The decomposition preserves the main factual components: a subsequent role as the daughter, the father’s status, Ray Winstone’s involvement, and the show title/dates. The cited evidence supports some elements, such as Winslet appearing in 'Get Back' and Ray Winstone playing her father in a sitcom, but it does not establish all details, including that she was the 'young' daughter, that the father was explicitly 'bankrupt middle-aged,' that this was the 'next' role, or the exact 1992–93 dates. Therefore the parent claim is partially supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [487],\n  \"rationale\": \"The decomposition preserves the main factual components: a subsequent role as the daughter, the father’s status, Ray Winstone’s involvement, and the show title/dates. The cited evidence supports some elements, such as Winslet appearing in 'Get Back' and Ray Winstone playing her father in a sitcom, but it does not establish all details, including that she was the 'young' daughter, that the father was explicitly 'bankrupt middle-aged,' that this was the 'next' role, or the exact 1992–93 dates. Therefore the parent claim is partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 530,
+      "completion_tokens": 1280,
+      "total_tokens": 1810,
+      "cost": 0.0006811,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006811,
+        "upstream_inference_prompt_cost": 7.95e-05,
+        "upstream_inference_completions_cost": 0.0006016
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1123,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Alibaba",
+    "endpoint_id": "gen-1795737658-N5mNT4LZnIcOTGLtvhhe",
+    "model": "qwen/qwen3.8-flash",
+    "latency_s": 12.339,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            487
+          ],
+          "rationale": "The decomposition preserves the main factual components: a subsequent role as the daughter, the father’s status, Ray Winstone’s involvement, and the show title/dates. The cited evidence supports some elements, such as Winslet appearing in 'Get Back' and Ray Winstone playing her father in a sitcom, but it does not establish all details, including that she was the 'young' daughter, that the father was explicitly 'bankrupt middle-aged,' that this was the 'next' role, or the exact 1992–93 dates. Therefore the parent claim is partially supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [487],\n  \"rationale\": \"The decomposition preserves the main factual components: a subsequent role as the daughter, the father’s status, Ray Winstone’s involvement, and the show title/dates. The cited evidence supports some elements, such as Winslet appearing in 'Get Back' and Ray Winstone playing her father in a sitcom, but it does not establish all details, including that she was the 'young' daughter, that the father was explicitly 'bankrupt middle-aged,' that this was the 'next' role, or the exact 1992–93 dates. Therefore the parent claim is partially supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 530,
+          "completion_tokens": 1280,
+          "total_tokens": 1810,
+          "cost": 0.0006811,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0006811,
+            "upstream_inference_prompt_cost": 7.95e-05,
+            "upstream_inference_completions_cost": 0.0006016
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1123,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Alibaba",
+        "endpoint_id": "gen-1795737658-N5mNT4LZnIcOTGLtvhhe",
+        "model": "qwen/qwen3.8-flash",
+        "latency_s": 12.339,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    487
+  ]
+}

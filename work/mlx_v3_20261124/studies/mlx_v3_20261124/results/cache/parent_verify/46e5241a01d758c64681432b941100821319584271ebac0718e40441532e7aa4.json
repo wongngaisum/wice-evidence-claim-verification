@@ -1,0 +1,137 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00330"
+  },
+  "cache_key_hash": "46e5241a01d758c64681432b941100821319584271ebac0718e40441532e7aa4",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        5,
+        9,
+        4,
+        35,
+        47
+      ],
+      "rationale": "Evidence [5] supports that off-price retailers take advantage of overruns, inventory forecasting mistakes, and cancelled orders, i.e. overproduced or unsold goods, and sell brand-name merchandise at a significant discount; [9] also supports lower prices from excess inventory, and [4][35][47] support off-price retailers as buyers from wholesalers/brand sellers. However, the evidence does not establish showroom remnants of collections, buying specifically from brand owners or brand stores and distributing networks, specific terms and conditions, or the 'lowest possible markup' rather than a significant discount. Thus some but not all factual components of the parent claim are supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [5, 9, 4, 35, 47],\n  \"rationale\": \"Evidence [5] supports that off-price retailers take advantage of overruns, inventory forecasting mistakes, and cancelled orders, i.e. overproduced or unsold goods, and sell brand-name merchandise at a significant discount; [9] also supports lower prices from excess inventory, and [4][35][47] support off-price retailers as buyers from wholesalers/brand sellers. However, the evidence does not establish showroom remnants of collections, buying specifically from brand owners or brand stores and distributing networks, specific terms and conditions, or the 'lowest possible markup' rather than a significant discount. Thus some but not all factual components of the parent claim are supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 754,
+      "completion_tokens": 2782,
+      "total_tokens": 3536,
+      "cost": 0.00198315,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00198315,
+        "upstream_inference_prompt_cost": 0.00014703,
+        "upstream_inference_completions_cost": 0.00183612
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2607,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795733239-vmLEJq4tLAo1Thm1AV1u",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.798,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            5,
+            9,
+            4,
+            35,
+            47
+          ],
+          "rationale": "Evidence [5] supports that off-price retailers take advantage of overruns, inventory forecasting mistakes, and cancelled orders, i.e. overproduced or unsold goods, and sell brand-name merchandise at a significant discount; [9] also supports lower prices from excess inventory, and [4][35][47] support off-price retailers as buyers from wholesalers/brand sellers. However, the evidence does not establish showroom remnants of collections, buying specifically from brand owners or brand stores and distributing networks, specific terms and conditions, or the 'lowest possible markup' rather than a significant discount. Thus some but not all factual components of the parent claim are supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [5, 9, 4, 35, 47],\n  \"rationale\": \"Evidence [5] supports that off-price retailers take advantage of overruns, inventory forecasting mistakes, and cancelled orders, i.e. overproduced or unsold goods, and sell brand-name merchandise at a significant discount; [9] also supports lower prices from excess inventory, and [4][35][47] support off-price retailers as buyers from wholesalers/brand sellers. However, the evidence does not establish showroom remnants of collections, buying specifically from brand owners or brand stores and distributing networks, specific terms and conditions, or the 'lowest possible markup' rather than a significant discount. Thus some but not all factual components of the parent claim are supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 754,
+          "completion_tokens": 2782,
+          "total_tokens": 3536,
+          "cost": 0.00198315,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00198315,
+            "upstream_inference_prompt_cost": 0.00014703,
+            "upstream_inference_completions_cost": 0.00183612
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2607,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795733239-vmLEJq4tLAo1Thm1AV1u",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 11.798,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    4,
+    5,
+    9,
+    35,
+    47
+  ]
+}

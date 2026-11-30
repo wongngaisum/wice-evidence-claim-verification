@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_openrouter_dev349",
+    "condition": "J3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03806"
+  },
+  "cache_key_hash": "945522da042deeb88eabc9bc5b6806b6b77111760e8111a14489f643e32cb67a",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        7,
+        41,
+        42
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence 42 establishes that Marion died on 24 January 1957, and evidence 7 identifies Marion Elizabeth Leane Smith. Evidence 41 shows the Walls lived in Blackville, New Brunswick, but it does not establish that Smith died in Blackville. Thus the death and date are supported, but the place of death is not established by the shown evidence."
+    },
+    "raw": "{\n  \"evidence_ids\": [7, 41, 42],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence 42 establishes that Marion died on 24 January 1957, and evidence 7 identifies Marion Elizabeth Leane Smith. Evidence 41 shows the Walls lived in Blackville, New Brunswick, but it does not establish that Smith died in Blackville. Thus the death and date are supported, but the place of death is not established by the shown evidence.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 596,
+      "completion_tokens": 847,
+      "total_tokens": 1443,
+      "cost": 0.000641006,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000641006,
+        "upstream_inference_prompt_cost": 9.0456e-05,
+        "upstream_inference_completions_cost": 0.00055055
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 741,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795707882-owQqm0hAbi3sZ6dHQ9pM",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.497,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            7,
+            41,
+            42
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence 42 establishes that Marion died on 24 January 1957, and evidence 7 identifies Marion Elizabeth Leane Smith. Evidence 41 shows the Walls lived in Blackville, New Brunswick, but it does not establish that Smith died in Blackville. Thus the death and date are supported, but the place of death is not established by the shown evidence."
+        },
+        "raw": "{\n  \"evidence_ids\": [7, 41, 42],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence 42 establishes that Marion died on 24 January 1957, and evidence 7 identifies Marion Elizabeth Leane Smith. Evidence 41 shows the Walls lived in Blackville, New Brunswick, but it does not establish that Smith died in Blackville. Thus the death and date are supported, but the place of death is not established by the shown evidence.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 596,
+          "completion_tokens": 847,
+          "total_tokens": 1443,
+          "cost": 0.000641006,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000641006,
+            "upstream_inference_prompt_cost": 9.0456e-05,
+            "upstream_inference_completions_cost": 0.00055055
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 741,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795707882-owQqm0hAbi3sZ6dHQ9pM",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.497,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    7,
+    31,
+    41,
+    42,
+    44
+  ]
+}

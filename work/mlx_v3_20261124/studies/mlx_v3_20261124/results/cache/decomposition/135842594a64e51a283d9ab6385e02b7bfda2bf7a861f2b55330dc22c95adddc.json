@@ -1,0 +1,91 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03033"
+  },
+  "cache_key_hash": "135842594a64e51a283d9ab6385e02b7bfda2bf7a861f2b55330dc22c95adddc",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "It then became 2nd (City of London) Battalion, London Regiment (Royal Fusiliers).",
+        "source_span": "It then became 2nd (City of London) Battalion, London Regiment (Royal Fusiliers)",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "It retained that identity until that regiment disbanded in 1937.",
+        "source_span": "retained that identity until that regiment disbanded in 1937.",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "It then became 2nd (City of London) Battalion, London Regiment (Royal Fusiliers).",
+          "source_span": "It then became 2nd (City of London) Battalion, London Regiment (Royal Fusiliers)",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "It retained that identity until that regiment disbanded in 1937.",
+          "source_span": "retained that identity until that regiment disbanded in 1937.",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"It then became 2nd (City of London) Battalion, London Regiment (Royal Fusiliers).\",\n      \"source_span\": \"It then became 2nd (City of London) Battalion, London Regiment (Royal Fusiliers)\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\": \"2\",\n      \"text\": \"It retained that identity until that regiment disbanded in 1937.\",\n      \"source_span\": \"retained that identity until that regiment disbanded in 1937.\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"TEMPORAL\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 123,
+      "completion_tokens": 7800,
+      "total_tokens": 7923,
+      "cost": 0.0093969,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0093969,
+        "upstream_inference_prompt_cost": 3.69e-05,
+        "upstream_inference_completions_cost": 0.00936
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7615,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Together",
+    "endpoint_id": "gen-1795583406-3SQZO5F7dzvpA1jjq0La",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 17.855,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

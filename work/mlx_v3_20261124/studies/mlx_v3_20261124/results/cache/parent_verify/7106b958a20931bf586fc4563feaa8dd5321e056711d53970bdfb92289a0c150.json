@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "B0_openrouter_confirmation200",
+    "condition": "B0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train27832"
+  },
+  "cache_key_hash": "7106b958a20931bf586fc4563feaa8dd5321e056711d53970bdfb92289a0c150",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [],
+      "rationale": "No source was supplied, so this prediction is based only on the claim text and prior knowledge. The claim describes a minister being responsible for WW100 commemorations in New Zealand and overseas, which aligns with known descriptions of the relevant ministerial role and the WW100 programme; therefore the unseen cited source would likely establish the claim."
+    },
+    "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"No source was supplied, so this prediction is based only on the claim text and prior knowledge. The claim describes a minister being responsible for WW100 commemorations in New Zealand and overseas, which aligns with known descriptions of the relevant ministerial role and the WW100 programme; therefore the unseen cited source would likely establish the claim.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 212,
+      "completion_tokens": 9173,
+      "total_tokens": 9385,
+      "cost": 0.005525636,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005525636,
+        "upstream_inference_prompt_cost": 2.1836e-05,
+        "upstream_inference_completions_cost": 0.0055038
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9086,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795885700-edBBDFOmrnYY8X98KHOx",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 54.238,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [],
+          "rationale": "No source was supplied, so this prediction is based only on the claim text and prior knowledge. The claim describes a minister being responsible for WW100 commemorations in New Zealand and overseas, which aligns with known descriptions of the relevant ministerial role and the WW100 programme; therefore the unseen cited source would likely establish the claim."
+        },
+        "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"No source was supplied, so this prediction is based only on the claim text and prior knowledge. The claim describes a minister being responsible for WW100 commemorations in New Zealand and overseas, which aligns with known descriptions of the relevant ministerial role and the WW100 programme; therefore the unseen cited source would likely establish the claim.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 212,
+          "completion_tokens": 9173,
+          "total_tokens": 9385,
+          "cost": 0.005525636,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.005525636,
+            "upstream_inference_prompt_cost": 2.1836e-05,
+            "upstream_inference_completions_cost": 0.0055038
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 9086,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795885700-edBBDFOmrnYY8X98KHOx",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 54.238,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

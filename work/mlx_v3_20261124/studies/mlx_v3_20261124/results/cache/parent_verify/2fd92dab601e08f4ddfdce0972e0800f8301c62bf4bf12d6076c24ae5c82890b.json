@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01120"
+  },
+  "cache_key_hash": "2fd92dab601e08f4ddfdce0972e0800f8301c62bf4bf12d6076c24ae5c82890b",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        13,
+        21,
+        58
+      ],
+      "rationale": "Evidence [13] establishes the Bruges location and dates the painting to ca. 1491–1510. Evidence [21] and [58] support high/exceptional quality, but [58] only says it was kept in very good condition, not that it is in the best condition. Thus some but not all factual components of the parent claim are supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [13, 21, 58],\n  \"rationale\": \"Evidence [13] establishes the Bruges location and dates the painting to ca. 1491–1510. Evidence [21] and [58] support high/exceptional quality, but [58] only says it was kept in very good condition, not that it is in the best condition. Thus some but not all factual components of the parent claim are supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 582,
+      "completion_tokens": 905,
+      "total_tokens": 1487,
+      "cost": 0.000602946,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000602946,
+        "upstream_inference_prompt_cost": 5.9946e-05,
+        "upstream_inference_completions_cost": 0.000543
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 796,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795733281-vqdoExHUIHWWmjhxqZZt",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.78,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            13,
+            21,
+            58
+          ],
+          "rationale": "Evidence [13] establishes the Bruges location and dates the painting to ca. 1491–1510. Evidence [21] and [58] support high/exceptional quality, but [58] only says it was kept in very good condition, not that it is in the best condition. Thus some but not all factual components of the parent claim are supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [13, 21, 58],\n  \"rationale\": \"Evidence [13] establishes the Bruges location and dates the painting to ca. 1491–1510. Evidence [21] and [58] support high/exceptional quality, but [58] only says it was kept in very good condition, not that it is in the best condition. Thus some but not all factual components of the parent claim are supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 582,
+          "completion_tokens": 905,
+          "total_tokens": 1487,
+          "cost": 0.000602946,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000602946,
+            "upstream_inference_prompt_cost": 5.9946e-05,
+            "upstream_inference_completions_cost": 0.000543
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 796,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795733281-vqdoExHUIHWWmjhxqZZt",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.78,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    13,
+    21,
+    58
+  ]
+}

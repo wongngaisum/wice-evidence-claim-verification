@@ -1,0 +1,174 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev04425"
+  },
+  "cache_key_hash": "c72c523b1ca10fc53581e17262cda20615da646dc5efdca1769adbfe6c05f67f",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        6,
+        7
+      ],
+      "rationale": "The parent claim contains multiple factual components: (1) 'Never Be like You' is the first single, (2) it features vocals from Canadian singer Kai, (3) it reached number one in Australia the following month, and (4) it was Flume's first chart-topping song. The child assessments show: (a) Evidence [7] does not support that 'Never Be like You' is the first single (not_supported), (b) Evidence [6] confirms Kai provides vocals but does not establish nationality (partially_supported), and (c) Evidence [7] confirms the song reached No.1 in Australia and was Flume's first No.1, but lacks temporal context ('following month') and the 'first single' claim (partially_supported). Thus, the claim is partially supported by the evidence, as some components are established while others are not.",
+      "audit": [
+        {
+          "component": "The first single is 'Never Be like You'.",
+          "status": "not_supported",
+          "evidence_ids": [
+            7
+          ]
+        },
+        {
+          "component": "'Never Be like You' features vocals from Canadian singer Kai.",
+          "status": "partially_supported",
+          "evidence_ids": [
+            6
+          ]
+        },
+        {
+          "component": "The following month, the first single reached number one in Australia, making it Flume's first chart-topping song.",
+          "status": "partially_supported",
+          "evidence_ids": [
+            7
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [6, 7], \"rationale\": \"The parent claim contains multiple factual components: (1) 'Never Be like You' is the first single, (2) it features vocals from Canadian singer Kai, (3) it reached number one in Australia the following month, and (4) it was Flume's first chart-topping song. The child assessments show: (a) Evidence [7] does not support that 'Never Be like You' is the first single (not_supported), (b) Evidence [6] confirms Kai provides vocals but does not establish nationality (partially_supported), and (c) Evidence [7] confirms the song reached No.1 in Australia and was Flume's first No.1, but lacks temporal context ('following month') and the 'first single' claim (partially_supported). Thus, the claim is partially supported by the evidence, as some components are established while others are not.\", \"audit\": [{\"component\": \"The first single is 'Never Be like You'.\", \"status\": \"not_supported\", \"evidence_ids\": [7]}, {\"component\": \"'Never Be like You' features vocals from Canadian singer Kai.\", \"status\": \"partially_supported\", \"evidence_ids\": [6]}, {\"component\": \"The following month, the first single reached number one in Australia, making it Flume's first chart-topping song.\", \"status\": \"partially_supported\", \"evidence_ids\": [7]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 478,
+      "completion_tokens": 324,
+      "total_tokens": 802,
+      "cost": 0.00024396,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00024396,
+        "upstream_inference_prompt_cost": 4.956e-05,
+        "upstream_inference_completions_cost": 0.0001944
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738139-jtIkRJeSBcs4MrTEx2U8",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 2.365,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            6,
+            7
+          ],
+          "rationale": "The parent claim contains multiple factual components: (1) 'Never Be like You' is the first single, (2) it features vocals from Canadian singer Kai, (3) it reached number one in Australia the following month, and (4) it was Flume's first chart-topping song. The child assessments show: (a) Evidence [7] does not support that 'Never Be like You' is the first single (not_supported), (b) Evidence [6] confirms Kai provides vocals but does not establish nationality (partially_supported), and (c) Evidence [7] confirms the song reached No.1 in Australia and was Flume's first No.1, but lacks temporal context ('following month') and the 'first single' claim (partially_supported). Thus, the claim is partially supported by the evidence, as some components are established while others are not.",
+          "audit": [
+            {
+              "component": "The first single is 'Never Be like You'.",
+              "status": "not_supported",
+              "evidence_ids": [
+                7
+              ]
+            },
+            {
+              "component": "'Never Be like You' features vocals from Canadian singer Kai.",
+              "status": "partially_supported",
+              "evidence_ids": [
+                6
+              ]
+            },
+            {
+              "component": "The following month, the first single reached number one in Australia, making it Flume's first chart-topping song.",
+              "status": "partially_supported",
+              "evidence_ids": [
+                7
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [6, 7], \"rationale\": \"The parent claim contains multiple factual components: (1) 'Never Be like You' is the first single, (2) it features vocals from Canadian singer Kai, (3) it reached number one in Australia the following month, and (4) it was Flume's first chart-topping song. The child assessments show: (a) Evidence [7] does not support that 'Never Be like You' is the first single (not_supported), (b) Evidence [6] confirms Kai provides vocals but does not establish nationality (partially_supported), and (c) Evidence [7] confirms the song reached No.1 in Australia and was Flume's first No.1, but lacks temporal context ('following month') and the 'first single' claim (partially_supported). Thus, the claim is partially supported by the evidence, as some components are established while others are not.\", \"audit\": [{\"component\": \"The first single is 'Never Be like You'.\", \"status\": \"not_supported\", \"evidence_ids\": [7]}, {\"component\": \"'Never Be like You' features vocals from Canadian singer Kai.\", \"status\": \"partially_supported\", \"evidence_ids\": [6]}, {\"component\": \"The following month, the first single reached number one in Australia, making it Flume's first chart-topping song.\", \"status\": \"partially_supported\", \"evidence_ids\": [7]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 478,
+          "completion_tokens": 324,
+          "total_tokens": 802,
+          "cost": 0.00024396,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00024396,
+            "upstream_inference_prompt_cost": 4.956e-05,
+            "upstream_inference_completions_cost": 0.0001944
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738139-jtIkRJeSBcs4MrTEx2U8",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 2.365,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    6,
+    7
+  ]
+}

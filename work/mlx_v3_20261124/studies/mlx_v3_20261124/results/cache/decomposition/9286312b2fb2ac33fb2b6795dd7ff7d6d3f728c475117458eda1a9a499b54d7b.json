@@ -1,0 +1,110 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00137"
+  },
+  "cache_key_hash": "9286312b2fb2ac33fb2b6795dd7ff7d6d3f728c475117458eda1a9a499b54d7b",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Nujeen Mustafa",
+        "entities_resolved": true,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "She accepted the award at a ceremony in Australia in April of the same year.",
+        "text": "Nujeen Mustafa accepted [UNRESOLVED AWARD] at a ceremony."
+      },
+      {
+        "context_anchor": "Nujeen Mustafa",
+        "entities_resolved": true,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "She accepted the award at a ceremony in Australia in April of the same year.",
+        "text": "The ceremony at which Nujeen Mustafa accepted [UNRESOLVED AWARD] was in Australia."
+      },
+      {
+        "context_anchor": "Nujeen Mustafa",
+        "entities_resolved": true,
+        "id": "sc3",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "She accepted the award at a ceremony in Australia in April of the same year.",
+        "text": "The ceremony at which Nujeen Mustafa accepted [UNRESOLVED AWARD] occurred in April of [UNRESOLVED YEAR: \"the same year\"]."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Nujeen Mustafa",
+          "entities_resolved": true,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "She accepted the award at a ceremony in Australia in April of the same year.",
+          "text": "Nujeen Mustafa accepted [UNRESOLVED AWARD] at a ceremony."
+        },
+        {
+          "context_anchor": "Nujeen Mustafa",
+          "entities_resolved": true,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "She accepted the award at a ceremony in Australia in April of the same year.",
+          "text": "The ceremony at which Nujeen Mustafa accepted [UNRESOLVED AWARD] was in Australia."
+        },
+        {
+          "context_anchor": "Nujeen Mustafa",
+          "entities_resolved": true,
+          "id": "sc3",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "She accepted the award at a ceremony in Australia in April of the same year.",
+          "text": "The ceremony at which Nujeen Mustafa accepted [UNRESOLVED AWARD] occurred in April of [UNRESOLVED YEAR: \"the same year\"]."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Nujeen Mustafa\",\n      \"entities_resolved\": true,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"She accepted the award at a ceremony in Australia in April of the same year.\",\n      \"text\": \"Nujeen Mustafa accepted [UNRESOLVED AWARD] at a ceremony.\"\n    },\n    {\n      \"context_anchor\": \"Nujeen Mustafa\",\n      \"entities_resolved\": true,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"She accepted the award at a ceremony in Australia in April of the same year.\",\n      \"text\": \"The ceremony at which Nujeen Mustafa accepted [UNRESOLVED AWARD] was in Australia.\"\n    },\n    {\n      \"context_anchor\": \"Nujeen Mustafa\",\n      \"entities_resolved\": true,\n      \"id\": \"sc3\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"She accepted the award at a ceremony in Australia in April of the same year.\",\n      \"text\": \"The ceremony at which Nujeen Mustafa accepted [UNRESOLVED AWARD] occurred in April of [UNRESOLVED YEAR: \\\"the same year\\\"].\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 325,
+      "completion_tokens": 3319,
+      "total_tokens": 3644,
+      "cost": 0.0022191,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0022191,
+        "upstream_inference_prompt_cost": 6.175e-05,
+        "upstream_inference_completions_cost": 0.00215735
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3007,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795613795-h8D7aTN9DfTQR8HgXoBo",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.135,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev00398"
+  },
+  "cache_key_hash": "c6598bcb44a959018cafbe3918c0535b9a85d5c3a065b776e3115c1198d41332",
+  "prediction": null,
+  "success": false,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": false,
+    "errors": [
+      "cited evidence {0, 1} not in presented set set()"
+    ]
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        0,
+        1
+      ],
+      "rationale": "The first subclaim ('He was waived on November 5, 2018') is fully supported by the evidence (ID 0), which explicitly states the waiver date. The second subclaim ('He was re-signed to the practice squad') is not supported by the evidence (ID 1), which only lists free-agent signings without mentioning re-signing or practice squad involvement. Thus, the parent claim is partially supported because one factual component is established while the other is not.",
+      "audit": [
+        {
+          "component": "He was waived on November 5, 2018",
+          "status": "supported",
+          "evidence_ids": [
+            0
+          ]
+        },
+        {
+          "component": "He was re-signed to the practice squad",
+          "status": "not_supported",
+          "evidence_ids": [
+            1
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [0, 1], \"rationale\": \"The first subclaim ('He was waived on November 5, 2018') is fully supported by the evidence (ID 0), which explicitly states the waiver date. The second subclaim ('He was re-signed to the practice squad') is not supported by the evidence (ID 1), which only lists free-agent signings without mentioning re-signing or practice squad involvement. Thus, the parent claim is partially supported because one factual component is established while the other is not.\", \"audit\": [{\"component\": \"He was waived on November 5, 2018\", \"status\": \"supported\", \"evidence_ids\": [0]}, {\"component\": \"He was re-signed to the practice squad\", \"status\": \"not_supported\", \"evidence_ids\": [1]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 367,
+      "completion_tokens": 197,
+      "total_tokens": 564,
+      "cost": 0.00017325,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00017325,
+        "upstream_inference_prompt_cost": 5.505e-05,
+        "upstream_inference_completions_cost": 0.0001182
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795741314-ETAMwnMucx0f5NUFxmdM",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 1.652,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            0,
+            1
+          ],
+          "rationale": "The first subclaim ('He was waived on November 5, 2018') is fully supported by the evidence (ID 0), which explicitly states the waiver date. The second subclaim ('He was re-signed to the practice squad') is not supported by the evidence (ID 1), which only lists free-agent signings without mentioning re-signing or practice squad involvement. Thus, the parent claim is partially supported because one factual component is established while the other is not.",
+          "audit": [
+            {
+              "component": "He was waived on November 5, 2018",
+              "status": "supported",
+              "evidence_ids": [
+                0
+              ]
+            },
+            {
+              "component": "He was re-signed to the practice squad",
+              "status": "not_supported",
+              "evidence_ids": [
+                1
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [0, 1], \"rationale\": \"The first subclaim ('He was waived on November 5, 2018') is fully supported by the evidence (ID 0), which explicitly states the waiver date. The second subclaim ('He was re-signed to the practice squad') is not supported by the evidence (ID 1), which only lists free-agent signings without mentioning re-signing or practice squad involvement. Thus, the parent claim is partially supported because one factual component is established while the other is not.\", \"audit\": [{\"component\": \"He was waived on November 5, 2018\", \"status\": \"supported\", \"evidence_ids\": [0]}, {\"component\": \"He was re-signed to the practice squad\", \"status\": \"not_supported\", \"evidence_ids\": [1]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 367,
+          "completion_tokens": 197,
+          "total_tokens": 564,
+          "cost": 0.00017325,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00017325,
+            "upstream_inference_prompt_cost": 5.505e-05,
+            "upstream_inference_completions_cost": 0.0001182
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795741314-ETAMwnMucx0f5NUFxmdM",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 1.652,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

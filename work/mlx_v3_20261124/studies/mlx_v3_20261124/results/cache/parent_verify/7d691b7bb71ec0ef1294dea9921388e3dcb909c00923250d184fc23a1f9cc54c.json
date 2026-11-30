@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J2_openrouter_dev349",
+    "condition": "J2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02830"
+  },
+  "cache_key_hash": "7d691b7bb71ec0ef1294dea9921388e3dcb909c00923250d184fc23a1f9cc54c",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The child assessments establish only parts of the parent claim: a landmark Supreme Court ruling and unanimity/unconstitutionality, but the specific case name, 2018 year, exact consensual adult same-sex scope, and causal 'resulted in' relation are not established by the provided rationales. Thus some but not all factual content is supported. No integer evidence IDs were supplied in the input to cite."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The child assessments establish only parts of the parent claim: a landmark Supreme Court ruling and unanimity/unconstitutionality, but the specific case name, 2018 year, exact consensual adult same-sex scope, and causal 'resulted in' relation are not established by the provided rationales. Thus some but not all factual content is supported. No integer evidence IDs were supplied in the input to cite.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 445,
+      "completion_tokens": 2397,
+      "total_tokens": 2842,
+      "cost": 0.001484035,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001484035,
+        "upstream_inference_prompt_cost": 4.5835e-05,
+        "upstream_inference_completions_cost": 0.0014382
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2288,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795707321-SQnbVyNtaDN2VbGqEEet",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.473,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The child assessments establish only parts of the parent claim: a landmark Supreme Court ruling and unanimity/unconstitutionality, but the specific case name, 2018 year, exact consensual adult same-sex scope, and causal 'resulted in' relation are not established by the provided rationales. Thus some but not all factual content is supported. No integer evidence IDs were supplied in the input to cite."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The child assessments establish only parts of the parent claim: a landmark Supreme Court ruling and unanimity/unconstitutionality, but the specific case name, 2018 year, exact consensual adult same-sex scope, and causal 'resulted in' relation are not established by the provided rationales. Thus some but not all factual content is supported. No integer evidence IDs were supplied in the input to cite.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 445,
+          "completion_tokens": 2397,
+          "total_tokens": 2842,
+          "cost": 0.001484035,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001484035,
+            "upstream_inference_prompt_cost": 4.5835e-05,
+            "upstream_inference_completions_cost": 0.0014382
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2288,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795707321-SQnbVyNtaDN2VbGqEEet",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 15.473,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

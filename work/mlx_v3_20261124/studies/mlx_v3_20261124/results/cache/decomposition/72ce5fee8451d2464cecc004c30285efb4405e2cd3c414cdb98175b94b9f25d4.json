@@ -1,0 +1,132 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02466"
+  },
+  "cache_key_hash": "72ce5fee8451d2464cecc004c30285efb4405e2cd3c414cdb98175b94b9f25d4",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Sarah Palin is a former governor.",
+        "source_span": "Former governor and vice presidential nominee Sarah Palin",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "2",
+        "text": "Sarah Palin is a vice presidential nominee.",
+        "source_span": "Former governor and vice presidential nominee Sarah Palin",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "3",
+        "text": "Laura Ingraham is a Fox News host.",
+        "source_span": "Fox News host Laura Ingraham",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "4",
+        "text": "Sarah Palin is considering primary challenges to Murkowski.",
+        "source_span": "Sarah Palin and Fox News host Laura Ingraham are considering primary challenges to Murkowski",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      },
+      {
+        "id": "5",
+        "text": "Laura Ingraham is considering primary challenges to Murkowski.",
+        "source_span": "Sarah Palin and Fox News host Laura Ingraham are considering primary challenges to Murkowski",
+        "entities_resolved": false,
+        "logical_relation": "SINGLE"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Sarah Palin is a former governor.",
+          "source_span": "Former governor and vice presidential nominee Sarah Palin",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "2",
+          "text": "Sarah Palin is a vice presidential nominee.",
+          "source_span": "Former governor and vice presidential nominee Sarah Palin",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "3",
+          "text": "Laura Ingraham is a Fox News host.",
+          "source_span": "Fox News host Laura Ingraham",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "4",
+          "text": "Sarah Palin is considering primary challenges to Murkowski.",
+          "source_span": "Sarah Palin and Fox News host Laura Ingraham are considering primary challenges to Murkowski",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        },
+        {
+          "id": "5",
+          "text": "Laura Ingraham is considering primary challenges to Murkowski.",
+          "source_span": "Sarah Palin and Fox News host Laura Ingraham are considering primary challenges to Murkowski",
+          "entities_resolved": false,
+          "logical_relation": "SINGLE"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"Sarah Palin is a former governor.\",\n      \"source_span\": \"Former governor and vice presidential nominee Sarah Palin\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"Sarah Palin is a vice presidential nominee.\",\n      \"source_span\": \"Former governor and vice presidential nominee Sarah Palin\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"Laura Ingraham is a Fox News host.\",\n      \"source_span\": \"Fox News host Laura Ingraham\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\":  \"4\",\n      \"text\": \"Sarah Palin is considering primary challenges to Murkowski.\",\n      \"source_span\": \"Sarah Palin and Fox News host Laura Ingraham are considering primary challenges to Murkowski\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"SINGLE\"\n    },\n    {\n      \"id\":  \"5\",\n      \"text\": \"Laura Ingraham is considering primary challenges to Murkowski.\",\n      \"source_span\": \"Sarah Palin and Fox News host Laura Ingraham are considering primary challenges to Murkowski\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"SINGLE\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 113,
+      "completion_tokens": 8020,
+      "total_tokens": 8133,
+      "cost": 0.0056366,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0056366,
+        "upstream_inference_prompt_cost": 2.26e-05,
+        "upstream_inference_completions_cost": 0.005614
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7646,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795676945-jmqda1bsxdcCLhNIzxG4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 36.453,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

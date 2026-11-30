@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J1_openrouter_dev349",
+    "condition": "J1",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01523"
+  },
+  "cache_key_hash": "ad42ef8d04ee9a59c751fe84062e02a1eb3945c77fbb944f7fba0f199f6116a2",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [],
+      "label": "partially_supported",
+      "rationale": "The decomposition covers the hire/replacement components and the Stewart sprint-car incident. The child assessment for the Stewart incident is supported, but the assessments for Smith being hired on August 10 to replace Tony Stewart and for the Cheez-It 355 at The Glen are not supported. Therefore, some but not all factual content in the parent claim is established. No integer evidence IDs were provided in the input."
+    },
+    "raw": "{\n  \"evidence_ids\": [],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The decomposition covers the hire/replacement components and the Stewart sprint-car incident. The child assessment for the Stewart incident is supported, but the assessments for Smith being hired on August 10 to replace Tony Stewart and for the Cheez-It 355 at The Glen are not supported. Therefore, some but not all factual content in the parent claim is established. No integer evidence IDs were provided in the input.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 380,
+      "completion_tokens": 2610,
+      "total_tokens": 2990,
+      "cost": 0.001495026,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001495026,
+        "upstream_inference_prompt_cost": 1.5156e-05,
+        "upstream_inference_completions_cost": 0.00147987
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2504,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795706843-OwZ8tQLQCOuAsmQEOSuy",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 12.318,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [],
+          "label": "partially_supported",
+          "rationale": "The decomposition covers the hire/replacement components and the Stewart sprint-car incident. The child assessment for the Stewart incident is supported, but the assessments for Smith being hired on August 10 to replace Tony Stewart and for the Cheez-It 355 at The Glen are not supported. Therefore, some but not all factual content in the parent claim is established. No integer evidence IDs were provided in the input."
+        },
+        "raw": "{\n  \"evidence_ids\": [],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"The decomposition covers the hire/replacement components and the Stewart sprint-car incident. The child assessment for the Stewart incident is supported, but the assessments for Smith being hired on August 10 to replace Tony Stewart and for the Cheez-It 355 at The Glen are not supported. Therefore, some but not all factual content in the parent claim is established. No integer evidence IDs were provided in the input.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 380,
+          "completion_tokens": 2610,
+          "total_tokens": 2990,
+          "cost": 0.001495026,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001495026,
+            "upstream_inference_prompt_cost": 1.5156e-05,
+            "upstream_inference_completions_cost": 0.00147987
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2504,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795706843-OwZ8tQLQCOuAsmQEOSuy",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 12.318,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

@@ -1,0 +1,137 @@
+{
+  "cache_key": {
+    "experiment_id": "J7_openrouter_dev349",
+    "condition": "J7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02208"
+  },
+  "cache_key_hash": "731a241a3aa1fbb7c708d3f46ee75e1d5fdff991e5c7089e0ba2be6e445787a1",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        41,
+        37,
+        31,
+        40,
+        35
+      ],
+      "label": "partially_supported",
+      "rationale": "The evidence supports that Donald Runnicles values new works ([41], [37]) and shows examples of premieres/commissions ([31], [40], [35]), but it does not establish an increase in premieres/commissions in recent years or that any such increase is due to Runnicles's emphasis. Thus some but not all factual components of the parent claim are supported."
+    },
+    "raw": "{\"evidence_ids\": [41, 37, 31, 40, 35], \"label\": \"partially_supported\", \"rationale\": \"The evidence supports that Donald Runnicles values new works ([41], [37]) and shows examples of premieres/commissions ([31], [40], [35]), but it does not establish an increase in premieres/commissions in recent years or that any such increase is due to Runnicles's emphasis. Thus some but not all factual components of the parent claim are supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 652,
+      "completion_tokens": 4676,
+      "total_tokens": 5328,
+      "cost": 0.00268032,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00268032,
+        "upstream_inference_prompt_cost": 2.9028e-05,
+        "upstream_inference_completions_cost": 0.002651292
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4562,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795732935-yIPFjuBLHYnlZDrU6FdN",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 17.243,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            41,
+            37,
+            31,
+            40,
+            35
+          ],
+          "label": "partially_supported",
+          "rationale": "The evidence supports that Donald Runnicles values new works ([41], [37]) and shows examples of premieres/commissions ([31], [40], [35]), but it does not establish an increase in premieres/commissions in recent years or that any such increase is due to Runnicles's emphasis. Thus some but not all factual components of the parent claim are supported."
+        },
+        "raw": "{\"evidence_ids\": [41, 37, 31, 40, 35], \"label\": \"partially_supported\", \"rationale\": \"The evidence supports that Donald Runnicles values new works ([41], [37]) and shows examples of premieres/commissions ([31], [40], [35]), but it does not establish an increase in premieres/commissions in recent years or that any such increase is due to Runnicles's emphasis. Thus some but not all factual components of the parent claim are supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 652,
+          "completion_tokens": 4676,
+          "total_tokens": 5328,
+          "cost": 0.00268032,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00268032,
+            "upstream_inference_prompt_cost": 2.9028e-05,
+            "upstream_inference_completions_cost": 0.002651292
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 4562,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795732935-yIPFjuBLHYnlZDrU6FdN",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 17.243,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    31,
+    35,
+    37,
+    40,
+    41
+  ]
+}

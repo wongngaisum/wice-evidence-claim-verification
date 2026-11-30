@@ -1,0 +1,75 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04516"
+  },
+  "cache_key_hash": "42b71c59c14d8d3a94837ee06a65b9066e9da0e0b6327603aaf3f5bc9f846719",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        10,
+        11,
+        42
+      ],
+      "rationale": "Evidence supports a 50/50 joint venture between Ericsson and STMicroelectronics and the merger involving ST-NXP Wireless in February 2009, but does not establish that the company existed for eight years or the exact 12 February 2009 announcement date."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [10, 11, 42] , \"rationale\": \"Evidence supports a 50/50 joint venture between Ericsson and STMicroelectronics and the merger involving ST-NXP Wireless in February 2009, but does not establish that the company existed for eight years or the exact 12 February 2009 announcement date.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 405,
+      "completion_tokens": 1407,
+      "total_tokens": 1812,
+      "cost": 0.000885915,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000885915,
+        "upstream_inference_prompt_cost": 4.1715e-05,
+        "upstream_inference_completions_cost": 0.0008442
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1322,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795540286-Its1aWT280gyqkUXsUWY",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 13.551,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    10,
+    11,
+    42,
+    9,
+    39
+  ]
+}

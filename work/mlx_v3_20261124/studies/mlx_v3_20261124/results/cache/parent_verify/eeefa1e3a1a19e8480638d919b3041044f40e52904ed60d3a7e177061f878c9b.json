@@ -1,0 +1,107 @@
+{
+  "cache_key": {
+    "experiment_id": "L5_openrouter_dev349",
+    "condition": "L5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04326"
+  },
+  "cache_key_hash": "eeefa1e3a1a19e8480638d919b3041044f40e52904ed60d3a7e177061f878c9b",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        0,
+        4,
+        35,
+        52,
+        44
+      ],
+      "rationale": "The evidence supports that Jordan moved to restore ties with Iraq around January 2019: the titles state Jordan moves to restore strategic ties with Iraq, and the date range begins 24 Jan 2019. However, the evidence does not establish that the relations were damaged under Saddam's government or that they lacked interests; instead, it notes Jordan's historic ties with Saddam and that Iraq was Jordan's main regional trading partner until the 2003 US invasion.",
+      "audit": [
+        {
+          "component": "Jordan moved to restore relations/ties with Iraq",
+          "status": "supported",
+          "evidence_ids": [
+            0,
+            35
+          ]
+        },
+        {
+          "component": "The move occurred in January 2019",
+          "status": "supported",
+          "evidence_ids": [
+            4
+          ]
+        },
+        {
+          "component": "Relations were damaged under Saddam's government",
+          "status": "not_supported",
+          "evidence_ids": [
+            52,
+            44
+          ]
+        },
+        {
+          "component": "Relations lacked interests",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[0,4,35,52,44],\"rationale\":\"The evidence supports that Jordan moved to restore ties with Iraq around January 2019: the titles state Jordan moves to restore strategic ties with Iraq, and the date range begins 24 Jan 2019. However, the evidence does not establish that the relations were damaged under Saddam's government or that they lacked interests; instead, it notes Jordan's historic ties with Saddam and that Iraq was Jordan's main regional trading partner until the 2003 US invasion.\",\"audit\":[{\"component\":\"Jordan moved to restore relations/ties with Iraq\",\"status\":\"supported\",\"evidence_ids\":[0,35]},{\"component\":\"The move occurred in January 2019\",\"status\":\"supported\",\"evidence_ids\":[4]},{\"component\":\"Relations were damaged under Saddam's government\",\"status\":\"not_supported\",\"evidence_ids\":[52,44]},{\"component\":\"Relations lacked interests\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 515,
+      "completion_tokens": 871,
+      "total_tokens": 1386,
+      "cost": 0.00112482,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00112482,
+        "upstream_inference_prompt_cost": 7.962e-05,
+        "upstream_inference_completions_cost": 0.0010452
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 662,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Venice",
+    "endpoint_id": "gen-1795540168-ZfLalAg6FCYQMvdR6g2h",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.433,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    0,
+    4,
+    52,
+    35,
+    44
+  ]
+}

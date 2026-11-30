@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01220"
+  },
+  "cache_key_hash": "cb3041420242f721cfe5d16d4312c11e2d860e3718262e7cd84943a36804955b",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Alice in Chains toured in 2006.",
+        "source_span": "They toured in 2006",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "William DuVall took over as full-time lead vocalist of Alice in Chains.",
+        "source_span": "with William DuVall taking over as lead vocalist full-time",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Alice in Chains toured in 2006.",
+          "source_span": "They toured in 2006",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "William DuVall took over as full-time lead vocalist of Alice in Chains.",
+          "source_span": "with William DuVall taking over as lead vocalist full-time",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"Alice in Chains toured in 2006.\",\n      \"source_span\": \"They toured in 2006\",\n      \"entities_resolved\":  true,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"William DuVall took over as full-time lead vocalist of Alice in Chains.\",\n      \"source_span\": \"with William DuVall taking over as lead vocalist full-time\",\n      \"entities_resolved\":  true,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 496,
+      "completion_tokens": 4235,
+      "total_tokens": 4731,
+      "cost": 0.002592088,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002592088,
+        "upstream_inference_prompt_cost": 5.1088e-05,
+        "upstream_inference_completions_cost": 0.002541
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4085,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795617221-EFPx41HhMyesTexyMpP7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 21.365,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

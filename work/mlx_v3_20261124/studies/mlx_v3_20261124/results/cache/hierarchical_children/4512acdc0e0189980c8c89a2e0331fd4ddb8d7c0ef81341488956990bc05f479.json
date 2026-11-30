@@ -1,0 +1,155 @@
+{
+  "cache_key": {
+    "experiment_id": "J_ungated_h4_confirmation200",
+    "condition": "J_ungated_h4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train45903",
+    "child_id": "train45903-gen-0"
+  },
+  "cache_key_hash": "4512acdc0e0189980c8c89a2e0331fd4ddb8d7c0ef81341488956990bc05f479",
+  "prediction": "partially_supported",
+  "success": true,
+  "attempts": [
+    {
+      "phase": "initial",
+      "request_max_tokens": 16384,
+      "reasoning_effort": null,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 246,
+        "completion_tokens": 1203,
+        "total_tokens": 1449,
+        "cost": 0.000747138,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000747138,
+          "upstream_inference_prompt_cost": 2.5338e-05,
+          "upstream_inference_completions_cost": 0.0007218
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1103,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "InferenceNet",
+      "validation_error": null,
+      "raw_response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            9,
+            76,
+            87
+          ],
+          "rationale": "Evidence [9] establishes that Santa Cruz County has 29 miles of beaches, which supports that the county is situated on a coastline. However, the claim also says the coastline is 'wide'; [76] and [87] mention wide beaches/sand, but they do not establish that the county's coastline itself is wide."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [9, 76, 87],\n  \"rationale\": \"Evidence [9] establishes that Santa Cruz County has 29 miles of beaches, which supports that the county is situated on a coastline. However, the claim also says the coastline is 'wide'; [76] and [87] mention wide beaches/sand, but they do not establish that the county's coastline itself is wide.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 246,
+          "completion_tokens": 1203,
+          "total_tokens": 1449,
+          "cost": 0.000747138,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000747138,
+            "upstream_inference_prompt_cost": 2.5338e-05,
+            "upstream_inference_completions_cost": 0.0007218
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1103,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795859721-eiqMiDD4NVSrZPws1lTX",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.421,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "failure_reasons": [],
+  "attempt_count": 1,
+  "final_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        9,
+        76,
+        87
+      ],
+      "rationale": "Evidence [9] establishes that Santa Cruz County has 29 miles of beaches, which supports that the county is situated on a coastline. However, the claim also says the coastline is 'wide'; [76] and [87] mention wide beaches/sand, but they do not establish that the county's coastline itself is wide."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [9, 76, 87],\n  \"rationale\": \"Evidence [9] establishes that Santa Cruz County has 29 miles of beaches, which supports that the county is situated on a coastline. However, the claim also says the coastline is 'wide'; [76] and [87] mention wide beaches/sand, but they do not establish that the county's coastline itself is wide.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 246,
+      "completion_tokens": 1203,
+      "total_tokens": 1449,
+      "cost": 0.000747138,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000747138,
+        "upstream_inference_prompt_cost": 2.5338e-05,
+        "upstream_inference_completions_cost": 0.0007218
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1103,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795859721-eiqMiDD4NVSrZPws1lTX",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.421,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "validation_status": {
+      "json_ok": true,
+      "schema_ok": true,
+      "semantic_ok": true,
+      "errors": []
+    }
+  }
+}

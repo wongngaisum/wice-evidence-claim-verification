@@ -1,0 +1,94 @@
+{
+  "cache_key": {
+    "experiment_id": "D2H_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04052"
+  },
+  "cache_key_hash": "02d89ccac387a065d257c254cbba28afd771990cce686c211cb17f560f46bb05",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "Collingwood retired from first-class cricket in September 2018.",
+        "entities_resolved": false,
+        "id": "sc1",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Collingwood retired from first-class and List A cricket in September 2018.",
+        "text": "Collingwood retired from first-class cricket in September 2018."
+      },
+      {
+        "context_anchor": "Collingwood retired from List A cricket in September 2018.",
+        "entities_resolved": false,
+        "id": "sc2",
+        "logical_relation": "CONJUNCTION",
+        "source_span": "Collingwood retired from first-class and List A cricket in September 2018.",
+        "text": "Collingwood retired from List A cricket in September 2018."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "Collingwood retired from first-class cricket in September 2018.",
+          "entities_resolved": false,
+          "id": "sc1",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Collingwood retired from first-class and List A cricket in September 2018.",
+          "text": "Collingwood retired from first-class cricket in September 2018."
+        },
+        {
+          "context_anchor": "Collingwood retired from List A cricket in September 2018.",
+          "entities_resolved": false,
+          "id": "sc2",
+          "logical_relation": "CONJUNCTION",
+          "source_span": "Collingwood retired from first-class and List A cricket in September 2018.",
+          "text": "Collingwood retired from List A cricket in September 2018."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"context_anchor\": \"Collingwood retired from first-class cricket in September 2018.\",\n      \"entities_resolved\": false,\n      \"id\": \"sc1\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"Collingwood retired from first-class and List A cricket in September 2018.\",\n      \"text\": \"Collingwood retired from first-class cricket in September 2018.\"\n    },\n    {\n      \"context_anchor\": \"Collingwood retired from List A cricket in September 2018.\",\n      \"entities_resolved\": false,\n      \"id\": \"sc2\",\n      \"logical_relation\": \"CONJUNCTION\",\n      \"source_span\": \"Collingwood retired from first-class and List A cricket in September 2018.\",\n      \"text\": \"Collingwood retired from List A cricket in September 2018.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 105,
+      "completion_tokens": 2597,
+      "total_tokens": 2702,
+      "cost": 0.001477854,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001477854,
+        "upstream_inference_prompt_cost": 5.355e-06,
+        "upstream_inference_completions_cost": 0.001472499
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2383,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795685698-IGdOgJrEDw1IIuJ2tfal",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 9.506,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

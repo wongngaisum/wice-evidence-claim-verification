@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02950"
+  },
+  "cache_key_hash": "5e94e1797c3d6f9ea2ca898db1244defcac4656a7974d1e8368f03e67bc0d519",
+  "parsed": {
+    "subclaims": [
+      {
+        "context_anchor": "WarnerMedia / Acquisition by AT&T (2016–2018)",
+        "entities_resolved": true,
+        "id": "sc1",
+        "logical_relation": "TEMPORAL",
+        "source_span": "On December 22, 2017, the merger agreement deadline was extended",
+        "text": "On December 22, 2017, the deadline in the AT&T–Time Warner/WarnerMedia merger agreement was extended."
+      },
+      {
+        "context_anchor": "WarnerMedia / Acquisition by AT&T (2016–2018)",
+        "entities_resolved": true,
+        "id": "sc2",
+        "logical_relation": "TEMPORAL",
+        "source_span": "extended to June 21, 2018",
+        "text": "The deadline in the AT&T–Time Warner/WarnerMedia merger agreement was extended to June 21, 2018."
+      },
+      {
+        "context_anchor": "WarnerMedia / Acquisition by AT&T (2016–2018)",
+        "entities_resolved": false,
+        "id": "sc3",
+        "logical_relation": "CONDITIONAL",
+        "source_span": "under a big vote of confidence",
+        "text": "The extension of the AT&T–Time Warner/WarnerMedia merger agreement deadline occurred under a \"big vote of confidence.\""
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "context_anchor": "WarnerMedia / Acquisition by AT&T (2016–2018)",
+          "entities_resolved": true,
+          "id": "sc1",
+          "logical_relation": "TEMPORAL",
+          "source_span": "On December 22, 2017, the merger agreement deadline was extended",
+          "text": "On December 22, 2017, the deadline in the AT&T–Time Warner/WarnerMedia merger agreement was extended."
+        },
+        {
+          "context_anchor": "WarnerMedia / Acquisition by AT&T (2016–2018)",
+          "entities_resolved": true,
+          "id": "sc2",
+          "logical_relation": "TEMPORAL",
+          "source_span": "extended to June 21, 2018",
+          "text": "The deadline in the AT&T–Time Warner/WarnerMedia merger agreement was extended to June 21, 2018."
+        },
+        {
+          "context_anchor": "WarnerMedia / Acquisition by AT&T (2016–2018)",
+          "entities_resolved": false,
+          "id": "sc3",
+          "logical_relation": "CONDITIONAL",
+          "source_span": "under a big vote of confidence",
+          "text": "The extension of the AT&T–Time Warner/WarnerMedia merger agreement deadline occurred under a \"big vote of confidence.\""
+        }
+      ]
+    },
+    "raw": "{\t\"subclaims\":\t[\t{\t\"context_anchor\":\t\"WarnerMedia / Acquisition by AT&T (2016–2018)\",\t\"entities_resolved\":\ttrue,\t\"id\":\t\"sc1\",\t\"logical_relation\":\t\"TEMPORAL\",\t\"source_span\":\t\"On December 22, 2017, the merger agreement deadline was extended\",\t\"text\":\t\"On December 22, 2017, the deadline in the AT&T–Time Warner/WarnerMedia merger agreement was extended.\"\t},\t{\t\"context_anchor\":\t\"WarnerMedia / Acquisition by AT&T (2016–2018)\",\t\"entities_resolved\":\ttrue,\t\"id\":\t\"sc2\",\t\"logical_relation\":\t\"TEMPORAL\",\t\"source_span\":\t\"extended to June 21, 2018\",\t\"text\":\t\"The deadline in the AT&T–Time Warner/WarnerMedia merger agreement was extended to June 21, 2018.\"\t},\t{\t\"context_anchor\":\t\"WarnerMedia / Acquisition by AT&T (2016–2018)\",\t\"entities_resolved\":\tfalse,\t\"id\":\t\"sc3\",\t\"logical_relation\":\t\"CONDITIONAL\",\t\"source_span\":\t\"under a big vote of confidence\",\t\"text\":\t\"The extension of the AT&T–Time Warner/WarnerMedia merger agreement deadline occurred under a \\\"big vote of confidence.\\\"\"\t}\t]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 462,
+      "completion_tokens": 5424,
+      "total_tokens": 5886,
+      "cost": 0.00361338,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00361338,
+        "upstream_inference_prompt_cost": 8.778e-05,
+        "upstream_inference_completions_cost": 0.0035256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5073,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795623022-yY2a5Kd7OveDiHEiQBe2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 19.304,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

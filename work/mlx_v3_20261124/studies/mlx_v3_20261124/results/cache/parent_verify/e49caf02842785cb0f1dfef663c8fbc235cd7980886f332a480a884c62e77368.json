@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_scope_openrouter_dev349",
+    "condition": "J5_prompt_scope",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03225"
+  },
+  "cache_key_hash": "e49caf02842785cb0f1dfef663c8fbc235cd7980886f332a480a884c62e77368",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The parent claim is a conjunction of two casting-announcement components. Child 0 is partially supported: evidence confirms Arturo Castro joined the live-action Lady and the Tramp, but not the October 2018 date or the role Marco. Child 1 is not supported: no shown evidence mentions Janelle Monáe, Peg, or an October 2018 casting announcement. Child 1 most affects the verdict because it leaves one entire component unsupported, preventing a supported label; Child 0's partial support prevents a fully not_supported label. Overall, some but not all factual content is established."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The parent claim is a conjunction of two casting-announcement components. Child 0 is partially supported: evidence confirms Arturo Castro joined the live-action Lady and the Tramp, but not the October 2018 date or the role Marco. Child 1 is not supported: no shown evidence mentions Janelle Monáe, Peg, or an October 2018 casting announcement. Child 1 most affects the verdict because it leaves one entire component unsupported, preventing a supported label; Child 0's partial support prevents a fully not_supported label. Overall, some but not all factual content is established.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 442,
+      "completion_tokens": 1723,
+      "total_tokens": 2165,
+      "cost": 0.00122337,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00122337,
+        "upstream_inference_prompt_cost": 8.619e-05,
+        "upstream_inference_completions_cost": 0.00113718
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1573,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795738626-GmXuPoCWJexn6Xqk2iN5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.498,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The parent claim is a conjunction of two casting-announcement components. Child 0 is partially supported: evidence confirms Arturo Castro joined the live-action Lady and the Tramp, but not the October 2018 date or the role Marco. Child 1 is not supported: no shown evidence mentions Janelle Monáe, Peg, or an October 2018 casting announcement. Child 1 most affects the verdict because it leaves one entire component unsupported, preventing a supported label; Child 0's partial support prevents a fully not_supported label. Overall, some but not all factual content is established."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [],\n  \"rationale\": \"The parent claim is a conjunction of two casting-announcement components. Child 0 is partially supported: evidence confirms Arturo Castro joined the live-action Lady and the Tramp, but not the October 2018 date or the role Marco. Child 1 is not supported: no shown evidence mentions Janelle Monáe, Peg, or an October 2018 casting announcement. Child 1 most affects the verdict because it leaves one entire component unsupported, preventing a supported label; Child 0's partial support prevents a fully not_supported label. Overall, some but not all factual content is established.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 442,
+          "completion_tokens": 1723,
+          "total_tokens": 2165,
+          "cost": 0.00122337,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00122337,
+            "upstream_inference_prompt_cost": 8.619e-05,
+            "upstream_inference_completions_cost": 0.00113718
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1573,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795738626-GmXuPoCWJexn6Xqk2iN5",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 8.498,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

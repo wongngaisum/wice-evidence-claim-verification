@@ -1,0 +1,142 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J6_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00732"
+  },
+  "cache_key_hash": "f3db03307aa5e51ec0172f0f1eb90032e8fa7e90b3cd8888795568568cf010d6",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        0,
+        1,
+        29
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [0] and [1] identify Henrietta Norton as the author, and [29] states that Mo Mowlam was the speaker's stepmum, so the claim that Henrietta was Mowlam's stepchild is supported. However, the supplied evidence does not establish that Mowlam had two stepchildren, that Freddie was a stepchild, or that Henrietta/Freddie came from Norton's first marriage to Geraldine Bedell. Thus only part of the parent claim is supported."
+    },
+    "raw": "{\"evidence_ids\":[0,1,29],\"label\":\"partially_supported\",\"rationale\":\"Evidence [0] and [1] identify Henrietta Norton as the author, and [29] states that Mo Mowlam was the speaker's stepmum, so the claim that Henrietta was Mowlam's stepchild is supported. However, the supplied evidence does not establish that Mowlam had two stepchildren, that Freddie was a stepchild, or that Henrietta/Freddie came from Norton's first marriage to Geraldine Bedell. Thus only part of the parent claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 957,
+      "completion_tokens": 2216,
+      "total_tokens": 3173,
+      "cost": 0.002209725,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002209725,
+        "upstream_inference_prompt_cost": 0.000215325,
+        "upstream_inference_completions_cost": 0.0019944
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2090,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "DigitalOcean",
+    "endpoint_id": "gen-1795740921-BI02cBUhSZOhOWPY7dj0",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.599,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            0,
+            1,
+            29
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [0] and [1] identify Henrietta Norton as the author, and [29] states that Mo Mowlam was the speaker's stepmum, so the claim that Henrietta was Mowlam's stepchild is supported. However, the supplied evidence does not establish that Mowlam had two stepchildren, that Freddie was a stepchild, or that Henrietta/Freddie came from Norton's first marriage to Geraldine Bedell. Thus only part of the parent claim is supported."
+        },
+        "raw": "{\"evidence_ids\":[0,1,29],\"label\":\"partially_supported\",\"rationale\":\"Evidence [0] and [1] identify Henrietta Norton as the author, and [29] states that Mo Mowlam was the speaker's stepmum, so the claim that Henrietta was Mowlam's stepchild is supported. However, the supplied evidence does not establish that Mowlam had two stepchildren, that Freddie was a stepchild, or that Henrietta/Freddie came from Norton's first marriage to Geraldine Bedell. Thus only part of the parent claim is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 957,
+          "completion_tokens": 2216,
+          "total_tokens": 3173,
+          "cost": 0.002209725,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002209725,
+            "upstream_inference_prompt_cost": 0.000215325,
+            "upstream_inference_completions_cost": 0.0019944
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2090,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "DigitalOcean",
+        "endpoint_id": "gen-1795740921-BI02cBUhSZOhOWPY7dj0",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 7.599,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    14,
+    85,
+    69,
+    15,
+    29,
+    16,
+    83,
+    0,
+    48,
+    1,
+    50,
+    57,
+    61,
+    32
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01435"
+  },
+  "cache_key_hash": "ba4310374e412ed8a1364437ed8190f1b20f207396e138082c14072c97828b6c",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "\"Baldacci\" refers to David Baldacci via CLAIM_TITLE.",
+        "text": "David Baldacci's novels have been published in over 45 languages.",
+        "source_span": "Baldacci's novels have been published in over 45 languages",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "\"Baldacci\" refers to David Baldacci via CLAIM_TITLE.",
+        "text": "David Baldacci's novels have been published in more than 80 countries.",
+        "source_span": "Baldacci's novels have been published ... in more than 80 countries",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "\"Baldacci\" refers to David Baldacci via CLAIM_TITLE.",
+        "text": "As of 2018, David Baldacci's novels had over 130 million worldwide sales.",
+        "source_span": "with over 130 million worldwide sales as of 2018",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "\"Baldacci\" refers to David Baldacci via CLAIM_TITLE.",
+          "text": "David Baldacci's novels have been published in over 45 languages.",
+          "source_span": "Baldacci's novels have been published in over 45 languages",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "\"Baldacci\" refers to David Baldacci via CLAIM_TITLE.",
+          "text": "David Baldacci's novels have been published in more than 80 countries.",
+          "source_span": "Baldacci's novels have been published ... in more than 80 countries",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "\"Baldacci\" refers to David Baldacci via CLAIM_TITLE.",
+          "text": "As of 2018, David Baldacci's novels had over 130 million worldwide sales.",
+          "source_span": "with over 130 million worldwide sales as of 2018",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n\"subclaims\": [\n    {\n      \"id\":  \"\\\"Baldacci\\\" refers to David Baldacci via CLAIM_TITLE.\",\n      \"text\":  \"David Baldacci's novels have been published in over 45 languages.\"\n    ,\n      \"source_span\":  \"Baldacci's novels have been published in over 45 languages\"\n    ,\n      \"entities_resolved\":  false\n    ,\n      \"logical_relation\":  \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"\\\"Baldacci\\\" refers to David Baldacci via CLAIM_TITLE.\",\n      \"text\":  \"David Baldacci's novels have been published in more than 80 countries.\"\n    ,\n      \"source_span\":  \"Baldacci's novels have been published ... in more than 80 countries\"\n    ,\n      \"entities_resolved\":  false\n    ,\n      \"logical_relation\":  \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"\\\"Baldacci\\\" refers to David Baldacci via CLAIM_TITLE.\",\n      \"text\":  \"As of 2018, David Baldacci's novels had over 130 million worldwide sales.\"\n    ,\n      \"source_span\":  \"with over 130 million worldwide sales as of 2018\"\n    ,\n      \"entities_resolved\":  false\n    ,\n      \"logical_relation\":  \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 328,
+      "completion_tokens": 3236,
+      "total_tokens": 3564,
+      "cost": 0.001975384,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001975384,
+        "upstream_inference_prompt_cost": 3.3784e-05,
+        "upstream_inference_completions_cost": 0.0019416
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2929,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795533892-uAtgiuSsXnCZ5cdvapsl",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 20.146,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

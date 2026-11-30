@@ -1,0 +1,209 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_openrouter_dev349",
+    "condition": "J6",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01904"
+  },
+  "cache_key_hash": "fd9f0169cc2134cffb405d2046b3599f2eaa9d2e26cefe04318685a3474e7367",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        76,
+        66
+      ],
+      "rationale": "The shown evidence supports only part of the parent claim: [76] explicitly links the film's quest/search to Alice's Adventures in Wonderland, and [66] mentions Lewis Carroll among the film's references. However, no shown evidence mentions the White Rabbit, the Rabbit Hole, mirrors, or Through the Looking-Glass, and it does not establish that there are 'numerous' such references. Thus some but not all factual content is supported.",
+      "audit": [
+        {
+          "component": "White Rabbit references",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Rabbit Hole references",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "mirrors references",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Alice's Adventures in Wonderland reference",
+          "status": "partially_supported",
+          "evidence_ids": [
+            76,
+            66
+          ]
+        },
+        {
+          "component": "Through the Looking-Glass reference",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "numerous references",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [76, 66], \"rationale\": \"The shown evidence supports only part of the parent claim: [76] explicitly links the film's quest/search to Alice's Adventures in Wonderland, and [66] mentions Lewis Carroll among the film's references. However, no shown evidence mentions the White Rabbit, the Rabbit Hole, mirrors, or Through the Looking-Glass, and it does not establish that there are 'numerous' such references. Thus some but not all factual content is supported.\", \"audit\": [{\"component\": \"White Rabbit references\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Rabbit Hole references\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"mirrors references\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Alice's Adventures in Wonderland reference\", \"status\": \"partially_supported\", \"evidence_ids\": [76, 66]}, {\"component\": \"Through the Looking-Glass reference\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"numerous references\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1290,
+      "completion_tokens": 2762,
+      "total_tokens": 4052,
+      "cost": 0.0037014,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0037014,
+        "upstream_inference_prompt_cost": 0.000387,
+        "upstream_inference_completions_cost": 0.0033144
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2494,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795732282-ryAKx7KxdoxMVpyvWQ6D",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 13.925,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            76,
+            66
+          ],
+          "rationale": "The shown evidence supports only part of the parent claim: [76] explicitly links the film's quest/search to Alice's Adventures in Wonderland, and [66] mentions Lewis Carroll among the film's references. However, no shown evidence mentions the White Rabbit, the Rabbit Hole, mirrors, or Through the Looking-Glass, and it does not establish that there are 'numerous' such references. Thus some but not all factual content is supported.",
+          "audit": [
+            {
+              "component": "White Rabbit references",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "Rabbit Hole references",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "mirrors references",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "Alice's Adventures in Wonderland reference",
+              "status": "partially_supported",
+              "evidence_ids": [
+                76,
+                66
+              ]
+            },
+            {
+              "component": "Through the Looking-Glass reference",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "numerous references",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [76, 66], \"rationale\": \"The shown evidence supports only part of the parent claim: [76] explicitly links the film's quest/search to Alice's Adventures in Wonderland, and [66] mentions Lewis Carroll among the film's references. However, no shown evidence mentions the White Rabbit, the Rabbit Hole, mirrors, or Through the Looking-Glass, and it does not establish that there are 'numerous' such references. Thus some but not all factual content is supported.\", \"audit\": [{\"component\": \"White Rabbit references\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Rabbit Hole references\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"mirrors references\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Alice's Adventures in Wonderland reference\", \"status\": \"partially_supported\", \"evidence_ids\": [76, 66]}, {\"component\": \"Through the Looking-Glass reference\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"numerous references\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 1290,
+          "completion_tokens": 2762,
+          "total_tokens": 4052,
+          "cost": 0.0037014,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0037014,
+            "upstream_inference_prompt_cost": 0.000387,
+            "upstream_inference_completions_cost": 0.0033144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2494,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795732282-ryAKx7KxdoxMVpyvWQ6D",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 13.925,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    64,
+    66,
+    76,
+    239,
+    250,
+    448,
+    581,
+    600,
+    608,
+    636,
+    641,
+    852,
+    854
+  ]
+}

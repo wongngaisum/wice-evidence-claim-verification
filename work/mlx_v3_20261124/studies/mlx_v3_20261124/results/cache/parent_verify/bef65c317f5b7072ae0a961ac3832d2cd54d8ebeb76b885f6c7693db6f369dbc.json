@@ -1,0 +1,169 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev04211"
+  },
+  "cache_key_hash": "bef65c317f5b7072ae0a961ac3832d2cd54d8ebeb76b885f6c7693db6f369dbc",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        133
+      ],
+      "rationale": "The child assessments confirm that the claim is supported for Iraq and Libya (via evidence [133]), but not for Nepal (no supporting evidence provided). Thus, only part of the factual content in the parent claim is established by the cited evidence.",
+      "audit": [
+        {
+          "component": "It is also popular in Iraq.",
+          "status": "supported",
+          "evidence_ids": [
+            133
+          ]
+        },
+        {
+          "component": "It is also popular in Libya.",
+          "status": "supported",
+          "evidence_ids": [
+            133
+          ]
+        },
+        {
+          "component": "It is also popular in Nepal.",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [133], \"rationale\": \"The child assessments confirm that the claim is supported for Iraq and Libya (via evidence [133]), but not for Nepal (no supporting evidence provided). Thus, only part of the factual content in the parent claim is established by the cited evidence.\", \"audit\": [{\"component\": \"It is also popular in Iraq.\", \"status\": \"supported\", \"evidence_ids\": [133]}, {\"component\": \"It is also popular in Libya.\", \"status\": \"supported\", \"evidence_ids\": [133]}, {\"component\": \"It is also popular in Nepal.\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 396,
+      "completion_tokens": 161,
+      "total_tokens": 557,
+      "cost": 0.000147246,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000147246,
+        "upstream_inference_prompt_cost": 4.0986e-05,
+        "upstream_inference_completions_cost": 0.00010626
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738137-Ncpt0q0eVBRRwlBF61He",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 1.496,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            133
+          ],
+          "rationale": "The child assessments confirm that the claim is supported for Iraq and Libya (via evidence [133]), but not for Nepal (no supporting evidence provided). Thus, only part of the factual content in the parent claim is established by the cited evidence.",
+          "audit": [
+            {
+              "component": "It is also popular in Iraq.",
+              "status": "supported",
+              "evidence_ids": [
+                133
+              ]
+            },
+            {
+              "component": "It is also popular in Libya.",
+              "status": "supported",
+              "evidence_ids": [
+                133
+              ]
+            },
+            {
+              "component": "It is also popular in Nepal.",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [133], \"rationale\": \"The child assessments confirm that the claim is supported for Iraq and Libya (via evidence [133]), but not for Nepal (no supporting evidence provided). Thus, only part of the factual content in the parent claim is established by the cited evidence.\", \"audit\": [{\"component\": \"It is also popular in Iraq.\", \"status\": \"supported\", \"evidence_ids\": [133]}, {\"component\": \"It is also popular in Libya.\", \"status\": \"supported\", \"evidence_ids\": [133]}, {\"component\": \"It is also popular in Nepal.\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 396,
+          "completion_tokens": 161,
+          "total_tokens": 557,
+          "cost": 0.000147246,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000147246,
+            "upstream_inference_prompt_cost": 4.0986e-05,
+            "upstream_inference_completions_cost": 0.00010626
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738137-Ncpt0q0eVBRRwlBF61He",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 1.496,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    130,
+    132,
+    133
+  ]
+}

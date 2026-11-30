@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03583"
+  },
+  "cache_key_hash": "497718c5c1626f4acce1f2154a03927e596b80bd739a714095d7a776fc330732",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "sc1",
+        "text": "Peter Kay is British.",
+        "source_span": "British comedian Peter Kay",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "sc2",
+        "text": "Peter Kay is a comedian.",
+        "source_span": "British comedian Peter Kay",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "sc3",
+        "text": "During the Hyde Park concert, Peter Kay was introducing The Who.",
+        "source_span": "During the Hyde Park concert, British comedian Peter Kay ... while he was introducing The Who.",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "sc4",
+        "text": "During the Hyde Park concert, Peter Kay jokingly introduced the Spice Girls.",
+        "source_span": "During the Hyde Park concert, British comedian Peter Kay jokingly introduced the Spice Girls",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "sc5",
+        "text": "During the Hyde Park concert, Peter Kay's jokey introduction of the Spice Girls occurred while Peter Kay was introducing The Who.",
+        "source_span": "jokingly introduced the Spice Girls while he was introducing The Who",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "sc1",
+          "text": "Peter Kay is British.",
+          "source_span": "British comedian Peter Kay",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "sc2",
+          "text": "Peter Kay is a comedian.",
+          "source_span": "British comedian Peter Kay",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "sc3",
+          "text": "During the Hyde Park concert, Peter Kay was introducing The Who.",
+          "source_span": "During the Hyde Park concert, British comedian Peter Kay ... while he was introducing The Who.",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "sc4",
+          "text": "During the Hyde Park concert, Peter Kay jokingly introduced the Spice Girls.",
+          "source_span": "During the Hyde Park concert, British comedian Peter Kay jokingly introduced the Spice Girls",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "sc5",
+          "text": "During the Hyde Park concert, Peter Kay's jokey introduction of the Spice Girls occurred while Peter Kay was introducing The Who.",
+          "source_span": "jokingly introduced the Spice Girls while he was introducing The Who",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"sc1\",\n      \"text\": \"Peter Kay is British.\",\n      \"source_span\": \"British comedian Peter Kay\"\n    ,\n      \"entities_resolved\":  true,\n      \"logical_relation\":  \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"sc2\",\n      \"text\": \"Peter Kay is a comedian.\",\n      \"source_span\": \"British comedian Peter Kay\",\n      \"entities_resolved\":  true,\n      \"logical_relation\":  \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"sc3\",\n      \"text\": \"During the Hyde Park concert, Peter Kay was introducing The Who.\",\n      \"source_span\": \"During the Hyde Park concert, British comedian Peter Kay ... while he was introducing The Who.\",\n      \"entities_resolved\":  false,\n      \"logical_relation\":  \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"sc4\",\n      \"text\": \"During the Hyde Park concert, Peter Kay jokingly introduced the Spice Girls.\",\n      \"source_span\": \"During the Hyde Park concert, British comedian Peter Kay jokingly introduced the Spice Girls\",\n      \"entities_resolved\":  false,\n      \"logical_relation\":  \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"sc5\",\n      \"text\": \"During the Hyde Park concert, Peter Kay's jokey introduction of the Spice Girls occurred while Peter Kay was introducing The Who.\",\n      \"source_span\": \"jokingly introduced the Spice Girls while he was introducing The Who\",\n      \"entities_resolved\":  false,\n      \"logical_relation\":  \"TEMPORAL\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 315,
+      "completion_tokens": 8767,
+      "total_tokens": 9082,
+      "cost": 0.00564868,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00564868,
+        "upstream_inference_prompt_cost": 3.78e-05,
+        "upstream_inference_completions_cost": 0.00561088
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8387,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795540215-vxYd71akPjpSWm0JDWb9",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 65.462,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

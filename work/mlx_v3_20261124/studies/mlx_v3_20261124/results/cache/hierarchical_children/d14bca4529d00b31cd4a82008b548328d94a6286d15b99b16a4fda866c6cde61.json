@@ -1,0 +1,155 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "condition": "H5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03250",
+    "child_id": "dev03250-gen-0"
+  },
+  "cache_key_hash": "d14bca4529d00b31cd4a82008b548328d94a6286d15b99b16a4fda866c6cde61",
+  "prediction": "partially_supported",
+  "success": true,
+  "attempts": [
+    {
+      "phase": "initial",
+      "request_max_tokens": 16384,
+      "reasoning_effort": null,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 276,
+        "completion_tokens": 4829,
+        "total_tokens": 5105,
+        "cost": 0.002747895,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 128,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.002747895,
+          "upstream_inference_prompt_cost": 9.852e-06,
+          "upstream_inference_completions_cost": 0.002738043
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4771,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Wafer",
+      "validation_error": null,
+      "raw_response": {
+        "parsed": {
+          "evidence_ids": [
+            0,
+            4,
+            6
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence shows MTV article on Taylor Swift's 'Style' video and Emilee Lindner, but not that she called it 'mature'."
+        },
+        "raw": "{\"evidence_ids\": [0, 4, 6], \"label\": \"partially_supported\", \"rationale\": \"Evidence shows MTV article on Taylor Swift's 'Style' video and Emilee Lindner, but not that she called it 'mature'.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 276,
+          "completion_tokens": 4829,
+          "total_tokens": 5105,
+          "cost": 0.002747895,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002747895,
+            "upstream_inference_prompt_cost": 9.852e-06,
+            "upstream_inference_completions_cost": 0.002738043
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 4771,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795623968-Xnl33dknKawzcAlyHSJg",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 20.524,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "failure_reasons": [],
+  "attempt_count": 1,
+  "final_response": {
+    "parsed": {
+      "evidence_ids": [
+        0,
+        4,
+        6
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence shows MTV article on Taylor Swift's 'Style' video and Emilee Lindner, but not that she called it 'mature'."
+    },
+    "raw": "{\"evidence_ids\": [0, 4, 6], \"label\": \"partially_supported\", \"rationale\": \"Evidence shows MTV article on Taylor Swift's 'Style' video and Emilee Lindner, but not that she called it 'mature'.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 276,
+      "completion_tokens": 4829,
+      "total_tokens": 5105,
+      "cost": 0.002747895,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002747895,
+        "upstream_inference_prompt_cost": 9.852e-06,
+        "upstream_inference_completions_cost": 0.002738043
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4771,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795623968-Xnl33dknKawzcAlyHSJg",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 20.524,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "validation_status": {
+      "json_ok": true,
+      "schema_ok": true,
+      "semantic_ok": true,
+      "errors": []
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "cache_key_hash": "2a5457ea63ee91d52cece766446ab528b987565530c2f2c5816699d4a68ae2ab",
+  "cache_key": {
+    "experiment_id": "J8_union_child_inputs_flat_openrouter_dev349",
+    "condition": "J8_union_child_inputs_flat",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03890"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        15,
+        13,
+        23,
+        17
+      ],
+      "rationale": "The evidence supports that Elisabeth Murdoch was a BSkyB executive and was quitting the satellite broadcaster BSkyB/Sky, and that she was to set up her own UK-based company. However, the evidence does not name Shine Limited, does not identify it as the selected production company, and does not explicitly establish that Shine Limited was the company she set up after quitting. Thus only part of the parent claim is established by the supplied evidence.",
+      "audit": [
+        {
+          "component": "The production company that was selected was Shine Limited.",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Shine Limited was set up by Elisabeth Murdoch.",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Elisabeth Murdoch was a former BSkyB executive.",
+          "status": "supported",
+          "evidence_ids": [
+            15,
+            23
+          ]
+        },
+        {
+          "component": "Elisabeth Murdoch quit as broadcaster.",
+          "status": "supported",
+          "evidence_ids": [
+            15,
+            13
+          ]
+        },
+        {
+          "component": "Shine Limited was set up after Elisabeth Murdoch quit as broadcaster.",
+          "status": "partially_supported",
+          "evidence_ids": [
+            15,
+            13,
+            17
+          ]
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [15, 13, 23, 17],\n  \"rationale\": \"The evidence supports that Elisabeth Murdoch was a BSkyB executive and was quitting the satellite broadcaster BSkyB/Sky, and that she was to set up her own UK-based company. However, the evidence does not name Shine Limited, does not identify it as the selected production company, and does not explicitly establish that Shine Limited was the company she set up after quitting. Thus only part of the parent claim is established by the supplied evidence.\",\n  \"audit\": [\n    {\n      \"component\": \"The production company that was selected was Shine Limited.\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"Shine Limited was set up by Elisabeth Murdoch.\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"Elisabeth Murdoch was a former BSkyB executive.\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [15, 23]\n    },\n    {\n      \"component\": \"Elisabeth Murdoch quit as broadcaster.\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [15, 13]\n    },\n    {\n      \"component\": \"Shine Limited was set up after Elisabeth Murdoch quit as broadcaster.\",\n      \"status\": \"partially_supported\",\n      \"evidence_ids\": [15, 13, 17]\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1027,
+      "completion_tokens": 842,
+      "total_tokens": 1869,
+      "cost": 0.001243492,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001243492,
+        "upstream_inference_prompt_cost": 0.000233092,
+        "upstream_inference_completions_cost": 0.0010104
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 513,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "BaseTen",
+    "endpoint_id": "gen-1795734830-klH17B84LDCRw9klMzKT",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.295,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    37,
+    15,
+    13,
+    23,
+    17
+  ]
+}

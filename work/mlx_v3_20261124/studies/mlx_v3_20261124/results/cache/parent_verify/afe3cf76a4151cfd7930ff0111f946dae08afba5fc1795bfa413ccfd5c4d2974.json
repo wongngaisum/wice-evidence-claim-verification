@@ -1,0 +1,163 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev01435"
+  },
+  "cache_key_hash": "afe3cf76a4151cfd7930ff0111f946dae08afba5fc1795bfa413ccfd5c4d2974",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        65
+      ],
+      "rationale": "None of the child subclaims are supported by the provided evidence. Specifically: (1) the claim about over 45 languages lacks any evidence regarding translations or languages (evidence IDs not cited in child rationale); (2) the claim about over 80 countries lacks evidence establishing publication scope (evidence ID not cited in child rationale); and (3) the sales claim of over 130 million as of 2018 is contradicted by evidence [65], which reports 110 million copies worldwide without a 2018 date. Thus, the parent claim is not supported by the cited evidence subset.",
+      "audit": [
+        {
+          "component": "Baldacci's novels published in over 45 languages",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Baldacci's novels published in more than 80 countries",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Over 130 million worldwide sales as of 2018",
+          "status": "not_supported",
+          "evidence_ids": [
+            65
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [65], \"rationale\": \"None of the child subclaims are supported by the provided evidence. Specifically: (1) the claim about over 45 languages lacks any evidence regarding translations or languages (evidence IDs not cited in child rationale); (2) the claim about over 80 countries lacks evidence establishing publication scope (evidence ID not cited in child rationale); and (3) the sales claim of over 130 million as of 2018 is contradicted by evidence [65], which reports 110 million copies worldwide without a 2018 date. Thus, the parent claim is not supported by the cited evidence subset.\", \"audit\": [{\"component\": \"Baldacci's novels published in over 45 languages\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Baldacci's novels published in more than 80 countries\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Over 130 million worldwide sales as of 2018\", \"status\": \"not_supported\", \"evidence_ids\": [65]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 479,
+      "completion_tokens": 263,
+      "total_tokens": 742,
+      "cost": 0.00020751,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00020751,
+        "upstream_inference_prompt_cost": 4.971e-05,
+        "upstream_inference_completions_cost": 0.0001578
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738097-0YojC04IT1yaYt2sptC6",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 1.997,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [
+            65
+          ],
+          "rationale": "None of the child subclaims are supported by the provided evidence. Specifically: (1) the claim about over 45 languages lacks any evidence regarding translations or languages (evidence IDs not cited in child rationale); (2) the claim about over 80 countries lacks evidence establishing publication scope (evidence ID not cited in child rationale); and (3) the sales claim of over 130 million as of 2018 is contradicted by evidence [65], which reports 110 million copies worldwide without a 2018 date. Thus, the parent claim is not supported by the cited evidence subset.",
+          "audit": [
+            {
+              "component": "Baldacci's novels published in over 45 languages",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "Baldacci's novels published in more than 80 countries",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "Over 130 million worldwide sales as of 2018",
+              "status": "not_supported",
+              "evidence_ids": [
+                65
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [65], \"rationale\": \"None of the child subclaims are supported by the provided evidence. Specifically: (1) the claim about over 45 languages lacks any evidence regarding translations or languages (evidence IDs not cited in child rationale); (2) the claim about over 80 countries lacks evidence establishing publication scope (evidence ID not cited in child rationale); and (3) the sales claim of over 130 million as of 2018 is contradicted by evidence [65], which reports 110 million copies worldwide without a 2018 date. Thus, the parent claim is not supported by the cited evidence subset.\", \"audit\": [{\"component\": \"Baldacci's novels published in over 45 languages\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Baldacci's novels published in more than 80 countries\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Over 130 million worldwide sales as of 2018\", \"status\": \"not_supported\", \"evidence_ids\": [65]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 479,
+          "completion_tokens": 263,
+          "total_tokens": 742,
+          "cost": 0.00020751,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00020751,
+            "upstream_inference_prompt_cost": 4.971e-05,
+            "upstream_inference_completions_cost": 0.0001578
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738097-0YojC04IT1yaYt2sptC6",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 1.997,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    65
+  ]
+}

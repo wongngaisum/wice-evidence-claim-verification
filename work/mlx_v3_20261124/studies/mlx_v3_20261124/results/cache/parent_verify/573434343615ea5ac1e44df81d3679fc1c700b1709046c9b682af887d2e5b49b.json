@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01654"
+  },
+  "cache_key_hash": "573434343615ea5ac1e44df81d3679fc1c700b1709046c9b682af887d2e5b49b",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        7,
+        12,
+        50
+      ],
+      "rationale": "Evidence [50] supports that Borker was sentenced in 2012 before Judge Sullivan, and [7] and [12] support that he threatened to stalk, maim, and murder customers of his online eyeglass store. However, the evidence does not mention threats to rape, the Google PageRank belief about negative reviews, or a four-year sentence; [7] and [12] instead state he served three and a half years. Thus only some components of the parent claim are established."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [7, 12, 50],\n  \"rationale\": \"Evidence [50] supports that Borker was sentenced in 2012 before Judge Sullivan, and [7] and [12] support that he threatened to stalk, maim, and murder customers of his online eyeglass store. However, the evidence does not mention threats to rape, the Google PageRank belief about negative reviews, or a four-year sentence; [7] and [12] instead state he served three and a half years. Thus only some components of the parent claim are established.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 666,
+      "completion_tokens": 1251,
+      "total_tokens": 1917,
+      "cost": 0.00095553,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00095553,
+        "upstream_inference_prompt_cost": 0.00012987,
+        "upstream_inference_completions_cost": 0.00082566
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1115,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795733310-CpMnKh2QinII23juZQvo",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 5.528,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            7,
+            12,
+            50
+          ],
+          "rationale": "Evidence [50] supports that Borker was sentenced in 2012 before Judge Sullivan, and [7] and [12] support that he threatened to stalk, maim, and murder customers of his online eyeglass store. However, the evidence does not mention threats to rape, the Google PageRank belief about negative reviews, or a four-year sentence; [7] and [12] instead state he served three and a half years. Thus only some components of the parent claim are established."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [7, 12, 50],\n  \"rationale\": \"Evidence [50] supports that Borker was sentenced in 2012 before Judge Sullivan, and [7] and [12] support that he threatened to stalk, maim, and murder customers of his online eyeglass store. However, the evidence does not mention threats to rape, the Google PageRank belief about negative reviews, or a four-year sentence; [7] and [12] instead state he served three and a half years. Thus only some components of the parent claim are established.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 666,
+          "completion_tokens": 1251,
+          "total_tokens": 1917,
+          "cost": 0.00095553,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00095553,
+            "upstream_inference_prompt_cost": 0.00012987,
+            "upstream_inference_completions_cost": 0.00082566
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1115,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795733310-CpMnKh2QinII23juZQvo",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 5.528,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    7,
+    12,
+    50
+  ]
+}

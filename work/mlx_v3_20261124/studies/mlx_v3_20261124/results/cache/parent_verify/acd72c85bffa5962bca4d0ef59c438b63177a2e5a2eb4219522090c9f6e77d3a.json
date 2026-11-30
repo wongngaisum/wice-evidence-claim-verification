@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J6_union_child_citations_openrouter_dev349",
+    "condition": "J6_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01340"
+  },
+  "cache_key_hash": "acd72c85bffa5962bca4d0ef59c438b63177a2e5a2eb4219522090c9f6e77d3a",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        1,
+        31,
+        60
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [1] identifies Annie Zaleski as an author, [31] ties the article to Ryan Adams's transformation of Taylor Swift's 1989, and [60] contains the quoted praise calling \"Style\" \"another highlight\" and describing it as a \"yearning, '80s college rock fever dream with snarling punk stabs.\" However, the shown evidence does not establish that the source is \"The A.V. Club\" or that the praised item is specifically a cover. Thus some but not all factual components of the parent claim are supported."
+    },
+    "raw": "{\"evidence_ids\": [1, 31, 60], \"label\": \"partially_supported\", \"rationale\": \"Evidence [1] identifies Annie Zaleski as an author, [31] ties the article to Ryan Adams's transformation of Taylor Swift's 1989, and [60] contains the quoted praise calling \\\"Style\\\" \\\"another highlight\\\" and describing it as a \\\"yearning, '80s college rock fever dream with snarling punk stabs.\\\" However, the shown evidence does not establish that the source is \\\"The A.V. Club\\\" or that the praised item is specifically a cover. Thus some but not all factual components of the parent claim are supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 529,
+      "completion_tokens": 2505,
+      "total_tokens": 3034,
+      "cost": 0.00144309,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00144309,
+        "upstream_inference_prompt_cost": 2.2755e-05,
+        "upstream_inference_completions_cost": 0.001420335
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2361,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733614-fFJbMnSAC3gC1gyxDBUQ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.097,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            1,
+            31,
+            60
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [1] identifies Annie Zaleski as an author, [31] ties the article to Ryan Adams's transformation of Taylor Swift's 1989, and [60] contains the quoted praise calling \"Style\" \"another highlight\" and describing it as a \"yearning, '80s college rock fever dream with snarling punk stabs.\" However, the shown evidence does not establish that the source is \"The A.V. Club\" or that the praised item is specifically a cover. Thus some but not all factual components of the parent claim are supported."
+        },
+        "raw": "{\"evidence_ids\": [1, 31, 60], \"label\": \"partially_supported\", \"rationale\": \"Evidence [1] identifies Annie Zaleski as an author, [31] ties the article to Ryan Adams's transformation of Taylor Swift's 1989, and [60] contains the quoted praise calling \\\"Style\\\" \\\"another highlight\\\" and describing it as a \\\"yearning, '80s college rock fever dream with snarling punk stabs.\\\" However, the shown evidence does not establish that the source is \\\"The A.V. Club\\\" or that the praised item is specifically a cover. Thus some but not all factual components of the parent claim are supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 529,
+          "completion_tokens": 2505,
+          "total_tokens": 3034,
+          "cost": 0.00144309,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00144309,
+            "upstream_inference_prompt_cost": 2.2755e-05,
+            "upstream_inference_completions_cost": 0.001420335
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2361,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795733614-fFJbMnSAC3gC1gyxDBUQ",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 8.097,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    1,
+    31,
+    60
+  ]
+}

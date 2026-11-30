@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J2_openrouter_dev349",
+    "condition": "J2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03019"
+  },
+  "cache_key_hash": "c0ac97bc5e635fb587275135439b90f912034688b070990027a9d2b607240420",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [],
+      "label": "partially_supported",
+      "rationale": "The decomposition preserves both factual components: the role as Chef de Mission of Team GB at the 2016 Olympics and the appointment date of 29 April 2014. The evidence supports the role, but it does not establish the specific appointment date. Therefore, some but not all of the parent claim is supported."
+    },
+    "raw": "{\"evidence_ids\": [], \"label\": \"partially_supported\", \"rationale\": \"The decomposition preserves both factual components: the role as Chef de Mission of Team GB at the 2016 Olympics and the appointment date of 29 April 2014. The evidence supports the role, but it does not establish the specific appointment date. Therefore, some but not all of the parent claim is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 380,
+      "completion_tokens": 2458,
+      "total_tokens": 2838,
+      "cost": 0.001647116,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001647116,
+        "upstream_inference_prompt_cost": 4.9416e-05,
+        "upstream_inference_completions_cost": 0.0015977
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2374,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795707343-Hk9JU94M7EjQa40X5Fa7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.835,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [],
+          "label": "partially_supported",
+          "rationale": "The decomposition preserves both factual components: the role as Chef de Mission of Team GB at the 2016 Olympics and the appointment date of 29 April 2014. The evidence supports the role, but it does not establish the specific appointment date. Therefore, some but not all of the parent claim is supported."
+        },
+        "raw": "{\"evidence_ids\": [], \"label\": \"partially_supported\", \"rationale\": \"The decomposition preserves both factual components: the role as Chef de Mission of Team GB at the 2016 Olympics and the appointment date of 29 April 2014. The evidence supports the role, but it does not establish the specific appointment date. Therefore, some but not all of the parent claim is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 380,
+          "completion_tokens": 2458,
+          "total_tokens": 2838,
+          "cost": 0.001647116,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001647116,
+            "upstream_inference_prompt_cost": 4.9416e-05,
+            "upstream_inference_completions_cost": 0.0015977
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2374,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795707343-Hk9JU94M7EjQa40X5Fa7",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 7.835,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

@@ -1,0 +1,151 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "condition": "H4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02905",
+    "child_id": "dev02905-gen-3"
+  },
+  "cache_key_hash": "d4cd9c4e525d159892b8f3ce1fc5e1a1f04bd8483d1cf86a468dbd1e0314277b",
+  "prediction": "partially_supported",
+  "success": true,
+  "attempts": [
+    {
+      "phase": "initial",
+      "request_max_tokens": 16384,
+      "reasoning_effort": null,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 366,
+        "completion_tokens": 583,
+        "total_tokens": 949,
+        "cost": 0.0004813,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0004813,
+          "upstream_inference_prompt_cost": 7.32e-05,
+          "upstream_inference_completions_cost": 0.0004081
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 549,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Ionstream",
+      "validation_error": null,
+      "raw_response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            133
+          ],
+          "rationale": "Evidence supports 673 panels but states 91 shapes, not 93."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[133],\"rationale\":\"Evidence supports 673 panels but states 91 shapes, not 93.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 366,
+          "completion_tokens": 583,
+          "total_tokens": 949,
+          "cost": 0.0004813,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0004813,
+            "upstream_inference_prompt_cost": 7.32e-05,
+            "upstream_inference_completions_cost": 0.0004081
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 549,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Ionstream",
+        "endpoint_id": "gen-1795593088-RFUI1ItShxM3fP0bZiB9",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 4.303,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "failure_reasons": [],
+  "attempt_count": 1,
+  "final_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        133
+      ],
+      "rationale": "Evidence supports 673 panels but states 91 shapes, not 93."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[133],\"rationale\":\"Evidence supports 673 panels but states 91 shapes, not 93.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 366,
+      "completion_tokens": 583,
+      "total_tokens": 949,
+      "cost": 0.0004813,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004813,
+        "upstream_inference_prompt_cost": 7.32e-05,
+        "upstream_inference_completions_cost": 0.0004081
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 549,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795593088-RFUI1ItShxM3fP0bZiB9",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.303,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "validation_status": {
+      "json_ok": true,
+      "schema_ok": true,
+      "semantic_ok": true,
+      "errors": []
+    }
+  }
+}

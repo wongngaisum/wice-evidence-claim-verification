@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_qwen_openrouter_dev349",
+    "condition": "J5_judge_qwen",
+    "model": "qwen/qwen3.8-flash",
+    "parent_id": "dev01753"
+  },
+  "cache_key_hash": "c400416f4da2bb603d0f758bf1b5dca9cfbc83b70833686a52e6b488f961fd2a",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        10,
+        36,
+        46
+      ],
+      "rationale": "The child decomposition preserves the parent claim’s major components: Shahade discussing worldwide team competition, the Scheveningen system, its upset potential for lower-rated players, and revolutionizing chess. Evidence [10] supports the worldwide team competition component, and [46] supports the revolutionize-chess component. However, the Scheveningen-system component is not established: child 1 is not supported, and child 2 only partially supports the upset-related description via [36] without tying it to the Scheveningen system. Therefore, some factual content is supported but not all, yielding partially_supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [10, 36, 46],\n  \"rationale\": \"The child decomposition preserves the parent claim’s major components: Shahade discussing worldwide team competition, the Scheveningen system, its upset potential for lower-rated players, and revolutionizing chess. Evidence [10] supports the worldwide team competition component, and [46] supports the revolutionize-chess component. However, the Scheveningen-system component is not established: child 1 is not supported, and child 2 only partially supports the upset-related description via [36] without tying it to the Scheveningen system. Therefore, some factual content is supported but not all, yielding partially_supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 562,
+      "completion_tokens": 772,
+      "total_tokens": 1334,
+      "cost": 0.00044714,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00044714,
+        "upstream_inference_prompt_cost": 8.43e-05,
+        "upstream_inference_completions_cost": 0.00036284
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 608,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Alibaba",
+    "endpoint_id": "gen-1795737595-T3qbImAZHSuESfmN3AHA",
+    "model": "qwen/qwen3.8-flash",
+    "latency_s": 7.808,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            10,
+            36,
+            46
+          ],
+          "rationale": "The child decomposition preserves the parent claim’s major components: Shahade discussing worldwide team competition, the Scheveningen system, its upset potential for lower-rated players, and revolutionizing chess. Evidence [10] supports the worldwide team competition component, and [46] supports the revolutionize-chess component. However, the Scheveningen-system component is not established: child 1 is not supported, and child 2 only partially supports the upset-related description via [36] without tying it to the Scheveningen system. Therefore, some factual content is supported but not all, yielding partially_supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [10, 36, 46],\n  \"rationale\": \"The child decomposition preserves the parent claim’s major components: Shahade discussing worldwide team competition, the Scheveningen system, its upset potential for lower-rated players, and revolutionizing chess. Evidence [10] supports the worldwide team competition component, and [46] supports the revolutionize-chess component. However, the Scheveningen-system component is not established: child 1 is not supported, and child 2 only partially supports the upset-related description via [36] without tying it to the Scheveningen system. Therefore, some factual content is supported but not all, yielding partially_supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 562,
+          "completion_tokens": 772,
+          "total_tokens": 1334,
+          "cost": 0.00044714,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00044714,
+            "upstream_inference_prompt_cost": 8.43e-05,
+            "upstream_inference_completions_cost": 0.00036284
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 608,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Alibaba",
+        "endpoint_id": "gen-1795737595-T3qbImAZHSuESfmN3AHA",
+        "model": "qwen/qwen3.8-flash",
+        "latency_s": 7.808,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    10,
+    36,
+    46
+  ]
+}

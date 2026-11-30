@@ -1,0 +1,98 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04093"
+  },
+  "cache_key_hash": "6e7b1863442e03cdcc2fc2303a6b8f5a78f6fcfb89bfe8dc28dcf0ea7cab58c5",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "SC1",
+        "text": "A second student—distinct from the student who made the August 2018 sexual assault allegations against David Daniels—accused David Daniels of sexual assault.",
+        "source_span": "A second student accused Daniels of sexual assault",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "Daniels resolved to David Daniels via claim title; 'second student' anchored to the August 2018 student in context but identity remains unnamed."
+      },
+      {
+        "id": "SC2",
+        "text": "The second student—the student distinct from the student who made the August 2018 sexual assault allegations against David Daniels—brought civil lawsuits against David Daniels and the University of Michigan in October 2018.",
+        "source_span": "and brought civil lawsuits against both Daniels and the University of Michigan, in October 2018",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false,
+        "context_anchor": "Daniels resolved to David Daniels via claim title; 'both' resolved to David Daniels and the University of Michigan; 'second student' anchored to the August 2018 student in context but identity remains unnamed."
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "SC1",
+          "text": "A second student—distinct from the student who made the August 2018 sexual assault allegations against David Daniels—accused David Daniels of sexual assault.",
+          "source_span": "A second student accused Daniels of sexual assault",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "Daniels resolved to David Daniels via claim title; 'second student' anchored to the August 2018 student in context but identity remains unnamed."
+        },
+        {
+          "id": "SC2",
+          "text": "The second student—the student distinct from the student who made the August 2018 sexual assault allegations against David Daniels—brought civil lawsuits against David Daniels and the University of Michigan in October 2018.",
+          "source_span": "and brought civil lawsuits against both Daniels and the University of Michigan, in October 2018",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false,
+          "context_anchor": "Daniels resolved to David Daniels via claim title; 'both' resolved to David Daniels and the University of Michigan; 'second student' anchored to the August 2018 student in context but identity remains unnamed."
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\": \"SC1\",\n      \"text\": \"A second student—distinct from the student who made the August 2018 sexual assault allegations against David Daniels—accused David Daniels of sexual assault.\",\n      \"source_span\": \"A second student accused Daniels of sexual assault\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": false,\n      \"context_anchor\": \"Daniels resolved to David Daniels via claim title; 'second student' anchored to the August 2018 student in context but identity remains unnamed.\"\n    },\n    {\n      \"id\": \"SC2\",\n      \"text\": \"The second student—the student distinct from the student who made the August 2018 sexual assault allegations against David Daniels—brought civil lawsuits against David Daniels and the University of Michigan in October 2018.\",\n      \"source_span\": \"and brought civil lawsuits against both Daniels and the University of Michigan, in October 2018\",\n      \"entities_resolved\": true,\n      \"logical_relation\": \"SINGLE\",\n      \"unresolved_reference\": false,\n      \"context_anchor\": \"Daniels resolved to David Daniels via claim title; 'both' resolved to David Daniels and the University of Michigan; 'second student' anchored to the August 2018 student in context but identity remains unnamed.\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 197,
+      "completion_tokens": 4374,
+      "total_tokens": 4571,
+      "cost": 0.002925255,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002925255,
+        "upstream_inference_prompt_cost": 3.8415e-05,
+        "upstream_inference_completions_cost": 0.00288684
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4067,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795575162-MPwlO3nBRvqJFmxbiuMU",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 20.932,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

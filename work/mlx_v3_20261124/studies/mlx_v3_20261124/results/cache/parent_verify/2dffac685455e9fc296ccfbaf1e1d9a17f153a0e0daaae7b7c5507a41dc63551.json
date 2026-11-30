@@ -1,0 +1,153 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_mistral_openrouter_dev349",
+    "condition": "J5_child_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01296"
+  },
+  "cache_key_hash": "2dffac685455e9fc296ccfbaf1e1d9a17f153a0e0daaae7b7c5507a41dc63551",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The child assessment supports only part of the parent claim: it confirms Winslet teamed with Lancôme and a literacy trust in 2018 to launch a programme, but it does not establish that the partner was specifically the National Literacy Trust, nor does it address the programme's stated aim of educating underprivileged women in the UK. Thus some, but not all, factual components of the parent claim are supported.",
+      "audit": [
+        {
+          "component": "Winslet teamed with Lancôme in 2018 to launch a programme",
+          "status": "supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Partner was specifically the National Literacy Trust",
+          "status": "partially_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Programme aims to educate underprivileged women in the UK",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [], \"rationale\": \"The child assessment supports only part of the parent claim: it confirms Winslet teamed with Lancôme and a literacy trust in 2018 to launch a programme, but it does not establish that the partner was specifically the National Literacy Trust, nor does it address the programme's stated aim of educating underprivileged women in the UK. Thus some, but not all, factual components of the parent claim are supported.\", \"audit\": [{\"component\": \"Winslet teamed with Lancôme in 2018 to launch a programme\", \"status\": \"supported\", \"evidence_ids\": []}, {\"component\": \"Partner was specifically the National Literacy Trust\", \"status\": \"partially_supported\", \"evidence_ids\": []}, {\"component\": \"Programme aims to educate underprivileged women in the UK\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 563,
+      "completion_tokens": 903,
+      "total_tokens": 1466,
+      "cost": 0.001002,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001002,
+        "upstream_inference_prompt_cost": 0.00013512,
+        "upstream_inference_completions_cost": 0.00086688
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 705,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Nebius",
+    "endpoint_id": "gen-1795739962-7Xl41sx7sja9jLZOgk3L",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 2.85,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The child assessment supports only part of the parent claim: it confirms Winslet teamed with Lancôme and a literacy trust in 2018 to launch a programme, but it does not establish that the partner was specifically the National Literacy Trust, nor does it address the programme's stated aim of educating underprivileged women in the UK. Thus some, but not all, factual components of the parent claim are supported.",
+          "audit": [
+            {
+              "component": "Winslet teamed with Lancôme in 2018 to launch a programme",
+              "status": "supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "Partner was specifically the National Literacy Trust",
+              "status": "partially_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "Programme aims to educate underprivileged women in the UK",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [], \"rationale\": \"The child assessment supports only part of the parent claim: it confirms Winslet teamed with Lancôme and a literacy trust in 2018 to launch a programme, but it does not establish that the partner was specifically the National Literacy Trust, nor does it address the programme's stated aim of educating underprivileged women in the UK. Thus some, but not all, factual components of the parent claim are supported.\", \"audit\": [{\"component\": \"Winslet teamed with Lancôme in 2018 to launch a programme\", \"status\": \"supported\", \"evidence_ids\": []}, {\"component\": \"Partner was specifically the National Literacy Trust\", \"status\": \"partially_supported\", \"evidence_ids\": []}, {\"component\": \"Programme aims to educate underprivileged women in the UK\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 563,
+          "completion_tokens": 903,
+          "total_tokens": 1466,
+          "cost": 0.001002,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001002,
+            "upstream_inference_prompt_cost": 0.00013512,
+            "upstream_inference_completions_cost": 0.00086688
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 705,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Nebius",
+        "endpoint_id": "gen-1795739962-7Xl41sx7sja9jLZOgk3L",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 2.85,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

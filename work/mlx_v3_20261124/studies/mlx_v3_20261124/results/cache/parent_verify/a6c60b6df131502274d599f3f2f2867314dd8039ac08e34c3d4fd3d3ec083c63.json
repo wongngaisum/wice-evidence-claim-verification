@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J7_openrouter_dev349",
+    "condition": "J7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03613"
+  },
+  "cache_key_hash": "a6c60b6df131502274d599f3f2f2867314dd8039ac08e34c3d4fd3d3ec083c63",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        51
+      ],
+      "rationale": "Evidence 51 supports the epiphany, bicycle, Heartbreak Hotel, nearby house, and piqued interest in rock and roll, but it does not establish the parent claim's 'early 1956' timing. Thus some but not all factual content is supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[51],\"rationale\":\"Evidence 51 supports the epiphany, bicycle, Heartbreak Hotel, nearby house, and piqued interest in rock and roll, but it does not establish the parent claim's 'early 1956' timing. Thus some but not all factual content is supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 562,
+      "completion_tokens": 2370,
+      "total_tokens": 2932,
+      "cost": 0.00174836,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00174836,
+        "upstream_inference_prompt_cost": 8.936e-05,
+        "upstream_inference_completions_cost": 0.001659
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2297,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795732974-VHFQCkV1aQWy8oEcfE0o",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 11.969,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            51
+          ],
+          "rationale": "Evidence 51 supports the epiphany, bicycle, Heartbreak Hotel, nearby house, and piqued interest in rock and roll, but it does not establish the parent claim's 'early 1956' timing. Thus some but not all factual content is supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[51],\"rationale\":\"Evidence 51 supports the epiphany, bicycle, Heartbreak Hotel, nearby house, and piqued interest in rock and roll, but it does not establish the parent claim's 'early 1956' timing. Thus some but not all factual content is supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 562,
+          "completion_tokens": 2370,
+          "total_tokens": 2932,
+          "cost": 0.00174836,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00174836,
+            "upstream_inference_prompt_cost": 8.936e-05,
+            "upstream_inference_completions_cost": 0.001659
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2297,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Ionstream",
+        "endpoint_id": "gen-1795732974-VHFQCkV1aQWy8oEcfE0o",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 11.969,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    51
+  ]
+}

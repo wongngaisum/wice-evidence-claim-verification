@@ -1,0 +1,151 @@
+{
+  "cache_key": {
+    "experiment_id": "J_child_vote_dev349",
+    "condition": "H4_per_child_top5",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev02657",
+    "child_id": "dev02657-gen-2"
+  },
+  "cache_key_hash": "d0bfb681cf1322de59069b498ce361e712ccb9b8a77d39a936f68bd35ba3d083",
+  "prediction": "partially_supported",
+  "success": true,
+  "attempts": [
+    {
+      "phase": "initial",
+      "request_max_tokens": 16384,
+      "reasoning_effort": null,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 223,
+        "completion_tokens": 46,
+        "total_tokens": 269,
+        "cost": 4.94835e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 119,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 4.94835e-05,
+          "upstream_inference_prompt_cost": 1.91235e-05,
+          "upstream_inference_completions_cost": 3.036e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Mistral",
+      "validation_error": null,
+      "raw_response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            110
+          ],
+          "rationale": "Evidence [110] mentions trails but does not explicitly confirm hiking as an offered activity."
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [110], \"rationale\": \"Evidence [110] mentions trails but does not explicitly confirm hiking as an offered activity.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 223,
+          "completion_tokens": 46,
+          "total_tokens": 269,
+          "cost": 4.94835e-05,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 119,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 4.94835e-05,
+            "upstream_inference_prompt_cost": 1.91235e-05,
+            "upstream_inference_completions_cost": 3.036e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795739250-s5w7x2oUghD3nMEF7G06",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 1.058,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "failure_reasons": [],
+  "attempt_count": 1,
+  "final_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        110
+      ],
+      "rationale": "Evidence [110] mentions trails but does not explicitly confirm hiking as an offered activity."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [110], \"rationale\": \"Evidence [110] mentions trails but does not explicitly confirm hiking as an offered activity.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 223,
+      "completion_tokens": 46,
+      "total_tokens": 269,
+      "cost": 4.94835e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 119,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 4.94835e-05,
+        "upstream_inference_prompt_cost": 1.91235e-05,
+        "upstream_inference_completions_cost": 3.036e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795739250-s5w7x2oUghD3nMEF7G06",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 1.058,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "validation_status": {
+      "json_ok": true,
+      "schema_ok": true,
+      "semantic_ok": true,
+      "errors": []
+    }
+  }
+}

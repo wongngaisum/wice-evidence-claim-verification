@@ -1,0 +1,72 @@
+{
+  "cache_key_hash": "1edbbf86bde965246ef5de2d8ada037ec15a9271025816e76dc27c333452c634",
+  "cache_key": {
+    "experiment_id": "J7_openrouter_dev349",
+    "condition": "J7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02994"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        49,
+        168
+      ],
+      "rationale": "The first component—that the project was eventually picked up by Paramount as a film—is supported by evidence 49 and 168. However, the second component—that the film then led to the spin-off series—is not established by the supplied evidence, as no cited evidence mentions a spin-off series. Therefore, the parent claim is only partially supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [49, 168],\n  \"rationale\": \"The first component—that the project was eventually picked up by Paramount as a film—is supported by evidence 49 and 168. However, the second component—that the film then led to the spin-off series—is not established by the supplied evidence, as no cited evidence mentions a spin-off series. Therefore, the parent claim is only partially supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 423,
+      "completion_tokens": 593,
+      "total_tokens": 1016,
+      "cost": 0.000473865,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000473865,
+        "upstream_inference_prompt_cost": 8.2485e-05,
+        "upstream_inference_completions_cost": 0.00039138
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 490,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795732959-KRg8rhL9WGk4Q8Du9NjK",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.134,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    49,
+    168
+  ]
+}

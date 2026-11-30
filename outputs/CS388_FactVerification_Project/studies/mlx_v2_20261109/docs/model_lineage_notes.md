@@ -1,0 +1,9 @@
+# Model lineage and numerical format
+
+The pinned Mistral checkpoint README explicitly states conversion from mistralai/Mistral-7B-Instruct-v0.3, although its YAML card omits base_model; the raw card field in configs/models.json is therefore null. This is missing card metadata, not an assertion that the model has no base model.
+
+The Gemma text-only checkpoint is converted from mlx-community/gemma-3-12b-it-bf16 and retains the Gemma3 text component. It is not a separate7B model and its larger12B size is a comparison limitation. All four downloaded community checkpoints declare four-bit affine group64 quantization. Direct safetensors-header inspection shows BF16 scales in Qwen/Gemma and F16 scales in Llama/Mistral despite torch_dtype metadata saying bfloat16. Quantization is comparable but not numerically identical across producers.
+
+The original DeepSeek-LLM-7B-Chat source uses the LlamaForCausalLM/model_type llama implementation with30 layers and32 key/value heads, context4096, vocabulary102400. This architecture name does not make it the Meta Llama checkpoint, nor does a different producer guarantee independent training data/errors. Its official weights are BF16. The local conversion explicitly uses F16 for Apple GPU compatibility before affine4/group64 quantization. The intermediate BF16 safetensors container conversion is lossless; the later dtype/quantization step is not. Checkpoint revisions and final file hashes are authoritative. The Qwen-distilled fallback has not been substituted without an actual conversion/inference failure.
+
+A header-only tensor storage audit is saved by the final model-preparation script. Native full chat templates and BOS/EOS IDs are saved separately for each loaded model. Actual generation and strict structured-output validation, rather than repository metadata alone, determine readiness.

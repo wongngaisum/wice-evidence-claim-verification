@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00292"
+  },
+  "cache_key_hash": "85398b0d87d7c3613d6fce2e9b0f233edf20caa334a071f95c4d952d0152fc58",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        30,
+        27,
+        14
+      ],
+      "rationale": "The evidence supports that Adam Le Fondre signed a permanent deal with Bolton Wanderers and that it covered the next two seasons. However, it does not establish the specific confirmation date of 6 June 2017, and it does not mention an option to extend the contract. The archived URL timestamp is 7 June 2017, which does not confirm the claimed 6 June date.",
+      "audit": [
+        {
+          "component": "Le Fondre joined Bolton Wanderers on a permanent deal",
+          "status": "supported",
+          "evidence_ids": [
+            30,
+            27
+          ]
+        },
+        {
+          "component": "two-year contract",
+          "status": "supported",
+          "evidence_ids": [
+            30
+          ]
+        },
+        {
+          "component": "confirmed on 6 June 2017",
+          "status": "not_supported",
+          "evidence_ids": [
+            14
+          ]
+        },
+        {
+          "component": "option of an extension",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[30,27,14],\"rationale\":\"The evidence supports that Adam Le Fondre signed a permanent deal with Bolton Wanderers and that it covered the next two seasons. However, it does not establish the specific confirmation date of 6 June 2017, and it does not mention an option to extend the contract. The archived URL timestamp is 7 June 2017, which does not confirm the claimed 6 June date.\",\"audit\":[{\"component\":\"Le Fondre joined Bolton Wanderers on a permanent deal\",\"status\":\"supported\",\"evidence_ids\":[30,27]},{\"component\":\"two-year contract\",\"status\":\"supported\",\"evidence_ids\":[30]},{\"component\":\"confirmed on 6 June 2017\",\"status\":\"not_supported\",\"evidence_ids\":[14]},{\"component\":\"option of an extension\",\"status\":\"not_supported\",\"evidence_ids\":[]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 898,
+      "completion_tokens": 1018,
+      "total_tokens": 1916,
+      "cost": 0.001491,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001491,
+        "upstream_inference_prompt_cost": 0.0002694,
+        "upstream_inference_completions_cost": 0.0012216
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 829,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Parasail",
+    "endpoint_id": "gen-1795527552-JgrQDaB1agOyMiVNB5q6",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.052,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    30,
+    27,
+    0,
+    80,
+    14
+  ]
+}

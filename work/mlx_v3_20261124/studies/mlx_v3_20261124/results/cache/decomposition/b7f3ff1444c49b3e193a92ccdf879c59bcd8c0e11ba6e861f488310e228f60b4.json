@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01435"
+  },
+  "cache_key_hash": "b7f3ff1444c49b3e193a92ccdf879c59bcd8c0e11ba6e861f488310e228f60b4",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "Baldacci's novels have been published in over 45 languages.",
+        "text": "Baldacci's novels have been published in over 45 languages.",
+        "source_span": "Baldacci's novels have been published in over 45 languages",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "Baldacci's novels have been published in more than 80 countries.",
+        "text": "Baldacci's novels have been published in more than 80 countries.",
+        "source_span": "in more than 80 countries",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "Baldacci's novels have over 130 million worldwide sales as of 2018.",
+        "text": "Baldacci's novels have over 130 million worldwide sales as of 2018.",
+        "source_span": "with over 130 million worldwide sales as of 2018",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "Baldacci's novels have been published in over 45 languages.",
+          "text": "Baldacci's novels have been published in over 45 languages.",
+          "source_span": "Baldacci's novels have been published in over 45 languages",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "Baldacci's novels have been published in more than 80 countries.",
+          "text": "Baldacci's novels have been published in more than 80 countries.",
+          "source_span": "in more than 80 countries",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "Baldacci's novels have over 130 million worldwide sales as of 2018.",
+          "text": "Baldacci's novels have over 130 million worldwide sales as of 2018.",
+          "source_span": "with over 130 million worldwide sales as of 2018",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"Baldacci's novels have been published in over 45 languages.\",\n      \"text\": \"Baldacci's novels have been published in over 45 languages.\",\n      \"source_span\": \"Baldacci's novels have been published in over 45 languages\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"Baldacci's novels have been published in more than 80 countries.\",\n      \"text\": \"Baldacci's novels have been published in more than 80 countries.\",\n      \"source_span\": \"in more than 80 countries\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"Baldacci's novels have over 130 million worldwide sales as of 2018.\",\n      \"text\": \"Baldacci's novels have over 130 million worldwide sales as of 2018.\",\n      \"source_span\": \"with over 130 million worldwide sales as of 2018\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 121,
+      "completion_tokens": 8150,
+      "total_tokens": 8271,
+      "cost": 0.00523052,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00523052,
+        "upstream_inference_prompt_cost": 1.452e-05,
+        "upstream_inference_completions_cost": 0.005216
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7871,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795584169-25QPX0eif1inGb7sZ4Bb",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 41.033,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

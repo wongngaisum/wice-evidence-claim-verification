@@ -1,0 +1,94 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02064"
+  },
+  "cache_key_hash": "eb2c9f59f5ff1b147e7374ea0a43e82a530745dd59519aa2a1d8bd3ff34ef9d5",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "He is the general editor of the \"Corpus of British Medieval Library Catalogues,\"",
+        "source_span": "He is the general editor of the \"Corpus of British Medieval Library Catalogues,\"",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": true
+      },
+      {
+        "id": "2",
+        "text": "He is editor of a forthcoming edition of the charters of King Henry I of England.",
+        "source_span": "editor of a forthcoming edition of the charters of King Henry I of England",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": true
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "He is the general editor of the \"Corpus of British Medieval Library Catalogues,\"",
+          "source_span": "He is the general editor of the \"Corpus of British Medieval Library Catalogues,\"",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": true
+        },
+        {
+          "id": "2",
+          "text": "He is editor of a forthcoming edition of the charters of King Henry I of England.",
+          "source_span": "editor of a forthcoming edition of the charters of King Henry I of England",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": true
+        }
+      ]
+    },
+    "raw": "{\"subclaims\":[{\"id\":\"1\",\"text\":\"He is the general editor of the \\\"Corpus of British Medieval Library Catalogues,\\\"\",\"source_span\":\"He is the general editor of the \\\"Corpus of British Medieval Library Catalogues,\\\"\",\"entities_resolved\":false,\"logical_relation\":\"CONJUNCTION\",\"unresolved_reference\":true},{\"id\":\"2\",\"text\":\"He is editor of a forthcoming edition of the charters of King Henry I of England.\",\"source_span\":\"editor of a forthcoming edition of the charters of King Henry I of England\",\"entities_resolved\":false,\"logical_relation\":\"CONJUNCTION\",\"unresolved_reference\":true}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 325,
+      "completion_tokens": 3873,
+      "total_tokens": 4198,
+      "cost": 0.00237255,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00237255,
+        "upstream_inference_prompt_cost": 4.875e-05,
+        "upstream_inference_completions_cost": 0.0023238
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3726,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795587901-FKrTRnHtfFfDUi2ipC7F",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 23.482,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

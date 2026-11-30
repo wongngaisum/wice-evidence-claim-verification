@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train26107"
+  },
+  "cache_key_hash": "c88579ebf9878c743378f22a4c9ac4350dd2b3d25686e8a45f4c36061aa86773",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "He was commissioned as a Second Lieutenant in August 1863",
+        "source_span": "He was commissioned as a Second Lieutenant in August 1863",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": true
+      },
+      {
+        "id": "c2",
+        "text": "He was discharged by special order from General George Meade",
+        "source_span": "was discharged by special order from General George Meade",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": true
+      },
+      {
+        "id": "c3",
+        "text": "He served a total of 43 months",
+        "source_span": "serving a total of 43 months",
+        "entities_resolved": false,
+        "logical_relation": "TEMPORAL",
+        "unresolved_reference": true
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "He was commissioned as a Second Lieutenant in August 1863",
+          "source_span": "He was commissioned as a Second Lieutenant in August 1863",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": true
+        },
+        {
+          "id": "c2",
+          "text": "He was discharged by special order from General George Meade",
+          "source_span": "was discharged by special order from General George Meade",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": true
+        },
+        {
+          "id": "c3",
+          "text": "He served a total of 43 months",
+          "source_span": "serving a total of 43 months",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL",
+          "unresolved_reference": true
+        }
+      ]
+    },
+    "raw": "{\n\"subclaims\": [\n{\n\"id\": \"c1\",\n\"text\": \"He was commissioned as a Second Lieutenant in August 1863\",\n\"source_span\": \"He was commissioned as a Second Lieutenant in August 1863\",\n\"entities_resolved\": false,\n\"logical_relation\": \"CONJUNCTION\",\n\"unresolved_reference\": true\n},\n{\n\"id\": \"c2\",\n\"text\": \"He was discharged by special order from General George Meade\",\n\"source_span\": \"was discharged by special order from General George Meade\",\n\"entities_resolved\": false,\n\"logical_relation\": \"CONJUNCTION\",\n\"unresolved_reference\": true\n},\n{\n\"id\": \"c3\",\n\"text\": \"He served a total of 43 months\",\n\"source_span\": \"serving a total of 43 months\",\n\"entities_resolved\": false,\n\"logical_relation\": \"TEMPORAL\",\n\"unresolved_reference\": true\n}\n]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 324,
+      "completion_tokens": 9249,
+      "total_tokens": 9573,
+      "cost": 0.00557448,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 160,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00557448,
+        "upstream_inference_prompt_cost": 2.508e-05,
+        "upstream_inference_completions_cost": 0.0055494
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9034,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795859091-9F3jBgeiKYHm5W41hvK3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 52.721,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

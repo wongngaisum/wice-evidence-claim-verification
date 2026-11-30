@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00940"
+  },
+  "cache_key_hash": "8392b07247bbad6cc14ab25f872a8e160faff99c9307c1669e305b9e3b9d13e5",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "In 2014 Starbucks was scheduled to open a store in Azerbaijan.",
+        "source_span": "In 2014 Starbucks was scheduled to open a store in Azerbaijan",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "In 2014 Starbucks was scheduled to open a store in the Port Baku Mall.",
+        "source_span": "In 2014 Starbucks was scheduled to open a store in Azerbaijan, in the Port Baku Mall",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "In 2014 Starbucks was scheduled to open a store in Azerbaijan.",
+          "source_span": "In 2014 Starbucks was scheduled to open a store in Azerbaijan",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "In 2014 Starbucks was scheduled to open a store in the Port Baku Mall.",
+          "source_span": "In 2014 Starbucks was scheduled to open a store in Azerbaijan, in the Port Baku Mall",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\"subclaims\":[{\"id\": \"1\", \"text\": \"In 2014 Starbucks was scheduled to open a store in Azerbaijan.\", \"source_span\": \"In 2014 Starbucks was scheduled to open a store in Azerbaijan\" , \"entities_resolved\": false, \"logical_relation\": \"CONJUNCTION\"}, {\"id\": \"2\", \"text\": \"In 2014 Starbucks was scheduled to open a store in the Port Baku Mall.\", \"source_span\": \"In 2014 Starbucks was scheduled to open a store in Azerbaijan, in the Port Baku Mall\" , \"entities_resolved\": false, \"logical_relation\": \"CONJUNCTION\"}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 109,
+      "completion_tokens": 12361,
+      "total_tokens": 12470,
+      "cost": 0.008179515,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.008179515,
+        "upstream_inference_prompt_cost": 2.1255e-05,
+        "upstream_inference_completions_cost": 0.00815826
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 12215,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795527864-U79XnrkWWPAJAqp2XPzW",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 77.146,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

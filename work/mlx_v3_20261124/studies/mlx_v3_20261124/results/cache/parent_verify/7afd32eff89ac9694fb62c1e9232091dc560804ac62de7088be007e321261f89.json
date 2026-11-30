@@ -1,0 +1,134 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_scope_openrouter_dev349",
+    "condition": "J5_prompt_scope",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01108"
+  },
+  "cache_key_hash": "7afd32eff89ac9694fb62c1e9232091dc560804ac62de7088be007e321261f89",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        0,
+        2,
+        7,
+        8
+      ],
+      "rationale": "The child decomposition preserves all factual components of the parent claim: keen tennis player, Leicestershire residence, wife, and two children. The identity link is adequately supported by [0] and [2] identifying Alejandro Armellini, while [7] supplies the residence and family details and [8] supplies the tennis statement. No component is left unsupported or scope-shifted."
+    },
+    "raw": "{\"label\":\"supported\",\"evidence_ids\":[0,2,7,8],\"rationale\":\"The child decomposition preserves all factual components of the parent claim: keen tennis player, Leicestershire residence, wife, and two children. The identity link is adequately supported by [0] and [2] identifying Alejandro Armellini, while [7] supplies the residence and family details and [8] supplies the tennis statement. No component is left unsupported or scope-shifted.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 505,
+      "completion_tokens": 1020,
+      "total_tokens": 1525,
+      "cost": 0.000771675,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000771675,
+        "upstream_inference_prompt_cost": 9.8475e-05,
+        "upstream_inference_completions_cost": 0.0006732
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 921,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795738492-EjmoreHNSgfOu2CxYoqq",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.646,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            0,
+            2,
+            7,
+            8
+          ],
+          "rationale": "The child decomposition preserves all factual components of the parent claim: keen tennis player, Leicestershire residence, wife, and two children. The identity link is adequately supported by [0] and [2] identifying Alejandro Armellini, while [7] supplies the residence and family details and [8] supplies the tennis statement. No component is left unsupported or scope-shifted."
+        },
+        "raw": "{\"label\":\"supported\",\"evidence_ids\":[0,2,7,8],\"rationale\":\"The child decomposition preserves all factual components of the parent claim: keen tennis player, Leicestershire residence, wife, and two children. The identity link is adequately supported by [0] and [2] identifying Alejandro Armellini, while [7] supplies the residence and family details and [8] supplies the tennis statement. No component is left unsupported or scope-shifted.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 505,
+          "completion_tokens": 1020,
+          "total_tokens": 1525,
+          "cost": 0.000771675,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000771675,
+            "upstream_inference_prompt_cost": 9.8475e-05,
+            "upstream_inference_completions_cost": 0.0006732
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 921,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795738492-EjmoreHNSgfOu2CxYoqq",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 4.646,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    0,
+    2,
+    7,
+    8
+  ]
+}

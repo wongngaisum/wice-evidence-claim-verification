@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02203"
+  },
+  "cache_key_hash": "ff9d6dafb22b5c81c3e6cd04ff9f7df2fc29ffe368c1c067120dcd8dcfeaed34",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        42,
+        41
+      ],
+      "rationale": "Evidence 42 establishes that he made five appearances in 2018 and recorded 25 saves in 450 minutes, and evidence 41 indicates he did not feature in 2017, so his MLS debut likely occurred in 2018. However, no shown evidence establishes the specific debut date of August 4, 2018, the 2-1 loss to Real Salt Lake, 8 saves in that match, or 2 goals allowed.",
+      "audit": [
+        {
+          "component": "He made his MLS debut in 2018",
+          "status": "supported",
+          "evidence_ids": [
+            42,
+            41
+          ]
+        },
+        {
+          "component": "Debut was on August 4, 2018",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "He started in a 2-1 loss to Real Salt Lake",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "He made 8 saves in that match",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "He allowed 2 goals in that match",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [42, 41],\n  \"rationale\": \"Evidence 42 establishes that he made five appearances in 2018 and recorded 25 saves in 450 minutes, and evidence 41 indicates he did not feature in 2017, so his MLS debut likely occurred in 2018. However, no shown evidence establishes the specific debut date of August 4, 2018, the 2-1 loss to Real Salt Lake, 8 saves in that match, or 2 goals allowed.\",\n  \"audit\": [\n    {\n      \"component\": \"He made his MLS debut in 2018\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [42, 41]\n    },\n    {\n      \"component\": \"Debut was on August 4, 2018\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"He started in a 2-1 loss to Real Salt Lake\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"He made 8 saves in that match\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"component\": \"He allowed 2 goals in that match\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": []\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1044,
+      "completion_tokens": 3393,
+      "total_tokens": 4437,
+      "cost": 0.00423504,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00423504,
+        "upstream_inference_prompt_cost": 0.00016344,
+        "upstream_inference_completions_cost": 0.0040716
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3086,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Venice",
+    "endpoint_id": "gen-1795529084-jxSzMw8dq1FZ81uYYrjC",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 14.027,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    20,
+    42,
+    157,
+    41,
+    167
+  ]
+}

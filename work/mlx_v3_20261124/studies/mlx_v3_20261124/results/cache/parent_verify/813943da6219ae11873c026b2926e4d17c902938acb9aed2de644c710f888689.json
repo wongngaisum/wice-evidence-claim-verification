@@ -1,0 +1,143 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_coverage_openrouter_dev349",
+    "condition": "J5_prompt_coverage",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00005"
+  },
+  "cache_key_hash": "813943da6219ae11873c026b2926e4d17c902938acb9aed2de644c710f888689",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [],
+      "rationale": "The parent claim decomposes into two source-specific award claims: (1) named 2008 Best Video Game Soundtrack by IGN, and (2) named 2008 Best Video Game Soundtrack by G.A.N.G. Both child assessments label these components not_supported, and no additional factual component is left uncovered. Since the parent is a conjunction of both source-specific claims and neither is established by the shown evidence, the parent claim is not_supported. No integer evidence IDs were provided in the input to cite.",
+      "audit": [
+        {
+          "component": "Named 2008 Best Video Game Soundtrack by IGN",
+          "status": "not_supported",
+          "evidence_ids": []
+        },
+        {
+          "component": "Named 2008 Best Video Game Soundtrack by G.A.N.G.",
+          "status": "not_supported",
+          "evidence_ids": []
+        }
+      ]
+    },
+    "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [], \"rationale\": \"The parent claim decomposes into two source-specific award claims: (1) named 2008 Best Video Game Soundtrack by IGN, and (2) named 2008 Best Video Game Soundtrack by G.A.N.G. Both child assessments label these components not_supported, and no additional factual component is left uncovered. Since the parent is a conjunction of both source-specific claims and neither is established by the shown evidence, the parent claim is not_supported. No integer evidence IDs were provided in the input to cite.\", \"audit\": [{\"component\": \"Named 2008 Best Video Game Soundtrack by IGN\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Named 2008 Best Video Game Soundtrack by G.A.N.G.\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 608,
+      "completion_tokens": 717,
+      "total_tokens": 1325,
+      "cost": 0.0005214,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005214,
+        "upstream_inference_prompt_cost": 9.12e-05,
+        "upstream_inference_completions_cost": 0.0004302
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 521,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Fireworks",
+    "endpoint_id": "gen-1795738143-eU9Wbc9n9GEbaKFZOO67",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.381,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "not_supported",
+          "evidence_ids": [],
+          "rationale": "The parent claim decomposes into two source-specific award claims: (1) named 2008 Best Video Game Soundtrack by IGN, and (2) named 2008 Best Video Game Soundtrack by G.A.N.G. Both child assessments label these components not_supported, and no additional factual component is left uncovered. Since the parent is a conjunction of both source-specific claims and neither is established by the shown evidence, the parent claim is not_supported. No integer evidence IDs were provided in the input to cite.",
+          "audit": [
+            {
+              "component": "Named 2008 Best Video Game Soundtrack by IGN",
+              "status": "not_supported",
+              "evidence_ids": []
+            },
+            {
+              "component": "Named 2008 Best Video Game Soundtrack by G.A.N.G.",
+              "status": "not_supported",
+              "evidence_ids": []
+            }
+          ]
+        },
+        "raw": "{\"label\": \"not_supported\", \"evidence_ids\": [], \"rationale\": \"The parent claim decomposes into two source-specific award claims: (1) named 2008 Best Video Game Soundtrack by IGN, and (2) named 2008 Best Video Game Soundtrack by G.A.N.G. Both child assessments label these components not_supported, and no additional factual component is left uncovered. Since the parent is a conjunction of both source-specific claims and neither is established by the shown evidence, the parent claim is not_supported. No integer evidence IDs were provided in the input to cite.\", \"audit\": [{\"component\": \"Named 2008 Best Video Game Soundtrack by IGN\", \"status\": \"not_supported\", \"evidence_ids\": []}, {\"component\": \"Named 2008 Best Video Game Soundtrack by G.A.N.G.\", \"status\": \"not_supported\", \"evidence_ids\": []}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 608,
+          "completion_tokens": 717,
+          "total_tokens": 1325,
+          "cost": 0.0005214,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0005214,
+            "upstream_inference_prompt_cost": 9.12e-05,
+            "upstream_inference_completions_cost": 0.0004302
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 521,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Fireworks",
+        "endpoint_id": "gen-1795738143-eU9Wbc9n9GEbaKFZOO67",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 4.381,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

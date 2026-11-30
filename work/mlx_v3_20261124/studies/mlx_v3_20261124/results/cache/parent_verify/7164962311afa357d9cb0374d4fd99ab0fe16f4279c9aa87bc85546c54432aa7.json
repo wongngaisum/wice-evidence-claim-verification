@@ -1,0 +1,77 @@
+{
+  "cache_key": {
+    "experiment_id": "P4_openrouter_dev349",
+    "condition": "P4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02300"
+  },
+  "cache_key_hash": "7164962311afa357d9cb0374d4fd99ab0fe16f4279c9aa87bc85546c54432aa7",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "not_supported",
+      "evidence_ids": [
+        0,
+        42,
+        98,
+        115,
+        53
+      ],
+      "rationale": "The shown evidence does not state a J.D. from Boston College Law School in 1994; [0] is only a magazine title and [42] only describes legal work."
+    },
+    "raw": "{\"label\":\"not_supported\",\"evidence_ids\":[0,42,98,115,53],\"rationale\":\"The shown evidence does not state a J.D. from Boston College Law School in 1994; [0] is only a magazine title and [42] only describes legal work.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 906,
+      "completion_tokens": 891,
+      "total_tokens": 1797,
+      "cost": 0.000750151,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 227,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000750151,
+        "upstream_inference_prompt_cost": 3.7351e-05,
+        "upstream_inference_completions_cost": 0.0007128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 829,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "OpenInference",
+    "endpoint_id": "gen-1795537764-W2vNMUCVWMx8Nb9TmQNp",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.328,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    115,
+    0,
+    42,
+    98,
+    53
+  ]
+}

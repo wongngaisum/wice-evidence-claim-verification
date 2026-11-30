@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03706"
+  },
+  "cache_key_hash": "b30e13609de560c4c66f12ff388955803d3645f48d25db9a90c27794222a3d2d",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "Rare Beasts (film) will have a world premiere.",
+        "source_span": "It will have its world premiere",
+        "entities_resolved": true,
+        "logical_relation": "DISJUNCTION",
+        "unresolved_reference": false
+      },
+      {
+        "id": "c2",
+        "text": "The world premiere of Rare Beasts (film) will take place at the Venice Film Festival.",
+        "source_span": "at the Venice Film Festival",
+        "entities_resolved": true,
+        "logical_relation": "DISJUNCTION",
+        "unresolved_reference": false
+      },
+      {
+        "id": "c3",
+        "text": "The world premiere of Rare Beasts (film) will take place in August 2019.",
+        "source_span": "in August 2019",
+        "entities_resolved": true,
+        "logical_relation": "DISJUNCTION",
+        "unresolved_reference": false
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "Rare Beasts (film) will have a world premiere.",
+          "source_span": "It will have its world premiere",
+          "entities_resolved": true,
+          "logical_relation": "DISJUNCTION",
+          "unresolved_reference": false
+        },
+        {
+          "id": "c2",
+          "text": "The world premiere of Rare Beasts (film) will take place at the Venice Film Festival.",
+          "source_span": "at the Venice Film Festival",
+          "entities_resolved": true,
+          "logical_relation": "DISJUNCTION",
+          "unresolved_reference": false
+        },
+        {
+          "id": "c3",
+          "text": "The world premiere of Rare Beasts (film) will take place in August 2019.",
+          "source_span": "in August 2019",
+          "entities_resolved": true,
+          "logical_relation": "DISJUNCTION",
+          "unresolved_reference": false
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"c1\", \"text\": \"Rare Beasts (film) will have a world premiere.\", \"source_span\": \"It will have its world premiere\", \"entities_resolved\": true, \"logical_relation\": \"DISJUNCTION\", \"unresolved_reference\": false }, { \"id\": \"c2\", \"text\": \"The world premiere of Rare Beasts (film) will take place at the Venice Film Festival.\", \"source_span\": \"at the Venice Film Festival\", \"entities_resolved\": true, \"logical_relation\": \"DISJUNCTION\", \"unresolved_reference\": false }, { \"id\": \"c3\", \"text\": \"The world premiere of Rare Beasts (film) will take place in August 2019.\", \"source_span\": \"in August 2019\", \"entities_resolved\": true, \"logical_relation\": \"DISJUNCTION\", \"unresolved_reference\": false } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 134,
+      "completion_tokens": 5139,
+      "total_tokens": 5273,
+      "cost": 0.003097202,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003097202,
+        "upstream_inference_prompt_cost": 1.3802e-05,
+        "upstream_inference_completions_cost": 0.0030834
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4913,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795540680-Mxl1Mhv0y5udTpjzwTyk",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 31.914,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

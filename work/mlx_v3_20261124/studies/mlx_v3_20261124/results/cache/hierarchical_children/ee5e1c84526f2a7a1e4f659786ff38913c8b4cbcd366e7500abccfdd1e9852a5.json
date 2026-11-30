@@ -1,0 +1,181 @@
+{
+  "cache_key": {
+    "experiment_id": "H2_openrouter_dev349",
+    "condition": "H2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01997",
+    "child_id": "dev01997-2"
+  },
+  "cache_key_hash": "ee5e1c84526f2a7a1e4f659786ff38913c8b4cbcd366e7500abccfdd1e9852a5",
+  "prediction": "not_supported",
+  "success": true,
+  "attempts": [
+    {
+      "phase": "initial",
+      "request_max_tokens": 4096,
+      "reasoning_effort": null,
+      "finish_reason": "error",
+      "usage": {},
+      "provider": null,
+      "validation_error": "empty message content (finish_reason=length, reasoning_tokens=4430)",
+      "raw_response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 27.814,
+        "validation_error": "empty message content (finish_reason=length, reasoning_tokens=4430)",
+        "request_max_tokens": 4096,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "truncation_retry",
+      "request_max_tokens": 8192,
+      "reasoning_effort": null,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 334,
+        "completion_tokens": 1135,
+        "total_tokens": 1469,
+        "cost": 0.000656355,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 128,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000656355,
+          "upstream_inference_prompt_cost": 1.281e-05,
+          "upstream_inference_completions_cost": 0.000643545
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1094,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Wafer",
+      "validation_error": null,
+      "raw_response": {
+        "parsed": {
+          "evidence_ids": [
+            11
+          ],
+          "label": "not_supported",
+          "rationale": "[11] states father's age at death, but no evidence gives Hernandez's age then."
+        },
+        "raw": "{ \"evidence_ids\": [11], \"label\": \"not_supported\", \"rationale\": \"[11] states father's age at death, but no evidence gives Hernandez's age then.\" }",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 334,
+          "completion_tokens": 1135,
+          "total_tokens": 1469,
+          "cost": 0.000656355,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000656355,
+            "upstream_inference_prompt_cost": 1.281e-05,
+            "upstream_inference_completions_cost": 0.000643545
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1094,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795524965-ti0oEIxwOziAPG6tmucx",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.278,
+        "validation_error": null,
+        "request_max_tokens": 8192,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "failure_reasons": [],
+  "attempt_count": 2,
+  "final_response": {
+    "parsed": {
+      "evidence_ids": [
+        11
+      ],
+      "label": "not_supported",
+      "rationale": "[11] states father's age at death, but no evidence gives Hernandez's age then."
+    },
+    "raw": "{ \"evidence_ids\": [11], \"label\": \"not_supported\", \"rationale\": \"[11] states father's age at death, but no evidence gives Hernandez's age then.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 334,
+      "completion_tokens": 1135,
+      "total_tokens": 1469,
+      "cost": 0.000656355,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000656355,
+        "upstream_inference_prompt_cost": 1.281e-05,
+        "upstream_inference_completions_cost": 0.000643545
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1094,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795524965-ti0oEIxwOziAPG6tmucx",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.278,
+    "validation_error": null,
+    "request_max_tokens": 8192,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "validation_status": {
+      "json_ok": true,
+      "schema_ok": true,
+      "semantic_ok": true,
+      "errors": []
+    }
+  }
+}

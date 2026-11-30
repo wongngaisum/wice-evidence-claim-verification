@@ -1,0 +1,159 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev04062"
+  },
+  "cache_key_hash": "f4eab27c8d8dffa475eb4a59c7b694a0818ffb2e44cf03e5f84361356c2742fa",
+  "prediction": null,
+  "success": false,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": false,
+    "errors": [
+      "cited evidence {1, 2} not in presented set set()"
+    ]
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "rationale": "The first child subclaim ('LIPA was placed in the gold category') is fully supported by the evidence, which explicitly states that LIPA received the top Gold rating in the TEF and was judged by the TEF panel. However, the second child subclaim ('achieving the 15th highest award in the country') is not supported by the evidence, as the cited sources do not mention any ranking or position (e.g., 15th highest) within the TEF awards. Thus, while part of the parent claim is supported, the ranking component is not, leading to a 'partially_supported' label for the parent claim.",
+      "audit": [
+        {
+          "component": "LIPA was placed in the gold category in the TEF",
+          "status": "supported",
+          "evidence_ids": [
+            1
+          ]
+        },
+        {
+          "component": "LIPA achieved the 15th highest award in the country in the TEF",
+          "status": "not_supported",
+          "evidence_ids": [
+            2
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [1, 2], \"rationale\": \"The first child subclaim ('LIPA was placed in the gold category') is fully supported by the evidence, which explicitly states that LIPA received the top Gold rating in the TEF and was judged by the TEF panel. However, the second child subclaim ('achieving the 15th highest award in the country') is not supported by the evidence, as the cited sources do not mention any ranking or position (e.g., 15th highest) within the TEF awards. Thus, while part of the parent claim is supported, the ranking component is not, leading to a 'partially_supported' label for the parent claim.\", \"audit\": [{\"component\": \"LIPA was placed in the gold category in the TEF\", \"status\": \"supported\", \"evidence_ids\": [1]}, {\"component\": \"LIPA achieved the 15th highest award in the country in the TEF\", \"status\": \"not_supported\", \"evidence_ids\": [2]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 402,
+      "completion_tokens": 238,
+      "total_tokens": 640,
+      "cost": 0.00018096,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 164,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00018096,
+        "upstream_inference_prompt_cost": 3.816e-05,
+        "upstream_inference_completions_cost": 0.0001428
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795741327-QkDv2SS4pCp61s9qdkbP",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 1.762,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            1,
+            2
+          ],
+          "rationale": "The first child subclaim ('LIPA was placed in the gold category') is fully supported by the evidence, which explicitly states that LIPA received the top Gold rating in the TEF and was judged by the TEF panel. However, the second child subclaim ('achieving the 15th highest award in the country') is not supported by the evidence, as the cited sources do not mention any ranking or position (e.g., 15th highest) within the TEF awards. Thus, while part of the parent claim is supported, the ranking component is not, leading to a 'partially_supported' label for the parent claim.",
+          "audit": [
+            {
+              "component": "LIPA was placed in the gold category in the TEF",
+              "status": "supported",
+              "evidence_ids": [
+                1
+              ]
+            },
+            {
+              "component": "LIPA achieved the 15th highest award in the country in the TEF",
+              "status": "not_supported",
+              "evidence_ids": [
+                2
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [1, 2], \"rationale\": \"The first child subclaim ('LIPA was placed in the gold category') is fully supported by the evidence, which explicitly states that LIPA received the top Gold rating in the TEF and was judged by the TEF panel. However, the second child subclaim ('achieving the 15th highest award in the country') is not supported by the evidence, as the cited sources do not mention any ranking or position (e.g., 15th highest) within the TEF awards. Thus, while part of the parent claim is supported, the ranking component is not, leading to a 'partially_supported' label for the parent claim.\", \"audit\": [{\"component\": \"LIPA was placed in the gold category in the TEF\", \"status\": \"supported\", \"evidence_ids\": [1]}, {\"component\": \"LIPA achieved the 15th highest award in the country in the TEF\", \"status\": \"not_supported\", \"evidence_ids\": [2]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 402,
+          "completion_tokens": 238,
+          "total_tokens": 640,
+          "cost": 0.00018096,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 164,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00018096,
+            "upstream_inference_prompt_cost": 3.816e-05,
+            "upstream_inference_completions_cost": 0.0001428
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795741327-QkDv2SS4pCp61s9qdkbP",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 1.762,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

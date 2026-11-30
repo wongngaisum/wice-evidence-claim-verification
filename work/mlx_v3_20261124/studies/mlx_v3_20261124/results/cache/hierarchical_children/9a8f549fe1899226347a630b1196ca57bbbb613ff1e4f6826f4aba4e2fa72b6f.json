@@ -1,0 +1,155 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "condition": "H4",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03051",
+    "child_id": "dev03051-gen-1"
+  },
+  "cache_key_hash": "9a8f549fe1899226347a630b1196ca57bbbb613ff1e4f6826f4aba4e2fa72b6f",
+  "prediction": "partially_supported",
+  "success": true,
+  "attempts": [
+    {
+      "phase": "initial",
+      "request_max_tokens": 16384,
+      "reasoning_effort": null,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 268,
+        "completion_tokens": 520,
+        "total_tokens": 788,
+        "cost": 0.000304284,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 128,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000304284,
+          "upstream_inference_prompt_cost": 9.444e-06,
+          "upstream_inference_completions_cost": 0.00029484
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 466,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Wafer",
+      "validation_error": null,
+      "raw_response": {
+        "parsed": {
+          "evidence_ids": [
+            16,
+            0,
+            22
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence shows a list titled \"The 100 greatest novels of all time,\" but does not establish that it is personal."
+        },
+        "raw": "{\"evidence_ids\": [16, 0, 22], \"label\": \"partially_supported\", \"rationale\": \"Evidence shows a list titled \\\"The 100 greatest novels of all time,\\\" but does not establish that it is personal.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 268,
+          "completion_tokens": 520,
+          "total_tokens": 788,
+          "cost": 0.000304284,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000304284,
+            "upstream_inference_prompt_cost": 9.444e-06,
+            "upstream_inference_completions_cost": 0.00029484
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 466,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795593735-ukcH8Z1RrCVtAv0RybvR",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.709,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "failure_reasons": [],
+  "attempt_count": 1,
+  "final_response": {
+    "parsed": {
+      "evidence_ids": [
+        16,
+        0,
+        22
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence shows a list titled \"The 100 greatest novels of all time,\" but does not establish that it is personal."
+    },
+    "raw": "{\"evidence_ids\": [16, 0, 22], \"label\": \"partially_supported\", \"rationale\": \"Evidence shows a list titled \\\"The 100 greatest novels of all time,\\\" but does not establish that it is personal.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 268,
+      "completion_tokens": 520,
+      "total_tokens": 788,
+      "cost": 0.000304284,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000304284,
+        "upstream_inference_prompt_cost": 9.444e-06,
+        "upstream_inference_completions_cost": 0.00029484
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 466,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795593735-ukcH8Z1RrCVtAv0RybvR",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.709,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "validation_status": {
+      "json_ok": true,
+      "schema_ok": true,
+      "semantic_ok": true,
+      "errors": []
+    }
+  }
+}

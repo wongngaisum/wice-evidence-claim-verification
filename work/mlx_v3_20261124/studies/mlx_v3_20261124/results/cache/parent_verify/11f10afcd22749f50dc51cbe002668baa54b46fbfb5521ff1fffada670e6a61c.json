@@ -1,0 +1,133 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_parent_top5_openrouter_dev349",
+    "condition": "J3_parent_top5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01997"
+  },
+  "cache_key_hash": "11f10afcd22749f50dc51cbe002668baa54b46fbfb5521ff1fffada670e6a61c",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        11,
+        5,
+        10
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [11] gives a January 7, 2006 obituary for Daniel Hernandez, and [5][10] confirm the 2006 death of Aaron Hernandez's father. This supports the January 2006 death component. However, no supplied evidence establishes that the death was from complications from hernia surgery or that Hernandez was 16 when his father died. Thus, only part of the parent claim is supported."
+    },
+    "raw": "{\n  \"evidence_ids\": [11, 5, 10],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [11] gives a January 7, 2006 obituary for Daniel Hernandez, and [5][10] confirm the 2006 death of Aaron Hernandez's father. This supports the January 2006 death component. However, no supplied evidence establishes that the death was from complications from hernia surgery or that Hernandez was 16 when his father died. Thus, only part of the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 602,
+      "completion_tokens": 917,
+      "total_tokens": 1519,
+      "cost": 0.000546417,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000546417,
+        "upstream_inference_prompt_cost": 2.6478e-05,
+        "upstream_inference_completions_cost": 0.000519939
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 800,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795734069-Uf8gUSo4GXZOeOG3mdD7",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 4.17,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            11,
+            5,
+            10
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [11] gives a January 7, 2006 obituary for Daniel Hernandez, and [5][10] confirm the 2006 death of Aaron Hernandez's father. This supports the January 2006 death component. However, no supplied evidence establishes that the death was from complications from hernia surgery or that Hernandez was 16 when his father died. Thus, only part of the parent claim is supported."
+        },
+        "raw": "{\n  \"evidence_ids\": [11, 5, 10],\n  \"label\": \"partially_supported\",\n  \"rationale\": \"Evidence [11] gives a January 7, 2006 obituary for Daniel Hernandez, and [5][10] confirm the 2006 death of Aaron Hernandez's father. This supports the January 2006 death component. However, no supplied evidence establishes that the death was from complications from hernia surgery or that Hernandez was 16 when his father died. Thus, only part of the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 602,
+          "completion_tokens": 917,
+          "total_tokens": 1519,
+          "cost": 0.000546417,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000546417,
+            "upstream_inference_prompt_cost": 2.6478e-05,
+            "upstream_inference_completions_cost": 0.000519939
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 800,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795734069-Uf8gUSo4GXZOeOG3mdD7",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 4.17,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    11,
+    5,
+    0,
+    15,
+    10
+  ]
+}

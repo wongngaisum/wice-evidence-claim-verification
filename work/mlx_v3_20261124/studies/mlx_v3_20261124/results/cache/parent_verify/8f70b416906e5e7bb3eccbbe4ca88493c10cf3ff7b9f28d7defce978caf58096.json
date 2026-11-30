@@ -1,0 +1,105 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02746"
+  },
+  "cache_key_hash": "8f70b416906e5e7bb3eccbbe4ca88493c10cf3ff7b9f28d7defce978caf58096",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        16,
+        12
+      ],
+      "rationale": "Evidence [16] confirms winning Candidates and challenge bid; [12] confirms Carlsen match in London in November. It lacks March, 2018, score 9/14, and WCC 2018 year.",
+      "audit": [
+        {
+          "component": "Won the Candidates Tournament",
+          "status": "supported",
+          "evidence_ids": [
+            16
+          ]
+        },
+        {
+          "component": "In March / 2018 / score 9/14",
+          "status": "not_supported",
+          "evidence_ids": [
+            16
+          ]
+        },
+        {
+          "component": "Won right to challenge Magnus Carlsen",
+          "status": "supported",
+          "evidence_ids": [
+            16,
+            12
+          ]
+        },
+        {
+          "component": "World Chess Championship 2018 in London in November 2018",
+          "status": "partially_supported",
+          "evidence_ids": [
+            12
+          ]
+        }
+      ]
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [16, 12], \"rationale\": \"Evidence [16] confirms winning Candidates and challenge bid; [12] confirms Carlsen match in London in November. It lacks March, 2018, score 9/14, and WCC 2018 year.\", \"audit\": [ { \"component\": \"Won the Candidates Tournament\", \"status\": \"supported\", \"evidence_ids\": [16] }, { \"component\": \"In March / 2018 / score 9/14\", \"status\": \"not_supported\", \"evidence_ids\": [16] }, { \"component\": \"Won right to challenge Magnus Carlsen\", \"status\": \"supported\", \"evidence_ids\": [16, 12] }, { \"component\": \"World Chess Championship 2018 in London in November 2018\", \"status\": \"partially_supported\", \"evidence_ids\": [12] } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 416,
+      "completion_tokens": 1328,
+      "total_tokens": 1744,
+      "cost": 0.00068736,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00068736,
+        "upstream_inference_prompt_cost": 4.992e-05,
+        "upstream_inference_completions_cost": 0.00063744
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1123,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795533757-w9rPNh8h7YW7GlqIJCRV",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 8.238,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    12,
+    16,
+    38,
+    23,
+    15
+  ]
+}

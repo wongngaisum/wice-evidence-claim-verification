@@ -1,0 +1,134 @@
+{
+  "cache_key": {
+    "experiment_id": "J8_union_child_citations_openrouter_dev349",
+    "condition": "J8_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01892"
+  },
+  "cache_key_hash": "0d5dc6e4722116c7df28cd0db9cb983ab7545504a2b768b707e07cba0a2455aa",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        73,
+        98,
+        122,
+        131
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [73] supports the 41.3% figure as a Hindu share, and [98], [122], and [131] provide some context about Christian growth or conversion in Hindu-Christian settings. However, the supplied evidence does not establish a further decrease to 41.3% in 2016, nor that Christian missionaries caused it, nor that conversion was the main cause. Thus only some components of the parent claim are supported."
+    },
+    "raw": "{\"evidence_ids\":[73,98,122,131],\"label\":\"partially_supported\",\"rationale\":\"Evidence [73] supports the 41.3% figure as a Hindu share, and [98], [122], and [131] provide some context about Christian growth or conversion in Hindu-Christian settings. However, the supplied evidence does not establish a further decrease to 41.3% in 2016, nor that Christian missionaries caused it, nor that conversion was the main cause. Thus only some components of the parent claim are supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 654,
+      "completion_tokens": 3762,
+      "total_tokens": 4416,
+      "cost": 0.003476502,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003476502,
+        "upstream_inference_prompt_cost": 9.0702e-05,
+        "upstream_inference_completions_cost": 0.0033858
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3648,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "DigitalOcean",
+    "endpoint_id": "gen-1795733831-yH6StV6aOScpaokoqIkJ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 15.537,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            73,
+            98,
+            122,
+            131
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [73] supports the 41.3% figure as a Hindu share, and [98], [122], and [131] provide some context about Christian growth or conversion in Hindu-Christian settings. However, the supplied evidence does not establish a further decrease to 41.3% in 2016, nor that Christian missionaries caused it, nor that conversion was the main cause. Thus only some components of the parent claim are supported."
+        },
+        "raw": "{\"evidence_ids\":[73,98,122,131],\"label\":\"partially_supported\",\"rationale\":\"Evidence [73] supports the 41.3% figure as a Hindu share, and [98], [122], and [131] provide some context about Christian growth or conversion in Hindu-Christian settings. However, the supplied evidence does not establish a further decrease to 41.3% in 2016, nor that Christian missionaries caused it, nor that conversion was the main cause. Thus only some components of the parent claim are supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 654,
+          "completion_tokens": 3762,
+          "total_tokens": 4416,
+          "cost": 0.003476502,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.003476502,
+            "upstream_inference_prompt_cost": 9.0702e-05,
+            "upstream_inference_completions_cost": 0.0033858
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3648,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "DigitalOcean",
+        "endpoint_id": "gen-1795733831-yH6StV6aOScpaokoqIkJ",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 15.537,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    73,
+    98,
+    122,
+    131
+  ]
+}

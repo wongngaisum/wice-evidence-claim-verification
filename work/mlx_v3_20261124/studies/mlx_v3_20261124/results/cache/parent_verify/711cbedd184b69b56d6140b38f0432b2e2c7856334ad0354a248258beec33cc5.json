@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J8_union_child_citations_openrouter_dev349",
+    "condition": "J8_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02854"
+  },
+  "cache_key_hash": "711cbedd184b69b56d6140b38f0432b2e2c7856334ad0354a248258beec33cc5",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        49,
+        50
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [49] establishes that Hernandez roomed with the Pouncey twins off campus, and [50] establishes that the three grew close and that staff considered the Pounceys a positive influence. However, the evidence does not explicitly establish the temporal detail that Hernandez grew close with them specifically after rooming with them, so the parent claim is only partially supported."
+    },
+    "raw": "{\"evidence_ids\": [49, 50], \"label\": \"partially_supported\", \"rationale\": \"Evidence [49] establishes that Hernandez roomed with the Pouncey twins off campus, and [50] establishes that the three grew close and that staff considered the Pounceys a positive influence. However, the evidence does not explicitly establish the temporal detail that Hernandez grew close with them specifically after rooming with them, so the parent claim is only partially supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 478,
+      "completion_tokens": 688,
+      "total_tokens": 1166,
+      "cost": 0.000515236,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000515236,
+        "upstream_inference_prompt_cost": 6.8036e-05,
+        "upstream_inference_completions_cost": 0.0004472
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 589,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795733856-eFbmq7s4y8M0BspFa016",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 3.145,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            49,
+            50
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [49] establishes that Hernandez roomed with the Pouncey twins off campus, and [50] establishes that the three grew close and that staff considered the Pounceys a positive influence. However, the evidence does not explicitly establish the temporal detail that Hernandez grew close with them specifically after rooming with them, so the parent claim is only partially supported."
+        },
+        "raw": "{\"evidence_ids\": [49, 50], \"label\": \"partially_supported\", \"rationale\": \"Evidence [49] establishes that Hernandez roomed with the Pouncey twins off campus, and [50] establishes that the three grew close and that staff considered the Pounceys a positive influence. However, the evidence does not explicitly establish the temporal detail that Hernandez grew close with them specifically after rooming with them, so the parent claim is only partially supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 478,
+          "completion_tokens": 688,
+          "total_tokens": 1166,
+          "cost": 0.000515236,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000515236,
+            "upstream_inference_prompt_cost": 6.8036e-05,
+            "upstream_inference_completions_cost": 0.0004472
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 589,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795733856-eFbmq7s4y8M0BspFa016",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 3.145,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    49,
+    50
+  ]
+}

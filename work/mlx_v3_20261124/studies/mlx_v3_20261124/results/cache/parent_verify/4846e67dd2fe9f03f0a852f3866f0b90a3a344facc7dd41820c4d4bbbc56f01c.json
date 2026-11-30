@@ -1,0 +1,73 @@
+{
+  "cache_key": {
+    "experiment_id": "P2_openrouter_dev349",
+    "condition": "P2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03983"
+  },
+  "cache_key_hash": "4846e67dd2fe9f03f0a852f3866f0b90a3a344facc7dd41820c4d4bbbc56f01c",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        32
+      ],
+      "rationale": "Evidence [32] supports that the head of the county council is elected annually by a council vote, but it does not support the title 'reeve' or that the head must be one of its members."
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [32]  \n  , \"rationale\": \"Evidence [32] supports that the head of the county council is elected annually by a council vote, but it does not support the title 'reeve' or that the head must be one of its members.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 654,
+      "completion_tokens": 1753,
+      "total_tokens": 2407,
+      "cost": 0.001070522,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001070522,
+        "upstream_inference_prompt_cost": 1.8722e-05,
+        "upstream_inference_completions_cost": 0.0010518
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1684,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795530591-CPLJIo6gRqfaFegIF3ca",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 12.238,
+    "validation_error": null,
+    "request_max_tokens": 4096,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    32,
+    34,
+    31,
+    33,
+    22
+  ]
+}

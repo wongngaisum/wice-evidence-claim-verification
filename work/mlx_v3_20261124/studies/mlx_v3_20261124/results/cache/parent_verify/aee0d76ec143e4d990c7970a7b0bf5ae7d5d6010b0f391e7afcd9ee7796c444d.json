@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_scope_openrouter_dev349",
+    "condition": "J5_prompt_scope",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01864"
+  },
+  "cache_key_hash": "aee0d76ec143e4d990c7970a7b0bf5ae7d5d6010b0f391e7afcd9ee7796c444d",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [],
+      "rationale": "The decomposition preserves both main components. Child dev01864-gen-0 correctly finds no support for the front-cover debut, while child dev01864-gen-1 gives only partial support for regular later album artwork. Thus some but not all of the parent claim is established; gen-0 blocks full support, and gen-1 is the only reason the overall verdict is partial rather than not_supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[],\"rationale\":\"The decomposition preserves both main components. Child dev01864-gen-0 correctly finds no support for the front-cover debut, while child dev01864-gen-1 gives only partial support for regular later album artwork. Thus some but not all of the parent claim is established; gen-0 blocks full support, and gen-1 is the only reason the overall verdict is partial rather than not_supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 403,
+      "completion_tokens": 2926,
+      "total_tokens": 3329,
+      "cost": 0.001797109,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001797109,
+        "upstream_inference_prompt_cost": 4.1509e-05,
+        "upstream_inference_completions_cost": 0.0017556
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2826,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795738527-pqTswoyx6ep1zbDJ2b6Y",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 17.957,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [],
+          "rationale": "The decomposition preserves both main components. Child dev01864-gen-0 correctly finds no support for the front-cover debut, while child dev01864-gen-1 gives only partial support for regular later album artwork. Thus some but not all of the parent claim is established; gen-0 blocks full support, and gen-1 is the only reason the overall verdict is partial rather than not_supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[],\"rationale\":\"The decomposition preserves both main components. Child dev01864-gen-0 correctly finds no support for the front-cover debut, while child dev01864-gen-1 gives only partial support for regular later album artwork. Thus some but not all of the parent claim is established; gen-0 blocks full support, and gen-1 is the only reason the overall verdict is partial rather than not_supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 403,
+          "completion_tokens": 2926,
+          "total_tokens": 3329,
+          "cost": 0.001797109,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001797109,
+            "upstream_inference_prompt_cost": 4.1509e-05,
+            "upstream_inference_completions_cost": 0.0017556
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2826,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795738527-pqTswoyx6ep1zbDJ2b6Y",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 17.957,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": []
+}

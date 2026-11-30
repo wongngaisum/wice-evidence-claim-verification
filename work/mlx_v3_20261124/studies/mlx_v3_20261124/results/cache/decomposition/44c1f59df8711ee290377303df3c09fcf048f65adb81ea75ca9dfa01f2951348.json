@@ -1,0 +1,96 @@
+{
+  "cache_key": {
+    "experiment_id": "C2_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02195"
+  },
+  "cache_key_hash": "44c1f59df8711ee290377303df3c09fcf048f65adb81ea75ca9dfa01f2951348",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "sc1",
+        "text": "Vanessa Hudgens was included in the \"Forbes\" richest list in early 2007.",
+        "source_span": "Hudgens was included in \"Forbes\" richest list in early 2007",
+        "entities_resolved": true,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": false
+      },
+      {
+        "id": "sc2",
+        "text": "The \"Forbes\" article (specific article unresolved) noted that Vanessa Hudgens was included in \"Young Hollywood's Top Earning-Stars\".",
+        "source_span": "the \"Forbes\" article noted that she was included in \"Young Hollywood's Top Earning-Stars\"",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION",
+        "unresolved_reference": true,
+        "context_anchor": "the \"Forbes\" article"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "sc1",
+          "text": "Vanessa Hudgens was included in the \"Forbes\" richest list in early 2007.",
+          "source_span": "Hudgens was included in \"Forbes\" richest list in early 2007",
+          "entities_resolved": true,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": false
+        },
+        {
+          "id": "sc2",
+          "text": "The \"Forbes\" article (specific article unresolved) noted that Vanessa Hudgens was included in \"Young Hollywood's Top Earning-Stars\".",
+          "source_span": "the \"Forbes\" article noted that she was included in \"Young Hollywood's Top Earning-Stars\"",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION",
+          "unresolved_reference": true,
+          "context_anchor": "the \"Forbes\" article"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"sc1\",\n      \"text\": \"Vanessa Hudgens was included in the \\\"Forbes\\\" richest list in early 2007.\",\n      \"source_span\": \"Hudgens was included in \\\"Forbes\\\" richest list in early 2007\",\n      \"entities_resolved\":  true,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"unresolved_reference\": false\n    },\n    {\n      \"id\":  \"sc2\",\n      \"text\": \"The \\\"Forbes\\\" article (specific article unresolved) noted that Vanessa Hudgens was included in \\\"Young Hollywood's Top Earning-Stars\\\".\",\n      \"source_span\": \"the \\\"Forbes\\\" article noted that she was included in \\\"Young Hollywood's Top Earning-Stars\\\"\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"CONJUNCTION\",\n      \"unresolved_reference\": true,\n      \"context_anchor\": \"the \\\"Forbes\\\" article\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 199,
+      "completion_tokens": 8466,
+      "total_tokens": 8665,
+      "cost": 0.00544212,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00544212,
+        "upstream_inference_prompt_cost": 2.388e-05,
+        "upstream_inference_completions_cost": 0.00541824
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8237,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795535900-6i5hT7MbVqasDSJcGeFw",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 58.764,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

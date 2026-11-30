@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_mistral_openrouter_dev349",
+    "condition": "J5_child_mistral",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01451"
+  },
+  "cache_key_hash": "c6bb8131c42a7cc0890d4e01dcc634699af2138fe3885f3b8e6fbd069b410205",
+  "prediction": "supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "supported",
+      "evidence_ids": [
+        41,
+        158
+      ],
+      "rationale": "The decomposition covers all factual components of the parent claim: child 0 covers the date, selection, team, and competition, and child 1 covers the location. Child 0 is assessed as supported, and child 1 is supported by evidence IDs 41 and 158, which state the FIBA AmeriCup 2017 was held in Argentina. Therefore the parent claim is supported."
+    },
+    "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [41, 158],\n  \"rationale\": \"The decomposition covers all factual components of the parent claim: child 0 covers the date, selection, team, and competition, and child 1 covers the location. Child 0 is assessed as supported, and child 1 is supported by evidence IDs 41 and 158, which state the FIBA AmeriCup 2017 was held in Argentina. Therefore the parent claim is supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 426,
+      "completion_tokens": 3041,
+      "total_tokens": 3467,
+      "cost": 0.0014806944,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0014806944,
+        "upstream_inference_prompt_cost": 2.10144e-05,
+        "upstream_inference_completions_cost": 0.00145968
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2933,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "River",
+    "endpoint_id": "gen-1795739968-Kc4g26CHLeN2TOM0YAPQ",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 16.929,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "supported",
+          "evidence_ids": [
+            41,
+            158
+          ],
+          "rationale": "The decomposition covers all factual components of the parent claim: child 0 covers the date, selection, team, and competition, and child 1 covers the location. Child 0 is assessed as supported, and child 1 is supported by evidence IDs 41 and 158, which state the FIBA AmeriCup 2017 was held in Argentina. Therefore the parent claim is supported."
+        },
+        "raw": "{\n  \"label\": \"supported\",\n  \"evidence_ids\": [41, 158],\n  \"rationale\": \"The decomposition covers all factual components of the parent claim: child 0 covers the date, selection, team, and competition, and child 1 covers the location. Child 0 is assessed as supported, and child 1 is supported by evidence IDs 41 and 158, which state the FIBA AmeriCup 2017 was held in Argentina. Therefore the parent claim is supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 426,
+          "completion_tokens": 3041,
+          "total_tokens": 3467,
+          "cost": 0.0014806944,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0014806944,
+            "upstream_inference_prompt_cost": 2.10144e-05,
+            "upstream_inference_completions_cost": 0.00145968
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2933,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "River",
+        "endpoint_id": "gen-1795739968-Kc4g26CHLeN2TOM0YAPQ",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 16.929,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    41,
+    158
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "cache_key_hash": "ebd2d7d8a351113ebf708bf4e8beefb01433806b18a4eae825d323e8999b4010",
+  "cache_key": {
+    "experiment_id": "J5_openrouter_dev349",
+    "condition": "J5",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02252"
+  },
+  "prediction": "partially_supported",
+  "success": true,
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        22,
+        14,
+        58
+      ],
+      "rationale": "Evidence 22 supports the chemolithotroph component by confirming a Lake Untersee chemolithotroph that metabolises hydrogen. However, the claim also requires that the expedition found several new strains of extremophile microorganisms in the lake's waters. Evidence 14 only describes an expedition searching Lake Untersee, and evidence 58 reports one new bacterium from Yellowstone hot springs, not several new lake strains. Thus some but not all factual content is established."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [22, 14, 58],\n  \"rationale\": \"Evidence 22 supports the chemolithotroph component by confirming a Lake Untersee chemolithotroph that metabolises hydrogen. However, the claim also requires that the expedition found several new strains of extremophile microorganisms in the lake's waters. Evidence 14 only describes an expedition searching Lake Untersee, and evidence 58 reports one new bacterium from Yellowstone hot springs, not several new lake strains. Thus some but not all factual content is established.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 461,
+      "completion_tokens": 1901,
+      "total_tokens": 2362,
+      "cost": 0.001188083,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001188083,
+        "upstream_inference_prompt_cost": 4.7483e-05,
+        "upstream_inference_completions_cost": 0.0011406
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1778,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795706632-T1bxHjrfhaM9hw1V6PEs",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 13.042,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "evidence_ids_presented": [
+    14,
+    22,
+    58
+  ]
+}

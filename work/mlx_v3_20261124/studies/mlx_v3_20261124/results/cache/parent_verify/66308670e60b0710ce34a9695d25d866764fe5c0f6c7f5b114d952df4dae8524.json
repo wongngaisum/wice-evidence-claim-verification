@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "experiment_id": "J3_union_child_citations_openrouter_dev349",
+    "condition": "J3_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01153"
+  },
+  "cache_key_hash": "66308670e60b0710ce34a9695d25d866764fe5c0f6c7f5b114d952df4dae8524",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        7,
+        9,
+        10
+      ],
+      "rationale": "The evidence partially supports the claim: [9] lists Larysa Kondracki's The Whistleblower as a multiple nominee with six nods, and [7] provides the Genie Awards context. However, no evidence establishes that it was her debut feature, that it was released in 2011, or that the six nominations were at the 32nd Genie Awards. [10] mentions Best Picture and Best Director nominations for Café de flore, not for The Whistleblower, so it does not support that component."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [7, 9, 10],\n  \"rationale\": \"The evidence partially supports the claim: [9] lists Larysa Kondracki's The Whistleblower as a multiple nominee with six nods, and [7] provides the Genie Awards context. However, no evidence establishes that it was her debut feature, that it was released in 2011, or that the six nominations were at the 32nd Genie Awards. [10] mentions Best Picture and Best Director nominations for Café de flore, not for The Whistleblower, so it does not support that component.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 685,
+      "completion_tokens": 4060,
+      "total_tokens": 4745,
+      "cost": 0.002506555,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002506555,
+        "upstream_inference_prompt_cost": 7.0555e-05,
+        "upstream_inference_completions_cost": 0.002436
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3919,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795733283-zUwsWllgEtKjmPlYXP2O",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 22.666,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            7,
+            9,
+            10
+          ],
+          "rationale": "The evidence partially supports the claim: [9] lists Larysa Kondracki's The Whistleblower as a multiple nominee with six nods, and [7] provides the Genie Awards context. However, no evidence establishes that it was her debut feature, that it was released in 2011, or that the six nominations were at the 32nd Genie Awards. [10] mentions Best Picture and Best Director nominations for Café de flore, not for The Whistleblower, so it does not support that component."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [7, 9, 10],\n  \"rationale\": \"The evidence partially supports the claim: [9] lists Larysa Kondracki's The Whistleblower as a multiple nominee with six nods, and [7] provides the Genie Awards context. However, no evidence establishes that it was her debut feature, that it was released in 2011, or that the six nominations were at the 32nd Genie Awards. [10] mentions Best Picture and Best Director nominations for Café de flore, not for The Whistleblower, so it does not support that component.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 685,
+          "completion_tokens": 4060,
+          "total_tokens": 4745,
+          "cost": 0.002506555,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.002506555,
+            "upstream_inference_prompt_cost": 7.0555e-05,
+            "upstream_inference_completions_cost": 0.002436
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3919,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795733283-zUwsWllgEtKjmPlYXP2O",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 22.666,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    7,
+    9,
+    10
+  ]
+}

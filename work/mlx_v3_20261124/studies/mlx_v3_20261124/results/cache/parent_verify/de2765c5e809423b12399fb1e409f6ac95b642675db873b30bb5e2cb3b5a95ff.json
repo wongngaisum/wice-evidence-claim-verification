@@ -1,0 +1,139 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_off_openrouter_confirmation200",
+    "condition": "L2_off",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train46638"
+  },
+  "cache_key_hash": "de2765c5e809423b12399fb1e409f6ac95b642675db873b30bb5e2cb3b5a95ff",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        198,
+        199,
+        192,
+        196,
+        86
+      ],
+      "label": "partially_supported",
+      "rationale": "Evidence [198] and [199] establish that Frances Sternhagen played Bunny McDougal, and [192]/[196] indicate a connection to Malcolm in the Middle, but the shown evidence does not establish that Bunny was Trey's overbearing and intrusive mother or that Sternhagen received an Emmy nomination for that performance. Evidence [86] mentions Lead Actress in a Comedy Series but does not tie the nomination to Sternhagen or this role."
+    },
+    "raw": "{\n  \"evidence_ids\": [198, 199, 192, 196, 86],\n  \"label\": \"partially_supported\"\n  \n  ,\n  \"rationale\": \"Evidence [198] and [199] establish that Frances Sternhagen played Bunny McDougal, and [192]/[196] indicate a connection to Malcolm in the Middle, but the shown evidence does not establish that Bunny was Trey's overbearing and intrusive mother or that Sternhagen received an Emmy nomination for that performance. Evidence [86] mentions Lead Actress in a Comedy Series but does not tie the nomination to Sternhagen or this role.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 222,
+      "completion_tokens": 134,
+      "total_tokens": 356,
+      "cost": 8.3076e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.3076e-05,
+        "upstream_inference_prompt_cost": 7.098e-06,
+        "upstream_inference_completions_cost": 7.5978e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795864111-UCQ4JHbd4EMVJ6rEcK1V",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 1.032,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": "none",
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "reasoning",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            198,
+            199,
+            192,
+            196,
+            86
+          ],
+          "label": "partially_supported",
+          "rationale": "Evidence [198] and [199] establish that Frances Sternhagen played Bunny McDougal, and [192]/[196] indicate a connection to Malcolm in the Middle, but the shown evidence does not establish that Bunny was Trey's overbearing and intrusive mother or that Sternhagen received an Emmy nomination for that performance. Evidence [86] mentions Lead Actress in a Comedy Series but does not tie the nomination to Sternhagen or this role."
+        },
+        "raw": "{\n  \"evidence_ids\": [198, 199, 192, 196, 86],\n  \"label\": \"partially_supported\"\n  \n  ,\n  \"rationale\": \"Evidence [198] and [199] establish that Frances Sternhagen played Bunny McDougal, and [192]/[196] indicate a connection to Malcolm in the Middle, but the shown evidence does not establish that Bunny was Trey's overbearing and intrusive mother or that Sternhagen received an Emmy nomination for that performance. Evidence [86] mentions Lead Actress in a Comedy Series but does not tie the nomination to Sternhagen or this role.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 222,
+          "completion_tokens": 134,
+          "total_tokens": 356,
+          "cost": 8.3076e-05,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 8.3076e-05,
+            "upstream_inference_prompt_cost": 7.098e-06,
+            "upstream_inference_completions_cost": 7.5978e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795864111-UCQ4JHbd4EMVJ6rEcK1V",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 1.032,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": "none",
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "reasoning",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    198,
+    199,
+    192,
+    196,
+    86
+  ]
+}

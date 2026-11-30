@@ -1,0 +1,105 @@
+{
+  "cache_key": {
+    "experiment_id": "C1_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev01469"
+  },
+  "cache_key_hash": "848b937c1534619a419cd84c935c6d544eae4a2f6833603243f861b990ae67fc",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Daktronics was founded in 1968.",
+        "source_span": "Daktronics was founded in 1968",
+        "entities_resolved": false,
+        "logical_relation": "DISJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "Daktronics was founded by Aelred Kurtenbach and Duane Sander.",
+        "source_span": "Daktronics was founded in 1968 by  Aelred Kurtenbach and Duane Sander",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "Aelred Kurtenbach and Duane Sander were professors of electrical engineering at South Dakota State University in Brookings, SD.",
+        "source_span": "Aelred Kurtenbach and Duane Sander, professors of electrical engineering at South Dakota State University in Brookings, SD",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Daktronics was founded in 1968.",
+          "source_span": "Daktronics was founded in 1968",
+          "entities_resolved": false,
+          "logical_relation": "DISJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "Daktronics was founded by Aelred Kurtenbach and Duane Sander.",
+          "source_span": "Daktronics was founded in 1968 by  Aelred Kurtenbach and Duane Sander",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "Aelred Kurtenbach and Duane Sander were professors of electrical engineering at South Dakota State University in Brookings, SD.",
+          "source_span": "Aelred Kurtenbach and Duane Sander, professors of electrical engineering at South Dakota State University in Brookings, SD",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\"subclaims\":[{\"id\":  \"1\",\"text\": \"Daktronics was founded in 1968.\",\"source_span\": \"Daktronics was founded in 1968\",\"entities_resolved\": false,\"logical_relation\": \"DISJUNCTION\"},{\"id\":  \"2\",\"text\": \"Daktronics was founded by Aelred Kurtenbach and Duane Sander.\",\"source_span\": \"Daktronics was founded in 1968 by  Aelred Kurtenbach and Duane Sander\",\"entities_resolved\": false,\"logical_relation\": \"CONJUNCTION\"},{\"id\":  \"3\",\"text\": \"Aelred Kurtenbach and Duane Sander were professors of electrical engineering at South Dakota State University in Brookings, SD.\",\"source_span\": \"Aelred Kurtenbach and Duane Sander, professors of electrical engineering at South Dakota State University in Brookings, SD\",\"entities_resolved\": false,\"logical_relation\": \"CONJUNCTION\"}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 126,
+      "completion_tokens": 13411,
+      "total_tokens": 13537,
+      "cost": 0.008059578,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.008059578,
+        "upstream_inference_prompt_cost": 1.2978e-05,
+        "upstream_inference_completions_cost": 0.0080466
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 13186,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795529583-hxk8fhOunWFI9uujT3ks",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 78.871,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

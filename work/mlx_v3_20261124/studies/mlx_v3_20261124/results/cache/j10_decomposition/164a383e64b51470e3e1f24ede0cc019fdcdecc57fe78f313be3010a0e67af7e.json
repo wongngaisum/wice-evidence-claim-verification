@@ -1,0 +1,169 @@
+{
+  "parent_id": "dev04133",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "prompt": "Decompose the original claim into a minimal set of independently verifiable statements that together preserve its entire meaning. Work from the claim alone. Never add facts. In each subclaim's text, keep the original relation explicit, including its arguments, direction, polarity, modality, attribution and scope. A relation tag alone is insufficient.\nFor a causal statement, retain the asserted link from cause to effect in one statement. Separate statements that its endpoints occurred do not cover the causal assertion. For temporal statements, keep the events and their ordering, duration, or date anchor together. Do not infer a date that the claim leaves unspecified. For conditionals, retain the antecedent and consequent together and preserve distinctions such as \"if\", \"only if\", and \"unless\". Do not assert either side as an unconditional fact. Preserve disjunctions and negation as written. Do not invent any causal, temporal or conditional link in a claim that lacks it.\nSplit independent facts where useful. If splitting would weaken or change a relation, keep the linked clause intact, even if the result is one unit. Give each unit a logical_relation tag and a verbatim, contiguous source_span from the parent. Recheck that the units jointly cover the original claim before returning JSON.\n\nCLAIM: In 2013, Gaetz announced that in 2016 he would run for the 1st District state senate seat then held by his father, state senator Don Gaetz, who was due to be term-limited out of the Senate in 2016.",
+  "response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "In 2013, Gaetz announced that in 2016 he would run for the 1st District state senate seat then held by his father.",
+          "source_span": "In 2013, Gaetz announced that in 2016 he would run for the 1st District state senate seat then held by his father",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL",
+          "context_anchor": "In 2013, Gaetz announced that in 2016 he would run for the 1st District state senate seat then held by his father"
+        },
+        {
+          "id": "2",
+          "text": "Don Gaetz was Gaetz's father.",
+          "source_span": "his father, state senator Don Gaetz",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL",
+          "context_anchor": "his father, state senator Don Gaetz"
+        },
+        {
+          "id": "3",
+          "text": "Don Gaetz was a state senator.",
+          "source_span": "state senator Don Gaetz",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL",
+          "context_anchor": "state senator Don Gaetz"
+        },
+        {
+          "id": "4",
+          "text": "Don Gaetz was due to be term-limited out of the Senate in 2016.",
+          "source_span": "who was due to be term-limited out of the Senate in 2016",
+          "entities_resolved": false,
+          "logical_relation": "TEMPORAL",
+          "context_anchor": "who was due to be term-limited out of the Senate in 2016"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"In 2013, Gaetz announced that in 2016 he would run for the 1st District state senate seat then held by his father.\",\n      \"source_span\": \"In 2013, Gaetz announced that in 2016 he would run for the 1st District state senate seat then held by his father\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"TEMPORAL\",\n      \"context_anchor\": \"In 2013, Gaetz announced that in 2016 he would run for the 1st District state senate seat then held by his father\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"Don Gaetz was Gaetz's father.\",\n      \"source_span\": \"his father, state senator Don Gaetz\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"TEMPORAL\",\n      \"context_anchor\": \"his father, state senator Don Gaetz\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"Don Gaetz was a state senator.\",\n      \"source_span\": \"state senator Don Gaetz\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"TEMPORAL\",\n      \"context_anchor\": \"state senator Don Gaetz\"\n    },\n    {\n      \"id\":  \"4\",\n      \"text\": \"Don Gaetz was due to be term-limited out of the Senate in 2016.\",\n      \"source_span\": \"who was due to be term-limited out of the Senate in 2016\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"TEMPORAL\",\n      \"context_anchor\": \"who was due to be term-limited out of the Senate in 2016\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 338,
+      "completion_tokens": 13538,
+      "total_tokens": 13876,
+      "cost": 0.0095442,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0095442,
+        "upstream_inference_prompt_cost": 6.76e-05,
+        "upstream_inference_completions_cost": 0.0094766
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 13107,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Ionstream",
+    "endpoint_id": "gen-1795763712-PCOGCOgD4YznQm9JLgRa",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 64.675,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "hierarchical_call_log": [
+      {
+        "phase": "initial",
+        "response": {
+          "parsed": {
+            "subclaims": [
+              {
+                "id": "1",
+                "text": "In 2013, Gaetz announced that in 2016 he would run for the 1st District state senate seat then held by his father.",
+                "source_span": "In 2013, Gaetz announced that in 2016 he would run for the 1st District state senate seat then held by his father",
+                "entities_resolved": false,
+                "logical_relation": "TEMPORAL",
+                "context_anchor": "In 2013, Gaetz announced that in 2016 he would run for the 1st District state senate seat then held by his father"
+              },
+              {
+                "id": "2",
+                "text": "Don Gaetz was Gaetz's father.",
+                "source_span": "his father, state senator Don Gaetz",
+                "entities_resolved": false,
+                "logical_relation": "TEMPORAL",
+                "context_anchor": "his father, state senator Don Gaetz"
+              },
+              {
+                "id": "3",
+                "text": "Don Gaetz was a state senator.",
+                "source_span": "state senator Don Gaetz",
+                "entities_resolved": false,
+                "logical_relation": "TEMPORAL",
+                "context_anchor": "state senator Don Gaetz"
+              },
+              {
+                "id": "4",
+                "text": "Don Gaetz was due to be term-limited out of the Senate in 2016.",
+                "source_span": "who was due to be term-limited out of the Senate in 2016",
+                "entities_resolved": false,
+                "logical_relation": "TEMPORAL",
+                "context_anchor": "who was due to be term-limited out of the Senate in 2016"
+              }
+            ]
+          },
+          "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"In 2013, Gaetz announced that in 2016 he would run for the 1st District state senate seat then held by his father.\",\n      \"source_span\": \"In 2013, Gaetz announced that in 2016 he would run for the 1st District state senate seat then held by his father\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"TEMPORAL\",\n      \"context_anchor\": \"In 2013, Gaetz announced that in 2016 he would run for the 1st District state senate seat then held by his father\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"Don Gaetz was Gaetz's father.\",\n      \"source_span\": \"his father, state senator Don Gaetz\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"TEMPORAL\",\n      \"context_anchor\": \"his father, state senator Don Gaetz\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"Don Gaetz was a state senator.\",\n      \"source_span\": \"state senator Don Gaetz\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"TEMPORAL\",\n      \"context_anchor\": \"state senator Don Gaetz\"\n    },\n    {\n      \"id\":  \"4\",\n      \"text\": \"Don Gaetz was due to be term-limited out of the Senate in 2016.\",\n      \"source_span\": \"who was due to be term-limited out of the Senate in 2016\",\n      \"entities_resolved\":  false,\n      \"logical_relation\": \"TEMPORAL\",\n      \"context_anchor\": \"who was due to be term-limited out of the Senate in 2016\"\n    }\n  ]\n}",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 338,
+            "completion_tokens": 13538,
+            "total_tokens": 13876,
+            "cost": 0.0095442,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": 0.0095442,
+              "upstream_inference_prompt_cost": 6.76e-05,
+              "upstream_inference_completions_cost": 0.0094766
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 13107,
+              "image_tokens": 0,
+              "audio_tokens": 0
+            }
+          },
+          "provider": "Ionstream",
+          "endpoint_id": "gen-1795763712-PCOGCOgD4YznQm9JLgRa",
+          "model": "deepseek/deepseek-v4.1-flash",
+          "latency_s": 64.675,
+          "validation_error": null,
+          "request_max_tokens": 16384,
+          "reasoning_effort": null,
+          "request_body_keys": [
+            "max_tokens",
+            "messages",
+            "model",
+            "provider",
+            "response_format",
+            "temperature"
+          ]
+        }
+      }
+    ],
+    "attempt_count": 1
+  },
+  "errors": [],
+  "success": true
+}

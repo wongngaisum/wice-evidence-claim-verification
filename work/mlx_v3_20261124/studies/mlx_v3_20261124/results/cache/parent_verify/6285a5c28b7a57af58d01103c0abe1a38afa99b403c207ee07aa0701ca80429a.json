@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_child_qwen_openrouter_dev349",
+    "condition": "J5_child_qwen",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02203"
+  },
+  "cache_key_hash": "6285a5c28b7a57af58d01103c0abe1a38afa99b403c207ee07aa0701ca80429a",
+  "prediction": "not_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "evidence_ids": [
+        42
+      ],
+      "label": "not_supported",
+      "rationale": "The child decomposition covers all factual components of the parent claim: debut date, start, 2-1 loss to Real Salt Lake, 8 saves, and 2 goals allowed. The only cited evidence ID, 42, mentions 25 saves in 2018 and does not establish the debut date, start, match result, 8 saves, or 2 goals allowed. Therefore, the supplied evidence fails to establish the parent claim."
+    },
+    "raw": "{\"evidence_ids\": [42], \"label\": \"not_supported\", \"rationale\": \"The child decomposition covers all factual components of the parent claim: debut date, start, 2-1 loss to Real Salt Lake, 8 saves, and 2 goals allowed. The only cited evidence ID, 42, mentions 25 saves in 2018 and does not establish the debut date, start, match result, 8 saves, or 2 goals allowed. Therefore, the supplied evidence fails to establish the parent claim.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 507,
+      "completion_tokens": 1998,
+      "total_tokens": 2505,
+      "cost": 0.001372246,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001372246,
+        "upstream_inference_prompt_cost": 7.3546e-05,
+        "upstream_inference_completions_cost": 0.0012987
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1887,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Wafer",
+    "endpoint_id": "gen-1795739740-kqpNPi6MQXFkiAvEsNAz",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 7.362,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "evidence_ids": [
+            42
+          ],
+          "label": "not_supported",
+          "rationale": "The child decomposition covers all factual components of the parent claim: debut date, start, 2-1 loss to Real Salt Lake, 8 saves, and 2 goals allowed. The only cited evidence ID, 42, mentions 25 saves in 2018 and does not establish the debut date, start, match result, 8 saves, or 2 goals allowed. Therefore, the supplied evidence fails to establish the parent claim."
+        },
+        "raw": "{\"evidence_ids\": [42], \"label\": \"not_supported\", \"rationale\": \"The child decomposition covers all factual components of the parent claim: debut date, start, 2-1 loss to Real Salt Lake, 8 saves, and 2 goals allowed. The only cited evidence ID, 42, mentions 25 saves in 2018 and does not establish the debut date, start, match result, 8 saves, or 2 goals allowed. Therefore, the supplied evidence fails to establish the parent claim.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 507,
+          "completion_tokens": 1998,
+          "total_tokens": 2505,
+          "cost": 0.001372246,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001372246,
+            "upstream_inference_prompt_cost": 7.3546e-05,
+            "upstream_inference_completions_cost": 0.0012987
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1887,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Wafer",
+        "endpoint_id": "gen-1795739740-kqpNPi6MQXFkiAvEsNAz",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 7.362,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    42
+  ]
+}

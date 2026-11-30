@@ -1,0 +1,160 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_judge_mistral_openrouter_dev349",
+    "condition": "J5_judge_mistral",
+    "model": "mistralai/mistral-small-2603",
+    "parent_id": "dev02311"
+  },
+  "cache_key_hash": "4b25da635d9411a1827aa02770a2339f317685c72f81706a43fa539b960bf9dc",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        86,
+        89
+      ],
+      "rationale": "The child assessment for the men's volleyball team is only partially supported because evidence [86] confirms their win of the National Student Cup 'this year' but does not explicitly state the year 2019. While the temporal context ('after 2018') in [86] implies the win occurred in 2019, this is not explicitly confirmed. The child assessment for the women's volleyball team is fully supported by evidence [89], which explicitly states they won their first gold in 2019. Since the parent claim requires both teams to have won in 2019, the lack of explicit year confirmation for the men's team means the parent claim is not fully supported by the provided evidence.",
+      "audit": [
+        {
+          "component": "Men's volleyball team won the national student cup in 2019",
+          "status": "partially_supported",
+          "evidence_ids": [
+            86
+          ]
+        },
+        {
+          "component": "Women's volleyball team won the national student cup in 2019",
+          "status": "supported",
+          "evidence_ids": [
+            89
+          ]
+        }
+      ]
+    },
+    "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [86, 89], \"rationale\": \"The child assessment for the men's volleyball team is only partially supported because evidence [86] confirms their win of the National Student Cup 'this year' but does not explicitly state the year 2019. While the temporal context ('after 2018') in [86] implies the win occurred in 2019, this is not explicitly confirmed. The child assessment for the women's volleyball team is fully supported by evidence [89], which explicitly states they won their first gold in 2019. Since the parent claim requires both teams to have won in 2019, the lack of explicit year confirmation for the men's team means the parent claim is not fully supported by the provided evidence.\", \"audit\": [{\"component\": \"Men's volleyball team won the national student cup in 2019\", \"status\": \"partially_supported\", \"evidence_ids\": [86]}, {\"component\": \"Women's volleyball team won the national student cup in 2019\", \"status\": \"supported\", \"evidence_ids\": [89]}]}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 395,
+      "completion_tokens": 259,
+      "total_tokens": 654,
+      "cost": 0.00021465,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00021465,
+        "upstream_inference_prompt_cost": 5.925e-05,
+        "upstream_inference_completions_cost": 0.0001554
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Mistral",
+    "endpoint_id": "gen-1795738110-dUW4nv7MFrKCDelfICd6",
+    "model": "mistralai/mistral-small-2603",
+    "latency_s": 1.978,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            86,
+            89
+          ],
+          "rationale": "The child assessment for the men's volleyball team is only partially supported because evidence [86] confirms their win of the National Student Cup 'this year' but does not explicitly state the year 2019. While the temporal context ('after 2018') in [86] implies the win occurred in 2019, this is not explicitly confirmed. The child assessment for the women's volleyball team is fully supported by evidence [89], which explicitly states they won their first gold in 2019. Since the parent claim requires both teams to have won in 2019, the lack of explicit year confirmation for the men's team means the parent claim is not fully supported by the provided evidence.",
+          "audit": [
+            {
+              "component": "Men's volleyball team won the national student cup in 2019",
+              "status": "partially_supported",
+              "evidence_ids": [
+                86
+              ]
+            },
+            {
+              "component": "Women's volleyball team won the national student cup in 2019",
+              "status": "supported",
+              "evidence_ids": [
+                89
+              ]
+            }
+          ]
+        },
+        "raw": "{\"label\": \"partially_supported\", \"evidence_ids\": [86, 89], \"rationale\": \"The child assessment for the men's volleyball team is only partially supported because evidence [86] confirms their win of the National Student Cup 'this year' but does not explicitly state the year 2019. While the temporal context ('after 2018') in [86] implies the win occurred in 2019, this is not explicitly confirmed. The child assessment for the women's volleyball team is fully supported by evidence [89], which explicitly states they won their first gold in 2019. Since the parent claim requires both teams to have won in 2019, the lack of explicit year confirmation for the men's team means the parent claim is not fully supported by the provided evidence.\", \"audit\": [{\"component\": \"Men's volleyball team won the national student cup in 2019\", \"status\": \"partially_supported\", \"evidence_ids\": [86]}, {\"component\": \"Women's volleyball team won the national student cup in 2019\", \"status\": \"supported\", \"evidence_ids\": [89]}]}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 395,
+          "completion_tokens": 259,
+          "total_tokens": 654,
+          "cost": 0.00021465,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00021465,
+            "upstream_inference_prompt_cost": 5.925e-05,
+            "upstream_inference_completions_cost": 0.0001554
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Mistral",
+        "endpoint_id": "gen-1795738110-dUW4nv7MFrKCDelfICd6",
+        "model": "mistralai/mistral-small-2603",
+        "latency_s": 1.978,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    86,
+    89
+  ]
+}

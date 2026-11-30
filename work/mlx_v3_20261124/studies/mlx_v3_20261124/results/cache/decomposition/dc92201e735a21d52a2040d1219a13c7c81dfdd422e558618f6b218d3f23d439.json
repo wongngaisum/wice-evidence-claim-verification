@@ -1,0 +1,90 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_dev349",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03013"
+  },
+  "cache_key_hash": "dc92201e735a21d52a2040d1219a13c7c81dfdd422e558618f6b218d3f23d439",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "She began singing at a young age.",
+        "source_span": "She began singing at a young age",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "She learned guitar in her teenage years.",
+        "source_span": "and learned guitar in her teenage years",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "She began singing at a young age.",
+          "source_span": "She began singing at a young age",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "She learned guitar in her teenage years.",
+          "source_span": "and learned guitar in her teenage years",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"She began singing at a young age.\",\n      \"source_span\": \"She began singing at a young age\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"She learned guitar in her teenage years.\",\n      \"source_span\": \"and learned guitar in her teenage years\"\n    ,\n      \"entities_resolved\": false\n    ,\n      \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 104,
+      "completion_tokens": 3658,
+      "total_tokens": 3762,
+      "cost": 0.002205512,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002205512,
+        "upstream_inference_prompt_cost": 1.0712e-05,
+        "upstream_inference_completions_cost": 0.0021948
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3511,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795593502-QKV7qRF8JC42aLTBC8Py",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 34.756,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "experiment_id": "H4_openrouter_confirmation200",
+    "decomposition_mode": "C1_claim_only",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train28854"
+  },
+  "cache_key_hash": "edb51a64c233122a7ae132c139d8f7d3de562e81589cc8e6ccb89a4adb9db177",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "1",
+        "text": "Broadhead re-joined Buxton for the second time.",
+        "source_span": "Broadhead re-joined Buxton for the second time",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "2",
+        "text": "Broadhead re-joined Buxton on 4 October 2014.",
+        "source_span": "Broadhead re-joined Buxton for the second time on 4 October 2014",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      },
+      {
+        "id": "3",
+        "text": "Following this, Broadhead re-joined Buxton.",
+        "source_span": "Following this, Broadhead re-joined Buxton",
+        "entities_resolved": false,
+        "logical_relation": "CONJUNCTION"
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": true,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "1",
+          "text": "Broadhead re-joined Buxton for the second time.",
+          "source_span": "Broadhead re-joined Buxton for the second time",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "2",
+          "text": "Broadhead re-joined Buxton on 4 October 2014.",
+          "source_span": "Broadhead re-joined Buxton for the second time on 4 October 2014",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        },
+        {
+          "id": "3",
+          "text": "Following this, Broadhead re-joined Buxton.",
+          "source_span": "Following this, Broadhead re-joined Buxton",
+          "entities_resolved": false,
+          "logical_relation": "CONJUNCTION"
+        }
+      ]
+    },
+    "raw": "{\n  \"subclaims\": [\n    {\n      \"id\":  \"1\",\n      \"text\": \"Broadhead re-joined Buxton for the second time.\",\n      \"source_span\": \"Broadhead re-joined Buxton for the second time\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"2\",\n      \"text\": \"Broadhead re-joined Buxton on 4 October 2014.\",\n      \"source_span\": \"Broadhead re-joined Buxton for the second time on 4 October 2014\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    },\n    {\n      \"id\":  \"3\",\n      \"text\": \"Following this, Broadhead re-joined Buxton.\",\n      \"source_span\": \"Following this, Broadhead re-joined Buxton\"\n    ,\n    \"entities_resolved\": false\n    ,\n    \"logical_relation\": \"CONJUNCTION\"\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 110,
+      "completion_tokens": 11663,
+      "total_tokens": 11773,
+      "cost": 0.00747752,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00747752,
+        "upstream_inference_prompt_cost": 1.32e-05,
+        "upstream_inference_completions_cost": 0.00746432
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 11423,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795859194-nE5WF4co3FrVVTDhMaFq",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 47.794,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  }
+}

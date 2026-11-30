@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J8_union_child_citations_openrouter_dev349",
+    "condition": "J8_union_child_citations",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev03640"
+  },
+  "cache_key_hash": "f38999ba4a61a1eef284b0593b66b2b7b9017f4f7055ad6c1c76b6c180385f54",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        9,
+        12
+      ],
+      "rationale": "Evidence 9 supports that PKK-affiliated media later posted a video purporting to show a fighter downing a Cobra helicopter with a MANPADS, but it does not explicitly establish that the PKK itself released the footage or that the footage specifically showed the rocket being fired and striking the helicopter. Evidence 12 describes a fighter standing to fire after the launcher locks on, but it is not tied to the released video. Thus the parent claim is only partially supported."
+    },
+    "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[9,12],\"rationale\":\"Evidence 9 supports that PKK-affiliated media later posted a video purporting to show a fighter downing a Cobra helicopter with a MANPADS, but it does not explicitly establish that the PKK itself released the footage or that the footage specifically showed the rocket being fired and striking the helicopter. Evidence 12 describes a fighter standing to fire after the launcher locks on, but it is not tied to the released video. Thus the parent claim is only partially supported.\"}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 646,
+      "completion_tokens": 1435,
+      "total_tokens": 2081,
+      "cost": 0.001023918,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001023918,
+        "upstream_inference_prompt_cost": 7.6818e-05,
+        "upstream_inference_completions_cost": 0.0009471
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1318,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795733888-XRGDLoyyRZGW95LiZrZE",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 6.502,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            9,
+            12
+          ],
+          "rationale": "Evidence 9 supports that PKK-affiliated media later posted a video purporting to show a fighter downing a Cobra helicopter with a MANPADS, but it does not explicitly establish that the PKK itself released the footage or that the footage specifically showed the rocket being fired and striking the helicopter. Evidence 12 describes a fighter standing to fire after the launcher locks on, but it is not tied to the released video. Thus the parent claim is only partially supported."
+        },
+        "raw": "{\"label\":\"partially_supported\",\"evidence_ids\":[9,12],\"rationale\":\"Evidence 9 supports that PKK-affiliated media later posted a video purporting to show a fighter downing a Cobra helicopter with a MANPADS, but it does not explicitly establish that the PKK itself released the footage or that the footage specifically showed the rocket being fired and striking the helicopter. Evidence 12 describes a fighter standing to fire after the launcher locks on, but it is not tied to the released video. Thus the parent claim is only partially supported.\"}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 646,
+          "completion_tokens": 1435,
+          "total_tokens": 2081,
+          "cost": 0.001023918,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001023918,
+            "upstream_inference_prompt_cost": 7.6818e-05,
+            "upstream_inference_completions_cost": 0.0009471
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1318,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795733888-XRGDLoyyRZGW95LiZrZE",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 6.502,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    9,
+    12
+  ]
+}

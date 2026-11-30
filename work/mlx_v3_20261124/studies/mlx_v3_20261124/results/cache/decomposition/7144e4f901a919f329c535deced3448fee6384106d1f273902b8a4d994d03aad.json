@@ -1,0 +1,127 @@
+{
+  "cache_key": {
+    "experiment_id": "H5_openrouter_dev349",
+    "decomposition_mode": "C2_context",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev00956"
+  },
+  "cache_key_hash": "7144e4f901a919f329c535deced3448fee6384106d1f273902b8a4d994d03aad",
+  "parsed": {
+    "subclaims": [
+      {
+        "id": "c1",
+        "text": "Charlie Russell died.",
+        "source_span": "He died",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false
+      },
+      {
+        "id": "c2",
+        "text": "Charlie Russell died after complications from a surgery.",
+        "source_span": "He died after complications from a surgery",
+        "entities_resolved": true,
+        "logical_relation": "CAUSAL",
+        "unresolved_reference": false
+      },
+      {
+        "id": "c3",
+        "text": "Charlie Russell died at a hospital in Calgary, Alberta.",
+        "source_span": "at a hospital in Calgary, Alberta",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false
+      },
+      {
+        "id": "c4",
+        "text": "Charlie Russell died on May 7, 2018.",
+        "source_span": "on May 7, 2018",
+        "entities_resolved": true,
+        "logical_relation": "SINGLE",
+        "unresolved_reference": false
+      }
+    ]
+  },
+  "success": true,
+  "aggregate_safe": false,
+  "schema_errors": [],
+  "raw_response": {
+    "parsed": {
+      "subclaims": [
+        {
+          "id": "c1",
+          "text": "Charlie Russell died.",
+          "source_span": "He died",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false
+        },
+        {
+          "id": "c2",
+          "text": "Charlie Russell died after complications from a surgery.",
+          "source_span": "He died after complications from a surgery",
+          "entities_resolved": true,
+          "logical_relation": "CAUSAL",
+          "unresolved_reference": false
+        },
+        {
+          "id": "c3",
+          "text": "Charlie Russell died at a hospital in Calgary, Alberta.",
+          "source_span": "at a hospital in Calgary, Alberta",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false
+        },
+        {
+          "id": "c4",
+          "text": "Charlie Russell died on May 7, 2018.",
+          "source_span": "on May 7, 2018",
+          "entities_resolved": true,
+          "logical_relation": "SINGLE",
+          "unresolved_reference": false
+        }
+      ]
+    },
+    "raw": "{ \"subclaims\": [ { \"id\": \"c1\", \"text\": \"Charlie Russell died.\", \"source_span\": \"He died\" , \"entities_resolved\": true, \"logical_relation\": \"SINGLE\", \"unresolved_reference\": false }, { \"id\": \"c2\", \"text\": \"Charlie Russell died after complications from a surgery.\", \"source_span\": \"He died after complications from a surgery\", \"entities_resolved\": true, \"logical_relation\": \"CAUSAL\", \"unresolved_reference\": false }, { \"id\": \"c3\", \"text\": \"Charlie Russell died at a hospital in Calgary, Alberta.\", \"source_span\": \"at a hospital in Calgary, Alberta\", \"entities_resolved\": true, \"logical_relation\": \"SINGLE\", \"unresolved_reference\": false }, { \"id\": \"c4\", \"text\": \"Charlie Russell died on May 7, 2018.\", \"source_span\": \"on May 7, 2018\", \"entities_resolved\": true, \"logical_relation\": \"SINGLE\", \"unresolved_reference\": false } ] }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 409,
+      "completion_tokens": 4961,
+      "total_tokens": 5370,
+      "cost": 0.003018727,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003018727,
+        "upstream_inference_prompt_cost": 4.2127e-05,
+        "upstream_inference_completions_cost": 0.0029766
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4698,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795616637-831mNXe01PtAKyD5YJek",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 23.185,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "aggregate_unsafe_reason": "can_aggregate_safely returned False"
+}

@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "experiment_id": "J5_prompt_coverage_openrouter_dev349",
+    "condition": "J5_prompt_coverage",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev02311"
+  },
+  "cache_key_hash": "6c7d3da8b65b6b6ed62bc24d28cbe019c28cdbdc18779443f35cac51ce3c39ed",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        86,
+        89
+      ],
+      "rationale": "The parent claim has two components: the men's team won the National Student Cup in 2019 and the women's team won it in 2019. The child decomposition covers both. The men's component is only partially supported: [86] shows the men's team won the National Student Cup 'this year' but does not specify 2019. The women's component is supported by [86] and [89] per the child assessment. Because the parent requires both teams to have won in 2019 and the men's 2019 year is not established, the parent is partially_supported."
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [86, 89],\n  \"rationale\": \"The parent claim has two components: the men's team won the National Student Cup in 2019 and the women's team won it in 2019. The child decomposition covers both. The men's component is only partially supported: [86] shows the men's team won the National Student Cup 'this year' but does not specify 2019. The women's component is supported by [86] and [89] per the child assessment. Because the parent requires both teams to have won in 2019 and the men's 2019 year is not established, the parent is partially_supported.\"\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 414,
+      "completion_tokens": 5137,
+      "total_tokens": 5551,
+      "cost": 0.00347115,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00347115,
+        "upstream_inference_prompt_cost": 8.073e-05,
+        "upstream_inference_completions_cost": 0.00339042
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4983,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Cohere",
+    "endpoint_id": "gen-1795738258-j7F5lZVqSQnInYinyvNk",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 20.588,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 1
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            86,
+            89
+          ],
+          "rationale": "The parent claim has two components: the men's team won the National Student Cup in 2019 and the women's team won it in 2019. The child decomposition covers both. The men's component is only partially supported: [86] shows the men's team won the National Student Cup 'this year' but does not specify 2019. The women's component is supported by [86] and [89] per the child assessment. Because the parent requires both teams to have won in 2019 and the men's 2019 year is not established, the parent is partially_supported."
+        },
+        "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [86, 89],\n  \"rationale\": \"The parent claim has two components: the men's team won the National Student Cup in 2019 and the women's team won it in 2019. The child decomposition covers both. The men's component is only partially supported: [86] shows the men's team won the National Student Cup 'this year' but does not specify 2019. The women's component is supported by [86] and [89] per the child assessment. Because the parent requires both teams to have won in 2019 and the men's 2019 year is not established, the parent is partially_supported.\"\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 414,
+          "completion_tokens": 5137,
+          "total_tokens": 5551,
+          "cost": 0.00347115,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00347115,
+            "upstream_inference_prompt_cost": 8.073e-05,
+            "upstream_inference_completions_cost": 0.00339042
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 4983,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "Cohere",
+        "endpoint_id": "gen-1795738258-j7F5lZVqSQnInYinyvNk",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 20.588,
+        "validation_error": null,
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 1,
+  "evidence_ids_presented": [
+    86,
+    89
+  ]
+}

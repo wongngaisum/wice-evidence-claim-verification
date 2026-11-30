@@ -1,0 +1,177 @@
+{
+  "cache_key": {
+    "experiment_id": "L2_openrouter_confirmation200",
+    "condition": "L2",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "train31440"
+  },
+  "cache_key_hash": "a342f6d32e85c5c131c0e2e39ae86f03dcadb46a158735945b505f440776d4e6",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        38
+      ],
+      "rationale": "[38] establishes that the Museum of Modern Art acquired about 30 Peyton drawings and paintings, but it does not establish the “in New York” location or the “over the last years” timeframe for those acquisitions."
+    },
+    "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [38] , \"rationale\": \"[38] establishes that the Museum of Modern Art acquired about 30 Peyton drawings and paintings, but it does not establish the “in New York” location or the “over the last years” timeframe for those acquisitions.\" }",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 429,
+      "completion_tokens": 3249,
+      "total_tokens": 3678,
+      "cost": 0.001957107,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 384,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001957107,
+        "upstream_inference_prompt_cost": 7.707e-06,
+        "upstream_inference_completions_cost": 0.0019494
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3179,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "InferenceNet",
+    "endpoint_id": "gen-1795858111-ZreiFQY2eacxCpIBCUzc",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 18.736,
+    "validation_error": null,
+    "request_max_tokens": 32768,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ],
+    "attempt_count": 3
+  },
+  "parent_call_log": [
+    {
+      "phase": "initial",
+      "response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 18.512,
+        "validation_error": "Expecting ',' delimiter: line 1 column 45 (char 44)",
+        "request_max_tokens": 16384,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "parse_retry_1",
+      "response": {
+        "parsed": null,
+        "raw": null,
+        "finish_reason": "error",
+        "usage": {},
+        "provider": null,
+        "endpoint_id": null,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 117.828,
+        "validation_error": "Expecting ',' delimiter: line 1 column 69 (char 68)",
+        "request_max_tokens": 32768,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "phase": "parse_retry_2",
+      "response": {
+        "parsed": {
+          "label": "partially_supported",
+          "evidence_ids": [
+            38
+          ],
+          "rationale": "[38] establishes that the Museum of Modern Art acquired about 30 Peyton drawings and paintings, but it does not establish the “in New York” location or the “over the last years” timeframe for those acquisitions."
+        },
+        "raw": "{ \"label\": \"partially_supported\", \"evidence_ids\": [38] , \"rationale\": \"[38] establishes that the Museum of Modern Art acquired about 30 Peyton drawings and paintings, but it does not establish the “in New York” location or the “over the last years” timeframe for those acquisitions.\" }",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 429,
+          "completion_tokens": 3249,
+          "total_tokens": 3678,
+          "cost": 0.001957107,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 384,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.001957107,
+            "upstream_inference_prompt_cost": 7.707e-06,
+            "upstream_inference_completions_cost": 0.0019494
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3179,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "provider": "InferenceNet",
+        "endpoint_id": "gen-1795858111-ZreiFQY2eacxCpIBCUzc",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "latency_s": 18.736,
+        "validation_error": null,
+        "request_max_tokens": 32768,
+        "reasoning_effort": null,
+        "request_body_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "provider",
+          "response_format",
+          "temperature"
+        ]
+      }
+    }
+  ],
+  "attempt_count": 3,
+  "evidence_ids_presented": [
+    38,
+    35,
+    8,
+    14,
+    11
+  ]
+}

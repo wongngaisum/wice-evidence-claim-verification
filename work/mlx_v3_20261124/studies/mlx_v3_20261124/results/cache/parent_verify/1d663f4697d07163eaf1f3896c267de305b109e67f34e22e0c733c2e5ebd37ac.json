@@ -1,0 +1,105 @@
+{
+  "cache_key": {
+    "experiment_id": "P3_openrouter_dev349",
+    "condition": "P3",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "parent_id": "dev04059"
+  },
+  "cache_key_hash": "1d663f4697d07163eaf1f3896c267de305b109e67f34e22e0c733c2e5ebd37ac",
+  "prediction": "partially_supported",
+  "success": true,
+  "validation": {
+    "json_ok": true,
+    "schema_ok": true,
+    "semantic_ok": true,
+    "errors": []
+  },
+  "raw_response": {
+    "parsed": {
+      "label": "partially_supported",
+      "evidence_ids": [
+        26,
+        15
+      ],
+      "rationale": "[26] confirms 1995 satellite-uplink radio release to prevent taped-copy spread, but no shown evidence establishes the October 6 date; [15] is only a title.",
+      "audit": [
+        {
+          "component": "On October 6, 1995",
+          "status": "not_supported",
+          "evidence_ids": [
+            15,
+            26
+          ]
+        },
+        {
+          "component": "The band released the song to radio via satellite uplink",
+          "status": "supported",
+          "evidence_ids": [
+            26
+          ]
+        },
+        {
+          "component": "To stem excessive spread of taped copies",
+          "status": "supported",
+          "evidence_ids": [
+            26
+          ]
+        },
+        {
+          "component": "Studio version",
+          "status": "partially_supported",
+          "evidence_ids": [
+            26
+          ]
+        }
+      ]
+    },
+    "raw": "{\n  \"label\": \"partially_supported\",\n  \"evidence_ids\": [26, 15],\n  \"rationale\": \"[26] confirms 1995 satellite-uplink radio release to prevent taped-copy spread, but no shown evidence establishes the October 6 date; [15] is only a title.\",\n  \"audit\": [\n    {\n      \"component\": \"On October 6, 1995\",\n      \"status\": \"not_supported\",\n      \"evidence_ids\": [15, 26]\n    },\n    {\n      \"component\": \"The band released the song to radio via satellite uplink\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [26]\n    },\n    {\n      \"component\": \"To stem excessive spread of taped copies\",\n      \"status\": \"supported\",\n      \"evidence_ids\": [26]\n    },\n    {\n      \"component\": \"Studio version\",\n      \"status\": \"partially_supported\",\n      \"evidence_ids\": [26]\n    }\n  ]\n}",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 388,
+      "completion_tokens": 1857,
+      "total_tokens": 2245,
+      "cost": 0.00123504,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00123504,
+        "upstream_inference_prompt_cost": 4.656e-05,
+        "upstream_inference_completions_cost": 0.00118848
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1642,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "provider": "Reka",
+    "endpoint_id": "gen-1795535402-MzoQGxAxzxnR1lvzklhd",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "latency_s": 17.103,
+    "validation_error": null,
+    "request_max_tokens": 16384,
+    "reasoning_effort": null,
+    "request_body_keys": [
+      "max_tokens",
+      "messages",
+      "model",
+      "provider",
+      "response_format",
+      "temperature"
+    ]
+  },
+  "evidence_ids_presented": [
+    26,
+    15,
+    18,
+    21,
+    23
+  ]
+}
