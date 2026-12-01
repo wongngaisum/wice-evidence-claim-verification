@@ -1,5 +1,30 @@
 # Evidence Access and Claim Verification with Instruction-Tuned Language Models on WiCE
 
+**Repository:** [https://github.com/wongngaisum/wice-evidence-claim-verification](https://github.com/wongngaisum/wice-evidence-claim-verification)
+
+This GitHub tree includes **frozen experiment outputs** (`results/`, ~540 MB on disk in a full checkout) alongside code, configs, and prompts.
+
+## Quick start
+
+Full walkthrough: [`docs/REPRODUCE.md`](docs/REPRODUCE.md).
+
+```bash
+git clone https://github.com/wongngaisum/wice-evidence-claim-verification.git
+cd wice-evidence-claim-verification
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements-scores.txt
+python reproduce.py scores
+```
+
+`reproduce.py scores` recomputes metrics from the checked-in predictions (v2 local MLX + v3 API). No GPU, API key, or model weights are required for that step.
+
+To re-run inference from scratch (WiCE download, MLX on Apple Silicon, or OpenRouter API), follow Path 2–3 below and [`docs/REPRODUCE.md`](docs/REPRODUCE.md); new runs may differ slightly from the frozen study.
+
+**Python 3.12+** recommended.
+
+---
+
 This repository supports the **WiCE** fact-verification benchmark: given a Wikipedia-derived claim and retrieved source evidence, instruction-tuned language models must judge whether the claim is supported, partially supported, or not supported. The code bundles a **local MLX multi-model study** (five open-weight families, shared prompting, plurality voting) and a **complementary API study** (evidence policies, hierarchical decomposition, confirmation checks, and exploratory baselines). Use it to audit saved predictions, recompute metrics, or—when models and keys are available—re-run inference under the frozen configurations.
 
 **Project write-up (PDF):** [main.pdf](main.pdf).
@@ -53,13 +78,7 @@ Use this when saved predictions are already on disk. **No GPU, no API key, no mo
 
 ### 1. Python environment
 
-Python **3.12**. Minimal packages for `reproduce.py scores`:
-
-```bash
-pip install numpy scikit-learn scipy jsonschema pyyaml rank-bm25
-```
-
-(For local/API **inference**, use `outputs/CS388_FactVerification_Project/studies/mlx_v2_20261109/configs/requirements.lock.txt` instead.)
+Use the project virtual environment and `requirements-scores.txt` (see **Quick start**). For local/API **inference**, use `outputs/CS388_FactVerification_Project/studies/mlx_v2_20261109/configs/requirements.lock.txt` instead.
 
 ### 2. Required inputs on disk
 
